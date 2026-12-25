@@ -1,0 +1,462 @@
+{
+ "item": "nucleartimefreez01unse",
+ "cover": "Freeze Politics",
+ "about": "The debut issue surveys the nuclear freeze on the fall 1982 ballot, from state initiatives and congressional races to local organizers, alongside arms control, European missile protests, media coverage and nuclear culture.",
+ "articles": [
+  {
+   "title": "These Are Nuclear Times",
+   "authors": [],
+   "department": "",
+   "category": "Editor's Notes",
+   "leaf": 2,
+   "topics": [
+    "Grassroots Activism",
+    "Press & Television"
+   ],
+   "people": [],
+   "summary": "The editors introduce a monthly newsmagazine meant to record the anti-nuclear weapons movement and serve as a clearinghouse for its groups."
+  },
+  {
+   "title": "Early Warnings",
+   "authors": [
+    "Debra Barclay"
+   ],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Grassroots Activism",
+    "Film, Music, Art & Literature",
+    "Civil Defense"
+   ],
+   "people": [
+    "Paul Newman",
+    "Arlo Guthrie",
+    "Henry Heimlich"
+   ],
+   "summary": "Short items on tax planning for nuclear war, freeze benefit concerts, Pentagon film aid, space weapons and other movement gossip."
+  },
+  {
+   "title": "Should the Freeze Be a Single-Issue Campaign?",
+   "authors": [],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 5,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Randy Kehler",
+    "Edward Kennedy",
+    "Cora Weiss",
+    "Randall Forsberg"
+   ],
+   "summary": "Activists, lawmakers and analysts answer whether the freeze campaign should stay narrowly focused or link to economic and foreign policy issues."
+  },
+  {
+   "title": "Back to Grass Roots",
+   "authors": [],
+   "department": "Freeze Politics",
+   "category": "National News",
+   "leaf": 7,
+   "topics": [
+    "Nuclear Freeze",
+    "Elections & Politics",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Randall Forsberg",
+    "Randy Kehler",
+    "Helen Caldicott"
+   ],
+   "summary": "With Congress stalled, freeze backers turn to referendums in ten states, the District of Columbia and dozens of localities."
+  },
+  {
+   "title": "This Is a Grandparent Movement",
+   "authors": [],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 10,
+   "topics": [
+    "Nuclear Freeze",
+    "Grassroots Activism",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Otto Benson",
+    "Bradley Usher"
+   ],
+   "summary": "Elderly volunteers, including an 81-year-old retired contractor, helped Arizona's freeze petition drive far exceed its signature requirement."
+  },
+  {
+   "title": "Of Millionaires and Militants",
+   "authors": [
+    "Michael Kazin"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 12,
+   "topics": [
+    "Nuclear Freeze",
+    "Grassroots Activism",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Harold Willens",
+    "Jo Seidita",
+    "Nick Seidita"
+   ],
+   "summary": "California's freeze initiative campaign grows from a local effort into a well-funded drive, with friction between its chairman and grassroots organizers."
+  },
+  {
+   "title": "Targeting Congressional Races",
+   "authors": [],
+   "department": "National",
+   "category": "National News",
+   "leaf": 13,
+   "topics": [
+    "Elections & Politics",
+    "Congress & Lobbying",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "Donald Spector",
+    "Philip Stern"
+   ],
+   "summary": "New political action committees and peace groups identify vulnerable freeze opponents and support candidates in the 1982 congressional elections."
+  },
+  {
+   "title": "To Silence One Silo",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 16,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "David Hastings",
+    "Mark Anderlik",
+    "Karl Zanzig"
+   ],
+   "summary": "A Montana grain farmer joins activists seeking to shut down the Minuteman missile silo on his land."
+  },
+  {
+   "title": "Links to the Junior League",
+   "authors": [
+    "Michele Willens"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 17,
+   "topics": [
+    "Women & Peace",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Betty Bumpers"
+   ],
+   "summary": "Betty Bumpers founds Peace Links to bring nuclear disarmament onto the agendas of mainstream women's groups in middle America."
+  },
+  {
+   "title": "Round-Up: Grassroots Notes",
+   "authors": [],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 18,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience",
+    "Nuclear Freeze"
+   ],
+   "people": [],
+   "summary": "Brief reports from Los Alamos, Northfield, Newton, Albany and elsewhere on local referendums, vigils, conscience decisions and new organizing efforts."
+  },
+  {
+   "title": "Farewell to Arms Control",
+   "authors": [
+    "Fred Kaplan"
+   ],
+   "department": "Washington Report",
+   "category": "Opinion & Commentary",
+   "leaf": 20,
+   "topics": [
+    "Arms Control & Treaties",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Edward Rowny",
+    "Paul Nitze"
+   ],
+   "summary": "Kaplan argues that officials running Reagan's arms control effort are longtime skeptics, casting doubt on the administration's commitment to agreements."
+  },
+  {
+   "title": "Comiso at the Crossroads",
+   "authors": [],
+   "department": "International",
+   "category": "International News",
+   "leaf": 21,
+   "topics": [
+    "Missile Deployment in Europe",
+    "Protest & Civil Disobedience",
+    "Europe"
+   ],
+   "people": [
+    "Giovanni Spadolini"
+   ],
+   "summary": "Italy's plan to base 112 cruise missiles in Sicily sets up a confrontation with a growing peace movement."
+  },
+  {
+   "title": "Protest at the Soviet Mission",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 22,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Human Rights",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Sergei Batovrin"
+   ],
+   "summary": "American peace groups demonstrate at the Soviet Mission to demand the release of an independent Soviet peace activist."
+  },
+  {
+   "title": "Round-Up: International Notes",
+   "authors": [],
+   "department": "International",
+   "category": "International News",
+   "leaf": 23,
+   "topics": [
+    "Grassroots Activism",
+    "Arms Control & Treaties",
+    "Europe"
+   ],
+   "people": [
+    "Bertrand Russell",
+    "Albert Einstein"
+   ],
+   "summary": "Brief items include Canadian municipal disarmament referendums and a freeze declaration signed by Nobel Prize winners."
+  },
+  {
+   "title": "The Last Newspaper Column",
+   "authors": [
+    "Robert Friedman"
+   ],
+   "department": "Media Watch",
+   "category": "Media",
+   "leaf": 24,
+   "topics": [
+    "Civil Defense",
+    "Press & Television",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "Friedman examines a federal civil defense agency's prewritten newspaper columns meant for publication during a nuclear war."
+  },
+  {
+   "title": "Bringing the Bomb Home",
+   "authors": [
+    "Robert Jay Lifton"
+   ],
+   "department": "Nuclear Culture",
+   "category": "Opinion & Commentary",
+   "leaf": 25,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Robert Jay Lifton"
+   ],
+   "summary": "Lifton reflects on how the threat of nuclear weapons erodes family bonds, marriage, work and a sense of the future."
+  },
+  {
+   "title": "Lunar Cities in the Desert",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Books",
+   "category": "Books & Reviews",
+   "leaf": 26,
+   "topics": [
+    "Weapons Production & Waste",
+    "Nuclear Power",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Paul Loeb",
+    "Steve Stalos"
+   ],
+   "summary": "Review of Paul Loeb's book on workers at the Hanford atomic complex and their acceptance of its dangers."
+  },
+  {
+   "title": "Organizations",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 27,
+   "topics": [
+    "Nuclear Freeze",
+    "Congress & Lobbying",
+    "Elections & Politics"
+   ],
+   "people": [],
+   "summary": "A listing of groups, hotlines and reports useful for the fall congressional and initiative campaigns."
+  },
+  {
+   "title": "Calendar",
+   "authors": [
+    "Walter Lew"
+   ],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 28,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "October events around the country, compiled state by state."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Phil Stanford",
+   "role": "Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Walter Lew",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Review Editor"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Fred Kaplan",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Rosenberg",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Pegi Goodman",
+   "role": "Design Consultant"
+  },
+  {
+   "name": "Tom Bloom",
+   "role": "Contributing Artist"
+  },
+  {
+   "name": "Steven Guarnaccia",
+   "role": "Contributing Artist"
+  },
+  {
+   "name": "Jay Harper",
+   "role": "Contributing Artist"
+  },
+  {
+   "name": "Harvey Wang",
+   "role": "Contributing Artist"
+  },
+  {
+   "name": "Anders Wenngren",
+   "role": "Contributing Artist"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Publisher"
+  },
+  {
+   "name": "Cynthia Kling-Jones",
+   "role": "Associate Publisher"
+  },
+  {
+   "name": "Andrea Doremus",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Sara Matson",
+   "role": "Intern"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "John Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas M. Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

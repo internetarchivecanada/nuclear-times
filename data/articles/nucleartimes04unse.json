@@ -1,0 +1,523 @@
+{
+ "item": "nucleartimes04unse",
+ "cover": "The Media and the Movement",
+ "about": "Published as the Reagan-Gorbachev Geneva summit approached, this November-December 1985 issue tracks movement pressure on the talks, the defeated House test ban resolution and the scientists' pledge against Star Wars. Its feature looks at new efforts to give the peace movement a real media strategy.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Peace Movement Strategy",
+    "Nuclear Freeze"
+   ],
+   "people": [],
+   "summary": "Readers respond on the GWEN communications network, coverage of Beyond War, and how Freeze Voter's 1984 electoral spending was reported."
+  },
+  {
+   "title": "Herbert Sussan",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "",
+   "category": "Opinion & Commentary",
+   "leaf": 1,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Herbert Sussan"
+   ],
+   "summary": "An obituary for the filmmaker who shot color footage of Hiroshima and Nagasaki and spent decades campaigning for its public release."
+  },
+  {
+   "title": "Nuclear Weapons Or Bust",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 2,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Herbert Abrams"
+   ],
+   "summary": "A Stanford radiologist's study finds many military personnel handling nuclear weapons are removed yearly for drug, alcohol or psychological problems."
+  },
+  {
+   "title": "Club Stake",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 2,
+   "topics": [
+    "Grassroots Activism",
+    "Science, Medicine & Environment"
+   ],
+   "people": [],
+   "summary": "Sierra Club members petition to make preventing nuclear war an official club priority, bringing its lobbying and activist network into the arms race debate."
+  },
+  {
+   "title": "Association To Save Madonna From Nuclear War",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 2,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "A new Cincinnati group frames disarmament around saving a single pop star, carrying out what its director calls her brother's last request."
+  },
+  {
+   "title": "It's A Wrap",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 3,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Women & Peace"
+   ],
+   "people": [
+    "Nigel Noble"
+   ],
+   "summary": "Documentary director Nigel Noble is assembling an hour-long film about the Peace Ribbon that encircled the Pentagon in August."
+  },
+  {
+   "title": "Freeze Campaign Weighs Its Strategy For 1986",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 3,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Jesse Jackson"
+   ],
+   "summary": "A preview of the Freeze Campaign's November national conference, including testing bans, membership restructuring, direct action and gender balance in leadership."
+  },
+  {
+   "title": "Play/Acting",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 4,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "William Gibson",
+    "Margaret Brenman-Gibson",
+    "Daniel Ellsberg"
+   ],
+   "summary": "William Gibson's play about a civilly disobedient nun reaches Washington as his wife stands trial for trespassing at the Nevada Test Site."
+  },
+  {
+   "title": "Thought Police?",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Reed Irvine",
+    "Howard Zinn"
+   ],
+   "summary": "Accuracy in Academia recruits student monitors to report perceived liberal bias, raising academic freedom concerns for peace studies and nuclear policy courses."
+  },
+  {
+   "title": "Social Scientists Take On Preventing Nuclear War",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "William Estes"
+   ],
+   "summary": "A National Academy of Sciences committee asks what behavioral and social science can contribute to preventing nuclear war."
+  },
+  {
+   "title": "Trying To Reach The Summit",
+   "authors": [
+    "Beth Jackendoff"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 7,
+   "topics": [
+    "Arms Control & Treaties",
+    "Soviet Union & East-West Relations",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Peace, religious and women's groups plan vigils, petitions and joint statements to raise public expectations for the Geneva summit."
+  },
+  {
+   "title": "Two To Tangle?",
+   "authors": [
+    "Thomas Powers"
+   ],
+   "department": "",
+   "category": "Opinion & Commentary",
+   "leaf": 8,
+   "topics": [
+    "Arms Control & Treaties",
+    "Star Wars & Missile Defense"
+   ],
+   "people": [
+    "Ronald Reagan"
+   ],
+   "summary": "Argues Reagan is unusually well placed to strike a strategic arms deal by trading Star Wars for cuts in Soviet heavy missiles."
+  },
+  {
+   "title": "Congress Thwarts Test Ban",
+   "authors": [
+    "Tylka Vetula"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 9,
+   "topics": [
+    "Nuclear Testing",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "George Shultz",
+    "Berkley Bedell"
+   ],
+   "summary": "Heavy Administration lobbying before the summit kept a resolution calling for test ban negotiations from reaching the House floor."
+  },
+  {
+   "title": "Freezing In The Desert",
+   "authors": [
+    "Beth Jackendoff"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 9,
+   "topics": [
+    "Nuclear Testing",
+    "Protest & Civil Disobedience",
+    "Nuclear Freeze"
+   ],
+   "people": [],
+   "summary": "The American Peace Test sends state Freeze delegations to the Nevada Test Site in a combined direct action and local organizing campaign."
+  },
+  {
+   "title": "Big Ban On Campus",
+   "authors": [
+    "Katherine Magraw"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 9,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Science, Medicine & Environment",
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "David Wright",
+    "Lisbeth Gronlund"
+   ],
+   "summary": "Scientists and engineers circulate pledges refusing Star Wars research money, testing how campus and laboratory resistance might influence Congress."
+  },
+  {
+   "title": "Conversion Controversy Erupts",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 11,
+   "topics": [
+    "Military Budget & Economy",
+    "Labor & Business",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Gordon Adams",
+    "Frank Clemente"
+   ],
+   "summary": "Budget analyst Gordon Adams's critique of economic conversion organizing sparks debate among advocates and draws interest from the Pentagon."
+  },
+  {
+   "title": "Database Net Works For Activists",
+   "authors": [
+    "Alex Miller"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 12,
+   "topics": [
+    "Peace Movement Strategy",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Patrick Withen",
+    "Hal Harvey",
+    "Mark Graham"
+   ],
+   "summary": "Computer networks such as PUP and the planned PeaceNet offer activists shared databases, electronic mail and action alerts."
+  },
+  {
+   "title": "Freeze In Geneva",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "Notes From Abroad",
+   "category": "International News",
+   "leaf": 13,
+   "topics": [
+    "Nuclear Freeze",
+    "Europe",
+    "Proliferation"
+   ],
+   "people": [],
+   "summary": "The first International Freeze Conference brings activists, diplomats and parliamentarians to Geneva, exposing differences with European peace movements."
+  },
+  {
+   "title": "Greenpeace, The Rainbow Warrior And A Pacific Nuclear Free Zone",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "Notes From Abroad",
+   "category": "International News",
+   "leaf": 13,
+   "topics": [
+    "Nuclear Testing",
+    "Asia & Pacific",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Jeane Kirkpatrick"
+   ],
+   "summary": "Items on the Rainbow Warrior bombing, Greenpeace's return to Moruroa, the limits of a South Pacific nuclear free zone and port-visit protests."
+  },
+  {
+   "title": "Star Warriors And The Disappearance Of Josie Stein",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "Star Struck",
+   "category": "Books & Reviews",
+   "leaf": 14,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Josephine Stein",
+    "Peter Hagelstein",
+    "William Broad"
+   ],
+   "summary": "Josephine Stein, a central figure in William Broad's book on Livermore weaponeers, discusses her path from engineer to antinuclear organizer."
+  },
+  {
+   "title": "Bridging The Communications Gap: The Media And The Movement",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Feature",
+   "category": "Features",
+   "leaf": 15,
+   "topics": [
+    "Press & Television",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "John Marttila",
+    "Richard Pollock"
+   ],
+   "summary": "Surveys new polling, advertising and television projects meant to overcome the peace movement's long neglect of media strategy."
+  },
+  {
+   "title": "Toward A New Patriotism",
+   "authors": [
+    "Randy Kehler"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 23,
+   "topics": [
+    "Peace Movement Strategy",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Randy Kehler"
+   ],
+   "summary": "The former Freeze Campaign head urges activists to claim patriotism sincerely, treating dissent and democratic participation as love of country."
+  },
+  {
+   "title": "The Citizens Network",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 26,
+   "topics": [
+    "Grassroots Activism",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Joan Bokaer"
+   ],
+   "summary": "An Ithaca teacher's talk on nuclear war-fighting doctrine grows into a grassroots network training speakers to counter Administration policy."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 27,
+   "topics": [
+    "Grassroots Activism",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [],
+   "summary": "Listings of new books, handbooks, films and other materials, including a nuclear waste primer and essays on movement strategy."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 30,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Dates for national and state peace conferences, actions and events from November through early winter."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Meg Richichi",
+   "role": "Art Director"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Publisher"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Circulation/Advertising"
+  },
+  {
+   "name": "Charles de Kay",
+   "role": "Intern"
+  },
+  {
+   "name": "Francine Meyer",
+   "role": "Intern"
+  },
+  {
+   "name": "Jacqueline Orr",
+   "role": "Intern"
+  },
+  {
+   "name": "Tylka Vetula",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

@@ -1,0 +1,532 @@
+{
+ "item": "nucleartimes01unse_0",
+ "cover": "The Next Step: Acting on Faith?",
+ "about": "February 1983 centers on religious activism, with Catholic, Jewish, Baptist and resistance communities confronting the arms race, plus the anti-freeze counter-campaign, Pacific bases, the Trident II and The Atomic Cafe.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 2,
+   "topics": [
+    "Peace Movement Strategy",
+    "Nuclear Power",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "William G. Mathews",
+    "Mary K. Moore"
+   ],
+   "summary": "Readers respond on conventional arms, corporate weapons makers, the link between nuclear power and weapons, and other points."
+  },
+  {
+   "title": "Early Warnings",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Press & Television",
+    "Protest & Civil Disobedience",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "John Barron"
+   ],
+   "summary": "Short items on a forthcoming book alleging KGB manipulation, a call for an international day of nuclear disarmament and other news."
+  },
+  {
+   "title": "The Other Side: Anti-Freeze Campaign Heats Up",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Rick Sellers",
+    "Thomas Moorer"
+   ],
+   "summary": "Conservative groups launch organized campaigns against the freeze, some with connections reaching into the Reagan White House."
+  },
+  {
+   "title": "Doomsday Draft",
+   "authors": [
+    "Michael Abeshouse"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 7,
+   "topics": [
+    "Civil Defense",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Fritz Oelrich"
+   ],
+   "summary": "A look at federal emergency plans for mobilizing manpower and a draft in the aftermath of a nuclear war."
+  },
+  {
+   "title": "The Next Step: Acting on Faith?",
+   "authors": [
+    "Thomas C. Fox"
+   ],
+   "department": "Cover",
+   "category": "Features",
+   "leaf": 8,
+   "topics": [
+    "Religion & Faith",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Raymond Hunthausen",
+    "Philip Berrigan",
+    "Thomas Gumbleton"
+   ],
+   "summary": "Fox asks whether national religious leaders will back their strong antinuclear statements with resources and confrontation with government policy."
+  },
+  {
+   "title": "Peace With Justice Week",
+   "authors": [
+    "Peter Cunningham"
+   ],
+   "department": "Cover",
+   "category": "Movement & Organizing",
+   "leaf": 10,
+   "topics": [
+    "Religion & Faith",
+    "Race & Social Justice",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Paul Mayer",
+    "Dwain Epps"
+   ],
+   "summary": "Religious groups plan a week of action linking peace and social justice, alongside a Peace Sabbath weekend."
+  },
+  {
+   "title": "The Church Comes to Congress",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Lobbying",
+   "category": "Movement & Organizing",
+   "leaf": 11,
+   "topics": [
+    "Religion & Faith",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Gretchen Eick",
+    "William Weiler"
+   ],
+   "summary": "Church lobbyists and member networks mobilize against the MX and for the freeze, gaining new standing on Capitol Hill."
+  },
+  {
+   "title": "From Margin to Mainstream",
+   "authors": [
+    "James Bradley Burke"
+   ],
+   "department": "Cover",
+   "category": "Movement & Organizing",
+   "leaf": 12,
+   "topics": [
+    "Religion & Faith"
+   ],
+   "people": [
+    "Thomas Gumbleton"
+   ],
+   "summary": "Pax Christi USA, once a small Catholic peace group, gains influence as the bishops draft their pastoral letter."
+  },
+  {
+   "title": "Averting Nuclear Holocaust",
+   "authors": [
+    "William Bole"
+   ],
+   "department": "Jewish Activism",
+   "category": "Movement & Organizing",
+   "leaf": 13,
+   "topics": [
+    "Religion & Faith",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Alexander Schindler"
+   ],
+   "summary": "Major Jewish organizations, after a slow start, move to make preventing nuclear war a central community concern."
+  },
+  {
+   "title": "\"Jail Is the New Monastery\"",
+   "authors": [
+    "Michael Hiestand",
+    "Deirdre Donahue"
+   ],
+   "department": "Militant Christians",
+   "category": "Movement & Organizing",
+   "leaf": 14,
+   "topics": [
+    "Religion & Faith",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Elizabeth McAlister",
+    "Philip Berrigan",
+    "James Cunningham"
+   ],
+   "summary": "Jonah House and other radical Christian communities embrace civil disobedience and jail as acts of faith against nuclear weapons."
+  },
+  {
+   "title": "Conservative Church Makes Peace",
+   "authors": [
+    "Charles A. Kimball"
+   ],
+   "department": "Southern Baptists",
+   "category": "Movement & Organizing",
+   "leaf": 20,
+   "topics": [
+    "Religion & Faith",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Jerry Falwell"
+   ],
+   "summary": "Peacemaking gains ground among Southern Baptists, aided by a handful of Kentucky activists and a new publication."
+  },
+  {
+   "title": "Sirens Set Off \"Die-Ins\"",
+   "authors": [
+    "Shelley Anderson"
+   ],
+   "department": "Round-Up",
+   "category": "Movement & Organizing",
+   "leaf": 22,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Civil Defense"
+   ],
+   "people": [],
+   "summary": "Minnesota protesters stage die-ins during civil defense siren tests, and Northfield rejects a role as a host community."
+  },
+  {
+   "title": "Freeze Campaign Plans Lobby Days for March",
+   "authors": [],
+   "department": "Round-Up",
+   "category": "Movement & Organizing",
+   "leaf": 22,
+   "topics": [
+    "Nuclear Freeze",
+    "Congress & Lobbying"
+   ],
+   "people": [],
+   "summary": "Thousands of freeze organizers prepare to train and lobby Congress in March."
+  },
+  {
+   "title": "Hibakusha Back Radiation Research Bill",
+   "authors": [
+    "Shirley Kwan"
+   ],
+   "department": "Round-Up",
+   "category": "National News",
+   "leaf": 22,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Race & Social Justice",
+    "Congress & Lobbying"
+   ],
+   "people": [],
+   "summary": "American survivors of the atomic bombings press Congress to cover their medical costs."
+  },
+  {
+   "title": "Ranchers Ride for Peace",
+   "authors": [
+    "Susan Jaffe"
+   ],
+   "department": "Round-Up",
+   "category": "Movement & Organizing",
+   "leaf": 22,
+   "topics": [
+    "Grassroots Activism",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Doris Williams"
+   ],
+   "summary": "Five western ranchers travel to meet officials and Soviet citizens to push stalled arms talks."
+  },
+  {
+   "title": "CALC Protesters Arrested",
+   "authors": [],
+   "department": "Round-Up",
+   "category": "Movement & Organizing",
+   "leaf": 22,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Religion & Faith",
+    "Labor & Business"
+   ],
+   "people": [],
+   "summary": "St. Louis Clergy and Laity Concerned members are arrested protesting at General Dynamics offices."
+  },
+  {
+   "title": "On the Trail of Rees's Pieces",
+   "authors": [
+    "Robert Friedman"
+   ],
+   "department": "Media Watch",
+   "category": "Media",
+   "leaf": 23,
+   "topics": [
+    "Press & Television",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "John Rees",
+    "Edward O'Malley"
+   ],
+   "summary": "Friedman follows John Rees's claims of Communist infiltration of the peace movement and how officials have treated them."
+  },
+  {
+   "title": "Marcos Tightens Grip on Bases",
+   "authors": [
+    "A. Linn Neumann"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 24,
+   "topics": [
+    "Asia & Pacific",
+    "Protest & Civil Disobedience",
+    "Nuclear Power"
+   ],
+   "people": [
+    "Ferdinand Marcos",
+    "Jonathan Fine"
+   ],
+   "summary": "Philippine activists organize against U.S. bases and a nuclear plant as part of a growing nuclear-free Pacific movement."
+  },
+  {
+   "title": "Greenham Women Keep Vigil",
+   "authors": [
+    "Celia Curtis"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 25,
+   "topics": [
+    "Women & Peace",
+    "Missile Deployment in Europe",
+    "Europe"
+   ],
+   "people": [
+    "Margaret Thatcher"
+   ],
+   "summary": "Women at Greenham Common sustain their protest against cruise missiles as it becomes a political problem for Thatcher."
+  },
+  {
+   "title": "Can America Survive Trident II?",
+   "authors": [
+    "Thomas J. Downey"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 26,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Albert Gore"
+   ],
+   "summary": "Representative Downey argues that the Trident II, more than the MX, would destabilize the nuclear balance."
+  },
+  {
+   "title": "Behind French and British Lines",
+   "authors": [
+    "Fred Kaplan"
+   ],
+   "department": "Washington Report",
+   "category": "Opinion & Commentary",
+   "leaf": 28,
+   "topics": [
+    "Arms Control & Treaties",
+    "Missile Deployment in Europe",
+    "Europe"
+   ],
+   "people": [
+    "Yuri Andropov"
+   ],
+   "summary": "Kaplan argues that French and British arsenals complicate European missile talks but should not block an American arms control position."
+  },
+  {
+   "title": "Take Outs From The Atomic Cafe",
+   "authors": [
+    "Susan Kellam"
+   ],
+   "department": "Nuclear Culture",
+   "category": "Arts & Culture",
+   "leaf": 29,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Nuclear War & Its Effects",
+    "Civil Defense"
+   ],
+   "people": [
+    "Jayne Loader",
+    "Kevin Rafferty",
+    "Pierce Rafferty"
+   ],
+   "summary": "The makers of The Atomic Cafe discuss the government training films and other archival footage behind their documentary."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 31,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Religion & Faith"
+   ],
+   "people": [],
+   "summary": "Notes on new books and nuclear war films available to organizers."
+  },
+  {
+   "title": "Calendar",
+   "authors": [
+    "Walter Lew",
+    "Renata Rizzo",
+    "Alex Sichel"
+   ],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 32,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "February events and continuing programs around the country."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Walter Lew",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Fred Kaplan",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Rosenberg",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Pegi Goodman",
+   "role": "Design Consultant"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Publisher"
+  },
+  {
+   "name": "Cynthia Kling-Jones",
+   "role": "Associate Publisher"
+  },
+  {
+   "name": "Andrea Doremus",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Alex Sichel",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas M. Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

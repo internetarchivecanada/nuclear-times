@@ -1,0 +1,374 @@
+{
+ "item": "nucleartimes08unse",
+ "cover": "Peace Activists' Roundtable; Ecology Wars?",
+ "about": "The Spring 1990 relaunch, now a quarterly from Boston, weighs the peace movement's direction after the 1989 revolutions, with an activist roundtable and pieces on Eastern Europe, the peace dividend and military pollution. It also covers El Salvador protests, Nicaragua's election and media coverage of the Berlin Wall.",
+ "articles": [
+  {
+   "title": "Shaping Nuclear Times to Match the Activism of the 1990s",
+   "authors": [],
+   "department": "",
+   "category": "Editor's Notes",
+   "leaf": 5,
+   "topics": [
+    "Peace Movement Strategy",
+    "Science, Medicine & Environment",
+    "Human Rights"
+   ],
+   "people": [],
+   "summary": "The editors explain the quarterly redesign, the new home at the Winston Foundation and a broadened focus on global security."
+  },
+  {
+   "title": "Outrage Over El Salvador's War",
+   "authors": [
+    "Mike Zielinski"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 6,
+   "topics": [
+    "Central America",
+    "Protest & Civil Disobedience",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Edgar Palacios",
+    "Hugh Byrne"
+   ],
+   "summary": "A guerrilla offensive and the killing of six Jesuit priests spark a wave of US protests against aid to El Salvador."
+  },
+  {
+   "title": "Thoughts on Panama",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 9,
+   "topics": [
+    "Military Intervention & War",
+    "Central America"
+   ],
+   "people": [
+    "Noam Chomsky",
+    "William Sloane Coffin"
+   ],
+   "summary": "Two nonintervention veterans assess the US invasion of Panama and what it signals about force after the Cold War."
+  },
+  {
+   "title": "Cruising to Victory",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 9,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Grassroots Activism",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Eric Johnson",
+    "John Nelson"
+   ],
+   "summary": "Maine voters oppose Navy cruise missile test flights over their state, and organizers press to turn the vote into policy."
+  },
+  {
+   "title": "Big 1990 Push for CTB",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 9,
+   "topics": [
+    "Nuclear Testing",
+    "Arms Control & Treaties",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Carolyn Cottom"
+   ],
+   "summary": "Test ban advocates prepare campaigns around a conference to amend the Partial Test Ban Treaty."
+  },
+  {
+   "title": "Common Security Advances",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 10,
+   "topics": [
+    "Military Budget & Economy",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Pam Solo",
+    "Randall Forsberg",
+    "George Rathjens"
+   ],
+   "summary": "A new committee calls for deep Pentagon cuts, and a defense researcher briefs President Bush before the Malta summit."
+  },
+  {
+   "title": "Greenhouse Thermidor",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 11,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Howard Ris"
+   ],
+   "summary": "A backlash from global warming skeptics finds a welcome in the White House despite broad concern among atmospheric scientists."
+  },
+  {
+   "title": "The Year in Congress",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 12,
+   "topics": [
+    "Congress & Lobbying",
+    "Military Budget & Economy",
+    "Central America"
+   ],
+   "people": [],
+   "summary": "A rundown of the 1989 session on Central America, Star Wars, missiles, bombers, foreign aid and clean air finds little courage."
+  },
+  {
+   "title": "The Civilization Crisis: Activists Voice Their Hopes for a New Era",
+   "authors": [
+    "Michael Klare",
+    "Andrea Ayvazian"
+   ],
+   "department": "",
+   "category": "Interviews",
+   "leaf": 14,
+   "topics": [
+    "Peace Movement Strategy",
+    "Grassroots Activism",
+    "Race & Social Justice"
+   ],
+   "people": [
+    "Nick Carter",
+    "Bruce Birchard",
+    "Virginia Baron",
+    "Mary Butters"
+   ],
+   "summary": "Nine activists discuss where the peace movement stands and how to pursue disarmament and justice after the upheavals of 1989."
+  },
+  {
+   "title": "Last Days of the Cold War?",
+   "authors": [
+    "James Clotfelter"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 22,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Elections & Politics",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Mikhail Gorbachev"
+   ],
+   "summary": "Opinion surveys show Americans' views of the Soviet Union, nuclear weapons and national security shifting quickly."
+  },
+  {
+   "title": "Peace in the Wake of the Upheavals",
+   "authors": [
+    "Milan Nikolic",
+    "Sonja Licht"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 28,
+   "topics": [
+    "Europe",
+    "Human Rights",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Vaclav Havel"
+   ],
+   "summary": "Two Yugoslav activists assess the challenges facing East European peace movements after the revolutions of 1989."
+  },
+  {
+   "title": "Americans Abroad Fighting for Disarmament and Democracy",
+   "authors": [],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 31,
+   "topics": [
+    "Europe",
+    "Human Rights",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Joanne Landy",
+    "Gail Daneker"
+   ],
+   "summary": "US activists linking disarmament with human rights describe how ties to East European dissidents changed movement attitudes."
+  },
+  {
+   "title": "Bruce Gagnon",
+   "authors": [
+    "Leslie Fraser"
+   ],
+   "department": "Peacemaker Profile",
+   "category": "Interviews",
+   "leaf": 36,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Nuclear Weapons & Delivery Systems",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Bruce Gagnon"
+   ],
+   "summary": "A Florida organizer takes on the launch of the plutonium-powered Galileo probe and the militarization of space."
+  },
+  {
+   "title": "The Nicaraguan Election Is Not for Sale",
+   "authors": [
+    "Marc S. Miller"
+   ],
+   "department": "Citizen Diplomacy",
+   "category": "International News",
+   "leaf": 37,
+   "topics": [
+    "Central America",
+    "Elections & Politics",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "North American activists work to ensure Nicaragua's 1990 vote is demonstrably fair despite US intervention."
+  },
+  {
+   "title": "Stalking the Elusive Peace Dividend",
+   "authors": [
+    "Richard Healey"
+   ],
+   "department": "The Peace Economy",
+   "category": "Opinion & Commentary",
+   "leaf": 40,
+   "topics": [
+    "Military Budget & Economy",
+    "Labor & Business"
+   ],
+   "people": [],
+   "summary": "Cutting military spending and converting defense industry will be a hard political struggle even with the Cold War over."
+  },
+  {
+   "title": "The 1990 Military Budget, Abridged and Annotated",
+   "authors": [
+    "John Tirman"
+   ],
+   "department": "The Peace Economy",
+   "category": "Features",
+   "leaf": 42,
+   "topics": [
+    "Military Budget & Economy",
+    "Weapons Production & Waste"
+   ],
+   "people": [],
+   "summary": "An annotated table of fiscal 1990 defense and Energy Department military spending, with pointed comparisons to social needs."
+  },
+  {
+   "title": "Ecology Wars?",
+   "authors": [
+    "Donald Snow"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 44,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Peace Movement Strategy",
+    "Military Intervention & War"
+   ],
+   "people": [
+    "Tom Blessinger"
+   ],
+   "summary": "The growing alliance between peace and environmental activists may be more ideal than real, as Western land fights illustrate."
+  },
+  {
+   "title": "The Perpetual Toll",
+   "authors": [
+    "Lenny Siegel"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 45,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Weapons Production & Waste",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "The Pentagon is the largest source of hazardous waste, and communities and officials are pushing it to clean up."
+  },
+  {
+   "title": "International Group Forges a Strategy for Survival",
+   "authors": [
+    "Miranda Spencer"
+   ],
+   "department": "Research & Analysis",
+   "category": "Features",
+   "leaf": 52,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Arms Control & Treaties",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Evgeni Velikhov",
+    "Mikhail Gorbachev",
+    "Frank von Hippel"
+   ],
+   "summary": "The International Foundation for the Survival and Development of Humanity takes on arms reductions and other global problems."
+  },
+  {
+   "title": "Uncovering the Berlin Wall",
+   "authors": [
+    "Melvin Croan"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 57,
+   "topics": [
+    "Press & Television",
+    "Europe"
+   ],
+   "people": [],
+   "summary": "Television's coverage of the Berlin Wall's opening drew modest audiences and fell short on context."
+  },
+  {
+   "title": "Resources",
+   "authors": [],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 59,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Addresses for organizations mentioned in the issue."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Leslie Fraser",
+   "role": "Editor"
+  },
+  {
+   "name": "John Tirman",
+   "role": "Editor"
+  },
+  {
+   "name": "James Brogioli",
+   "role": "Advertising Manager"
+  },
+  {
+   "name": "Nancy Stockford",
+   "role": "Business Manager"
+  }
+ ]
+}

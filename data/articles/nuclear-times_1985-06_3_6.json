@@ -1,0 +1,559 @@
+{
+ "item": "nuclear-times_1985-06_3_6",
+ "cover": "The Selling of Star Wars",
+ "about": "Examines how Star Wars backers are borrowing peace movement language, the next round of the MX fight, spring protest actions, and the relationship between arms control activists and academics.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Nuclear Testing",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Readers debate confronting Soviet realities, the peaceful nuclear explosions treaty and other earlier articles."
+  },
+  {
+   "title": "The Tests Are Yet to Come",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 2,
+   "topics": [
+    "Nuclear Testing",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Anatoly Dobrynin",
+    "David Morrison",
+    "Patricia Schroeder"
+   ],
+   "summary": "The Soviet ambassador's reply to a test ban appeal draws a lukewarm response from the Center for Defense Information."
+  },
+  {
+   "title": "March First",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 2,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "David Mixner"
+   ],
+   "summary": "Veteran activist David Mixner's Pro Peace plans a cross-country Great March for disarmament in 1986."
+  },
+  {
+   "title": "Cranes Set to Fly",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 3,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Youth, Students & Schools",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Marilyn Lange",
+    "Jeffrey Lange"
+   ],
+   "summary": "A grassroots project sends origami peace cranes to Moscow, one for each child there."
+  },
+  {
+   "title": "But Will They Pray in Peoria?",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Star Wars & Missile Defense"
+   ],
+   "people": [
+    "Edward Teller"
+   ],
+   "summary": "A note on Edward Teller conceding that space-based defenses cannot be perfect."
+  },
+  {
+   "title": "Learning by ABC",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Media",
+   "leaf": 4,
+   "topics": [
+    "Press & Television",
+    "Nuclear Power",
+    "Proliferation"
+   ],
+   "people": [
+    "Richard Richter"
+   ],
+   "summary": "ABC devotes three prime-time hours to a documentary on nuclear issues called The Fire Unleashed."
+  },
+  {
+   "title": "Mail Function",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Youth, Students & Schools",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Mary Sochet",
+    "Marvin Sochet"
+   ],
+   "summary": "A New York couple's pen pal project gathers thousands of letters from American children to Soviet children."
+  },
+  {
+   "title": "Death Unbecoming",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Features",
+   "leaf": 5,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "J. Robert Oppenheimer",
+    "Barton Bernstein"
+   ],
+   "summary": "A rediscovered 1943 Oppenheimer letter discusses a wartime plan to poison enemy food with radioactive material."
+  },
+  {
+   "title": "Hall of Shame",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Labor & Business",
+    "Nuclear Weapons & Delivery Systems",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "INFACT opens a campaign against American corporations that produce nuclear weapons."
+  },
+  {
+   "title": "CRP Yes, UPI No",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Civil Defense"
+   ],
+   "people": [],
+   "summary": "Reports that federal crisis relocation planning is dead prove greatly exaggerated."
+  },
+  {
+   "title": "Blueprints",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "Blueprints",
+   "category": "Features",
+   "leaf": 6,
+   "topics": [
+    "Arms Control & Treaties",
+    "Star Wars & Missile Defense"
+   ],
+   "people": [
+    "Thomas Longstreth",
+    "John Pike",
+    "Alan Sherr"
+   ],
+   "summary": "New reports on the ABM Treaty and Star Wars, plus a call for congressional oversight of war plans."
+  },
+  {
+   "title": "The Showdown Must Go On",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 7,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Congress & Lobbying"
+   ],
+   "people": [],
+   "summary": "After the House releases money for more MX missiles, opponents look ahead to the next round."
+  },
+  {
+   "title": "The Selling of Star Wars",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "National",
+   "category": "Features",
+   "leaf": 9,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Randall Kehler"
+   ],
+   "summary": "Peace activists struggle to respond as the administration recasts Star Wars in moral and antinuclear language."
+  },
+  {
+   "title": "The High Frontier Wants You",
+   "authors": [],
+   "department": "National",
+   "category": "National News",
+   "leaf": 11,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "John Bosma",
+    "Daniel Graham",
+    "Richard Garwin"
+   ],
+   "summary": "A leaked strategy memo urges Star Wars backers to disarm opponents by borrowing arms control language."
+  },
+  {
+   "title": "Low Pruner: A New Encirclement Policy?",
+   "authors": [
+    "Caroline Bieumle"
+   ],
+   "department": "",
+   "category": "Opinion & Commentary",
+   "leaf": 12,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [],
+   "summary": "A satire proposes defending missile silos by surrounding them with trees."
+  },
+  {
+   "title": "Pruning Hooks Get 18 Years",
+   "authors": [
+    "Mordecai Specktor"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 13,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Helen Woodson",
+    "Carl Kabat",
+    "Paul Kabat",
+    "Larry Cloud-Morgan"
+   ],
+   "summary": "Activists who damaged a Missouri missile silo receive unusually severe prison sentences."
+  },
+  {
+   "title": "April Actions Draw 100,000",
+   "authors": [
+    "Ed Hacker"
+   ],
+   "department": "On the March",
+   "category": "Movement & Organizing",
+   "leaf": 14,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Middle East & Africa"
+   ],
+   "people": [
+    "Howard Wallace"
+   ],
+   "summary": "Spring protests in four cities draw large crowds but blur the nuclear message."
+  },
+  {
+   "title": "PSR vs. FBI",
+   "authors": [
+    "Susan Jaffe"
+   ],
+   "department": "",
+   "category": "National News",
+   "leaf": 15,
+   "topics": [
+    "Human Rights",
+    "Science, Medicine & Environment"
+   ],
+   "people": [],
+   "summary": "Physicians for Social Responsibility obtains part of the FBI's files on the organization."
+  },
+  {
+   "title": "Money Changes Everything",
+   "authors": [],
+   "department": "National",
+   "category": "National News",
+   "leaf": 15,
+   "topics": [
+    "Labor & Business",
+    "Military Budget & Economy",
+    "Elections & Politics"
+   ],
+   "people": [
+    "John Warner"
+   ],
+   "summary": "Top military contractors have sharply increased political donations while their contracts soared."
+  },
+  {
+   "title": "40 Days in the Desert",
+   "authors": [
+    "Alex Miller"
+   ],
+   "department": "On the March",
+   "category": "Movement & Organizing",
+   "leaf": 18,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Nuclear Testing",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Jim Rice",
+    "John Stockwell"
+   ],
+   "summary": "Religious and secular groups prepare civil disobedience at the Nevada Test Site in August."
+  },
+  {
+   "title": "The Road to Amarillo",
+   "authors": [
+    "Alex Miller"
+   ],
+   "department": "On the March",
+   "category": "Movement & Organizing",
+   "leaf": 18,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [],
+   "summary": "Activists plan to travel to a peace encampment outside the Pantex weapons plant."
+  },
+  {
+   "title": "Arms Control: It's Academic?",
+   "authors": [
+    "Katherine Magraw"
+   ],
+   "department": "Feature",
+   "category": "Features",
+   "leaf": 19,
+   "topics": [
+    "Peace Movement Strategy",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Gordon Adams",
+    "Carla Johnston"
+   ],
+   "summary": "Activists and Harvard scholars meet and reveal sharp differences over how to influence arms policy."
+  },
+  {
+   "title": "Disarm SDI With CTB",
+   "authors": [
+    "Raoul Rosenberg"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 21,
+   "topics": [
+    "Nuclear Testing",
+    "Star Wars & Missile Defense",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Raoul Rosenberg argues that a comprehensive test ban is achievable and could rebuild movement momentum."
+  },
+  {
+   "title": "Notes From Abroad",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "Notes From Abroad",
+   "category": "International News",
+   "leaf": 22,
+   "topics": [
+    "Missile Deployment in Europe",
+    "Human Rights",
+    "Middle East & Africa"
+   ],
+   "people": [],
+   "summary": "Charter 77's Prague Appeal, British surveillance of disarmament activists and other news from Europe."
+  },
+  {
+   "title": "The International Shadow Project",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 23,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Grassroots Activism",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Alan Gussow",
+    "Donna Grund Slepack"
+   ],
+   "summary": "Artists plan to paint human shadows on streets to evoke the Hiroshima bombing."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 24,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Nationwide listing of actions and events for the spring."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 25,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Civil Defense",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "Reviews of films, slide shows, books and other materials on nuclear issues."
+  },
+  {
+   "title": "August 6/August 9",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "August 6/August 9",
+   "category": "Features",
+   "leaf": 28,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Tsutomu Iwakura"
+   ],
+   "summary": "Greg Mitchell writes about Japanese efforts to preserve the memory of Hiroshima and Nagasaki."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Lloyd Dangle",
+   "role": "Art Director"
+  },
+  {
+   "name": "Claudia Franey-Jensen",
+   "role": "Acting Publisher"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Circulation/Advertising"
+  },
+  {
+   "name": "Chandana Bandarage",
+   "role": "Intern"
+  },
+  {
+   "name": "Kris Fischer",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

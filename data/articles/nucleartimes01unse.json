@@ -1,0 +1,509 @@
+{
+ "item": "nucleartimes01unse",
+ "cover": "The Top Issues of 1983 and What to Do About Them",
+ "about": "The January 1983 issue maps the movement's agenda for the year, from the MX and freeze resolution to jobs and test bans, with an interview with a Soviet independent peace activist and reports from Eastern Europe and Italy.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 2,
+   "topics": [
+    "Peace Movement Strategy",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "Roger Molander",
+    "Betty Bumpers"
+   ],
+   "summary": "Readers discuss what to call the movement, arms control language and other reactions to earlier issues."
+  },
+  {
+   "title": "Early Warnings",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Press & Television",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "John Rees",
+    "Robert Richter"
+   ],
+   "summary": "Short items on attacks on a women's peace league, a June 12 rally film, seminars and other movement news."
+  },
+  {
+   "title": "The Top Issues of 1983 and What to Do About Them",
+   "authors": [
+    "Michael Abeshouse",
+    "Howard Kohn"
+   ],
+   "department": "Cover",
+   "category": "Features",
+   "leaf": 5,
+   "topics": [
+    "Peace Movement Strategy",
+    "Congress & Lobbying",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "David Cortright",
+    "Jay Hedlund"
+   ],
+   "summary": "Nearly twenty activists describe plans to fight the MX and European missiles, pass a freeze resolution and recruit new constituencies."
+  },
+  {
+   "title": "Missiles May Cruise Through Congress",
+   "authors": [
+    "Fred Kaplan"
+   ],
+   "department": "On the Hill",
+   "category": "National News",
+   "leaf": 8,
+   "topics": [
+    "Congress & Lobbying",
+    "Nuclear Weapons & Delivery Systems",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Edward Markey"
+   ],
+   "summary": "Kaplan warns that despite the MX setback, other weapons such as Trident II and cruise missiles face little congressional resistance."
+  },
+  {
+   "title": "Passing a New Year's Resolution",
+   "authors": [
+    "Deborah Branscum"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 10,
+   "topics": [
+    "Nuclear Freeze",
+    "Congress & Lobbying",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Randy Kehler"
+   ],
+   "summary": "Freeze delegates meeting in San Francisco put House passage of the freeze resolution first and debate what should follow."
+  },
+  {
+   "title": "Trading Weapons for Jobs",
+   "authors": [],
+   "department": "Economy",
+   "category": "Movement & Organizing",
+   "leaf": 12,
+   "topics": [
+    "Labor & Business",
+    "Military Budget & Economy",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Seth Adler"
+   ],
+   "summary": "The Jobs with Peace campaign and economic conversion efforts seek to move military spending into civilian needs."
+  },
+  {
+   "title": "Underground Protest Grows",
+   "authors": [
+    "Alex Sichel"
+   ],
+   "department": "Test Ban",
+   "category": "National News",
+   "leaf": 13,
+   "topics": [
+    "Nuclear Testing",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Eugene Rostow"
+   ],
+   "summary": "Activists press for a comprehensive test ban as the administration questions verification and seeks further weapons testing."
+  },
+  {
+   "title": "\"Bomb Plant\" Catches Flak",
+   "authors": [
+    "Sue Bowman"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 15,
+   "topics": [
+    "Weapons Production & Waste",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "James Gaver"
+   ],
+   "summary": "South Carolina's Savannah River plutonium plant faces rising local opposition over expansion and possible health effects."
+  },
+  {
+   "title": "Protesters to Pitch Camp",
+   "authors": [],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 17,
+   "topics": [
+    "Women & Peace",
+    "Protest & Civil Disobedience",
+    "Missile Deployment in Europe"
+   ],
+   "people": [],
+   "summary": "Activists in California and New York plan the first American peace camps, including a feminist camp at Seneca Falls."
+  },
+  {
+   "title": "Forsberg, Ellsberg Link Arms Race to Intervention",
+   "authors": [
+    "John P. Demeter"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 17,
+   "topics": [
+    "Military Intervention & War",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Randall Forsberg",
+    "Daniel Ellsberg",
+    "Noam Chomsky"
+   ],
+   "summary": "A Boston conference brings freeze groups and non-intervention activists together to plan common strategy."
+  },
+  {
+   "title": "36 Arrested at Honeywell",
+   "authors": [
+    "Mordecai Specktor"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 17,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Labor & Business"
+   ],
+   "people": [
+    "Marv Davidov",
+    "Daniel Berrigan"
+   ],
+   "summary": "Protesters blockade Honeywell's Minneapolis headquarters, demanding an end to weapons work and conversion without job losses."
+  },
+  {
+   "title": "Movement Picks Up Support From Funders",
+   "authors": [],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 17,
+   "topics": [
+    "Peace Movement Strategy",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Robert Steiner"
+   ],
+   "summary": "A survey finds private foundations giving millions to antinuclear groups, with a funders conference signaling further support."
+  },
+  {
+   "title": "FEMA Defunds Greensboro",
+   "authors": [],
+   "department": "National",
+   "category": "National News",
+   "leaf": 17,
+   "topics": [
+    "Civil Defense"
+   ],
+   "people": [
+    "Marilyn Braun"
+   ],
+   "summary": "North Carolina officials move to withhold civil defense funds from a planner who refuses to draft a nuclear war plan."
+  },
+  {
+   "title": "Urging Trust in a Cold Climate",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Interview",
+   "category": "Interviews",
+   "leaf": 18,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Human Rights",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Mikhail Ostrovsky"
+   ],
+   "summary": "A member of Moscow's independent Trust Group describes official harassment and what Soviet citizens know about nuclear weapons."
+  },
+  {
+   "title": "Eastern Europe After Brezhnev",
+   "authors": [
+    "Frank Lipsius"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 21,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Europe",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Reiner Eppelmann",
+    "Leonid Brezhnev"
+   ],
+   "summary": "Brezhnev's death leaves the young East European peace movement facing an uncertain future."
+  },
+  {
+   "title": "Comiso Fasters Win Prime Time",
+   "authors": [
+    "Walter Lew"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 22,
+   "topics": [
+    "Missile Deployment in Europe",
+    "Protest & Civil Disobedience",
+    "Press & Television"
+   ],
+   "people": [
+    "Sandro Pertini"
+   ],
+   "summary": "Nine hunger strikers in Sicily win national television time and political meetings to oppose cruise missiles."
+  },
+  {
+   "title": "Round-Up: International Notes",
+   "authors": [],
+   "department": "International",
+   "category": "International News",
+   "leaf": 22,
+   "topics": [
+    "Europe",
+    "Asia & Pacific",
+    "Missile Deployment in Europe"
+   ],
+   "people": [],
+   "summary": "Brief items include news from England, West Germany and Palau's debate over its ban on nuclear arms."
+  },
+  {
+   "title": "Do TV and MX Mix?",
+   "authors": [
+    "Robert Friedman"
+   ],
+   "department": "Media Watch",
+   "category": "Media",
+   "leaf": 23,
+   "topics": [
+    "Press & Television",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Ronald Reagan"
+   ],
+   "summary": "Friedman questions the conflict of interest when a company owning a broadcaster also helps build the MX missile."
+  },
+  {
+   "title": "Planning for the Long Haul",
+   "authors": [
+    "Thomas Powers"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 24,
+   "topics": [
+    "Peace Movement Strategy",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Thomas Powers"
+   ],
+   "summary": "Powers draws on his civil rights experience to argue that ending the nuclear danger will take sustained effort."
+  },
+  {
+   "title": "In the King of Prussia",
+   "authors": [
+    "Sam Delson"
+   ],
+   "department": "Nuclear Culture",
+   "category": "Arts & Culture",
+   "leaf": 25,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Emile de Antonio",
+    "Daniel Berrigan",
+    "Martin Sheen"
+   ],
+   "summary": "Review of Emile de Antonio's film reenacting the trial of the Plowshares Eight, with the defendants playing themselves."
+  },
+  {
+   "title": "Armageddon Food Systems",
+   "authors": [
+    "Howard Mohr"
+   ],
+   "department": "Nuclear Culture",
+   "category": "Arts & Culture",
+   "leaf": 26,
+   "topics": [
+    "Civil Defense",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [],
+   "summary": "A satirical sales letter mocks survivalist food stockpiling for life after nuclear war."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 28,
+   "topics": [
+    "Proliferation",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Edward Markey"
+   ],
+   "summary": "Notes on new books, newsletters and guides on proliferation, medical effects, the Soviet Union and arms spending."
+  },
+  {
+   "title": "Calendar",
+   "authors": [
+    "Walter Lew",
+    "Renata Rizzo",
+    "Alex Sichel"
+   ],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 29,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "January and early February events around the country."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Walter Lew",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Fred Kaplan",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Rosenberg",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Pegi Goodman",
+   "role": "Design Consultant"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Publisher"
+  },
+  {
+   "name": "Cynthia Kling-Jones",
+   "role": "Associate Publisher"
+  },
+  {
+   "name": "Andrea Doremus",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Alex Sichel",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas M. Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

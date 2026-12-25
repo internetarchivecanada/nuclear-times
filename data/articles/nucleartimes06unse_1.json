@@ -1,0 +1,658 @@
+{
+ "item": "nucleartimes06unse_1",
+ "cover": "Hollywood Peaceniks",
+ "about": "The May/June 1988 issue looks at filmmakers working to break down Soviet stereotypes and whether Moscow's new defensive military doctrine is real, plus PAC election plans, NATO modernization, space weapons, alternative security and a press-coverage insert.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 3,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Peace Movement Strategy",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Mel Friedman",
+    "Brian Willson"
+   ],
+   "summary": "Readers debate civil disobedience, common security and U.S. versus Soviet military spending, with replies from the author and editors."
+  },
+  {
+   "title": "Help Nuclear Times",
+   "authors": [
+    "Richard Healey"
+   ],
+   "department": "",
+   "category": "Editor's Notes",
+   "leaf": 4,
+   "topics": [
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "The executive director asks readers for donations to sustain the cooperative publishing project with national peace groups."
+  },
+  {
+   "title": "GWEN Draws Static",
+   "authors": [
+    "Stephen J. Simurda"
+   ],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Grassroots Activism",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Nancy Foster"
+   ],
+   "summary": "Community opposition and congressional cuts stall the Air Force's network of radio towers meant to keep communications alive in nuclear war."
+  },
+  {
+   "title": "UN Takes Up Arms Control",
+   "authors": [
+    "Claude Robinson"
+   ],
+   "department": "Dispatches",
+   "category": "International News",
+   "leaf": 6,
+   "topics": [
+    "Arms Control & Treaties",
+    "Nuclear Testing"
+   ],
+   "people": [
+    "Leslie Cagan"
+   ],
+   "summary": "The United Nations prepares its third special session on disarmament, with modest expectations and a June rally planned."
+  },
+  {
+   "title": "Hundreds Arrested in Nevada",
+   "authors": [
+    "Robin Jenkins"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 7,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Nuclear Testing"
+   ],
+   "people": [
+    "Phil Dunleavy",
+    "Cesar Chavez"
+   ],
+   "summary": "Thousands protest at the Nevada test site while the county prosecutor and pro-testing counter-demonstrators push back."
+  },
+  {
+   "title": "Who's Running and Who's Backing Them",
+   "authors": [
+    "David Lewis"
+   ],
+   "department": "Elections",
+   "category": "National News",
+   "leaf": 9,
+   "topics": [
+    "Elections & Politics",
+    "Congress & Lobbying"
+   ],
+   "people": [],
+   "summary": "Peace movement political action committees look for winnable Senate and House races and weigh whom to endorse."
+  },
+  {
+   "title": "NATO's Nuclear Modernization",
+   "authors": [
+    "Ben Webb"
+   ],
+   "department": "Letter from Europe",
+   "category": "International News",
+   "leaf": 11,
+   "topics": [
+    "Europe",
+    "Nuclear Weapons & Delivery Systems",
+    "Missile Deployment in Europe"
+   ],
+   "people": [
+    "Margaret Thatcher"
+   ],
+   "summary": "Just after the INF Treaty, NATO pursues new nuclear forces and European activists brace for another deployment fight."
+  },
+  {
+   "title": "20/20 Vision",
+   "authors": [
+    "William Triplett"
+   ],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 13,
+   "topics": [
+    "Grassroots Activism",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Lois Barber"
+   ],
+   "summary": "A low-effort service that asks subscribers for twenty minutes a month of lobbying grows into a franchised peace lobby."
+  },
+  {
+   "title": "Hollywood Peaceniks",
+   "authors": [
+    "Rob Sullivan"
+   ],
+   "department": "",
+   "category": "Arts & Culture",
+   "leaf": 15,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Judd Nelson",
+    "Mark Gerzon",
+    "Ed Asner"
+   ],
+   "summary": "American and Soviet actors and filmmakers work to replace cinema's enemy stereotypes through tours, joint projects and films."
+  },
+  {
+   "title": "Do We Need Celebrities?",
+   "authors": [
+    "Rob Sullivan"
+   ],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 19,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Robert Musil",
+    "Ed Asner"
+   ],
+   "summary": "A sidebar weighs what stars add to peace campaigns and what activism can cost their careers."
+  },
+  {
+   "title": "Prologue to START: New INF Numbers Cast Doubt on Standard Press Tallies",
+   "authors": [
+    "William M. Arkin"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 22,
+   "topics": [
+    "Press & Television",
+    "Missile Deployment in Europe",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "Data exchanged under the INF Treaty show that widely reported counts of Soviet missiles were often wrong."
+  },
+  {
+   "title": "Opening Moscow's Door to the American Press",
+   "authors": [
+    "Stephen F. Cohen"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 24,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "Cohen credits improved American coverage partly to glasnost but warns that old beliefs about an unchanging Soviet Union persist."
+  },
+  {
+   "title": "Delta 181 Puts Reporters to the Test",
+   "authors": [
+    "Daniel Charles"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 26,
+   "topics": [
+    "Press & Television",
+    "Star Wars & Missile Defense"
+   ],
+   "people": [],
+   "summary": "Reporters struggle to find the story in a complex Star Wars space experiment and judge what it shows about feasibility."
+  },
+  {
+   "title": "Some Who Did the Story Well: Winners of the 1988 Olive Branch Awards",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 27,
+   "topics": [
+    "Press & Television"
+   ],
+   "people": [],
+   "summary": "The Center announces honors for outstanding newspaper, magazine and broadcast coverage of nuclear weapons and U.S.-Soviet relations."
+  },
+  {
+   "title": "How the Press Deployed the Missiles",
+   "authors": [
+    "Constance Cummings"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 31,
+   "topics": [
+    "Press & Television",
+    "Missile Deployment in Europe"
+   ],
+   "people": [],
+   "summary": "A comparison shows the differing figures news outlets gave for Soviet and NATO missiles in Europe."
+  },
+  {
+   "title": "Are the Soviets Really Serious?",
+   "authors": [
+    "Joergen Dragsdahl"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 37,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Arms Control & Treaties",
+    "Europe"
+   ],
+   "people": [
+    "Mikhail Gorbachev"
+   ],
+   "summary": "Dragsdahl reports from Moscow on whether the new doctrine of military sufficiency and defensive posture is more than rhetoric."
+  },
+  {
+   "title": "Keeping Space Weapons-Free",
+   "authors": [
+    "Donna Eberwine"
+   ],
+   "department": "Alternative Security",
+   "category": "Movement & Organizing",
+   "leaf": 41,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Edgar Mitchell",
+    "Carol Rosin"
+   ],
+   "summary": "Space advocates with military and industry backgrounds find common cause with peace activists against weapons in orbit."
+  },
+  {
+   "title": "Policy for People",
+   "authors": [
+    "John Feffer"
+   ],
+   "department": "Alternative Security",
+   "category": "Movement & Organizing",
+   "leaf": 43,
+   "topics": [
+    "Grassroots Activism",
+    "Peace Movement Strategy",
+    "Race & Social Justice"
+   ],
+   "people": [
+    "Linda Stout"
+   ],
+   "summary": "Grassroots organizers use new themes and methods to bring alternative security ideas to local communities."
+  },
+  {
+   "title": "Fateful Visions",
+   "authors": [
+    "Joseph Nye",
+    "Graham Allison",
+    "Albert Carnesale"
+   ],
+   "department": "Research and Analysis",
+   "category": "Opinion & Commentary",
+   "leaf": 44,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Arms Control & Treaties",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "An excerpt from a book by Harvard policy scholars weighs alternatives to nuclear deterrence and ways to reduce the risk of inadvertent war."
+  },
+  {
+   "title": "Questions About U.S. Military Policy",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "Research and Analysis",
+   "category": "Books & Reviews",
+   "leaf": 46,
+   "topics": [
+    "Europe",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "George Perkovich"
+   ],
+   "summary": "A review of two booklets that challenge claims of Soviet conventional superiority and argue the freeze serves conservative values."
+  },
+  {
+   "title": "Inside America",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "Resources",
+   "category": "Books & Reviews",
+   "leaf": 47,
+   "topics": [
+    "Elections & Politics"
+   ],
+   "people": [
+    "Louis Harris"
+   ],
+   "summary": "A review of pollster Louis Harris's survey of American opinion, which finds policy often out of step with public views."
+  },
+  {
+   "title": "The Last Intellectuals",
+   "authors": [],
+   "department": "Resources",
+   "category": "Books & Reviews",
+   "leaf": 47,
+   "topics": [
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Russell Jacoby"
+   ],
+   "summary": "A review of Jacoby's argument that academia is draining away the public intellectuals that social movements depend on."
+  },
+  {
+   "title": "Waking Up in the Nuclear Age",
+   "authors": [
+    "Elise Holland"
+   ],
+   "department": "Resources",
+   "category": "Books & Reviews",
+   "leaf": 47,
+   "topics": [
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Chellis Glendinning"
+   ],
+   "summary": "A review of a book on overcoming denial about nuclear war, which finds its questions important but its narrative confusing."
+  },
+  {
+   "title": "How to Prevent a Nuclear War",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "Resources",
+   "category": "Arts & Culture",
+   "leaf": 47,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Liane Brandon"
+   ],
+   "summary": "A brief, enthusiastic review of a video showing how people make preventing nuclear war part of daily life."
+  },
+  {
+   "title": "Kennan on Deterrence and Mass Neurosis",
+   "authors": [
+    "George F. Kennan"
+   ],
+   "department": "Network",
+   "category": "Opinion & Commentary",
+   "leaf": 48,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Soviet Union & East-West Relations",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "George F. Kennan"
+   ],
+   "summary": "Excerpts from Kennan's PSR award speech question the assumptions of deterrence and the attachment of Western leaders to nuclear weapons."
+  },
+  {
+   "title": "Professionals' Disarmament Network/New York",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 49,
+   "topics": [
+    "Congress & Lobbying",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "ADPSR joins other New York professional groups to monitor Congress and educate members on arms reduction legislation."
+  },
+  {
+   "title": "Mr. Coffin Goes to Washington... Sometimes",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 49,
+   "topics": [
+    "Grassroots Activism",
+    "Religion & Faith",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "William Sloane Coffin"
+   ],
+   "summary": "A portrait of the SANE/FREEZE president's nationwide speaking schedule, his linking of arms spending to justice, and Senate testimony."
+  },
+  {
+   "title": "Mother's Day for Peace",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 50,
+   "topics": [
+    "Women & Peace",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Susan Clark"
+   ],
+   "summary": "WAND's education fund campaigns to restore Mother's Day as an occasion for working toward peace."
+  },
+  {
+   "title": "Summer School for Concerned Teachers",
+   "authors": [],
+   "department": "Network",
+   "category": "Resources & Calendar",
+   "leaf": 51,
+   "topics": [
+    "Youth, Students & Schools"
+   ],
+   "people": [],
+   "summary": "Educators for Social Responsibility lists its summer institutes on social responsibility, the Soviet Union and conflict resolution."
+  },
+  {
+   "title": "The Battle Against Bases",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 51,
+   "topics": [
+    "Asia & Pacific",
+    "Europe",
+    "Military Intervention & War"
+   ],
+   "people": [],
+   "summary": "The American Friends Service Committee describes growing resistance to U.S. foreign bases and its new projects supporting it."
+  },
+  {
+   "title": "Discriminate Deterrence: The Cold War Is Back",
+   "authors": [],
+   "department": "Network",
+   "category": "Opinion & Commentary",
+   "leaf": 51,
+   "topics": [
+    "Military Intervention & War",
+    "Military Budget & Economy",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Henry Kissinger",
+    "Zbigniew Brzezinski"
+   ],
+   "summary": "The Coalition for a New Foreign Policy criticizes a Pentagon commission's long-term strategy as a blueprint for intervention."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 54,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Listings of conferences, actions and workshops for May and June 1988."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Elliott Negin",
+   "role": "Editor"
+  },
+  {
+   "name": "Robert Schaeffer",
+   "role": "Senior Editor"
+  },
+  {
+   "name": "Donna Eberwine",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Joergen Dragsdahl",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Renata Rizzo-Harvi",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Robin Jenkins",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "David Lewis",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Claude Robinson",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Stephen J. Simurda",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Rob Sullivan",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "William Triplett",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Ben Webb",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Elise Holland",
+   "role": "Intern"
+  },
+  {
+   "name": "John Feffer",
+   "role": "Visiting Fellow"
+  },
+  {
+   "name": "Elliott Negin",
+   "role": "Art Director"
+  },
+  {
+   "name": "Ruth Reeder",
+   "role": "Associate Art Director"
+  },
+  {
+   "name": "Richard Healey",
+   "role": "Executive Director"
+  },
+  {
+   "name": "Leah Perry",
+   "role": "Business Manager"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "Nancy Latham",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

@@ -1,0 +1,480 @@
+{
+ "item": "nuclear-times_1985-10_3_8",
+ "cover": "The Soviet Test Moratorium",
+ "about": "Weighs the Soviet testing halt as a window of opportunity, pre-summit strategy, the 1985 anniversary commemorations, lessons from the 1984 elections and new consensus-building peace groups.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Peace Movement Strategy",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Readers, including imprisoned activist Helen Woodson, respond on movement strategy and earlier articles."
+  },
+  {
+   "title": "Nukewatch Truck Watch",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 3,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Sam Day"
+   ],
+   "summary": "Activists organize a week of tracking Energy Department trucks that carry nuclear weapons."
+  },
+  {
+   "title": "Cave-In Crushes House",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Military Budget & Economy",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Gordon Adams"
+   ],
+   "summary": "A House-Senate compromise on military spending gives up much of what the House had passed."
+  },
+  {
+   "title": "Altared States",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 4,
+   "topics": [
+    "Religion & Faith",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "George Nakashima"
+   ],
+   "summary": "Woodworker George Nakashima finds a great old walnut tree for a peace project."
+  },
+  {
+   "title": "Justice Prevails",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Religion & Faith",
+    "Race & Social Justice"
+   ],
+   "people": [],
+   "summary": "Thousands of congregations prepare to take up peace and justice topics in an annual national observance."
+  },
+  {
+   "title": "War Without Warning",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Clifford Johnson"
+   ],
+   "summary": "An appeals court is set to decide an unusual lawsuit about the risk of war without warning."
+  },
+  {
+   "title": "Head Case",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 5,
+   "topics": [
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "David Byrne"
+   ],
+   "summary": "Presents the second in a series of posters by Talking Heads leader David Byrne."
+  },
+  {
+   "title": "Blueprints",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "Blueprints",
+   "category": "Features",
+   "leaf": 6,
+   "topics": [
+    "Nuclear Testing",
+    "Science, Medicine & Environment",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Jack Evernden",
+    "Lynn Sykes"
+   ],
+   "summary": "Seismologists argue that verification of a comprehensive or very low-yield test ban is now nearly airtight."
+  },
+  {
+   "title": "Commemorations Sweep Nation",
+   "authors": [
+    "Alex Miller"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 7,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Roxanne Elder",
+    "Patricia Morgan"
+   ],
+   "summary": "Hiroshima and Nagasaki anniversary actions draw participants across the country, despite some letdowns."
+  },
+  {
+   "title": "Putting Reagan to the Test",
+   "authors": [
+    "Christopher Phelps"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 8,
+   "topics": [
+    "Nuclear Testing",
+    "Soviet Union & East-West Relations",
+    "Press & Television"
+   ],
+   "people": [
+    "Barbara Levin",
+    "Eugene Carroll"
+   ],
+   "summary": "Activists react to the Soviet test moratorium and its rapid dismissal by the White House and press."
+  },
+  {
+   "title": "Summit Tops Fall Agenda",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 8,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Arms Control & Treaties",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Peace groups plan how to use the Geneva summit to raise public expectations for arms control."
+  },
+  {
+   "title": "Conversation Piece",
+   "authors": [
+    "Cathy Cevoli"
+   ],
+   "department": "National",
+   "category": "Arts & Culture",
+   "leaf": 9,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Press & Television",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [],
+   "summary": "A new television film follows American and Soviet participants at a conference."
+  },
+  {
+   "title": "Forward March",
+   "authors": [
+    "Kris Fischer"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 10,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Jane Gruenebaum"
+   ],
+   "summary": "A report on peace organizing, including plans for the Pro Peace cross-country march."
+  },
+  {
+   "title": "Media Cool to Message",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "National",
+   "category": "Media",
+   "leaf": 10,
+   "topics": [
+    "Press & Television",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "David Cortright"
+   ],
+   "summary": "Studies under way examine how the news media have treated the peace movement."
+  },
+  {
+   "title": "Acquittals on the Rise",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 11,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Human Rights"
+   ],
+   "people": [
+    "Daniel Berrigan",
+    "Philip Berrigan"
+   ],
+   "summary": "Some judges and juries are accepting protesters' justification and international law defenses."
+  },
+  {
+   "title": "Midgetman Comes Up Short",
+   "authors": [
+    "Beth Jackendoft"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 13,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Les Aspin"
+   ],
+   "summary": "The small mobile Midgetman missile appears riddled with flaws and political handicaps."
+  },
+  {
+   "title": "Star Wars Software Skeptics",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 14,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "David Parnas"
+   ],
+   "summary": "A computer expert resigns from a Star Wars panel, joining doubters of the program's software."
+  },
+  {
+   "title": "Learning Electoral Lessons",
+   "authors": [
+    "Betsy Taylor"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 15,
+   "topics": [
+    "Elections & Politics",
+    "Peace Movement Strategy",
+    "Nuclear Freeze"
+   ],
+   "people": [],
+   "summary": "Betsy Taylor urges peace activists to examine their 1984 electoral strategy before 1986."
+  },
+  {
+   "title": "Consensus Takers: Seeking a Common Denominator",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "Feature",
+   "category": "Features",
+   "leaf": 21,
+   "topics": [
+    "Peace Movement Strategy",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "David Parr"
+   ],
+   "summary": "Beyond War and other new groups try changing how people think rather than lobbying for policies."
+  },
+  {
+   "title": "International",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 24,
+   "topics": [
+    "Asia & Pacific",
+    "Missile Deployment in Europe",
+    "Nuclear Testing"
+   ],
+   "people": [
+    "Fernando Pereira"
+   ],
+   "summary": "Greenpeace continues its Pacific campaign after the Rainbow Warrior bombing, plus other news from abroad."
+  },
+  {
+   "title": "Ideas That Work",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 25,
+   "topics": [
+    "Grassroots Activism",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "Jim Driscoll"
+   ],
+   "summary": "Arizona organizer Jim Driscoll shows how to recruit members and raise money in conservative territory."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 25,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "Reviews of books, guides and reports, including The Ribbon and works on nuclear winter."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "",
+   "category": "Resources & Calendar",
+   "leaf": 28,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Nationwide listing of fall events, from teleconferences to H-Bomb Awareness Week."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Meg Richichi",
+   "role": "Art Director"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Publisher"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Circulation/Advertising"
+  },
+  {
+   "name": "Douglas Cohen",
+   "role": "Intern"
+  },
+  {
+   "name": "Christopher Phelps",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

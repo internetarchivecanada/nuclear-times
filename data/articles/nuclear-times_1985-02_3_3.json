@@ -1,0 +1,484 @@
+{
+ "item": "nuclear-times_1985-02_3_3",
+ "cover": "Take On Trident II",
+ "about": "Makes the case for a campaign against the Trident II missile, reports on the national Freeze convention and its civil disobedience debate, and looks ahead to renewed arms talks.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Peace Movement Strategy",
+    "Nuclear Freeze"
+   ],
+   "people": [],
+   "summary": "Readers discuss nuclear winter research, election lessons, movement unity and a common symbol."
+  },
+  {
+   "title": "Editor's Note",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "",
+   "category": "Editor's Notes",
+   "leaf": 1,
+   "topics": [
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Greg Mitchell passes on subscribers' advice that the financially struggling magazine ask readers for help."
+  },
+  {
+   "title": "A Select Group",
+   "authors": [
+    "David Corn",
+    "Agnieszka Fryszman",
+    "Alex Miller"
+   ],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 2,
+   "topics": [
+    "Congress & Lobbying",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Tom Downey",
+    "Dante Fascell"
+   ],
+   "summary": "Tom Downey's bid for a House arms control committee fails after peace groups withhold support."
+  },
+  {
+   "title": "Appendix Out",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Resources & Calendar",
+   "leaf": 2,
+   "topics": [
+    "Peace Movement Strategy",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Daniel Yankelovich",
+    "Daniel Ellsberg"
+   ],
+   "summary": "Public Agenda releases detailed polling data on nuclear attitudes that activists are studying."
+  },
+  {
+   "title": "Slapping Reagan Around",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 2,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Irving Petlin",
+    "Ronald Reagan"
+   ],
+   "summary": "New York artists' poster mocking Reagan's bombing joke spreads widely and provokes strong reactions."
+  },
+  {
+   "title": "Sex in the Silos",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 2,
+   "topics": [
+    "Women & Peace",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [],
+   "summary": "The Air Force studies whether women should serve alongside men on Minuteman missile crews."
+  },
+  {
+   "title": "Smoke on the Water",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 3,
+   "topics": [
+    "Grassroots Activism",
+    "Religion & Faith",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "Gulf Coast opponents organize against homeporting a battleship that may carry nuclear weapons."
+  },
+  {
+   "title": "Taking Care of Business",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Elections & Politics",
+    "Labor & Business",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Harris Fawell"
+   ],
+   "summary": "Harris Fawell, a member of Business Executives for National Security, wins an Illinois House seat."
+  },
+  {
+   "title": "Cruise Out of Control",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "David Morrison"
+   ],
+   "summary": "Critics note that the Star Wars plan does nothing to stop cruise missiles or bombers."
+  },
+  {
+   "title": "Grape Expectations",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [],
+   "summary": "A New York wine merchant proposes trading one MX missile for vineyards in American cities."
+  },
+  {
+   "title": "Managing East-West Conflict",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "Blueprints",
+   "category": "Features",
+   "leaf": 5,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Arms Control & Treaties",
+    "Europe"
+   ],
+   "people": [
+    "Martin McCusker",
+    "Cyrus Vance",
+    "Robert McNamara"
+   ],
+   "summary": "An Aspen Institute panel of former leaders urges statesmanship and specific steps to curb the arms race."
+  },
+  {
+   "title": "Conventional Wisdom: The New Face of the Freeze",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 6,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Randy Kehler",
+    "Randall Forsberg",
+    "Daniel Ellsberg"
+   ],
+   "summary": "A day-by-day account of the national Freeze convention in St. Louis and its surprising decisions."
+  },
+  {
+   "title": "Arresting Developments: Freeze Debates Direct Action",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 8,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Nuclear Freeze",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Randy Kehler",
+    "Jim Rice",
+    "Nancy Hale",
+    "Randall Forsberg"
+   ],
+   "summary": "The Freeze convention grapples with whether to endorse civil disobedience and lands on a compromise."
+  },
+  {
+   "title": "Start Making Sense: Heads Talk, Movement Listens",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "",
+   "category": "National News",
+   "leaf": 10,
+   "topics": [
+    "Arms Control & Treaties",
+    "Congress & Lobbying",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Christopher Paine",
+    "John Pike"
+   ],
+   "summary": "How renewed Geneva arms talks could change congressional fights over the MX, antisatellite weapons and Star Wars."
+  },
+  {
+   "title": "Will New Bills Go Over on Hill?",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "",
+   "category": "National News",
+   "leaf": 10,
+   "topics": [
+    "Nuclear Freeze",
+    "Congress & Lobbying",
+    "Nuclear Testing"
+   ],
+   "people": [
+    "Christopher Paine"
+   ],
+   "summary": "Freeze lobbyists draft a comprehensive moratorium bill and separate funding cutoffs on testing and antisatellite weapons."
+  },
+  {
+   "title": "Santa Cruz Is Going to Town",
+   "authors": [
+    "Ed Hacker"
+   ],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 11,
+   "topics": [
+    "Weapons Production & Waste",
+    "Grassroots Activism",
+    "Labor & Business"
+   ],
+   "people": [
+    "Doug Rand"
+   ],
+   "summary": "Santa Cruz County planners deny Lockheed a permit for a plant making Trident II parts."
+  },
+  {
+   "title": "Wrap-Up",
+   "authors": [],
+   "department": "",
+   "category": "National News",
+   "leaf": 11,
+   "topics": [
+    "Congress & Lobbying",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [],
+   "summary": "Brief items including congressional freeze vote estimates, a Midgetman motor test and waste transport rules."
+  },
+  {
+   "title": "Better Threads Than Dead",
+   "authors": [
+    "Cathy Cevoli"
+   ],
+   "department": "",
+   "category": "Media",
+   "leaf": 14,
+   "topics": [
+    "Press & Television",
+    "Nuclear War & Its Effects",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Ted Turner",
+    "Carl Sagan"
+   ],
+   "summary": "Ted Turner brings the BBC nuclear war drama Threads to American cable television."
+  },
+  {
+   "title": "Groups Set to 86 Opponents",
+   "authors": [],
+   "department": "",
+   "category": "National News",
+   "leaf": 15,
+   "topics": [
+    "Elections & Politics",
+    "Congress & Lobbying"
+   ],
+   "people": [],
+   "summary": "A list of pro-MX senators up for reelection in 1986 and their previous winning margins."
+  },
+  {
+   "title": "Insurance Policy Pays Off",
+   "authors": [
+    "Bruce Johansen"
+   ],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 15,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Nuclear War & Its Effects",
+    "Human Rights"
+   ],
+   "people": [
+    "Frank Novak"
+   ],
+   "summary": "An Omaha artist's Mutant of Omaha parody of an insurer's logo lands him in court."
+  },
+  {
+   "title": "Closing the Revolving Door",
+   "authors": [
+    "Alex Miller"
+   ],
+   "department": "",
+   "category": "National News",
+   "leaf": 16,
+   "topics": [
+    "Military Budget & Economy",
+    "Congress & Lobbying",
+    "Labor & Business"
+   ],
+   "people": [
+    "Barbara Boxer",
+    "David Pryor"
+   ],
+   "summary": "Barbara Boxer plans to reintroduce a bill limiting defense contractors' hiring of Pentagon procurement officials."
+  },
+  {
+   "title": "Chips Off the Blocs",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "Notes From Abroad",
+   "category": "International News",
+   "leaf": 16,
+   "topics": [
+    "Europe",
+    "Missile Deployment in Europe",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "European proposals for non-nuclear defense and other news from the peace movement abroad."
+  },
+  {
+   "title": "Peace Mission Lobbies Capitol Hill",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 17,
+   "topics": [
+    "Congress & Lobbying",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Jerry Elmer"
+   ],
+   "summary": "Rhode Island groups send weekly representatives to lobby their congressional delegation as a coordinated mission."
+  },
+  {
+   "title": "Painting for Peace in Atlanta",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Ideas That Work",
+   "category": "Arts & Culture",
+   "leaf": 17,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "David Fichter"
+   ],
+   "summary": "Artist David Fichter and neighbors paint an Atlanta mural on the history of opposition to the arms race."
+  },
+  {
+   "title": "Stopping Trident in Its Tracks",
+   "authors": [
+    "Howard Morland"
+   ],
+   "department": "",
+   "category": "Opinion & Commentary",
+   "leaf": 18,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Peace Movement Strategy",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Howard Morland"
+   ],
+   "summary": "Howard Morland argues the movement should campaign against the Trident II as a first-strike weapon."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 20,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Youth, Students & Schools",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [],
+   "summary": "Reviews of booklets, books, records and other materials for peace education and organizing."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "",
+   "category": "Resources & Calendar",
+   "leaf": 23,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Listing of peace events in January and February 1985."
+  },
+  {
+   "title": "The Memorial Mound",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 24,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Asia & Pacific"
+   ],
+   "people": [],
+   "summary": "Greg Mitchell describes visiting the mound holding the ashes of unidentified Hiroshima victims."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  }
+ ]
+}

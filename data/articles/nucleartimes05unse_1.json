@@ -1,0 +1,575 @@
+{
+ "item": "nucleartimes05unse_1",
+ "cover": "Beyond the Cold War",
+ "about": "The issue asks whether Americans and the peace movement can move past anti-Sovietism, and covers the new Congress, SALT II compliance and the SANE-Freeze merger vote. It announces the magazine's move to Washington and a change of editors.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 2,
+   "topics": [
+    "Peace Movement Strategy",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "Readers want more Great Peace March coverage, correct details about an art book and a video, and fault the magazine's arms control tilt."
+  },
+  {
+   "title": "Letter to Our Readers",
+   "authors": [
+    "Richard Healey"
+   ],
+   "department": "",
+   "category": "Editor's Notes",
+   "leaf": 3,
+   "topics": [
+    "Peace Movement Strategy",
+    "Press & Television"
+   ],
+   "people": [
+    "Richard Healey",
+    "Greg Mitchell",
+    "Elliott Negin"
+   ],
+   "summary": "The executive director announces the editorial move to Washington, thanks departing editors and introduces new editor Elliott Negin."
+  },
+  {
+   "title": "Train Load",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "John T. Chain"
+   ],
+   "summary": "The Strategic Air Command chief floats basing additional MX missiles on trains and dismisses concern about protesters."
+  },
+  {
+   "title": "L.A. Law Smokes Out Opposition",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Military Budget & Economy",
+    "Labor & Business",
+    "Elections & Politics"
+   ],
+   "people": [
+    "David Trowbridge"
+   ],
+   "summary": "Military contractors' spending helps defeat a Jobs with Peace conversion measure in Los Angeles, while Baltimore passes one."
+  },
+  {
+   "title": "Radiating Concern",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Nuclear Power",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Jay Gould"
+   ],
+   "summary": "A study links emissions from nuclear reactors to elevated mortality in states that host them."
+  },
+  {
+   "title": "Supermarket Survivalist Chic",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Media",
+   "leaf": 5,
+   "topics": [
+    "Civil Defense",
+    "Nuclear War & Its Effects",
+    "Labor & Business"
+   ],
+   "people": [
+    "Evan Koslow",
+    "Carl Sagan"
+   ],
+   "summary": "A glossy new trade magazine backed by Bob Guccione serves the industry selling protection against nuclear, chemical and biological war."
+  },
+  {
+   "title": "\"Amerika,\" Without Tears",
+   "authors": [
+    "Miranda Spencer"
+   ],
+   "department": "Nuclear Culture",
+   "category": "Media",
+   "leaf": 6,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Jeff Cohen",
+    "Bruce Birchard",
+    "Bob Musil"
+   ],
+   "summary": "Activists prepare teach-ins, protests and viewing events to counter ABC's Amerika miniseries, though the network is unmoved."
+  },
+  {
+   "title": "New Congress Flexes Muscle",
+   "authors": [
+    "Martin Hamburger"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 7,
+   "topics": [
+    "Congress & Lobbying",
+    "Arms Control & Treaties",
+    "Nuclear Testing"
+   ],
+   "people": [],
+   "summary": "The 100th Congress, with new arms control supporters and tight budgets, is poised to act quickly on SALT II and testing."
+  },
+  {
+   "title": "A New Lobbying Strategy",
+   "authors": [
+    "Michael Ferber",
+    "Howard Morland"
+   ],
+   "department": "National",
+   "category": "Opinion & Commentary",
+   "leaf": 8,
+   "topics": [
+    "Congress & Lobbying",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Two lobbyists propose ranking House members by voting record and asking each district to push them one step further."
+  },
+  {
+   "title": "Election '88 Underway: One to Grow On",
+   "authors": [
+    "Martin Hamburger"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 9,
+   "topics": [
+    "Elections & Politics",
+    "Star Wars & Missile Defense"
+   ],
+   "people": [
+    "Chip Reynolds",
+    "Patrick Leahy",
+    "Ronald Reagan"
+   ],
+   "summary": "Peace PACs matured in the 1986 races, and activists now look toward the presidential primaries."
+  },
+  {
+   "title": "Beyond the Cold War",
+   "authors": [
+    "George Perkovich"
+   ],
+   "department": "Cover",
+   "category": "Features",
+   "leaf": 11,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Peace Movement Strategy",
+    "Press & Television"
+   ],
+   "people": [
+    "Bernard Lown",
+    "Pam Solo",
+    "Susan Alexander",
+    "Michael MccGwire"
+   ],
+   "summary": "A long examination of anti-Sovietism in American politics, media and scholarship, and whether the peace movement can confront it."
+  },
+  {
+   "title": "The Arms Race-Intervention Link",
+   "authors": [
+    "David Cortright"
+   ],
+   "department": "Cover",
+   "category": "Opinion & Commentary",
+   "leaf": 22,
+   "topics": [
+    "Military Intervention & War",
+    "Central America",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "David Cortright"
+   ],
+   "summary": "SANE's director argues that nuclear disarmament and nonintervention must be pursued together, challenging Cold War assumptions behind both."
+  },
+  {
+   "title": "Who's Cheating Now?",
+   "authors": [
+    "Catherine Girrier"
+   ],
+   "department": "Research & Analysis",
+   "category": "Features",
+   "leaf": 23,
+   "topics": [
+    "Arms Control & Treaties",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Richard Perle",
+    "David Sullivan"
+   ],
+   "summary": "As the United States breaches SALT II, two studies weigh whether the compliance crisis is politically driven."
+  },
+  {
+   "title": "Pulling Back in Europe",
+   "authors": [
+    "Madalene O'Donnell"
+   ],
+   "department": "Research & Analysis",
+   "category": "Features",
+   "leaf": 26,
+   "topics": [
+    "Europe",
+    "Arms Control & Treaties",
+    "Missile Deployment in Europe"
+   ],
+   "people": [
+    "Jonathan Dean"
+   ],
+   "summary": "A profile of former arms negotiator Jonathan Dean, who argues both alliances can safely reduce their costly confrontation in Europe."
+  },
+  {
+   "title": "Research Aids",
+   "authors": [],
+   "department": "Research & Analysis",
+   "category": "Resources & Calendar",
+   "leaf": 27,
+   "topics": [
+    "Arms Control & Treaties",
+    "Science, Medicine & Environment"
+   ],
+   "people": [],
+   "summary": "Brief listings of recent articles and research materials on security policy."
+  },
+  {
+   "title": "Women Seek Security Role",
+   "authors": [
+    "Kimberly Thompson"
+   ],
+   "department": "Research & Analysis",
+   "category": "Features",
+   "leaf": 30,
+   "topics": [
+    "Women & Peace",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Nancy Myers"
+   ],
+   "summary": "Women remain scarce in security studies and foreign policy positions, prompting new programs to raise their visibility."
+  },
+  {
+   "title": "Grass Roots Opt for Unity",
+   "authors": [
+    "Renata Rizzo-Harvi"
+   ],
+   "department": "Grass Roots",
+   "category": "Movement & Organizing",
+   "leaf": 32,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "David Cortright",
+    "Chip Reynolds"
+   ],
+   "summary": "Freeze delegates vote heavily to merge with SANE despite worries about grassroots control and relations with Freeze Voter."
+  },
+  {
+   "title": "Anatomy of a Merger",
+   "authors": [
+    "Ed Glennon"
+   ],
+   "department": "Grass Roots",
+   "category": "Movement & Organizing",
+   "leaf": 35,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "David Cortright"
+   ],
+   "summary": "Background on how the SANE-Freeze proposal was developed and debated, especially activists' fears of over-centralization."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Grass Roots",
+   "category": "Resources & Calendar",
+   "leaf": 37,
+   "topics": [
+    "Peace Movement Strategy",
+    "Star Wars & Missile Defense"
+   ],
+   "people": [],
+   "summary": "A guide to new films, audio series, books and reports on war tax resistance, nuclear war and Star Wars."
+  },
+  {
+   "title": "Interactions: Group News and Comment",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 39,
+   "topics": [
+    "Peace Movement Strategy",
+    "Youth, Students & Schools",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Bob Musil"
+   ],
+   "summary": "Peace organizations report on Soviet educators' visits, design professionals' pledge, national security spending, doctors' house calls and more."
+  },
+  {
+   "title": "Public Knowledge/Private Ignorance",
+   "authors": [
+    "Jay Rosen"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 46,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Ronald Reagan"
+   ],
+   "summary": "Polls suggest Americans recognize nuclear and Soviet topics in the news but know little about them, making opinion reports misleading."
+  },
+  {
+   "title": "The U.S. Press and Neil Kinnock's Non-Nuclear Britain",
+   "authors": [
+    "Ronnie Dugger"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 49,
+   "topics": [
+    "Press & Television",
+    "Europe"
+   ],
+   "people": [
+    "Neil Kinnock"
+   ],
+   "summary": "A review of how American media treated the British Labour leader's case for removing nuclear weapons from Britain."
+  },
+  {
+   "title": "Thinking About the Unthinkable: A World Without Nuclear Weapons",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 51,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "Deadline offers reporters story ideas on the process, military effects and social consequences of nuclear disarmament."
+  },
+  {
+   "title": "ANZUS: Anti-Nuclear, Not Anti-American",
+   "authors": [
+    "Dalton A. West"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 52,
+   "topics": [
+    "Press & Television",
+    "Asia & Pacific",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "David Lange"
+   ],
+   "summary": "American reporting on New Zealand's ban on nuclear-armed ships too often casts the dispute in East-West terms."
+  },
+  {
+   "title": "A Thanksgiving Story",
+   "authors": [
+    "Kimberly Otis"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 54,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "A survey compares how major news outlets covered the holiday-weekend announcement that the United States had exceeded SALT II limits."
+  },
+  {
+   "title": "Deadline Letters: Correspondent Daniloff",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Letters",
+   "leaf": 55,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Lars-Erik Nelson",
+    "Nicholas Daniloff",
+    "Marshall Goldman",
+    "Dusko Doder"
+   ],
+   "summary": "Former Moscow correspondents and others dispute Deadline's criticism of Nicholas Daniloff's reporting."
+  },
+  {
+   "title": "Calendar",
+   "authors": [
+    "Kathy McNulty",
+    "Miranda Spencer",
+    "Kimberly Thompson"
+   ],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 58,
+   "topics": [
+    "Grassroots Activism",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Listings cover Amerika protests and resources, conferences and upcoming peace events."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Renata Rizzo-Harvi",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Susan Subak",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Rose Mackiewicz",
+   "role": "Art Director"
+  },
+  {
+   "name": "Christine R. Riddiough",
+   "role": "Business Manager"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "Kathy McNulty",
+   "role": "Intern"
+  },
+  {
+   "name": "Miranda Spencer",
+   "role": "Intern"
+  },
+  {
+   "name": "Kimberly Thompson",
+   "role": "Intern"
+  },
+  {
+   "name": "Richard Healey",
+   "role": "Executive Director"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

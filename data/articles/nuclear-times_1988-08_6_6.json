@@ -1,0 +1,639 @@
+{
+ "item": "nuclear-times_1988-08_6_6",
+ "cover": "Hot Potato in Idaho",
+ "about": "The July/August 1988 issue covers Idaho opposition to a proposed plutonium plant, a California mayor who makes foreign policy, why peace groups passed over Jesse Jackson, Denmark's clash with NATO, the Vanunu case, and a press-coverage insert.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 3,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Arms Control & Treaties",
+    "Europe"
+   ],
+   "people": [
+    "George Perkovich"
+   ],
+   "summary": "Readers discuss civil disobedience in court, non-offensive defense, the Vanunu case, soviet friendship groups, 20/20 Vision and United Nations reform."
+  },
+  {
+   "title": "Denmark: NATO Bullies an Ally",
+   "authors": [
+    "Joergen Dragsdahl"
+   ],
+   "department": "Dispatches",
+   "category": "International News",
+   "leaf": 6,
+   "topics": [
+    "Europe",
+    "Nuclear Weapons & Delivery Systems",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Poul Schlüter",
+    "Terence Todman"
+   ],
+   "summary": "A Danish parliamentary vote on warships carrying nuclear weapons draws American threats and forces an election with mixed results."
+  },
+  {
+   "title": "Blips",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 7,
+   "topics": [
+    "Weapons Production & Waste",
+    "Elections & Politics"
+   ],
+   "people": [
+    "George Bush"
+   ],
+   "summary": "Short items on a voided Palau referendum, a Bush verbal slip, contractor liability, a grassroots award and local diplomacy."
+  },
+  {
+   "title": "Vanunu Stirs U.S. Debate",
+   "authors": [
+    "Laurie Udesky"
+   ],
+   "department": "Dispatches",
+   "category": "International News",
+   "leaf": 7,
+   "topics": [
+    "Middle East & Africa",
+    "Proliferation",
+    "Human Rights"
+   ],
+   "people": [
+    "Mordechai Vanunu",
+    "Meir Vanunu",
+    "Noam Chomsky"
+   ],
+   "summary": "Vanunu's prison sentence for revealing Israel's nuclear arsenal stirs a debate, with American peace and Jewish groups divided."
+  },
+  {
+   "title": "Ice Cream: Cohen for 1 Percent",
+   "authors": [
+    "Elise Holland"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 8,
+   "topics": [
+    "Labor & Business",
+    "Military Budget & Economy",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Ben Cohen"
+   ],
+   "summary": "The Ben & Jerry's co-founder launches a campaign to shift one percent of military spending to international understanding."
+  },
+  {
+   "title": "Passing Up Jesse",
+   "authors": [
+    "John Feffer"
+   ],
+   "department": "Elections",
+   "category": "National News",
+   "leaf": 9,
+   "topics": [
+    "Elections & Politics",
+    "Race & Social Justice",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Jesse Jackson"
+   ],
+   "summary": "Activists debate why most of the peace movement stayed off Jackson's presidential bandwagon despite his strong positions."
+  },
+  {
+   "title": "Ideas That Worked",
+   "authors": [
+    "Colin Greer",
+    "Ann Bastian"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 11,
+   "topics": [
+    "Military Intervention & War",
+    "Peace Movement Strategy",
+    "Labor & Business"
+   ],
+   "people": [],
+   "summary": "British opposition that helped prevent intervention in the American Civil War offers lessons for today's peace movement."
+  },
+  {
+   "title": "Peace TV",
+   "authors": [
+    "Anders Price"
+   ],
+   "department": "Ideas That Work",
+   "category": "Media",
+   "leaf": 14,
+   "topics": [
+    "Press & Television",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Ian Thiermann",
+    "Vivienne Verdon-Roe"
+   ],
+   "summary": "A Berkeley group of film and video producers gets peace programming onto television and videocassette."
+  },
+  {
+   "title": "Hot Potato in Idaho",
+   "authors": [
+    "Scott Ridley"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 15,
+   "topics": [
+    "Weapons Production & Waste",
+    "Science, Medicine & Environment",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Liz Paul"
+   ],
+   "summary": "The Snake River Alliance and ranchers fight an Energy Department plan for a new plutonium processing plant."
+  },
+  {
+   "title": "Bomb Factories Sow Dissent",
+   "authors": [
+    "Scott Ridley"
+   ],
+   "department": "",
+   "category": "National News",
+   "leaf": 17,
+   "topics": [
+    "Weapons Production & Waste",
+    "Science, Medicine & Environment"
+   ],
+   "people": [],
+   "summary": "A sidebar surveys safety failures and contamination at Hanford, Savannah River and Rocky Flats."
+  },
+  {
+   "title": "No Big Chill at Rocky Flats",
+   "authors": [],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 19,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Weapons Production & Waste"
+   ],
+   "people": [
+    "Judi Danielson"
+   ],
+   "summary": "Veterans of a 1978 railroad-track occupation return to the Rocky Flats weapons plant for a reunion protest."
+  },
+  {
+   "title": "Reporting the Nuclear News in an Era of U.S.-Soviet Accord",
+   "authors": [
+    "Robert Karl Manoff"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 20,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "Manoff considers how news media can keep nuclear weapons issues on the agenda after the INF Treaty."
+  },
+  {
+   "title": "1988-2001: The Treaty Makes the News",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 22,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Betty Lall"
+   ],
+   "summary": "A timeline of INF Treaty milestones with suggested story ideas for reporters on many beats."
+  },
+  {
+   "title": "The Campaign Press and Nuclear Issues",
+   "authors": [
+    "Jay Rosen"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 25,
+   "topics": [
+    "Press & Television",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Michael Dukakis",
+    "Albert Gore"
+   ],
+   "summary": "Rosen examines the flap over Dukakis's answer on first use and how campaign reporting neglects actual nuclear doctrine."
+  },
+  {
+   "title": "The Armenian Protests: Is It Passion or Politics?",
+   "authors": [
+    "Mark Saroyan"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 27,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Mikhail Gorbachev"
+   ],
+   "summary": "American coverage framed the Nagorno-Karabakh protests as ancient ethnic hatred, missing political grievances that Le Monde explored."
+  },
+  {
+   "title": "Downtown Diplomat",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 33,
+   "topics": [
+    "Grassroots Activism",
+    "Elections & Politics",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Larry Agran"
+   ],
+   "summary": "Irvine's mayor, a liberal in a conservative town, pursues municipal foreign policy and urges other local officials to follow."
+  },
+  {
+   "title": "The Rise and Fall of the Great Powers",
+   "authors": [
+    "Torry Dickinson",
+    "Robert Schaeffer"
+   ],
+   "department": "Research and Analysis",
+   "category": "Books & Reviews",
+   "leaf": 36,
+   "topics": [
+    "Military Budget & Economy",
+    "Labor & Business"
+   ],
+   "people": [
+    "Paul Kennedy"
+   ],
+   "summary": "A review of Kennedy's bestseller asks whether the United States risks decline by overextending itself militarily."
+  },
+  {
+   "title": "An Interview with Ashton Carter",
+   "authors": [
+    "Bruce Auster"
+   ],
+   "department": "Research and Analysis",
+   "category": "Interviews",
+   "leaf": 38,
+   "topics": [
+    "Star Wars & Missile Defense"
+   ],
+   "people": [
+    "Ashton Carter"
+   ],
+   "summary": "The Harvard physicist and Star Wars critic discusses the missile defense program."
+  },
+  {
+   "title": "Restructuring the U.S.-Soviet Relationship",
+   "authors": [
+    "Donna Eberwine"
+   ],
+   "department": "Alternative Security",
+   "category": "National News",
+   "leaf": 40,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Arms Control & Treaties",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Georgi Arbatov"
+   ],
+   "summary": "A joint American and Soviet policy team proposes ending the Cold War through deep cuts and an end to interventions."
+  },
+  {
+   "title": "Keeping the Peace Through the United Nations",
+   "authors": [
+    "Robert Johansen"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 41,
+   "topics": [
+    "Military Intervention & War",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Johansen argues that a standing U.N. peacekeeping force and global monitoring could reduce reliance on unilateral force."
+  },
+  {
+   "title": "The Making of the Atomic Bomb",
+   "authors": [
+    "John Feffer"
+   ],
+   "department": "Resources",
+   "category": "Books & Reviews",
+   "leaf": 44,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Richard Rhodes",
+    "Niels Bohr"
+   ],
+   "summary": "A review of Rhodes's history, which presents the bomb's war-making and peace-making potential as intertwined."
+  },
+  {
+   "title": "The Russian Challenge and the Year 2000",
+   "authors": [],
+   "department": "Resources",
+   "category": "Books & Reviews",
+   "leaf": 44,
+   "topics": [
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Alexander Yanov"
+   ],
+   "summary": "A review of Yanov's warning that reactionary Russian nationalists could endanger Gorbachev's reforms."
+  },
+  {
+   "title": "A Military Dollar Really Is Different",
+   "authors": [
+    "John Feffer"
+   ],
+   "department": "Resources",
+   "category": "Books & Reviews",
+   "leaf": 44,
+   "topics": [
+    "Military Budget & Economy",
+    "Labor & Business"
+   ],
+   "people": [
+    "Michael Oden"
+   ],
+   "summary": "A review praises a report finding that the Reagan military buildup hurt employment, investment and industry."
+  },
+  {
+   "title": "AFSC for Middle East Peace",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 45,
+   "topics": [
+    "Middle East & Africa",
+    "Religion & Faith",
+    "Human Rights"
+   ],
+   "people": [],
+   "summary": "The American Friends Service Committee describes its work amid the Palestinian uprising and offers principles for a negotiated peace."
+  },
+  {
+   "title": "PSR Marks Hiroshima and Test Ban Anniversaries",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 46,
+   "topics": [
+    "Nuclear Testing",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Marian Wright Edelman"
+   ],
+   "summary": "Physicians for Social Responsibility campaigns for a comprehensive test ban and a broader idea of national security."
+  },
+  {
+   "title": "Educators Meet for Boston Conference",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 46,
+   "topics": [
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Sam Keen"
+   ],
+   "summary": "Teachers and administrators gather to share methods of teaching social responsibility in the nuclear age."
+  },
+  {
+   "title": "Three from the Grassroots",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 47,
+   "topics": [
+    "Grassroots Activism",
+    "Race & Social Justice"
+   ],
+   "people": [
+    "Don Gardner",
+    "Bert Corona",
+    "Elizabeth Campbell Elliott"
+   ],
+   "summary": "SANE/FREEZE elects three co-chairs with deep grassroots organizing experience."
+  },
+  {
+   "title": "WAND Hits the Campaign Trail",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 47,
+   "topics": [
+    "Women & Peace",
+    "Elections & Politics"
+   ],
+   "people": [],
+   "summary": "WAND members register voters, watch congressional races and attend the Democratic convention as delegates."
+  },
+  {
+   "title": "Shelter Show II",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 48,
+   "topics": [
+    "Civil Defense",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [],
+   "summary": "ADPSR exhibits satirical bomb shelter designs that mock a federal plan to protect only officials."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 50,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Listings of actions, lectures, conferences and workshops for July and August 1988."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Elliott Negin",
+   "role": "Editor"
+  },
+  {
+   "name": "Robert Schaeffer",
+   "role": "Senior Editor"
+  },
+  {
+   "name": "Donna Eberwine",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Joergen Dragsdahl",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Renata Rizzo-Harvi",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Bruce Auster",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Ann Bastian",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Torry Dickinson",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Robert Johansen",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Anders Price",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Scott Ridley",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Laurie Udesky",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Elise Holland",
+   "role": "Intern"
+  },
+  {
+   "name": "Louise Seeley",
+   "role": "Intern"
+  },
+  {
+   "name": "John Feffer",
+   "role": "Visiting Fellow"
+  },
+  {
+   "name": "Elliott Negin",
+   "role": "Art Director"
+  },
+  {
+   "name": "Ruth Reeder",
+   "role": "Associate Art Director"
+  },
+  {
+   "name": "Richard Healey",
+   "role": "Executive Director"
+  },
+  {
+   "name": "Leah Perry",
+   "role": "Business Manager"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "Nancy Latham",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

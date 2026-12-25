@@ -1,0 +1,911 @@
+{
+ "item": "nucleartimes05unse",
+ "cover": "Arms Control and the '86 Elections",
+ "about": "This September-October 1986 issue centers on the fall elections: key races, peace PACs, allies in Congress, polls and ballot initiatives. It also reports arms control wins in the House, the proposed SANE-Freeze merger, the GE boycott, accidental nuclear war research and a Deadline supplement.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 2,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Nuclear Weapons & Delivery Systems",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Readers respond on nuclear threat psychology, facility maps, women in alternative security work and letter writing as a movement tactic."
+  },
+  {
+   "title": "Editors' Note",
+   "authors": [],
+   "department": "",
+   "category": "Editor's Notes",
+   "leaf": 3,
+   "topics": [
+    "Press & Television"
+   ],
+   "people": [],
+   "summary": "The editors introduce the magazine's first reader survey and ask subscribers to return it."
+  },
+  {
+   "title": "First-Strike Fiction",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Books & Reviews",
+   "leaf": 4,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Michael Ferber",
+    "Stan Lee"
+   ],
+   "summary": "Michael Ferber recommends the spy thriller Dunn's Conundrum for its lucid account of a secret first-strike plan."
+  },
+  {
+   "title": "Two Into Five?",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "International News",
+   "leaf": 4,
+   "topics": [
+    "Nuclear Testing",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "Fall test ban developments include a congressional funding cutoff, research group appeals and Soviet-American verification work."
+  },
+  {
+   "title": "Women For A Meaningful Summit",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Women & Peace",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Karen Mulhauser",
+    "Margaret Papandreou"
+   ],
+   "summary": "The women's network builds international ties and a postcard campaign to raise expectations for another superpower summit."
+  },
+  {
+   "title": "Watch This Space",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Press & Television"
+   ],
+   "people": [
+    "Sheila Tobias"
+   ],
+   "summary": "A court settlement lets educator Sheila Tobias reuse pro-SDI High Frontier videotapes in her own rebuttals."
+  },
+  {
+   "title": "FEMA Pushes Its Shelter Plan",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Civil Defense",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Julius Becton",
+    "Jennifer Leaning"
+   ],
+   "summary": "Activists and officials mobilize against FEMA's demand that states accept its nuclear attack shelter plan to keep disaster planning funds."
+  },
+  {
+   "title": "Honesty Pays",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Military Budget & Economy",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Jim Morrison"
+   ],
+   "summary": "The Senate strengthens the False Claims Act, letting citizens sue defense contractors for fraud and share in recoveries."
+  },
+  {
+   "title": "NFZ Zapped",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Grassroots Activism",
+    "Labor & Business"
+   ],
+   "people": [],
+   "summary": "A New Jersey food irradiation company wins a case striking down the Union County ordinance that declared a nuclear free zone."
+  },
+  {
+   "title": "Nuclear Culture",
+   "authors": [
+    "Robert Jay Lifton"
+   ],
+   "department": "Nuclear Culture",
+   "category": "Opinion & Commentary",
+   "leaf": 7,
+   "topics": [
+    "Religion & Faith",
+    "Soviet Union & East-West Relations",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "Lifton considers apocalyptic readings of Chernobyl, whose Ukrainian name evokes biblical wormwood, and urges cultivating hope instead."
+  },
+  {
+   "title": "Arms Control Takes The Hill",
+   "authors": [
+    "Martin Hamburger"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 8,
+   "topics": [
+    "Congress & Lobbying",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Edith Wilkie",
+    "Nancy Donaldson"
+   ],
+   "summary": "The House hands Reagan a rebuke with strong votes on testing, SALT II, Star Wars and other arms control measures."
+  },
+  {
+   "title": "Two-Power Alliance: Freeze/SANE Merger Goes To The Grass Roots",
+   "authors": [
+    "Lee Feinstein"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 10,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Cora Weiss",
+    "Nick Carter",
+    "Meg Gage"
+   ],
+   "summary": "Draft merger proposals for SANE and the Freeze Campaign raise questions about membership, scope and grassroots consultation."
+  },
+  {
+   "title": "An Amerikan Tragedy",
+   "authors": [
+    "Daniel Grunebaum"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 11,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Barbara Wien",
+    "Jerold Starr"
+   ],
+   "summary": "Peace and media groups prepare study guides, petitions and alternative programming to counter ABC's Amerika miniseries."
+  },
+  {
+   "title": "INFACT Targets GE",
+   "authors": [
+    "Teresa Tritch"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 13,
+   "topics": [
+    "Labor & Business",
+    "Grassroots Activism",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [],
+   "summary": "INFACT seeks 100,000 pledges for a boycott of General Electric consumer products over its nuclear weapons work."
+  },
+  {
+   "title": "Peaceware",
+   "authors": [],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 14,
+   "topics": [
+    "Peace Movement Strategy",
+    "Science, Medicine & Environment"
+   ],
+   "people": [],
+   "summary": "The new PeaceNet computer network has hundreds of activist users and expects thousands within months."
+  },
+  {
+   "title": "Countdown To The Elections: A Before And After Story",
+   "authors": [
+    "Jan Kalicki"
+   ],
+   "department": "Campaign Issue",
+   "category": "Opinion & Commentary",
+   "leaf": 16,
+   "topics": [
+    "Elections & Politics",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "A foreign policy scholar argues public concern has shifted politicians and candidates should offer realistic arms control choices."
+  },
+  {
+   "title": "You've Got A Friend: What It Means To Have Allies In Congress",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Campaign Issue",
+   "category": "Features",
+   "leaf": 17,
+   "topics": [
+    "Congress & Lobbying",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Les AuCoin",
+    "Chip Reynolds",
+    "Martin Hamburger"
+   ],
+   "summary": "Examines whether movement-backed members of Congress give activists access and influence, and how groups keep pressure on them."
+  },
+  {
+   "title": "A Matter Of Opinion",
+   "authors": [
+    "Susan Subak"
+   ],
+   "department": "Campaign Issue",
+   "category": "National News",
+   "leaf": 20,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Testing"
+   ],
+   "people": [],
+   "summary": "A review of recent polls shows how public support for halting nuclear tests varies with the question asked."
+  },
+  {
+   "title": "A Guide To Key Races",
+   "authors": [
+    "David Wofford"
+   ],
+   "department": "Campaign Issue",
+   "category": "National News",
+   "leaf": 21,
+   "topics": [
+    "Elections & Politics",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Alan Cranston",
+    "Tim Wirth"
+   ],
+   "summary": "A state-by-state guide to the 1986 Senate and House contests that peace and conservative PACs are watching."
+  },
+  {
+   "title": "Electing Locally: Groups Work Themselves Into A State",
+   "authors": [
+    "Susan James"
+   ],
+   "department": "Campaign Issue",
+   "category": "Movement & Organizing",
+   "leaf": 23,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Nanette Westerman"
+   ],
+   "summary": "Peace groups such as Puget Sound SANE extend election work to state legislative races to build future allies."
+  },
+  {
+   "title": "No-First-Use",
+   "authors": [
+    "Susan James"
+   ],
+   "department": "Campaign Issue",
+   "category": "Movement & Organizing",
+   "leaf": 28,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "George Tomlin"
+   ],
+   "summary": "Activists in Tacoma place a no-first-use initiative on the November ballot and expect it to pass."
+  },
+  {
+   "title": "Test Ban/Arms Cuts",
+   "authors": [
+    "Alex Miller"
+   ],
+   "department": "Campaign Issue",
+   "category": "Movement & Organizing",
+   "leaf": 28,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Testing",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "David Schmidt"
+   ],
+   "summary": "Massachusetts ballot questions propose halting nuclear testing and beginning deep, mutual cuts in nuclear arsenals."
+  },
+  {
+   "title": "Military Spending",
+   "authors": [
+    "Marc Cooper"
+   ],
+   "department": "Campaign Issue",
+   "category": "Movement & Organizing",
+   "leaf": 29,
+   "topics": [
+    "Elections & Politics",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "Los Angeles voters will weigh a Jobs with Peace measure aimed at the Reagan military buildup."
+  },
+  {
+   "title": "Accidents Will Happen: Scholars Study Ways To Reduce Risk Of Nuclear War",
+   "authors": [
+    "David Kaplan",
+    "Susan Subak"
+   ],
+   "department": "Research & Analysis",
+   "category": "Features",
+   "leaf": 30,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Bruce Blair",
+    "Martin Hellman"
+   ],
+   "summary": "Surveys research and superpower steps aimed at preventing accidental nuclear war through false alarms and miscommunication."
+  },
+  {
+   "title": "The Empire's New Clothes: Profile, Tom Gervasi",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "Research & Analysis",
+   "category": "Interviews",
+   "leaf": 35,
+   "topics": [
+    "Military Budget & Economy",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Tom Gervasi"
+   ],
+   "summary": "Profile of a self-taught military analyst whose book challenges claims of Soviet military superiority."
+  },
+  {
+   "title": "Hot Inheritance",
+   "authors": [],
+   "department": "Research & Analysis",
+   "category": "National News",
+   "leaf": 35,
+   "topics": [
+    "Proliferation",
+    "Middle East & Africa"
+   ],
+   "people": [
+    "Leonard Spector"
+   ],
+   "summary": "Leonard Spector studies how coups or revolutions could put a new nuclear state's arsenal in radical hands."
+  },
+  {
+   "title": "Peace Studies In The Grove",
+   "authors": [
+    "Bee Ring"
+   ],
+   "department": "Research & Analysis",
+   "category": "National News",
+   "leaf": 35,
+   "topics": [
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Michael Klare"
+   ],
+   "summary": "The Five College program in western Massachusetts weaves peace and world security themes into courses across many disciplines."
+  },
+  {
+   "title": "The Other Side",
+   "authors": [
+    "Thomas Powers"
+   ],
+   "department": "Research & Analysis",
+   "category": "Books & Reviews",
+   "leaf": 36,
+   "topics": [
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Mark Garrison"
+   ],
+   "summary": "Thomas Powers reviews a small book of lectures on Soviet-American rivalry and recommends it as an introduction."
+  },
+  {
+   "title": "Effective Advocacy For Peace And Justice",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 38,
+   "topics": [
+    "Congress & Lobbying",
+    "Religion & Faith"
+   ],
+   "people": [],
+   "summary": "The Coalition describes interfaith training workshops that help activists cooperate on lobbying."
+  },
+  {
+   "title": "Thinking About The Soviet Union",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 38,
+   "topics": [
+    "Youth, Students & Schools",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Roberta Snow"
+   ],
+   "summary": "ESR's new program helps teachers handle the difficult questions that arise in teaching about the Soviet Union."
+  },
+  {
+   "title": "Signs Of Resurgence",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 39,
+   "topics": [
+    "Women & Peace",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "WAND reports renewed energy among affiliates heading into the elections and another summit."
+  },
+  {
+   "title": "Preparing For 'Amerika'",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 39,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "AFSC offers media briefing packets to help local activists answer ABC's miniseries about Soviet occupation."
+  },
+  {
+   "title": "Spectacular Follies",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 40,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Civil Defense",
+    "Science, Medicine & Environment"
+   ],
+   "people": [],
+   "summary": "PSR sends Congress hole-filled umbrellas to mock Star Wars protection and criticizes FEMA's continuity plans."
+  },
+  {
+   "title": "Election Year Committees Formed",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 41,
+   "topics": [
+    "Elections & Politics",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Tom Henkel",
+    "David Rubin"
+   ],
+   "summary": "ADPSR's New York chapter joins other professional groups in committees educating teams working on congressional races."
+  },
+  {
+   "title": "YWCA Goal: Peace And Justice",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 41,
+   "topics": [
+    "Women & Peace",
+    "Race & Social Justice"
+   ],
+   "people": [
+    "Jo Uehara"
+   ],
+   "summary": "A Citizens Against Nuclear War column profiles the YWCA's antinuclear work and its Washington representative."
+  },
+  {
+   "title": "Dr. Spock Is Worried",
+   "authors": [
+    "Bob Musil"
+   ],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 42,
+   "topics": [
+    "Weapons Production & Waste",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Benjamin Spock"
+   ],
+   "summary": "SANE's column follows Benjamin Spock as he speaks at Chernobyl, USA hearings on weapons production hazards."
+  },
+  {
+   "title": "This Year, Vote Peace",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 43,
+   "topics": [
+    "Women & Peace",
+    "Elections & Politics"
+   ],
+   "people": [],
+   "summary": "Peace Links members register women voters and hold candidate forums for the 1986 elections."
+  },
+  {
+   "title": "Freeze Across America",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 43,
+   "topics": [
+    "Nuclear Freeze",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "A map and figures show the spread of local, state and regional Freeze groups."
+  },
+  {
+   "title": "Groups Form United Fronts: Coalitions And Mergers Stir Debate",
+   "authors": [
+    "Alex Miller"
+   ],
+   "department": "Grass Roots",
+   "category": "Movement & Organizing",
+   "leaf": 44,
+   "topics": [
+    "Peace Movement Strategy",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Don Skinner"
+   ],
+   "summary": "Local antinuclear, environmental and peace groups form coalitions and mergers, raising questions about broadening their focus."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Grass Roots",
+   "category": "Resources & Calendar",
+   "leaf": 46,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Reviews and listings of new materials from publishers and organizations."
+  },
+  {
+   "title": "The Final Stretch: The Great Peace March Heads For D.C.",
+   "authors": [
+    "James Moske"
+   ],
+   "department": "Grass Roots",
+   "category": "Movement & Organizing",
+   "leaf": 47,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Harold Washington"
+   ],
+   "summary": "Several hundred marchers reach Chicago and press on toward a November arrival in Washington despite thin national coverage."
+  },
+  {
+   "title": "Ideas That Work",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 48,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Kye Briesath",
+    "Albert Donnay"
+   ],
+   "summary": "Maryland's Freeze campaign buys its own building, renting space to allied groups that build equity."
+  },
+  {
+   "title": "The Administration's Long Knives And The Hazards Of Nationalism",
+   "authors": [
+    "Ronnie Dugger"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 50,
+   "topics": [
+    "Press & Television",
+    "Human Rights"
+   ],
+   "people": [],
+   "summary": "Amid administration attacks on reporters, asks whether journalists owe first loyalty to their nation or to humanity."
+  },
+  {
+   "title": "We Keep America On Top Of The World",
+   "authors": [
+    "Tony Kaye"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 54,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Dan Rather"
+   ],
+   "summary": "A satirical CBS stylebook shows how evening news wording tilts Soviet-American and arms control coverage."
+  },
+  {
+   "title": "What 'Crisis' In Intelligence Gathering?",
+   "authors": [
+    "David M. Rubin"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 55,
+   "topics": [
+    "Press & Television",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "William Broad"
+   ],
+   "summary": "Questions alarmed reporting on a lost spy satellite after later coverage suggested the payload was an older model."
+  },
+  {
+   "title": "Merely 'Brother Love's Traveling Salvation Show'? Or An Ambassador Of Goodwill?",
+   "authors": [
+    "Jay Rosen"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 55,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Ted Turner"
+   ],
+   "summary": "Argues the press mocked Ted Turner's Goodwill Games because his peacemaking fell outside its accepted frames."
+  },
+  {
+   "title": "The Deep, Dark Stealth Project",
+   "authors": [
+    "Sylvia C. Steinert"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 57,
+   "topics": [
+    "Press & Television",
+    "Nuclear Weapons & Delivery Systems",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "Surveys how newspapers have pieced together information about the secret Stealth bomber and fighter programs."
+  },
+  {
+   "title": "Local Coverage Of Peace Issues Outshines The National Press",
+   "authors": [
+    "Pamela Abrams"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 59,
+   "topics": [
+    "Press & Television",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "David Cortright",
+    "Karen Mulhauser"
+   ],
+   "summary": "Peace groups often get better coverage from local news outlets than from national organizations and are working to improve both."
+  },
+  {
+   "title": "Rickover's Obituaries",
+   "authors": [
+    "William A. Dorman"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 60,
+   "topics": [
+    "Press & Television",
+    "Nuclear Power"
+   ],
+   "people": [
+    "Hyman Rickover"
+   ],
+   "summary": "Obituaries for Admiral Rickover largely omitted his late-life doubts about nuclear technology."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 62,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Fall events including Peace With Justice Week, Peace Child touring, media outreach and a Star Wars cartoon contest."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Susan Subak",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Andrij Borys",
+   "role": "Art Director"
+  },
+  {
+   "name": "Christine R. Riddiough",
+   "role": "Business Manager"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "Richard Healey",
+   "role": "Executive Director"
+  },
+  {
+   "name": "Daniel Grunebaum",
+   "role": "Intern"
+  },
+  {
+   "name": "James Moske",
+   "role": "Intern"
+  },
+  {
+   "name": "Teresa Tritch",
+   "role": "Intern"
+  },
+  {
+   "name": "David Wofford",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

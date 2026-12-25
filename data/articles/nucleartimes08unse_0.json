@@ -1,0 +1,445 @@
+{
+ "item": "nucleartimes08unse_0",
+ "cover": "Pax Economica: Building a Peace Economy",
+ "about": "The Summer 1990 issue maps routes to converting the peace dividend into a civilian economy and looks at activism for a nuclear-free and independent Pacific. It also covers the third world arms trade, movements in transition, think tanks and key Senate races.",
+ "articles": [
+  {
+   "title": "End of the Cold War?",
+   "authors": [],
+   "department": "",
+   "category": "Editor's Notes",
+   "leaf": 5,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "The editors caution that the Cold War is not securely over and urge activists to plan for conversion and neglected issues."
+  },
+  {
+   "title": "Physicians Act Globally for Test Ban",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 6,
+   "topics": [
+    "Nuclear Testing",
+    "Grassroots Activism",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Norman Stein"
+   ],
+   "summary": "International physicians launch worldwide meetings and actions, starting in Kazakhstan, to press for a comprehensive nuclear test ban."
+  },
+  {
+   "title": "Capturing the Peace Dividend",
+   "authors": [
+    "Geoffrey Aronson"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 7,
+   "topics": [
+    "Military Budget & Economy",
+    "Congress & Lobbying",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Ruth Flower"
+   ],
+   "summary": "A coalition of forty organizations lobbies Congress to move military savings into domestic programs."
+  },
+  {
+   "title": "Ain't Gonna Study War",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 8,
+   "topics": [
+    "Youth, Students & Schools",
+    "Military Budget & Economy",
+    "Science, Medicine & Environment"
+   ],
+   "people": [],
+   "summary": "Students and faculty campaign to convert military research funding, especially at the Universities of Massachusetts and California."
+  },
+  {
+   "title": "False Start",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 8,
+   "topics": [
+    "Arms Control & Treaties",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Dan Hirsch",
+    "George Bunn"
+   ],
+   "summary": "Reports suggest the nearly complete START agreement may not reduce American nuclear warheads at all."
+  },
+  {
+   "title": "B-2 Doomed?",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 9,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Congress & Lobbying",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Michael Brower",
+    "Michelle Robinson"
+   ],
+   "summary": "Opposition to the costly B-2 bomber grows in Congress and among arms control groups."
+  },
+  {
+   "title": "Seabrook Setbacks",
+   "authors": [
+    "Harvey Wasserman"
+   ],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 10,
+   "topics": [
+    "Nuclear Power",
+    "Congress & Lobbying",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Peter Kostmayer",
+    "Scott Schum"
+   ],
+   "summary": "The Seabrook nuclear plant wins a license, but opponents point to congressional scrutiny and a study of safety flaws."
+  },
+  {
+   "title": "Keeping Up the Pressure Against El Salvador",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 11,
+   "topics": [
+    "Central America",
+    "Human Rights",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Bill Spencer"
+   ],
+   "summary": "Activists keep pushing Congress to cut Salvadoran military aid as questions grow about US links to the Jesuit killings."
+  },
+  {
+   "title": "Another Panama Victim: Environment",
+   "authors": [
+    "Jane F. McAlevey"
+   ],
+   "department": "Dispatches",
+   "category": "International News",
+   "leaf": 11,
+   "topics": [
+    "Central America",
+    "Science, Medicine & Environment",
+    "Military Intervention & War"
+   ],
+   "people": [
+    "Stanley Heckedon"
+   ],
+   "summary": "Refugees from the US invasion are moving into protected forests, and the author argues for rebuilding aid rather than patrols."
+  },
+  {
+   "title": "Weapons Plants Ups and Downs",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 12,
+   "topics": [
+    "Weapons Production & Waste",
+    "Science, Medicine & Environment",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "James D. Watkins"
+   ],
+   "summary": "An update on activism and scandals at nuclear weapons facilities, from Idaho and Oak Ridge to Rocky Flats and Hanford."
+  },
+  {
+   "title": "Building National Consensus",
+   "authors": [
+    "Jonathan Feldman",
+    "Miriam Pemberton"
+   ],
+   "department": "Pax Economica",
+   "category": "Features",
+   "leaf": 14,
+   "topics": [
+    "Military Budget & Economy",
+    "Labor & Business",
+    "Congress & Lobbying"
+   ],
+   "people": [],
+   "summary": "Turning the peace dividend into conversion requires public pressure, local initiatives, coalitions and national legislation."
+  },
+  {
+   "title": "Reversing the Impact of Pentagon Cuts",
+   "authors": [
+    "John Tepper Marlin"
+   ],
+   "department": "Pax Economica",
+   "category": "Features",
+   "leaf": 15,
+   "topics": [
+    "Military Budget & Economy",
+    "Labor & Business"
+   ],
+   "people": [],
+   "summary": "An analysis of which contractors and states depend most on defense and how to help them adjust to cuts."
+  },
+  {
+   "title": "Local Planning in Minnesota",
+   "authors": [
+    "Mel Duncan"
+   ],
+   "department": "Pax Economica",
+   "category": "Features",
+   "leaf": 17,
+   "topics": [
+    "Military Budget & Economy",
+    "Labor & Business",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Minnesota activists and workers plan for civilian production so the public has a say in conversion decisions."
+  },
+  {
+   "title": "Activism in the Pacific",
+   "authors": [
+    "Michael Bedford"
+   ],
+   "department": "Activism in the Pacific",
+   "category": "Features",
+   "leaf": 22,
+   "topics": [
+    "Asia & Pacific",
+    "Nuclear Testing",
+    "Human Rights"
+   ],
+   "people": [],
+   "summary": "Pacific islanders and Rim activists pursue a difficult joint struggle for independence and a nuclear-free region."
+  },
+  {
+   "title": "U.S. Out of the Philippines!",
+   "authors": [
+    "Bruce Birchard"
+   ],
+   "department": "Activism in the Pacific",
+   "category": "Features",
+   "leaf": 24,
+   "topics": [
+    "Asia & Pacific",
+    "Military Intervention & War",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "With the bases agreement expiring in 1991, activists argue for removing US forces from Subic Bay and Clark."
+  },
+  {
+   "title": "The Civilization Crisis: Peace Roundtable",
+   "authors": [
+    "Andrea Ayvazian",
+    "Michael Klare"
+   ],
+   "department": "",
+   "category": "Interviews",
+   "leaf": 26,
+   "topics": [
+    "Peace Movement Strategy",
+    "Grassroots Activism",
+    "Race & Social Justice"
+   ],
+   "people": [
+    "Nick Carter",
+    "Bruce Birchard",
+    "Virginia Baron",
+    "Mary Butters"
+   ],
+   "summary": "Nine activists discuss concrete steps for peace and justice over the next few years."
+  },
+  {
+   "title": "Militarizing the Third World",
+   "authors": [
+    "Peter Lyons",
+    "Keith Fitzgerald",
+    "Robin Rheinbolt"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 30,
+   "topics": [
+    "Military Intervention & War",
+    "Middle East & Africa",
+    "Asia & Pacific"
+   ],
+   "people": [],
+   "summary": "Charts and a map trace the flow of weapons and money that fuel wars across the developing world."
+  },
+  {
+   "title": "Still Fighting Apartheid",
+   "authors": [
+    "Gerald Lenoir"
+   ],
+   "department": "Movements in Transition",
+   "category": "Movement & Organizing",
+   "leaf": 33,
+   "topics": [
+    "Middle East & Africa",
+    "Race & Social Justice",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Nelson Mandela"
+   ],
+   "summary": "Mandela's release energizes American anti-apartheid activists, who prepare for a final round of struggle and sanctions fights."
+  },
+  {
+   "title": "Lessons from Nicaragua's Election",
+   "authors": [
+    "Holly Sklar"
+   ],
+   "department": "Movements in Transition",
+   "category": "International News",
+   "leaf": 34,
+   "topics": [
+    "Central America",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Daniel Ortega"
+   ],
+   "summary": "The author argues that US pressure and war shaped the Sandinistas' electoral defeat and warns of dangers ahead."
+  },
+  {
+   "title": "Dessima Williams: Redefining Self-Determination and Common Security",
+   "authors": [
+    "Leslie Fraser"
+   ],
+   "department": "Peacemaker Profile",
+   "category": "Interviews",
+   "leaf": 38,
+   "topics": [
+    "Central America",
+    "Race & Social Justice",
+    "Human Rights"
+   ],
+   "people": [
+    "Dessima Williams"
+   ],
+   "summary": "Grenada's former ambassador calls for a broader peace movement and a new idea of security for the United States and Caribbean."
+  },
+  {
+   "title": "Green Glasnost",
+   "authors": [
+    "William Mueller"
+   ],
+   "department": "Citizen Diplomacy",
+   "category": "International News",
+   "leaf": 40,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Soviet Union & East-West Relations",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Randy Kritkausky"
+   ],
+   "summary": "American and Soviet environmentalists build ties as ecological activism draws many Soviet citizens into politics."
+  },
+  {
+   "title": "Fighting the War of Ideas",
+   "authors": [
+    "Lee Warren"
+   ],
+   "department": "Research & Analysis",
+   "category": "Features",
+   "leaf": 43,
+   "topics": [
+    "Peace Movement Strategy",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Pam Solo",
+    "John Pike",
+    "Randall Forsberg"
+   ],
+   "summary": "Advocacy think tanks work to reshape how Americans and policymakers think about security."
+  },
+  {
+   "title": "Senate Races Where Activists Make a Difference",
+   "authors": [
+    "Robert K. Musil"
+   ],
+   "department": "Politics",
+   "category": "Opinion & Commentary",
+   "leaf": 48,
+   "topics": [
+    "Elections & Politics",
+    "Arms Control & Treaties",
+    "Women & Peace"
+   ],
+   "people": [
+    "Claudine Schneider",
+    "Tom Harkin",
+    "Jesse Helms"
+   ],
+   "summary": "Several 1990 Senate contests could shift the chamber on arms control, and peace political action committees are engaged."
+  },
+  {
+   "title": "Competing Worldviews: New Challenges for Journalism",
+   "authors": [
+    "Todd Gitlin"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 55,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "Journalists have grown skeptical of Washington's Cold War framing and need new paradigms for a changing world."
+  },
+  {
+   "title": "Resources",
+   "authors": [],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 59,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Addresses for organizations mentioned in the issue."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Leslie Fraser",
+   "role": "Editor"
+  },
+  {
+   "name": "John Tirman",
+   "role": "Editor"
+  },
+  {
+   "name": "James Brogioli",
+   "role": "Advertising Manager"
+  },
+  {
+   "name": "Nancy Stockford",
+   "role": "Business Manager"
+  }
+ ]
+}

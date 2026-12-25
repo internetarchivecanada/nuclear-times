@@ -1,0 +1,616 @@
+{
+ "item": "nucleartimes03unse",
+ "cover": "Homestretch '84: Upsetting a President?",
+ "about": "The pre-election issue: the peace movement's role in the presidential and congressional races, the faltering quick freeze, local nuclear free zone tactics and David Cortright's plan for 1985.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Peace Movement Strategy",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "Randy Kehler"
+   ],
+   "summary": "Readers debate Howard Ehrlich's critique and the case for a coordinated peace federation."
+  },
+  {
+   "title": "Editor's Note",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "",
+   "category": "Editor's Notes",
+   "leaf": 1,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Asia & Pacific"
+   ],
+   "people": [
+    "Greg Mitchell"
+   ],
+   "summary": "Greg Mitchell describes rowing among memorial lanterns in Hiroshima on the thirty-ninth anniversary of the bombing."
+  },
+  {
+   "title": "Nuclear Security Concerns",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 2,
+   "topics": [
+    "Weapons Production & Waste",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "John Dingell"
+   ],
+   "summary": "Representative Dingell challenges the record and testimony of an official named Hoover on security at nuclear weapons facilities."
+  },
+  {
+   "title": "MX-tricate",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 2,
+   "topics": [
+    "Congress & Lobbying",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Tip O'Neill"
+   ],
+   "summary": "A House-Senate compromise on MX funding is read as a significant gain for the missile's opponents."
+  },
+  {
+   "title": "Freeze and Harden",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 2,
+   "topics": [
+    "Nuclear Freeze",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Les AuCoin"
+   ],
+   "summary": "Representative Les AuCoin makes a military case that a freeze would protect American missiles better than hardening silos alone."
+  },
+  {
+   "title": "All the World's a Stage",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 2,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Youth, Students & Schools",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "David Woollcombe"
+   ],
+   "summary": "The children's musical Peace Child heads to a Minnesota festival and a proposed satellite production with Soviet children."
+  },
+  {
+   "title": "Shock of the Bay",
+   "authors": [
+    "Alex Miller",
+    "Eric Roth",
+    "Mordecai Specktor"
+   ],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Harry Hughes"
+   ],
+   "summary": "Maryland officials and citizens oppose a Navy electromagnetic pulse simulator planned for Chesapeake Bay."
+  },
+  {
+   "title": "Studies, Proposals and Brainstorms",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "Blueprints",
+   "category": "Features",
+   "leaf": 3,
+   "topics": [
+    "Arms Control & Treaties",
+    "Nuclear War & Its Effects",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Michael Krepon"
+   ],
+   "summary": "Michael Krepon's ideas for improving treaty verification, followed by new research on the nuclear winter theory."
+  },
+  {
+   "title": "Quick Freeze Falters",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Nuclear Freeze",
+    "Congress & Lobbying",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Claiborne Pell",
+    "Edward Kennedy",
+    "Nicholas Mavroules",
+    "Christopher Paine"
+   ],
+   "summary": "Competing bills and criticism from allies leave the Freeze Campaign's quick freeze strategy in trouble."
+  },
+  {
+   "title": "KLF Off the Shelf",
+   "authors": [
+    "Alex Miller"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Science, Medicine & Environment",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "John Stauber",
+    "Charles Turvey"
+   ],
+   "summary": "Wisconsin drops its legal appeal against the Navy's Project ELF antenna while activists keep up opposition."
+  },
+  {
+   "title": "Who's Afraid of Virginia Woolf?",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Women & Peace",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Joanne Woodward",
+    "Helen Caldicott",
+    "Bella Abzug",
+    "Ellen Goodman"
+   ],
+   "summary": "The first National Women's Conference to Prevent Nuclear War gathers celebrities and leaders in Washington."
+  },
+  {
+   "title": "A Pounding",
+   "authors": [
+    "Mordecai Specktor"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 6,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Nuclear Weapons & Delivery Systems",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Barbara Katt",
+    "John LaForge",
+    "Miles Lord"
+   ],
+   "summary": "A couple faces federal charges for hammering Trident computer parts at a Sperry plant in Minnesota."
+  },
+  {
+   "title": "Atlantic Crossing",
+   "authors": [
+    "Maria Margaronis",
+    "Greg Mitchell"
+   ],
+   "department": "Notes From Abroad",
+   "category": "International News",
+   "leaf": 6,
+   "topics": [
+    "Europe",
+    "Missile Deployment in Europe"
+   ],
+   "people": [],
+   "summary": "News on the North Atlantic Network, a Polish independent peace group and protests against NATO exercises in West Germany."
+  },
+  {
+   "title": "Apocalypse Now?",
+   "authors": [
+    "Agnieszka Fryszman"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 7,
+   "topics": [
+    "Religion & Faith",
+    "Nuclear War & Its Effects",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Ronald Reagan",
+    "Andy Lang",
+    "Jerry Falwell"
+   ],
+   "summary": "The Christic Institute examines whether Reagan shares a fundamentalist belief in a nuclear Armageddon."
+  },
+  {
+   "title": "Wrap-Up",
+   "authors": [],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 7,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Short items on protest weekends, nuclear free zones, legal aid for activists and U.S.-Soviet exchanges."
+  },
+  {
+   "title": "Foes of Fleet Make Waves",
+   "authors": [
+    "John Raymond",
+    "Robby Newton"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 7,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "John F. Lehman Jr."
+   ],
+   "summary": "Opposition grows to Navy plans to base probably nuclear-armed ships in New York Harbor and Everett, Washington."
+  },
+  {
+   "title": "Nuclear Free Zones With a Twist",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 8,
+   "topics": [
+    "Grassroots Activism",
+    "Labor & Business",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Sam Abbott",
+    "Susan Abbott"
+   ],
+   "summary": "Takoma Park's divestment-style nuclear free zone, plus an Oregon street graph of the federal budget."
+  },
+  {
+   "title": "Upsetting a President?",
+   "authors": [
+    "Cathy Cevoli"
+   ],
+   "department": "Campaign Report",
+   "category": "Features",
+   "leaf": 9,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Freeze",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Bill Curry",
+    "Walter Mondale",
+    "Jessie Stratton"
+   ],
+   "summary": "Peace activists weigh their late but intensive effort to help defeat Reagan despite reservations about Mondale."
+  },
+  {
+   "title": "PACs Update",
+   "authors": [
+    "Cathy Cevoli"
+   ],
+   "department": "Campaign Report",
+   "category": "National News",
+   "leaf": 15,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Mike Mawby",
+    "John Isaacs",
+    "Bill Curry"
+   ],
+   "summary": "How the major antinuclear political action committees are spending in the final weeks."
+  },
+  {
+   "title": "Primaries Color Election Season",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "Campaign Report",
+   "category": "National News",
+   "leaf": 15,
+   "topics": [
+    "Elections & Politics",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Betty Lall",
+    "Joseph Addabbo",
+    "Edward Markey",
+    "John Kerry"
+   ],
+   "summary": "September primary results set up key House and Senate contests from an arms control viewpoint."
+  },
+  {
+   "title": "Anti-Freeze Drive Heats Up",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "Campaign Report",
+   "category": "National News",
+   "leaf": 16,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Freeze",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "John Fisher"
+   ],
+   "summary": "The American Security Council and other conservative groups campaign against the nuclear freeze before Election Day."
+  },
+  {
+   "title": "Try Til November",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "Campaign Report",
+   "category": "Movement & Organizing",
+   "leaf": 17,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism",
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Jan Meriwether"
+   ],
+   "summary": "Peace groups' get-out-the-vote and voter education plans for the last weeks of the campaign."
+  },
+  {
+   "title": "Senate Update",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "Campaign Report",
+   "category": "National News",
+   "leaf": 17,
+   "topics": [
+    "Elections & Politics",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Carl Levin",
+    "Tom Harkin",
+    "Paul Simon"
+   ],
+   "summary": "Quick status reports on Senate races involving candidates backed by antinuclear groups."
+  },
+  {
+   "title": "Commercial Value",
+   "authors": [
+    "Alex Miller"
+   ],
+   "department": "Campaign Report",
+   "category": "Media",
+   "leaf": 18,
+   "topics": [
+    "Press & Television",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Peter Fenn"
+   ],
+   "summary": "A new series of nonpartisan television and radio peace ads is built on detailed opinion research."
+  },
+  {
+   "title": "House Update",
+   "authors": [],
+   "department": "Campaign Report",
+   "category": "National News",
+   "leaf": 18,
+   "topics": [
+    "Elections & Politics",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Les AuCoin",
+    "Lane Evans"
+   ],
+   "summary": "Region-by-region notes on House races watched by antinuclear political committees."
+  },
+  {
+   "title": "New Plans and Renewed Vision",
+   "authors": [
+    "David Cortright"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 19,
+   "topics": [
+    "Peace Movement Strategy",
+    "Nuclear Testing",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "David Cortright"
+   ],
+   "summary": "SANE's David Cortright proposes a two-track strategy: a congressional funding halt to nuclear testing alongside the comprehensive freeze."
+  },
+  {
+   "title": "Survey Results",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "Forum",
+   "category": "Movement & Organizing",
+   "leaf": 19,
+   "topics": [
+    "Peace Movement Strategy",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Randy Kehler"
+   ],
+   "summary": "Findings from the magazine's survey of movement groups on unity and collaboration."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 21,
+   "topics": [
+    "Women & Peace",
+    "Labor & Business",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Seymour Melman",
+    "Will Roberts"
+   ],
+   "summary": "Reviews of films, newsletters, posters and reports on peace camps, economic conversion, masculinity and nuclear issues."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "",
+   "category": "Resources & Calendar",
+   "leaf": 24,
+   "topics": [
+    "Grassroots Activism",
+    "Elections & Politics"
+   ],
+   "people": [],
+   "summary": "Listing of fall 1984 peace events, including Freeze Weekend and the Week of Education."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Lloyd Dangle",
+   "role": "Art Director"
+  },
+  {
+   "name": "Cynthia Kling-Jones",
+   "role": "Publisher"
+  },
+  {
+   "name": "Kippie Norris",
+   "role": "Circulation"
+  },
+  {
+   "name": "Agnieszka Fryszman",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

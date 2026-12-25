@@ -1,0 +1,544 @@
+{
+ "item": "nucleartimes03unse_2",
+ "cover": "Test Ban Wagon",
+ "about": "Follows the global campaign for a comprehensive test ban, last-minute April mobilization plans, rising opposition to Hanford's plutonium plant, and the fading impact of the Catholic bishops' peace letter.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Readers respond to coverage of the Freeze convention's direct action debate and other strategy questions."
+  },
+  {
+   "title": "Weather or Not",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 2,
+   "topics": [
+    "Star Wars & Missile Defense"
+   ],
+   "people": [
+    "Richard Garwin",
+    "Henry Kendall"
+   ],
+   "summary": "A note that Star Wars lasers, however destructive, would be blocked by clouds."
+  },
+  {
+   "title": "Science Friction",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 2,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Isaac Asimov",
+    "Arthur C. Clarke",
+    "Jerry Pournelle",
+    "Robert A. Heinlein"
+   ],
+   "summary": "Science fiction writers split sharply over the Strategic Defense Initiative."
+  },
+  {
+   "title": "Quilters",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 2,
+   "topics": [
+    "Grassroots Activism",
+    "Congress & Lobbying",
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Spark Matsunaga",
+    "Diane Jones"
+   ],
+   "summary": "Senators take turns sleeping under a National Peace Quilt and recording their commitments to peace."
+  },
+  {
+   "title": "Lying Down With the Lambs",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "International News",
+   "leaf": 2,
+   "topics": [
+    "Asia & Pacific",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "William Cohen"
+   ],
+   "summary": "Activists defend New Zealand's ban on nuclear-armed ships as Congress weighs penalties."
+  },
+  {
+   "title": "Benson Hedges",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Media",
+   "leaf": 3,
+   "topics": [
+    "Press & Television",
+    "Civil Defense"
+   ],
+   "people": [
+    "Bob Fraser",
+    "Rob Danes"
+   ],
+   "summary": "The writers of the sitcom Benson win a long fight to air an episode about nuclear war."
+  },
+  {
+   "title": "Oh CIA Can You See?",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Robert Gates",
+    "William Proxmire"
+   ],
+   "summary": "CIA testimony shows Soviet military spending growth has slowed markedly, contrary to administration claims."
+  },
+  {
+   "title": "Food for Thought",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Weapons Production & Waste",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Larry Caldwell",
+    "Robert Alvarez"
+   ],
+   "summary": "Critics suspect the Energy Department sees food irradiation as a new market for bomb-production waste."
+  },
+  {
+   "title": "Who's Afraid of the IRS?",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Military Budget & Economy",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Kathy Levine",
+    "Raymond Hunthausen"
+   ],
+   "summary": "War tax resistance grows and becomes more coordinated ahead of April 15."
+  },
+  {
+   "title": "Flip Sides",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 5,
+   "topics": [
+    "Film, Music, Art & Literature"
+   ],
+   "people": [],
+   "summary": "Atomic imagery returns to pop music with recent hits by the Pointer Sisters and The Firm."
+  },
+  {
+   "title": "Cold War Cure",
+   "authors": [
+    "Cathy Cevoli",
+    "David Corn",
+    "Kris Fischer",
+    "Alex Miller",
+    "Richard Read"
+   ],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Evgueni Chazov",
+    "Bernard Lown"
+   ],
+   "summary": "Soviet and American doctors tour five cities to alert the public to nuclear dangers."
+  },
+  {
+   "title": "Controlling the Source",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "Blueprints",
+   "category": "Features",
+   "leaf": 6,
+   "topics": [
+    "Arms Control & Treaties",
+    "Proliferation",
+    "Weapons Production & Waste"
+   ],
+   "people": [
+    "Barbara Levi",
+    "Frank von Hippel"
+   ],
+   "summary": "Princeton researchers propose a verifiable cutoff in producing weapons-grade uranium and plutonium."
+  },
+  {
+   "title": "Test Ban Wagon",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "National",
+   "category": "Features",
+   "leaf": 7,
+   "topics": [
+    "Nuclear Testing",
+    "Proliferation",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Mary Lord",
+    "Eric Fersht",
+    "David Cortright"
+   ],
+   "summary": "Test ban campaigners take their lobbying global ahead of Hiroshima Day and the Non-Proliferation Treaty review."
+  },
+  {
+   "title": "Come From Behind Rally?",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 9,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Damu Smith",
+    "David Cortright"
+   ],
+   "summary": "The April mobilization in Washington struggles with money and outreach but rallies as the date nears."
+  },
+  {
+   "title": "Freeze Seeks New Sponsors",
+   "authors": [],
+   "department": "National",
+   "category": "National News",
+   "leaf": 11,
+   "topics": [
+    "Nuclear Freeze",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Pat Harman"
+   ],
+   "summary": "The comprehensive freeze bill is delayed while its backers look for Republican cosponsors."
+  },
+  {
+   "title": "PUREX Offender: What Price Plutonium?",
+   "authors": [
+    "Tim Connor"
+   ],
+   "department": "National",
+   "category": "Features",
+   "leaf": 11,
+   "topics": [
+    "Weapons Production & Waste",
+    "Science, Medicine & Environment",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Margaret Hurley",
+    "Bill Houff",
+    "Carl Johnson"
+   ],
+   "summary": "Northwest citizens challenge secrecy, releases and missing plutonium at Hanford's PUREX plant."
+  },
+  {
+   "title": "Wrap-Up",
+   "authors": [],
+   "department": "National",
+   "category": "National News",
+   "leaf": 17,
+   "topics": [
+    "Civil Defense",
+    "Protest & Civil Disobedience",
+    "Elections & Politics"
+   ],
+   "people": [],
+   "summary": "Brief items on civil defense cuts, contractor donations, free zone campaigns, protests and the AFL-CIO."
+  },
+  {
+   "title": "Pastoral Picture Not Bright",
+   "authors": [
+    "Robert McClory"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 17,
+   "topics": [
+    "Religion & Faith",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Maurice Dingman",
+    "Joseph Bernardin",
+    "Thomas Gumbleton"
+   ],
+   "summary": "Two years on, the Catholic bishops' peace letter is receiving little follow-through in many dioceses."
+  },
+  {
+   "title": "Freeze Plans Long-Term Lobby",
+   "authors": [],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 18,
+   "topics": [
+    "Nuclear Freeze",
+    "Congress & Lobbying",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Angie O'Gorman"
+   ],
+   "summary": "Freeze organizers plan escalating lobby-ins at local congressional offices to push their bill."
+  },
+  {
+   "title": "Face Soviet Realities",
+   "authors": [
+    "Sanford Gottlieb"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 19,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Sanford Gottlieb"
+   ],
+   "summary": "Sanford Gottlieb urges the peace movement to stop avoiding criticism of Soviet behavior."
+  },
+  {
+   "title": "Notes From Abroad",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "Notes From Abroad",
+   "category": "International News",
+   "leaf": 20,
+   "topics": [
+    "Asia & Pacific",
+    "Nuclear Testing",
+    "Europe"
+   ],
+   "people": [],
+   "summary": "A Pacific-led campaign targets sea-launched cruise missiles, and Greenpeace's Rainbow Warrior sails to test sites."
+  },
+  {
+   "title": "The Pocket Fallout Shelter",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Ideas That Work",
+   "category": "Arts & Culture",
+   "leaf": 21,
+   "topics": [
+    "Civil Defense",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Michael Chanowitz"
+   ],
+   "summary": "Berkeley physicists sell a joke pocket fallout shelter that also educates and raises money."
+  },
+  {
+   "title": "The Gainesville-Novorossiisk Sister City Program",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 21,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Steven Kalishman",
+    "Nancy Goodman"
+   ],
+   "summary": "A Florida community builds a thriving citizen diplomacy exchange with a Soviet city."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 21,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Film, Music, Art & Literature",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Jim Terr"
+   ],
+   "summary": "Reviews of audio programs, books, slides, films and fact sheets on nuclear issues."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "",
+   "category": "Resources & Calendar",
+   "leaf": 24,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Listing of peace events in April 1985."
+  },
+  {
+   "title": "August 6/August 9",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 25,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Asia & Pacific",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Yoshito Matsushige"
+   ],
+   "summary": "Greg Mitchell profiles Yoshito Matsushige, who photographed Hiroshima on the day of the bombing."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Lloyd Dangle",
+   "role": "Art Director"
+  },
+  {
+   "name": "Claudia Franey-Jensen",
+   "role": "Acting Publisher"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Circulation/Advertising"
+  },
+  {
+   "name": "Chandana Bandarage",
+   "role": "Intern"
+  },
+  {
+   "name": "Kris Fischer",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

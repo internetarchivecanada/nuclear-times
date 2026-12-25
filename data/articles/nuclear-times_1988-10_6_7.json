@@ -1,0 +1,547 @@
+{
+ "item": "nuclear-times_1988-10_6_7",
+ "cover": "What Are We Teaching Our Kids?",
+ "about": "A September/October 1988 special issue on peace education, covering nuclear-age teaching in schools and peace studies in colleges, plus test ban strategy, NATO burden-sharing and abolition, Canada's submarine debate, and a press insert on the Soviet Party Conference.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 2,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Race & Social Justice",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Jesse Jackson"
+   ],
+   "summary": "Readers discuss transition projects, deterrence, peace in space, the Jackson campaign and strengthening the United Nations."
+  },
+  {
+   "title": "New York Rally: 60,000 for Zero",
+   "authors": [
+    "Elliott Negin"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 6,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "More than 60,000 march in New York during the UN's third special session on disarmament, which ends without consensus."
+  },
+  {
+   "title": "Split END",
+   "authors": [
+    "Ben Webb"
+   ],
+   "department": "Dispatches",
+   "category": "International News",
+   "leaf": 6,
+   "topics": [
+    "Europe",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Mary Kaldor",
+    "Mike Gapes"
+   ],
+   "summary": "The European Nuclear Disarmament convention in Sweden searches for purpose after the Euromissiles, as allies head different ways."
+  },
+  {
+   "title": "Blips",
+   "authors": [
+    "J. Peter Nixon"
+   ],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 7,
+   "topics": [
+    "Weapons Production & Waste",
+    "Protest & Civil Disobedience",
+    "Labor & Business"
+   ],
+   "people": [
+    "Philip Berrigan"
+   ],
+   "summary": "Short items on General Electric, weapons plant cleanup costs, a Philippine nuclear-free bill, Plowshares sentences and atomic veterans' benefits."
+  },
+  {
+   "title": "Sub-Zero Canadian Election?",
+   "authors": [
+    "Kim Goldberg"
+   ],
+   "department": "Dispatches",
+   "category": "International News",
+   "leaf": 7,
+   "topics": [
+    "Elections & Politics",
+    "Military Budget & Economy",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Brian Mulroney",
+    "Bob Penner"
+   ],
+   "summary": "Canada's plan to buy expensive nuclear submarines becomes a liability for the government ahead of a fall election."
+  },
+  {
+   "title": "Activists Make Waves",
+   "authors": [
+    "Jim Jacobson"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 8,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [],
+   "summary": "The International Campaign to Disarm the Seas holds marches and guerrilla theater against naval nuclear weapons."
+  },
+  {
+   "title": "Out of the Academy",
+   "authors": [
+    "Kristin Matz"
+   ],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 9,
+   "topics": [
+    "Youth, Students & Schools",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "The Options program moves professors out of the classroom to speak with community groups about international security."
+  },
+  {
+   "title": "Test Ban Battle",
+   "authors": [
+    "Mel Friedman"
+   ],
+   "department": "Grassroots",
+   "category": "Movement & Organizing",
+   "leaf": 11,
+   "topics": [
+    "Nuclear Testing",
+    "Peace Movement Strategy",
+    "Congress & Lobbying"
+   ],
+   "people": [],
+   "summary": "A new coalition seeks a comprehensive test ban while purists and pragmatists argue over step-by-step approaches."
+  },
+  {
+   "title": "What Are We Teaching Our Kids?",
+   "authors": [
+    "Miranda Spencer"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 16,
+   "topics": [
+    "Youth, Students & Schools",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Susan Alexander",
+    "Phyllis La Farge",
+    "Betty Reardon"
+   ],
+   "summary": "Nuclear-age educators say they teach children to think, while conservative critics charge bias; the article examines both claims."
+  },
+  {
+   "title": "Nukes in the Classroom",
+   "authors": [],
+   "department": "",
+   "category": "Features",
+   "leaf": 17,
+   "topics": [
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Susan Alexander",
+    "Phyllis La Farge"
+   ],
+   "summary": "A sidebar outlines how nuclear-age education arose and the main approaches schools have taken."
+  },
+  {
+   "title": "Coverage of the Party Conference: The Good, the Bad, and the Outstanding",
+   "authors": [
+    "Peter Reddaway"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 20,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Mikhail Gorbachev"
+   ],
+   "summary": "Reddaway grades newspaper coverage of the Soviet Communist Party's reform conference in Moscow."
+  },
+  {
+   "title": "INF Inspections: U.S. and U.S.S.R. Quietly Limit Press Access",
+   "authors": [
+    "David M. Rubin"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 22,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "Early verification coverage is positive but thin, because both governments restrict what journalists can see."
+  },
+  {
+   "title": "Pulitzer Prize Fallout: Journalists Rethink Attribution",
+   "authors": [
+    "Daniel Charles"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 24,
+   "topics": [
+    "Press & Television",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Tim Weiner"
+   ],
+   "summary": "A prize for reporting on the Pentagon's black budget revives complaints that big newspapers rarely credit specialist publications."
+  },
+  {
+   "title": "The Television Talk Shows and the Procurement Scandal",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 30,
+   "topics": [
+    "Press & Television",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Caspar Weinberger",
+    "Lawrence Korb"
+   ],
+   "summary": "Talk show guests blamed individuals, management or the system for Pentagon fraud but rarely proposed concrete reforms."
+  },
+  {
+   "title": "Peace Studies Comes of Age",
+   "authors": [
+    "John Feffer"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 34,
+   "topics": [
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Barbara Wien",
+    "Michael Klare"
+   ],
+   "summary": "With hundreds of colleges offering courses, peace studies wins respectability and faces questions about becoming just another discipline."
+  },
+  {
+   "title": "Beast of Burden",
+   "authors": [
+    "David Moberg"
+   ],
+   "department": "Alternative Security",
+   "category": "National News",
+   "leaf": 37,
+   "topics": [
+    "Europe",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Jesse Jackson"
+   ],
+   "summary": "Moberg asks whether Europe should pay more of NATO's costs or whether the overall defense load can be reduced."
+  },
+  {
+   "title": "NATO Dirge",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "Research and Analysis",
+   "category": "International News",
+   "leaf": 40,
+   "topics": [
+    "Europe",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "David Calleo",
+    "Mary Kaldor",
+    "Richard Falk",
+    "Melvyn Krauss"
+   ],
+   "summary": "Writers across the political spectrum argue for dismantling or loosening NATO, and Schaeffer traces why it has outlived its purpose."
+  },
+  {
+   "title": "Peace Education Resources",
+   "authors": [],
+   "department": "Resources",
+   "category": "Books & Reviews",
+   "leaf": 44,
+   "topics": [
+    "Youth, Students & Schools",
+    "Military Intervention & War"
+   ],
+   "people": [
+    "Betty Reardon",
+    "Barbara Wien"
+   ],
+   "summary": "Short reviews of peace education bibliographies, curricula, a Vietnam War textbook and biographies of American peace advocates."
+  },
+  {
+   "title": "SANE/FREEZE: Bushwhacking",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 45,
+   "topics": [
+    "Elections & Politics"
+   ],
+   "people": [
+    "George Bush"
+   ],
+   "summary": "SANE/FREEZE launches a voter education campaign challenging the public account of George Bush's national security record."
+  },
+  {
+   "title": "PSR: Taking Democracy to Heart",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 45,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Testing",
+    "Science, Medicine & Environment"
+   ],
+   "people": [],
+   "summary": "Physicians for Social Responsibility chapters bring a test ban and budget priorities into state and local election campaigns."
+  },
+  {
+   "title": "WAND Builds Ties with Soviet Citizens",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 47,
+   "topics": [
+    "Women & Peace",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "WAND members join a women's peace journey to the Soviet Union and sponsor a youth soccer exchange."
+  },
+  {
+   "title": "Ethical Economics",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 47,
+   "topics": [
+    "Youth, Students & Schools",
+    "Labor & Business"
+   ],
+   "people": [],
+   "summary": "Educators for Social Responsibility's California branch develops units linking a required economics course with social responsibility."
+  },
+  {
+   "title": "Letter from West Michigan",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 47,
+   "topics": [
+    "Grassroots Activism",
+    "Race & Social Justice"
+   ],
+   "people": [
+    "Mitch Witkowski"
+   ],
+   "summary": "A new ADPSR chapter describes its design work on a daycare study and neighborhood revitalization in Grand Rapids."
+  },
+  {
+   "title": "AFSC Atlanta Against Apartheid",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 48,
+   "topics": [
+    "Race & Social Justice",
+    "Middle East & Africa",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Sam Nunn"
+   ],
+   "summary": "The American Friends Service Committee in Atlanta campaigns for stronger sanctions against South Africa and lobbies Senator Nunn."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 50,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Listings of conferences, tours, gatherings and actions for September and October 1988."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Elliott Negin",
+   "role": "Editor"
+  },
+  {
+   "name": "Robert Schaeffer",
+   "role": "Senior Editor"
+  },
+  {
+   "name": "Donna Eberwine",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Joergen Dragsdahl",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Renata Rizzo-Harvi",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Mel Friedman",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Kim Goldberg",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Jim Jacobson",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "David Moberg",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Miranda Spencer",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Ben Webb",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Kristin Matz",
+   "role": "Intern"
+  },
+  {
+   "name": "J. Peter Nixon",
+   "role": "Intern"
+  },
+  {
+   "name": "Louise Seeley",
+   "role": "Intern"
+  },
+  {
+   "name": "John Feffer",
+   "role": "Visiting Fellow"
+  },
+  {
+   "name": "Elliott Negin",
+   "role": "Art Director"
+  },
+  {
+   "name": "Ruth Reeder",
+   "role": "Associate Art Director"
+  },
+  {
+   "name": "Richard Healey",
+   "role": "Executive Director"
+  },
+  {
+   "name": "Leah Perry",
+   "role": "Business Manager"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "Nancy Latham",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

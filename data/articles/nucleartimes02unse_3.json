@@ -1,0 +1,451 @@
+{
+ "item": "nucleartimes02unse_3",
+ "cover": "High-Tech Dissent: Farewell to Arms Work?",
+ "about": "Looks at engineers leaving weapons work, 1984 voter registration and ballot drives, the House fight over the MX, and the run-up to the Democratic convention.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Nuclear Freeze",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "Readers respond on opinion polls, a nuclear test ban resolution and the idea of a quick freeze."
+  },
+  {
+   "title": "Is a Missile Just a Missile?",
+   "authors": [],
+   "department": "Newslines",
+   "category": "Books & Reviews",
+   "leaf": 2,
+   "topics": [
+    "Women & Peace",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Helen Caldicott",
+    "Ronald Reagan"
+   ],
+   "summary": "Notes on Helen Caldicott's book Missile Envy, her view of male psychology in the arms race, and her meeting with Reagan."
+  },
+  {
+   "title": "Chips Are Down",
+   "authors": [],
+   "department": "Newslines",
+   "category": "National News",
+   "leaf": 2,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Edward Rowney",
+    "Les Aspin"
+   ],
+   "summary": "Negotiator Edward Rowney undercuts the claim that the MX missile is an arms talks bargaining chip."
+  },
+  {
+   "title": "Policing the Movement",
+   "authors": [],
+   "department": "Newslines",
+   "category": "Movement & Organizing",
+   "leaf": 2,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Human Rights",
+    "Weapons Production & Waste"
+   ],
+   "people": [
+    "Steven Shapiro",
+    "Frank Zollo"
+   ],
+   "summary": "Activists at the Knolls Atomic Power Laboratory uncover years of surveillance by General Electric and federal security staff."
+  },
+  {
+   "title": "Teachers Return to Classroom",
+   "authors": [],
+   "department": "Newslines",
+   "category": "Movement & Organizing",
+   "leaf": 3,
+   "topics": [
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Susan Alexander"
+   ],
+   "summary": "Educators for Social Responsibility expands into training teachers to handle nuclear issues in class."
+  },
+  {
+   "title": "Pandemic",
+   "authors": [],
+   "department": "Newslines",
+   "category": "Arts & Culture",
+   "leaf": 3,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Andrew Young"
+   ],
+   "summary": "Performing Artists for Nuclear Disarmament plans paired American and Soviet concerts in Leningrad and Atlanta."
+  },
+  {
+   "title": "Ironing Out the Details",
+   "authors": [],
+   "department": "Newslines",
+   "category": "Resources & Calendar",
+   "leaf": 5,
+   "topics": [
+    "Military Budget & Economy",
+    "Congress & Lobbying"
+   ],
+   "people": [],
+   "summary": "A new computer database tracks military contractors, jobs and political money by congressional district."
+  },
+  {
+   "title": "Pantex Pilgrims",
+   "authors": [],
+   "department": "Newslines",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Weapons Production & Waste",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Leroy Matthiesen"
+   ],
+   "summary": "The Red River Peace Network plans a multi-state pilgrimage to the Pantex warhead assembly plant."
+  },
+  {
+   "title": "Write Makes Right",
+   "authors": [
+    "David Corn",
+    "Alex Miller",
+    "Sal Paolantonio",
+    "Renata Rizzo"
+   ],
+   "department": "Newslines",
+   "category": "Arts & Culture",
+   "leaf": 5,
+   "topics": [
+    "Peace Movement Strategy",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Dennis Paulson",
+    "Jackson Browne",
+    "Carl Sagan",
+    "Joan Baez"
+   ],
+   "summary": "Dennis Paulson collects letters from prominent people about the nuclear threat and whether society harbors a death wish."
+  },
+  {
+   "title": "Science Meetings Weigh Arms Control and New Conventional Weapons",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Arms Control & Treaties",
+    "Science, Medicine & Environment",
+    "Europe"
+   ],
+   "people": [
+    "Paul Nitze",
+    "Michael Klare",
+    "Kosta Tsipis",
+    "Frank Press"
+   ],
+   "summary": "Scientists at two annual meetings discuss stalled arms talks, high-tech conventional weapons for Europe and uncertainty in strategic planning."
+  },
+  {
+   "title": "House Slows MX, Grounds ASATs",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Congress & Lobbying",
+    "Nuclear Weapons & Delivery Systems",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Les Aspin",
+    "Charles Bennett"
+   ],
+   "summary": "The House defense authorization debate delivers mixed results on the MX, antisatellite weapons, cruise missiles, Pershing 2 and Trident II."
+  },
+  {
+   "title": "Mother's Day Goes Political",
+   "authors": [
+    "Cathy Cevoli"
+   ],
+   "department": "Grassroots",
+   "category": "Movement & Organizing",
+   "leaf": 7,
+   "topics": [
+    "Women & Peace",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Jan Meriwether",
+    "Barbara Wiedner",
+    "Helen Caldicott"
+   ],
+   "summary": "Women's peace groups across the country revive Mother's Day as an occasion for antinuclear action."
+  },
+  {
+   "title": "Peace Camps Open Summer Season",
+   "authors": [
+    "Susan Jaffe"
+   ],
+   "department": "Grassroots",
+   "category": "Movement & Organizing",
+   "leaf": 7,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Women & Peace",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "A survey of peace camps at missile silos, weapons plants and depots as summer activity begins."
+  },
+  {
+   "title": "Pacific Overtures",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "Notes From Abroad",
+   "category": "International News",
+   "leaf": 8,
+   "topics": [
+    "Asia & Pacific",
+    "Missile Deployment in Europe",
+    "Central America"
+   ],
+   "people": [],
+   "summary": "Updates on Palau's nuclear-free constitution, Pacific protests, Dutch and Danish missile resistance and U.S. moves in Central America."
+  },
+  {
+   "title": "New Voters Mean New Politics?",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 9,
+   "topics": [
+    "Elections & Politics",
+    "Race & Social Justice",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Jesse Jackson"
+   ],
+   "summary": "Peace, labor, minority and women's groups mount voter registration drives that could shift presidential and congressional races."
+  },
+  {
+   "title": "Taking Initiatives for Peace",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 11,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "Antinuclear ballot campaigns of 1984 turn to nuclear free zones, military spending and other state and local measures."
+  },
+  {
+   "title": "Frost-bitten Hart Nixes Quick Freeze",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "",
+   "category": "National News",
+   "leaf": 16,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Freeze",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Gary Hart",
+    "Martin Frost"
+   ],
+   "summary": "Gary Hart tells peace lobbyists he opposes the quick freeze and calls an ally about the MX."
+  },
+  {
+   "title": "Cranston Talks the Plank",
+   "authors": [
+    "Alex Miller"
+   ],
+   "department": "",
+   "category": "National News",
+   "leaf": 17,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Freeze",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Alan Cranston",
+    "Walter Mondale",
+    "Gary Hart",
+    "Harris Wofford"
+   ],
+   "summary": "Alan Cranston and allies push a wide-ranging peace plank for the Democratic platform."
+  },
+  {
+   "title": "The Right Stuff",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "",
+   "category": "National News",
+   "leaf": 17,
+   "topics": [
+    "Elections & Politics"
+   ],
+   "people": [
+    "Paul Simon",
+    "Charles Percy",
+    "Richard Viguerie"
+   ],
+   "summary": "New Right leaders back pro-freeze Democrat Paul Simon in order to defeat Senator Charles Percy."
+  },
+  {
+   "title": "The Medium and the Message",
+   "authors": [
+    "David Newdorf"
+   ],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 18,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism",
+    "Press & Television"
+   ],
+   "people": [],
+   "summary": "Peace and environmental groups prepare to promote their message at the San Francisco Democratic convention."
+  },
+  {
+   "title": "Big Questions, Essential Steps",
+   "authors": [
+    "Richard Healey"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 19,
+   "topics": [
+    "Peace Movement Strategy",
+    "Nuclear Freeze",
+    "Military Intervention & War"
+   ],
+   "people": [
+    "Randy Kehler"
+   ],
+   "summary": "Richard Healey proposes a federation of disarmament groups and a broader agenda beyond the freeze."
+  },
+  {
+   "title": "Disarmament Now",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 20,
+   "topics": [
+    "Labor & Business",
+    "Grassroots Activism",
+    "Weapons Production & Waste"
+   ],
+   "people": [
+    "Sam Day"
+   ],
+   "summary": "A Madison group pressures banks to divest from nuclear weapons contractors, alongside a nuclear-free investment strategy."
+  },
+  {
+   "title": "Maine Mandates Clearinghouses on Nuclear War",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 20,
+   "topics": [
+    "Youth, Students & Schools",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "John Andrews"
+   ],
+   "summary": "Maine legislator and activists pass a law creating educational clearinghouses on nuclear war and energy for schools."
+  },
+  {
+   "title": "Farewell to Arms Work?",
+   "authors": [
+    "Michelle Markel"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 21,
+   "topics": [
+    "Labor & Business",
+    "Nuclear Weapons & Delivery Systems",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Al Beebe"
+   ],
+   "summary": "Some high-tech engineers and scientists leave or question military work and seek civilian jobs through support networks."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "",
+   "category": "Resources & Calendar",
+   "leaf": 25,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Listing of summer 1984 peace events, broadcasts and conferences by state."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 26,
+   "topics": [
+    "Europe",
+    "Nuclear War & Its Effects",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "George Kennan"
+   ],
+   "summary": "Reviews of books, guides, films and newsletters on Green politics, civil defense, the military budget, Palau and war tax resistance."
+  }
+ ],
+ "masthead": []
+}

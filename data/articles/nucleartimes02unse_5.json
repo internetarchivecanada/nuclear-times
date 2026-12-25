@@ -1,0 +1,377 @@
+{
+ "item": "nucleartimes02unse_5",
+ "cover": "Back to School with the Bomb",
+ "about": "Focuses on nuclear and peace education as schools reopen, alongside economic conversion, the debate over movement unity, and arms control stakes in the 1984 Senate and House races.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Religion & Faith"
+   ],
+   "people": [],
+   "summary": "Readers write on Soviet peace displays, superpower talks and other responses to the arms race."
+  },
+  {
+   "title": "Countdown for Ground Zero?",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 3,
+   "topics": [
+    "Youth, Students & Schools",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Roger Molander"
+   ],
+   "summary": "The nuclear war education group Ground Zero scales back after trouble raising money in an election year."
+  },
+  {
+   "title": "Sorry You Asked?",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Military Budget & Economy",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [],
+   "summary": "A military contractor's own poll shows opinion leaders largely favor arms control and think military spending too high."
+  },
+  {
+   "title": "The Play's the Thing",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 3,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Grassroots Activism",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "William Gibson",
+    "Margaret Brenman-Gibson"
+   ],
+   "summary": "Stars and community groups plan a worldwide premiere of William Gibson's play about an antinuclear nun."
+  },
+  {
+   "title": "We Interrupt This Program",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Media",
+   "leaf": 4,
+   "topics": [
+    "Press & Television",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Richard Pollock"
+   ],
+   "summary": "Disarmament groups enlist advertising professionals to produce nonpartisan peace advertisements."
+  },
+  {
+   "title": "Promises, Promises",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Human Rights",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "James Thorburn"
+   ],
+   "summary": "A judge's open-ended jail sentences for Williams International cruise missile protesters draw criticism before their sudden release."
+  },
+  {
+   "title": "FBI Story Cont'd",
+   "authors": [
+    "David Corn",
+    "Jesse Mentken",
+    "Alex Miller",
+    "Eric Roth"
+   ],
+   "department": "Early Warnings",
+   "category": "Media",
+   "leaf": 5,
+   "topics": [
+    "Human Rights",
+    "Press & Television"
+   ],
+   "people": [
+    "Greg Mitchell"
+   ],
+   "summary": "The magazine reports that the FBI withheld most of its files on Nuclear Times."
+  },
+  {
+   "title": "How to End the Nuclear Nightmare",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "",
+   "category": "Books & Reviews",
+   "leaf": 5,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Labor & Business"
+   ],
+   "people": [
+    "Stuart Speiser"
+   ],
+   "summary": "Profile of lawyer Stuart Speiser's SuperStock plan to spread capital ownership and ease superpower conflict."
+  },
+  {
+   "title": "Promoting Nuclear Literacy",
+   "authors": [
+    "Robert Devine"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 6,
+   "topics": [
+    "Youth, Students & Schools",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Sanford Gottlieb"
+   ],
+   "summary": "Cover story surveying nuclear war and peace education from kindergarten to graduate school as the Week of Education nears."
+  },
+  {
+   "title": "Hard Hats and Peaceniks Unite",
+   "authors": [
+    "John Trinkl"
+   ],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 7,
+   "topics": [
+    "Labor & Business",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Bill Niven",
+    "Suzanne Gordon"
+   ],
+   "summary": "A Boston conference on economic conversion brings union members and peace activists together."
+  },
+  {
+   "title": "END Conference Wrap-Up",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "Notes From Abroad",
+   "category": "International News",
+   "leaf": 9,
+   "topics": [
+    "Europe",
+    "Missile Deployment in Europe",
+    "Asia & Pacific"
+   ],
+   "people": [],
+   "summary": "A European disarmament convention in Perugia and other international news, including New Zealand's stance on nuclear ships."
+  },
+  {
+   "title": "Charting the Arms Race",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 10,
+   "topics": [
+    "Grassroots Activism",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Jerry Carlin",
+    "Enid Sharp"
+   ],
+   "summary": "Artists in San Francisco and freeze activists in Maine use a dot chart of nuclear arsenals in public campaigns."
+  },
+  {
+   "title": "Unified Movement: Out of Step?",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "Forum",
+   "category": "Editor's Notes",
+   "leaf": 11,
+   "topics": [
+    "Peace Movement Strategy",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Randy Kehler"
+   ],
+   "summary": "The editor introduces the continuing debate over whether peace groups should federate."
+  },
+  {
+   "title": "The Kehler Paradox",
+   "authors": [
+    "Howard Ehrlich"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 11,
+   "topics": [
+    "Peace Movement Strategy",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "Randy Kehler"
+   ],
+   "summary": "Howard Ehrlich argues against a centralized national peace organization and against making the freeze the focus."
+  },
+  {
+   "title": "The Santa Monica Model",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Forum",
+   "category": "Movement & Organizing",
+   "leaf": 11,
+   "topics": [
+    "Peace Movement Strategy",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Fred Segal",
+    "Sheryl Falstein"
+   ],
+   "summary": "Six Santa Monica antinuclear groups share office space and collaborate while keeping their independence."
+  },
+  {
+   "title": "Election Campaigns Show the Movement's Mark",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "",
+   "category": "National News",
+   "leaf": 18,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Freeze",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Walter Mondale",
+    "Alan Cranston"
+   ],
+   "summary": "Weighs the antinuclear movement's influence on the presidential race and the Democratic arms control platform."
+  },
+  {
+   "title": "Disarming Senate: Candidates Face Off on Arms",
+   "authors": [],
+   "department": "",
+   "category": "National News",
+   "leaf": 19,
+   "topics": [
+    "Elections & Politics",
+    "Congress & Lobbying",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Tom Harkin",
+    "Paul Simon",
+    "Carl Levin",
+    "Mark Hatfield"
+   ],
+   "summary": "State-by-state look at Senate races important for arms control, including several pro-freeze women challengers."
+  },
+  {
+   "title": "NFZ Measures Win Ballot Spots",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "",
+   "category": "National News",
+   "leaf": 20,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Kelly Hayes-Raitt"
+   ],
+   "summary": "Eight communities will vote on nuclear free zones, including Santa Monica and Ann Arbor, where weapons research occurs."
+  },
+  {
+   "title": "Arms Control: Key to House?",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "",
+   "category": "National News",
+   "leaf": 21,
+   "topics": [
+    "Elections & Politics",
+    "Congress & Lobbying",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "Edward Markey",
+    "Frances Farley"
+   ],
+   "summary": "A sampling of House races where nuclear weapons and arms control issues are in play."
+  },
+  {
+   "title": "Nuclear PACs: Weapons Dealers Push Pet Pols",
+   "authors": [],
+   "department": "",
+   "category": "National News",
+   "leaf": 22,
+   "topics": [
+    "Elections & Politics",
+    "Military Budget & Economy",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "John Warner"
+   ],
+   "summary": "Data show how much nuclear weapons contractors' political committees gave to Senate and House members."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 24,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Nuclear War & Its Effects",
+    "Proliferation"
+   ],
+   "people": [
+    "Robert Bowman",
+    "Carl Sagan"
+   ],
+   "summary": "Reviews of films, audio plays, an anthology and reports on space weapons, nuclear war and proliferation."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "",
+   "category": "Resources & Calendar",
+   "leaf": 25,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Listing of peace events from late August through September 1984."
+  }
+ ],
+ "masthead": []
+}

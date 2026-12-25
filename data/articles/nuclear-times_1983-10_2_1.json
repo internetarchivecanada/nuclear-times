@@ -1,0 +1,557 @@
+{
+ "item": "nuclear-times_1983-10_2_1",
+ "cover": "Teaching The Unthinkable",
+ "about": "This October 1983 issue focuses on how schools and colleges are teaching about nuclear war, alongside October protests against Euromissile deployment and debate over how the movement should respond to Central America.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 2,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Protest & Civil Disobedience",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Pete Seeger"
+   ],
+   "summary": "Readers discuss Soviet peace activity, Jerry Falwell, government secrecy, peace songs and whether civil disobedience or electoral work matters more."
+  },
+  {
+   "title": "Inside The Looking Glass",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "The Strategic Air Command's airborne command post, meant to direct a nuclear war, provides a starting point for a new project."
+  },
+  {
+   "title": "Scouts Honor The Atom",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Youth, Students & Schools",
+    "Nuclear Power"
+   ],
+   "people": [
+    "Glenn Seaborg"
+   ],
+   "summary": "The Boy Scouts' Atomic Energy merit badge, first awarded in the 1960s, has changed with the times."
+  },
+  {
+   "title": "What's Good For GE",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Labor & Business",
+    "Nuclear Weapons & Delivery Systems",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Activists in Seattle plan a citywide boycott of General Electric consumer products over its weapons work."
+  },
+  {
+   "title": "Is There A Woman In The House?",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 6,
+   "topics": [
+    "Women & Peace",
+    "Peace Movement Strategy",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Helen Caldicott"
+   ],
+   "summary": "Bay Area activists object that a physicians' antinuclear conference lists only one woman among its many speakers."
+  },
+  {
+   "title": "The FBI Story",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 7,
+   "topics": [
+    "Peace Movement Strategy",
+    "Human Rights"
+   ],
+   "people": [
+    "Greg Mitchell",
+    "Victor Navasky"
+   ],
+   "summary": "An FBI agent's unusual request to meet the magazine's editor raises questions."
+  },
+  {
+   "title": "October Demonstrations: The Missiles",
+   "authors": [],
+   "department": "Cover",
+   "category": "Movement & Organizing",
+   "leaf": 9,
+   "topics": [
+    "Missile Deployment in Europe",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Jane Midgley"
+   ],
+   "summary": "Antinuclear groups prepare a broad wave of late-October actions across many communities against new missiles in Europe."
+  },
+  {
+   "title": "Euromissiles In Home Stretch",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 9,
+   "topics": [
+    "Missile Deployment in Europe",
+    "Protest & Civil Disobedience",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Jane Midgley"
+   ],
+   "summary": "Activists plan nationwide protests and lobbying for delay as cruise and Pershing 2 deployment nears."
+  },
+  {
+   "title": "\"Swinging\" Southern California: Alliance Makes House Calls",
+   "authors": [
+    "Gina Lobaco"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 11,
+   "topics": [
+    "Congress & Lobbying",
+    "Grassroots Activism",
+    "Missile Deployment in Europe"
+   ],
+   "people": [
+    "Mel Levine"
+   ],
+   "summary": "Grass-roots house meetings and constituent lobbying by the Alliance for Survival help move a freshman congressman on Euromissiles."
+  },
+  {
+   "title": "Movement Politics: Central America Spurs Debate",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 13,
+   "topics": [
+    "Central America",
+    "Peace Movement Strategy",
+    "Military Intervention & War"
+   ],
+   "people": [],
+   "summary": "Activists disagree over whether antinuclear groups should also take on U.S. intervention in Nicaragua and Central America."
+  },
+  {
+   "title": "Fallout From SAG Fleet: Boom Or Bust?",
+   "authors": [],
+   "department": "Round-Up",
+   "category": "National News",
+   "leaf": 15,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Military Budget & Economy",
+    "Labor & Business"
+   ],
+   "people": [
+    "Eugene Carroll",
+    "Alfonse D'Amato"
+   ],
+   "summary": "Plans to base a nuclear-capable Navy fleet on Staten Island draw political cheers for jobs and local opposition."
+  },
+  {
+   "title": "King March Coalition Looks To Congress",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 15,
+   "topics": [
+    "Race & Social Justice",
+    "Peace Movement Strategy",
+    "Congress & Lobbying"
+   ],
+   "people": [],
+   "summary": "After the large August 27 march, its new coalition weighs how to stay together and turn momentum toward Congress."
+  },
+  {
+   "title": "Scandinavian Women Get Peace Moving",
+   "authors": [
+    "Lenore Duensing"
+   ],
+   "department": "Round-Up",
+   "category": "International News",
+   "leaf": 16,
+   "topics": [
+    "Women & Peace",
+    "Europe",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Women in Scandinavia organize protest activities for peace that reach American supporters."
+  },
+  {
+   "title": "Bring Back The Moratorium",
+   "authors": [
+    "Daniel Ellsberg"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 17,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Missile Deployment in Europe",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Daniel Ellsberg"
+   ],
+   "summary": "Ellsberg urges holding the October demonstrations on a workday, modeled on the 1969 Vietnam Moratorium."
+  },
+  {
+   "title": "Missing In Action",
+   "authors": [
+    "Fred Kaplan"
+   ],
+   "department": "Washington Report",
+   "category": "Opinion & Commentary",
+   "leaf": 19,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Missile Deployment in Europe"
+   ],
+   "people": [],
+   "summary": "The Pershing 2 and cruise missiles have serious technical problems, including guidance systems that may not work as advertised."
+  },
+  {
+   "title": "Like Caldicott In A Can",
+   "authors": [
+    "Barry M. Casper"
+   ],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 20,
+   "topics": [
+    "Peace Movement Strategy",
+    "Youth, Students & Schools",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Barry M. Casper"
+   ],
+   "summary": "A new column of organizing advice describes a recording of BBs that vividly conveys the size of nuclear arsenals."
+  },
+  {
+   "title": "The Rise In Fall: Europe's Autumn Of Dissent",
+   "authors": [],
+   "department": "International",
+   "category": "International News",
+   "leaf": 21,
+   "topics": [
+    "Missile Deployment in Europe",
+    "Europe",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Lynne Jones"
+   ],
+   "summary": "European peace movements prepare mass protests and nonviolent resistance as governments approach the December missile deployment."
+  },
+  {
+   "title": "Germany: A Declaration Of Independence",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "International",
+   "category": "Interviews",
+   "leaf": 23,
+   "topics": [
+    "Missile Deployment in Europe",
+    "Europe",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Eva Quistorp"
+   ],
+   "summary": "A West German organizer discusses this fall's demonstrations, police pressure, East German activists and links with the American freeze."
+  },
+  {
+   "title": "Teaching The Unthinkable",
+   "authors": [
+    "Paul Loeb"
+   ],
+   "department": "Cover",
+   "category": "Features",
+   "leaf": 29,
+   "topics": [
+    "Youth, Students & Schools",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Ronnie Sydney",
+    "Ronald Reagan",
+    "Albert Shanker"
+   ],
+   "summary": "A look inside a classroom using a disputed nuclear war curriculum shows students questioning and engaging rather than being indoctrinated."
+  },
+  {
+   "title": "High School Activists: STOP Fighting In Schools",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Cover",
+   "category": "Movement & Organizing",
+   "leaf": 32,
+   "topics": [
+    "Youth, Students & Schools",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Jim Antal",
+    "John Bonifaz"
+   ],
+   "summary": "A student-and-adult organization helps teenagers organize against nuclear war while debating how cautious to be."
+  },
+  {
+   "title": "Teachers Tested: Colleges On The Right Course?",
+   "authors": [
+    "Cathy Cevoli"
+   ],
+   "department": "Cover",
+   "category": "Features",
+   "leaf": 36,
+   "topics": [
+    "Youth, Students & Schools",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Natalie Goldring"
+   ],
+   "summary": "Colleges rapidly add nuclear war courses, raising questions about balance, team teaching and who gets to study the subject."
+  },
+  {
+   "title": "Kid Flicks: A Triple Feature",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "In Short",
+   "category": "Arts & Culture",
+   "leaf": 40,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Youth, Students & Schools",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "Three new films record children's reactions to the nuclear threat in very different ways."
+  },
+  {
+   "title": "SAVE Our Future",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Cover",
+   "category": "Movement & Organizing",
+   "leaf": 41,
+   "topics": [
+    "Youth, Students & Schools",
+    "Elections & Politics",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "Ariela Gross",
+    "Martin Hamburger"
+   ],
+   "summary": "Students launch a voter registration drive for 1984, while conservative groups organize to counter the freeze on campus."
+  },
+  {
+   "title": "Instituting Peace Studies",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "Cover",
+   "category": "Features",
+   "leaf": 41,
+   "topics": [
+    "Youth, Students & Schools",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Barbara Wien",
+    "Archibald Gillies"
+   ],
+   "summary": "The World Policy Institute has spent decades building and tracking peace and world order courses."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 44,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Grassroots Activism",
+    "Missile Deployment in Europe"
+   ],
+   "people": [],
+   "summary": "Listings of freeze walks, Euromissile demonstrations, education week events and conferences across the country for October."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 46,
+   "topics": [
+    "Peace Movement Strategy",
+    "Missile Deployment in Europe",
+    "Youth, Students & Schools"
+   ],
+   "people": [],
+   "summary": "Packets, organizations and books on Euromissiles, despair work and materials by, for and about children."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Senior Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Fred Kaplan",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Cindy Milstein",
+   "role": "Art Director"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Director"
+  },
+  {
+   "name": "Cynthia Kling-Jones",
+   "role": "Publisher"
+  },
+  {
+   "name": "Pamela Abrams",
+   "role": "Advertising Sales"
+  },
+  {
+   "name": "Kippie Norris",
+   "role": "Circulation"
+  },
+  {
+   "name": "Laura Goldman",
+   "role": "Intern"
+  },
+  {
+   "name": "David Kallick",
+   "role": "Intern"
+  },
+  {
+   "name": "Douglas Lavin",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

@@ -1,0 +1,503 @@
+{
+ "item": "nuclear-times_1989-02_7_3",
+ "cover": "Where To, George?",
+ "about": "The January/February 1989 issue asks what the incoming Bush presidency means for arms control and the peace movement, and reprints part of Martin Luther King Jr.'s 1967 Vietnam speech. It also covers the weapons-plant safety scandal, anti-nuclear port protests and PBS's Nuclear Age series.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 3,
+   "topics": [
+    "Grassroots Activism",
+    "Nuclear Freeze",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "Readers discuss bomb-factory coalitions, defend a Freeze Voter booklet, clarify opposition to GWEN towers and correct an account of New Jewish Agenda."
+  },
+  {
+   "title": "Bomb Factories",
+   "authors": [
+    "Elliott Negin"
+   ],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Weapons Production & Waste",
+    "Science, Medicine & Environment",
+    "Labor & Business"
+   ],
+   "people": [
+    "Thomas Cochran",
+    "David Albright",
+    "Tim Connor"
+   ],
+   "summary": "Safety failures shut down key nuclear weapons plants as the Energy Department admits lax oversight and huge cleanup costs."
+  },
+  {
+   "title": "Blips",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Grassroots Activism",
+    "Asia & Pacific",
+    "Youth, Students & Schools"
+   ],
+   "people": [],
+   "summary": "Brief items cover new nuclear-free zones, home port ballot measures, university peace studies pledges and the growth of warhead arsenals."
+  },
+  {
+   "title": "Arms Bizarre",
+   "authors": [
+    "Archer Maness"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Military Budget & Economy",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Marcia Timmel",
+    "Richard Ochs"
+   ],
+   "summary": "Catholic Workers and other protesters disrupt the Air Force Association's annual weapons exhibition in Washington."
+  },
+  {
+   "title": "'Nuclear Allergy' Spreads",
+   "authors": [
+    "Michael Ross"
+   ],
+   "department": "Dispatches",
+   "category": "International News",
+   "leaf": 6,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Asia & Pacific",
+    "Europe"
+   ],
+   "people": [
+    "David Lange",
+    "Paul Nitze"
+   ],
+   "summary": "More U.S. allies are resisting visits by nuclear-armed warships, challenging the Navy's insistence on unrestricted port access."
+  },
+  {
+   "title": "Where To, George?",
+   "authors": [
+    "Donna Eberwine"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 7,
+   "topics": [
+    "Elections & Politics",
+    "Arms Control & Treaties",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "George Bush",
+    "Mikhail Gorbachev"
+   ],
+   "summary": "An overview of George Bush's national security positions and the openings the new administration may offer peace advocates."
+  },
+  {
+   "title": "Campaigning for CTB",
+   "authors": [
+    "Donna Eberwine"
+   ],
+   "department": "",
+   "category": "National News",
+   "leaf": 9,
+   "topics": [
+    "Nuclear Testing",
+    "Arms Control & Treaties",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Carolyn Cottom",
+    "Bill Monning"
+   ],
+   "summary": "Peace groups launch a campaign for a comprehensive test ban despite the president-elect's stated opposition."
+  },
+  {
+   "title": "ALPS: Son of Star Wars?",
+   "authors": [
+    "Donna Eberwine"
+   ],
+   "department": "",
+   "category": "National News",
+   "leaf": 10,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Congress & Lobbying",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Mark Harrison",
+    "Sam Nunn"
+   ],
+   "summary": "A proposed limited missile defense against accidental launches could give the Strategic Defense Initiative new life."
+  },
+  {
+   "title": "Perestroika, U.S. Style",
+   "authors": [
+    "Donna Eberwine"
+   ],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 11,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Randy Kehler"
+   ],
+   "summary": "Former Freeze coordinator Randy Kehler launches a campaign to reform election financing after a low-turnout 1988 vote."
+  },
+  {
+   "title": "Beyond Vietnam",
+   "authors": [
+    "Martin Luther King Jr."
+   ],
+   "department": "",
+   "category": "Opinion & Commentary",
+   "leaf": 13,
+   "topics": [
+    "Military Intervention & War",
+    "Race & Social Justice",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Martin Luther King Jr."
+   ],
+   "summary": "An excerpt from King's 1967 Riverside Church speech linking opposition to the Vietnam War with the struggle for justice at home."
+  },
+  {
+   "title": "The Half-Life of the Tritium Story",
+   "authors": [
+    "William Lanouette"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 16,
+   "topics": [
+    "Press & Television",
+    "Weapons Production & Waste"
+   ],
+   "people": [
+    "John Herrington"
+   ],
+   "summary": "How Energy Department disclosures, a Pentagon statement and New York Times persistence turned the weapons-plant scandal into front-page news."
+  },
+  {
+   "title": "As History: Direct Hits, Soft Targets",
+   "authors": [
+    "Gregg Herken"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 18,
+   "topics": [
+    "Press & Television",
+    "Nuclear Weapons & Delivery Systems",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "A historian finds PBS's thirteen-hour Nuclear Age series comprehensive and packed with fact but adding little to the debate."
+  },
+  {
+   "title": "As Television: Low-Intensity Chronicle",
+   "authors": [
+    "Joseph M. Russin"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 21,
+   "topics": [
+    "Press & Television",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [],
+   "summary": "A review judges the Nuclear Age documentary series detailed but often undramatic and unengaging as television."
+  },
+  {
+   "title": "Knock Knock",
+   "authors": [
+    "Hugh Gusterson"
+   ],
+   "department": "Grassroots",
+   "category": "Movement & Organizing",
+   "leaf": 29,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Following SANE/FREEZE door-to-door canvassers in Oakland, who raise money and members for disarmament in heavily solicited neighborhoods."
+  },
+  {
+   "title": "Common Sense",
+   "authors": [
+    "Mark Niedergang"
+   ],
+   "department": "Alternative Security",
+   "category": "Opinion & Commentary",
+   "leaf": 32,
+   "topics": [
+    "Military Budget & Economy",
+    "Soviet Union & East-West Relations",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Polling by Americans Talk Security shows the public rethinking what national security means and doubting high military spending."
+  },
+  {
+   "title": "Anti-Nuclear Families",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "Research & Analysis",
+   "category": "Interviews",
+   "leaf": 34,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Grassroots Activism",
+    "Women & Peace"
+   ],
+   "people": [
+    "Barbara Epstein"
+   ],
+   "summary": "A profile of historian Barbara Epstein, who finds community and democratic practice in the legacy of direct action movements."
+  },
+  {
+   "title": "China's Bomb",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "Books",
+   "category": "Books & Reviews",
+   "leaf": 37,
+   "topics": [
+    "Proliferation",
+    "Asia & Pacific"
+   ],
+   "people": [
+    "John W. Lewis"
+   ],
+   "summary": "A review of China Builds the Bomb, an account of the determined and costly Chinese atomic weapons program."
+  },
+  {
+   "title": "SANE/FREEZE Inaugurate Peace Campaign",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 38,
+   "topics": [
+    "Grassroots Activism",
+    "Peace Movement Strategy",
+    "Elections & Politics"
+   ],
+   "people": [],
+   "summary": "SANE/FREEZE joins a coalition planning rallies and grassroots actions as the new administration takes office."
+  },
+  {
+   "title": "New Help for Teaching About the Soviet Union",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 38,
+   "topics": [
+    "Youth, Students & Schools",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "George Perkovich",
+    "Roberta Snow"
+   ],
+   "summary": "Educators for Social Responsibility releases a Soviet studies curriculum and plans a New York teachers' conference."
+  },
+  {
+   "title": "ADPSR: Nascent Chapter in Florida",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 39,
+   "topics": [
+    "Grassroots Activism",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "A new Florida chapter of architects and planners describes a slow start and organizing around building homes instead of bombs."
+  },
+  {
+   "title": "WAND",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 39,
+   "topics": [
+    "Women & Peace",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Women's Action for Nuclear Disarmament reports on coalition work, a film festival and Mother's Day peace plans."
+  },
+  {
+   "title": "PSR Focuses on the Social Costs of Militarism",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 39,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Military Budget & Economy",
+    "Race & Social Justice"
+   ],
+   "people": [
+    "H. Jack Geiger",
+    "Victor Sidel"
+   ],
+   "summary": "A Physicians for Social Responsibility conference links military spending to poverty, illness and neglected public needs."
+  },
+  {
+   "title": "Calendar",
+   "authors": [
+    "Archer Maness"
+   ],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 42,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Selected actions, lectures and workshops for January and February, with hotlines for activists."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Elliott Negin",
+   "role": "Editor"
+  },
+  {
+   "name": "Robert Schaeffer",
+   "role": "Senior Editor"
+  },
+  {
+   "name": "Donna Eberwine",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Joergen Dragsdahl",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Renata Rizzo-Harvi",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Hugh Gusterson",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Mark Niedergang",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Michael Ross",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Archer Maness",
+   "role": "Intern"
+  },
+  {
+   "name": "Elliott Negin",
+   "role": "Art Director"
+  },
+  {
+   "name": "Ruth Reeder",
+   "role": "Associate Art Director"
+  },
+  {
+   "name": "Richard Healey",
+   "role": "Executive Director"
+  },
+  {
+   "name": "Leah Perry",
+   "role": "Business Manager"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "Gwen Missouri",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

@@ -1,0 +1,475 @@
+{
+ "item": "nucleartimes03unse_1",
+ "cover": "The Budget: Now or Never",
+ "about": "Argues for freezing military spending, previews the 1985 congressional fights over the MX and Star Wars, and covers the April mobilization in Washington and ethical investing.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Nuclear Freeze",
+    "Grassroots Activism",
+    "Elections & Politics"
+   ],
+   "people": [],
+   "summary": "Readers suggest renaming the Freeze Campaign, discuss nuclear free zones and fault Mondale's campaign on the freeze."
+  },
+  {
+   "title": "Cranston Cool on Freeze?",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 2,
+   "topics": [
+    "Nuclear Freeze",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Alan Cranston",
+    "Marguerite Beck-Rex"
+   ],
+   "summary": "Questions arise over whether Senator Alan Cranston is stepping back from freeze legislation."
+  },
+  {
+   "title": "Freeze Bill Finalized",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 2,
+   "topics": [
+    "Nuclear Freeze",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Nicholas Mavroules"
+   ],
+   "summary": "The Freeze Campaign nears a final comprehensive freeze bill after a dispute with a Massachusetts coalition."
+  },
+  {
+   "title": "Is That a Fact?",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 2,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Nuclear War & Its Effects",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "A New York Times and CBS poll shows little public knowledge of arms agreements and military spending."
+  },
+  {
+   "title": "Closing the Knowledge Gap",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Resources & Calendar",
+   "leaf": 2,
+   "topics": [
+    "Youth, Students & Schools",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Jerome Wiesner"
+   ],
+   "summary": "MacArthur and Ford Foundation money expands research and teaching on nuclear and international security issues."
+  },
+  {
+   "title": "Peace Breaker",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Military Budget & Economy",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Ronald Reagan",
+    "Robert Conlan"
+   ],
+   "summary": "Reagan's budget would fund the new U.S. Institute of Peace well below the authorized amount."
+  },
+  {
+   "title": "Knocking the Boats",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 3,
+   "topics": [
+    "Grassroots Activism",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Dianne Feinstein",
+    "Richard Hongisto",
+    "Ted Weiss"
+   ],
+   "summary": "Opponents in New York and San Francisco resist Navy plans to homeport possibly nuclear-armed battleships."
+  },
+  {
+   "title": "Dust Storm",
+   "authors": [
+    "David Corn",
+    "Susan Jaffe",
+    "Douglas Lavin",
+    "Alex Miller"
+   ],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Weapons Production & Waste",
+    "Science, Medicine & Environment",
+    "Labor & Business"
+   ],
+   "people": [],
+   "summary": "Uranium dust releases at the Fernald plant in Ohio bring a lawsuit and health investigations."
+  },
+  {
+   "title": "Hawks, Doves and Owls",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "Blueprints",
+   "category": "Features",
+   "leaf": 5,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Soviet Union & East-West Relations",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Albert Carnesale",
+    "William Ury",
+    "Joseph Nye Jr.",
+    "Graham Allison"
+   ],
+   "summary": "Previews Harvard projects on avoiding nuclear war and William Ury's proposals for crisis control."
+  },
+  {
+   "title": "With Chips Down, Will MX Fly?",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Congress & Lobbying",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Les Aspin",
+    "Lawton Chiles",
+    "Mike Mawby"
+   ],
+   "summary": "Opponents and supporters maneuver ahead of four congressional votes on releasing MX missile funds."
+  },
+  {
+   "title": "Star Wars Battle Begins",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 11,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Congress & Lobbying",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Les Aspin",
+    "John Pike"
+   ],
+   "summary": "Congress prepares to debate the Strategic Defense Initiative's purpose and its sharply higher budget request."
+  },
+  {
+   "title": "April March, May Blossom",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 12,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Grassroots Activism",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Susan Pines",
+    "Damu Smith"
+   ],
+   "summary": "Organizers of the April Washington mobilization work to overcome doubts and late starts."
+  },
+  {
+   "title": "Talking Heads Take Initiative",
+   "authors": [
+    "Alex Miller"
+   ],
+   "department": "National",
+   "category": "International News",
+   "leaf": 13,
+   "topics": [
+    "Arms Control & Treaties",
+    "Nuclear Testing",
+    "Star Wars & Missile Defense"
+   ],
+   "people": [],
+   "summary": "Leaders of six countries meeting in New Delhi urge a halt to nuclear testing and space weapons."
+  },
+  {
+   "title": "Wrap-Up",
+   "authors": [],
+   "department": "National",
+   "category": "National News",
+   "leaf": 13,
+   "topics": [
+    "Nuclear Testing",
+    "Labor & Business",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Short items on test ban efforts, a corporate campaign, Takoma Park, missile defense estimates and Trident protests."
+  },
+  {
+   "title": "Activists Jailed Indefinitely",
+   "authors": [
+    "Renata Rizzo",
+    "Patrick Crawford"
+   ],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 14,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Human Rights",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Brian Larkin",
+    "James Thorburn"
+   ],
+   "summary": "Protesters at Williams International face open-ended jail terms for refusing to promise not to return."
+  },
+  {
+   "title": "Investing for a Future",
+   "authors": [
+    "Barbara Bedway"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 15,
+   "topics": [
+    "Labor & Business",
+    "Weapons Production & Waste"
+   ],
+   "people": [
+    "Amy Domini"
+   ],
+   "summary": "A guide to socially responsible investing that avoids weapons contractors and other objectionable businesses."
+  },
+  {
+   "title": "One 'Freeze' We Can Win",
+   "authors": [
+    "Gordon Adams"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 17,
+   "topics": [
+    "Military Budget & Economy",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Gordon Adams",
+    "Caspar Weinberger"
+   ],
+   "summary": "Gordon Adams argues that freezing military spending is both urgent and achievable this year."
+  },
+  {
+   "title": "Notes From Abroad",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "Notes From Abroad",
+   "category": "International News",
+   "leaf": 20,
+   "topics": [
+    "Europe",
+    "Asia & Pacific",
+    "Missile Deployment in Europe"
+   ],
+   "people": [],
+   "summary": "News from the peace movement and governments overseas, with effects for Japan, Australia and Europe."
+  },
+  {
+   "title": "The L.A. Peace Directory",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 21,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Michael Barb"
+   ],
+   "summary": "Los Angeles activists compile a directory of over a hundred peace groups that others could copy."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 21,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Film, Music, Art & Literature",
+    "Labor & Business"
+   ],
+   "people": [],
+   "summary": "Reviews of films, books, reports and guides, including works on hibakusha, nuclear culture and investing."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "",
+   "category": "Resources & Calendar",
+   "leaf": 24,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Listing of peace events in March and April 1985."
+  },
+  {
+   "title": "August 6/August 9",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 25,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Asia & Pacific"
+   ],
+   "people": [
+    "Sumiteru Taniguchi"
+   ],
+   "summary": "Greg Mitchell meets Nagasaki survivor Taniguchi, known from a famous 1946 photograph of his burned back."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Lloyd Dangle",
+   "role": "Art Director"
+  },
+  {
+   "name": "Claudia Franey Jensen",
+   "role": "Acting Publisher"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Circulation/Advertising"
+  },
+  {
+   "name": "Patrick Crawford",
+   "role": "Intern"
+  },
+  {
+   "name": "Kris Fischer",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

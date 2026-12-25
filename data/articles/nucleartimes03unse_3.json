@@ -1,0 +1,446 @@
+{
+ "item": "nucleartimes03unse_3",
+ "cover": "August 6/August 9",
+ "about": "Previews unprecedented nationwide Hiroshima and Nagasaki anniversary actions, with reporting from Japan, the debate over dialogue with weapons workers, and Daniel Ellsberg on freeze strategy.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Readers respond on Ted Turner, the Silo Pruning Hooks sentences, academics and activists and other topics."
+  },
+  {
+   "title": "Radiation Risks for Weapons Workers",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Science, Medicine & Environment",
+    "Labor & Business"
+   ],
+   "people": [
+    "Robert Alvarez"
+   ],
+   "summary": "Studies show elevated cancer rates among workers at Energy Department nuclear weapons facilities."
+  },
+  {
+   "title": "Meet the Press",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Media",
+   "leaf": 3,
+   "topics": [
+    "Press & Television",
+    "Women & Peace",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "John Marttila"
+   ],
+   "summary": "WAND researches how news organizations cover nuclear issues to build a national communication strategy."
+  },
+  {
+   "title": "Peace-Man",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 4,
+   "topics": [
+    "Youth, Students & Schools",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Tom Snyder"
+   ],
+   "summary": "An educational computer game has players resolve a conflict between nations instead of waging war."
+  },
+  {
+   "title": "Beating the Spread",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "International News",
+   "leaf": 4,
+   "topics": [
+    "Nuclear Testing",
+    "Proliferation"
+   ],
+   "people": [
+    "Claire Greensfelder"
+   ],
+   "summary": "Antinuclear groups plan to use the Non-Proliferation Treaty review conference to push for a test ban."
+  },
+  {
+   "title": "Prince of Darkness",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 5,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Europe"
+   ],
+   "people": [],
+   "summary": "A look at the rightward turn in popular culture, from Rambo to comic books."
+  },
+  {
+   "title": "Blueprints",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "Blueprints",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Jeremy Stone"
+   ],
+   "summary": "A large MacArthur Foundation security grant program nearly doubles money for independent arms research."
+  },
+  {
+   "title": "Putting a Lid on MX",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 7,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Nicholas Mavroules",
+    "Dave McCurdy"
+   ],
+   "summary": "The House votes to cap MX deployment and cut off further missile production funding."
+  },
+  {
+   "title": "Bringing SDI Down to Earth",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 7,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Military Budget & Economy",
+    "Labor & Business"
+   ],
+   "people": [
+    "Richard Garwin"
+   ],
+   "summary": "A study finds Star Wars research money concentrated among a few contractors and well-placed congressional districts."
+  },
+  {
+   "title": "Freeze Bounces Back With New Strategy",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 8,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Chip Reynolds"
+   ],
+   "summary": "The Freeze Campaign regroups with a new game plan for Congress and the 1986 elections."
+  },
+  {
+   "title": "Joan Kroc Prepares Peace Drive",
+   "authors": [
+    "Alex Miller"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 9,
+   "topics": [
+    "Grassroots Activism",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Joan Kroc"
+   ],
+   "summary": "The McDonald's owner argues that concern is not enough and readies a major peace effort."
+  },
+  {
+   "title": "Hiroshima-Nagasaki Days",
+   "authors": [
+    "Alex Miller",
+    "Renata Rizzo"
+   ],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 10,
+   "topics": [
+    "Grassroots Activism",
+    "Nuclear War & Its Effects",
+    "Nuclear Testing"
+   ],
+   "people": [
+    "Gene LaRocque",
+    "David Schilling"
+   ],
+   "summary": "The fortieth anniversary inspires bigger, more varied actions nationwide, including a push for a test ban."
+  },
+  {
+   "title": "August 6 in Hiroshima",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "",
+   "category": "International News",
+   "leaf": 13,
+   "topics": [
+    "Asia & Pacific",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "Greg Mitchell reports from Hiroshima on how the city observes the bombing anniversary."
+  },
+  {
+   "title": "Nagasaki: Gone, But Forgotten",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 15,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Asia & Pacific"
+   ],
+   "people": [
+    "Shinji Takahashi"
+   ],
+   "summary": "Argues that Nagasaki has been unjustly overshadowed by Hiroshima and must not be ignored."
+  },
+  {
+   "title": "Calendar: August 6-August 9",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 20,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "A nationwide sampling of anniversary events, protests and commemorations."
+  },
+  {
+   "title": "Labor Intensive Activities",
+   "authors": [
+    "Susan Jaffe"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 21,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Labor & Business",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Bruce Cronin"
+   ],
+   "summary": "Protesters preparing to demonstrate at weapons plants debate how to talk with the workers there."
+  },
+  {
+   "title": "Blind Men's Bluffs",
+   "authors": [
+    "Daniel Ellsberg"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 23,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Daniel Ellsberg"
+   ],
+   "summary": "Daniel Ellsberg explains why freeze strategy is not working and proposes what to do about it."
+  },
+  {
+   "title": "International",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 25,
+   "topics": [
+    "Missile Deployment in Europe",
+    "Nuclear Testing",
+    "Middle East & Africa"
+   ],
+   "people": [],
+   "summary": "News from abroad, including worldwide actions protesting the naval nuclear build-up."
+  },
+  {
+   "title": "GWEN: A Network for Protracted Nuclear War",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 26,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Communities resist Pentagon emergency communication towers designed to help fight a prolonged nuclear war."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 27,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "Reviews of books and other materials, including Nuclear Battlefields and Daniel Ford's The Button."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "",
+   "category": "Resources & Calendar",
+   "leaf": 30,
+   "topics": [
+    "Grassroots Activism",
+    "Youth, Students & Schools"
+   ],
+   "people": [],
+   "summary": "Listing of workshops, peace camps, exhibits and other summer events."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Lloyd Dangle",
+   "role": "Art Director"
+  },
+  {
+   "name": "Claudia Franey-Jensen",
+   "role": "Acting Publisher"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Circulation/Advertising"
+  },
+  {
+   "name": "Douglas Cohen",
+   "role": "Intern"
+  },
+  {
+   "name": "Christopher Phelps",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

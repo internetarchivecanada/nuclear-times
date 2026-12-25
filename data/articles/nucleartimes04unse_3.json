@@ -1,0 +1,826 @@
+{
+ "item": "nucleartimes04unse_3",
+ "cover": "Legacy of Chernobyl: Inside Nuclear America",
+ "about": "Published after the Chernobyl accident, this July-August 1986 issue links nuclear power and weapons, examining U.S. reactors, weapons plants and the movements against them. It also covers Reagan's break with SALT II, Nevada Test Site arrests and Deadline's critique of Chernobyl coverage.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 2,
+   "topics": [
+    "Military Budget & Economy",
+    "Star Wars & Missile Defense",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Readers write on the Nuclear Train, Chicago's nuclear free zone, budget work, a Massachusetts primary and priorities against Star Wars."
+  },
+  {
+   "title": "Give Them Shelter",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Civil Defense",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Russell Clanahan"
+   ],
+   "summary": "A FEMA civil defense proposal would build radiation-proof emergency centers to protect state and local officials, not the public."
+  },
+  {
+   "title": "Private Detection",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "International News",
+   "leaf": 4,
+   "topics": [
+    "Nuclear Testing",
+    "Science, Medicine & Environment",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Adrian DeWind",
+    "Evgeny Velikhov"
+   ],
+   "summary": "The Natural Resources Defense Council and Soviet scientists agree to set up test-monitoring seismic stations in both countries."
+  },
+  {
+   "title": "Box Office Bomb",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 5,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Howard Morland",
+    "Marshall Brickman"
+   ],
+   "summary": "Howard Morland discusses the film The Manhattan Project, whose homemade bomb was patterned on his model, with its director."
+  },
+  {
+   "title": "Methodist Bishops Take A Stand On Nuclear Policy",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Religion & Faith"
+   ],
+   "people": [
+    "Holly Wells"
+   ],
+   "summary": "United Methodist bishops issue a pastoral letter opposing nuclear policy more firmly than earlier Catholic and Episcopal statements."
+  },
+  {
+   "title": "Magnum Opus",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 6,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Berke Breathed"
+   ],
+   "summary": "Cartoonist Berke Breathed explains why the Bloom County penguin Opus is lampooning Star Wars research funding."
+  },
+  {
+   "title": "Pier Review",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "John Warner"
+   ],
+   "summary": "Navy pressure and Senator John Warner's switch reverse a Senate committee's rejection of new homeports for nuclear-capable ships."
+  },
+  {
+   "title": "Nuclear Culture",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Nuclear Culture",
+   "category": "Arts & Culture",
+   "leaf": 7,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "David Corn weighs how hard fiction writers find the nuclear threat, reviewing recent novels including Hiroshima Joe."
+  },
+  {
+   "title": "Administration Spills SALT",
+   "authors": [
+    "David Halperin"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 8,
+   "topics": [
+    "Arms Control & Treaties",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Paul Warnke",
+    "Richard Perle"
+   ],
+   "summary": "Congress moves to force continued observance of SALT II limits after Reagan declares the United States no longer bound."
+  },
+  {
+   "title": "SANE/Freeze Unity Talks",
+   "authors": [
+    "Alex Miller"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 9,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Nick Carter"
+   ],
+   "summary": "A commission of SANE and Freeze Campaign leaders studies how the two organizations might unite."
+  },
+  {
+   "title": "Non-PAC Election Work: Is Taking Issues Enough?",
+   "authors": [
+    "David Wofford"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 10,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Joe Sternlieb",
+    "Chip Reynolds"
+   ],
+   "summary": "Peace groups pair electoral PACs with nonpartisan voter registration, training and issue work to build a base officeholders must heed."
+  },
+  {
+   "title": "Legacy Of Chernobyl: Inside Nuclear America",
+   "authors": [
+    "Howard Kohn"
+   ],
+   "department": "Cover Story",
+   "category": "Features",
+   "leaf": 12,
+   "topics": [
+    "Nuclear Power",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [],
+   "summary": "Introduces the cover package by tracing antinuclear concern from the Lucky Dragon fishermen to Chernobyl."
+  },
+  {
+   "title": "Linking The Unthinkable?",
+   "authors": [
+    "Gregory Tobias"
+   ],
+   "department": "Cover Story",
+   "category": "Movement & Organizing",
+   "leaf": 13,
+   "topics": [
+    "Nuclear Power",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Diane Aronson",
+    "Michael Ferber",
+    "Howard Ris"
+   ],
+   "summary": "Chernobyl prompts new talk of joining the anti-weapons and anti-power movements, but most activists doubt close cooperation."
+  },
+  {
+   "title": "DOE Reactors",
+   "authors": [
+    "Tim Connor"
+   ],
+   "department": "Cover Story",
+   "category": "National News",
+   "leaf": 14,
+   "topics": [
+    "Weapons Production & Waste",
+    "Nuclear Power"
+   ],
+   "people": [],
+   "summary": "Aging Energy Department plutonium reactors in Washington and South Carolina lack reinforced containment and escape outside regulation."
+  },
+  {
+   "title": "Sudden Burst Of Energy",
+   "authors": [
+    "Michael Mariotte"
+   ],
+   "department": "Cover Story",
+   "category": "National News",
+   "leaf": 15,
+   "topics": [
+    "Nuclear Power",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Lando Zech"
+   ],
+   "summary": "The nuclear industry plans a comeback through licensing changes and liability limits, which the safe energy movement is fighting."
+  },
+  {
+   "title": "The Bomb At Home",
+   "authors": [
+    "Robert Alvarez"
+   ],
+   "department": "Cover Story",
+   "category": "Features",
+   "leaf": 21,
+   "topics": [
+    "Weapons Production & Waste",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Tom Bailie"
+   ],
+   "summary": "Secrecy, contamination and safety failures plague the Energy Department's weapons plants, angering neighbors such as Hanford downwinders."
+  },
+  {
+   "title": "Seize The Opportunity",
+   "authors": [
+    "Robert Jay Lifton"
+   ],
+   "department": "Cover Story",
+   "category": "Opinion & Commentary",
+   "leaf": 24,
+   "topics": [
+    "Nuclear Power",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "A psychiatrist urges activists to shape the meaning of Chernobyl around universal vulnerability and shared fate."
+  },
+  {
+   "title": "Star Struck",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "Star Struck",
+   "category": "National News",
+   "leaf": 25,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Congress & Lobbying"
+   ],
+   "people": [],
+   "summary": "Opposition to Star Wars gains from a senators' letter and a committee vote to cut funding, though a full fight remains."
+  },
+  {
+   "title": "The Psychology Of Threats",
+   "authors": [
+    "William Kincade",
+    "Morton Halperin"
+   ],
+   "department": "Research & Analysis",
+   "category": "Interviews",
+   "leaf": 26,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "William Kincade",
+    "Morton Halperin"
+   ],
+   "summary": "Two analysts debate whether psychology can explain how deterrence and nuclear threats actually work between nations."
+  },
+  {
+   "title": "Breaking The Ice",
+   "authors": [],
+   "department": "Research & Analysis",
+   "category": "National News",
+   "leaf": 30,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Timothy Wirth"
+   ],
+   "summary": "Frustrated by thin Pentagon reports, Representative Wirth proposes more nuclear winter research and a presidential commission."
+  },
+  {
+   "title": "Remaking The World",
+   "authors": [
+    "Jacqueline Orr"
+   ],
+   "department": "Research & Analysis",
+   "category": "Features",
+   "leaf": 31,
+   "topics": [
+    "Peace Movement Strategy",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "W.H. Ferry",
+    "Robert Borosage"
+   ],
+   "summary": "ExPro gathers academics and activists to design a comprehensive peace system as an alternative to current security policy."
+  },
+  {
+   "title": "The Other Side",
+   "authors": [
+    "Thomas Powers"
+   ],
+   "department": "Research & Analysis",
+   "category": "Opinion & Commentary",
+   "leaf": 32,
+   "topics": [
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "Thomas Powers opens a column on the Soviet Union, arguing Americans must understand the other side to end the Cold War."
+  },
+  {
+   "title": "ESR In The Classroom",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 34,
+   "topics": [
+    "Youth, Students & Schools"
+   ],
+   "people": [],
+   "summary": "Educators for Social Responsibility responds to parents and critics who fault nuclear age education."
+  },
+  {
+   "title": "Peace Links: The Soviet Connection",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 34,
+   "topics": [
+    "Women & Peace",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Olive Wilson"
+   ],
+   "summary": "The Peace Links column connects its Soviet outreach with an Iowa peace quilt."
+  },
+  {
+   "title": "Stop U.S.-Sponsored Terrorism",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Opinion & Commentary",
+   "leaf": 35,
+   "topics": [
+    "Military Intervention & War",
+    "Middle East & Africa"
+   ],
+   "people": [
+    "Ronald Reagan"
+   ],
+   "summary": "The Coalition for a New Foreign and Military Policy condemns the April bombing of Libya as terrorism."
+  },
+  {
+   "title": "Rx: Stop Nuclear Testing",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 35,
+   "topics": [
+    "Nuclear Testing",
+    "Science, Medicine & Environment"
+   ],
+   "people": [],
+   "summary": "PSR presents the test ban as a risk-free step for national security ahead of Hiroshima Day."
+  },
+  {
+   "title": "USA/USSR Architects And Planners Meet",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 36,
+   "topics": [
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Tician Papachristou"
+   ],
+   "summary": "ADPSR leaders visit Moscow and, with Soviet architects, discuss a new international professional organization for peace."
+  },
+  {
+   "title": "Find The Bomb",
+   "authors": [
+    "Bob Musil"
+   ],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 36,
+   "topics": [
+    "Nuclear Testing",
+    "Press & Television"
+   ],
+   "people": [],
+   "summary": "SANE's column describes its advertising campaign for a comprehensive test ban."
+  },
+  {
+   "title": "Needed: New Priorities",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 37,
+   "topics": [
+    "Military Budget & Economy",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "Gordon Adams",
+    "Paul Warnke",
+    "Jane Gruenebaum"
+   ],
+   "summary": "The Freeze Campaign reports on its Common Sense Defense Budget conference linking real security to domestic needs."
+  },
+  {
+   "title": "A Movement Of All People",
+   "authors": [
+    "Georgianna Rathbun"
+   ],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 38,
+   "topics": [
+    "Race & Social Justice",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Darryl Rogers"
+   ],
+   "summary": "Citizens Against Nuclear War describes a conference on the arms race planned entirely by people of color."
+  },
+  {
+   "title": "Peace For Mother's Day",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 38,
+   "topics": [
+    "Women & Peace"
+   ],
+   "people": [
+    "Helen Caldicott",
+    "Marlo Thomas",
+    "Alice Walker"
+   ],
+   "summary": "WAND honors Marlo Thomas and Alice Walker as Helen Caldicott announces her retirement from active speaking."
+  },
+  {
+   "title": "Putting It On The Line In Nevada",
+   "authors": [
+    "Cathy Cevoli"
+   ],
+   "department": "Grass Roots",
+   "category": "Movement & Organizing",
+   "leaf": 39,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Nuclear Testing"
+   ],
+   "people": [
+    "John Mack"
+   ],
+   "summary": "A record number of activists, including the family of psychiatrist John Mack, are arrested at the Nevada Test Site."
+  },
+  {
+   "title": "Profile: Camilla Taylor, Petitioner",
+   "authors": [
+    "Robin Wien"
+   ],
+   "department": "Grass Roots",
+   "category": "Movement & Organizing",
+   "leaf": 40,
+   "topics": [
+    "Youth, Students & Schools",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Camilla Taylor"
+   ],
+   "summary": "A young Ohio petitioner gathers tens of thousands of signatures worldwide to deliver to Reagan and Gorbachev."
+  },
+  {
+   "title": "Towering Resistance",
+   "authors": [
+    "James Moske"
+   ],
+   "department": "Grass Roots",
+   "category": "Movement & Organizing",
+   "leaf": 41,
+   "topics": [
+    "Grassroots Activism",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Lois Barber"
+   ],
+   "summary": "Local opposition stalls construction of GWEN radio towers, part of a communications system built for protracted nuclear war."
+  },
+  {
+   "title": "CTB Resolutions",
+   "authors": [
+    "Teresa Tritch"
+   ],
+   "department": "Grass Roots",
+   "category": "Movement & Organizing",
+   "leaf": 41,
+   "topics": [
+    "Nuclear Testing",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Municipal and state test ban resolutions multiply, serving as media hooks and lobbying tools for a funding cutoff amendment."
+  },
+  {
+   "title": "Ideas That Work",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 42,
+   "topics": [
+    "Grassroots Activism",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "James Baumgaertner",
+    "Peggy Baumgaertner"
+   ],
+   "summary": "A La Crosse, Wisconsin, floating lantern ceremony for Hiroshima grows into an international lantern exchange project."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 43,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Star Wars & Missile Defense"
+   ],
+   "people": [],
+   "summary": "Reviews and listings of films on disarmament and Star Wars and books on corporate conscience and fallout."
+  },
+  {
+   "title": "Notes From Abroad",
+   "authors": [
+    "Shelley Anderson"
+   ],
+   "department": "Notes From Abroad",
+   "category": "International News",
+   "leaf": 44,
+   "topics": [
+    "Europe",
+    "Peace Movement Strategy",
+    "Missile Deployment in Europe"
+   ],
+   "people": [],
+   "summary": "A newly arrived American editor in the Netherlands compares Western European peace movements with the American one."
+  },
+  {
+   "title": "Charting The Double Standard In The Coverage Of Chernobyl",
+   "authors": [
+    "Tom Gervasi"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 46,
+   "topics": [
+    "Press & Television",
+    "Nuclear Power"
+   ],
+   "people": [],
+   "summary": "Argues U.S. media faulted Soviet secrecy over Chernobyl while overlooking America's own record of nuclear accidents and concealment."
+  },
+  {
+   "title": "Meanwhile, At The Hanford Nuclear Reactor",
+   "authors": [
+    "Michael Kirkhorn"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 51,
+   "topics": [
+    "Press & Television",
+    "Weapons Production & Waste"
+   ],
+   "people": [],
+   "summary": "How the Tri-City Herald reported safety doubts and past radioactive releases at Hanford after Chernobyl."
+  },
+  {
+   "title": "There Aren't Poor Questions, Only Poor Answers",
+   "authors": [
+    "Robert Karl Manoff"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 52,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Stephen F. Cohen",
+    "Fred Kaplan"
+   ],
+   "summary": "Excerpts from an East-West journalists' conference held days after Chernobyl show sharp differences over openness and reporting."
+  },
+  {
+   "title": "Just What Did Reagan Mean When He Talked About SALT?",
+   "authors": [
+    "Tony Kaye",
+    "Robert Karl Manoff"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 55,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Ronald Reagan",
+    "Caspar Weinberger"
+   ],
+   "summary": "Shows how confusing White House statements led news organizations to report SALT II as both abandoned and saved."
+  },
+  {
+   "title": "Not Enough Questions About The Titan's 'Secret Payload'",
+   "authors": [
+    "David M. Rubin"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 59,
+   "topics": [
+    "Press & Television",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "William Broad",
+    "Walter Pincus",
+    "John Pike"
+   ],
+   "summary": "Compares reporting on what satellite was lost when a Titan rocket exploded and weighs national security leaks."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 62,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Summer events including the Great Peace March, Freeze Corps volunteering, training institutes and silo campaigns."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Susan Subak",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "William Rose",
+   "role": "Art Director"
+  },
+  {
+   "name": "Christine R. Riddiough",
+   "role": "Business Manager"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "Richard Healey",
+   "role": "Executive Director"
+  },
+  {
+   "name": "Daniel Grunebaum",
+   "role": "Intern"
+  },
+  {
+   "name": "James Moske",
+   "role": "Intern"
+  },
+  {
+   "name": "Teresa Tritch",
+   "role": "Intern"
+  },
+  {
+   "name": "David Wofford",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

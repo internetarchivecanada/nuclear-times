@@ -1,0 +1,587 @@
+{
+ "item": "nucleartimes05unse_2",
+ "cover": "Brinksmanship in the Pacific",
+ "about": "The redesigned first issue from Washington examines the U.S.-Soviet nuclear buildup in the Pacific, cities conducting their own foreign policy and new Soviet thinking. It also reports Nevada test site arrests, Amerika's poor ratings and media coverage of the conventional balance.",
+ "articles": [
+  {
+   "title": "And on Things to Come",
+   "authors": [
+    "Richard Healey"
+   ],
+   "department": "Behind the Lines",
+   "category": "Editor's Notes",
+   "leaf": 3,
+   "topics": [
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Richard Healey"
+   ],
+   "summary": "The executive director explains the move to Washington, the redesign, a missed issue and the new departments."
+  },
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 4,
+   "topics": [
+    "Peace Movement Strategy",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "George Perkovich",
+    "David Cortright"
+   ],
+   "summary": "Readers object to the treatment of David Cortright and debate Perkovich's article on anti-Sovietism."
+  },
+  {
+   "title": "Mass Arrests in Nevada",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 6,
+   "topics": [
+    "Nuclear Testing",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Peter Bergel",
+    "Carl Sagan",
+    "Martin Sheen",
+    "Daniel Ellsberg"
+   ],
+   "summary": "About 2,000 people protest at the Nevada test site and more than 400 are arrested, including several celebrities."
+  },
+  {
+   "title": "Fasting for Peace",
+   "authors": [
+    "Leon Tune"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 7,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Charles Hyder"
+   ],
+   "summary": "Former astrophysicist Charles Hyder continues a months-long, potentially fatal fast in Lafayette Park to demand nuclear disarmament."
+  },
+  {
+   "title": "Amerika Bombs",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "Dispatches",
+   "category": "Media",
+   "leaf": 8,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Ted Koppel",
+    "Jonathan Halperin"
+   ],
+   "summary": "ABC's costly Amerika miniseries draws weak ratings and wary advertisers despite months of publicity and protest."
+  },
+  {
+   "title": "Soviet Stroll",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 8,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Daniel Chavel"
+   ],
+   "summary": "Great Peace March veterans plan a joint Leningrad-to-Moscow walk with a Soviet committee."
+  },
+  {
+   "title": "Military Sub Intelligence",
+   "authors": [
+    "Elliott Negin"
+   ],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 9,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "A new Navy attack submarine apparently collided with a Soviet sub it failed to detect, at costly expense."
+  },
+  {
+   "title": "Scientists Oppose Star Wars",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 10,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Peter Stein",
+    "Robert Jastrow"
+   ],
+   "summary": "A survey finds National Academy of Sciences members overwhelmingly doubt Star Wars, drawing challenges from the program's scientific supporters."
+  },
+  {
+   "title": "SANE-Freeze Merger Update",
+   "authors": [
+    "Chris Riddiough"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 10,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "David Cortright",
+    "Carolyn Cottom",
+    "Monica Green"
+   ],
+   "summary": "The transition team agrees on a president and two directors to lead the merged SANE/Freeze organization."
+  },
+  {
+   "title": "What Does the Iceland Summit Mean for the Peace Movement?",
+   "authors": [
+    "Michael Ferber"
+   ],
+   "department": "Nation",
+   "category": "Movement & Organizing",
+   "leaf": 12,
+   "topics": [
+    "Peace Movement Strategy",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Ed Snyder"
+   ],
+   "summary": "Peace and disarmament activists disagree on the importance of Reykjavik and what it means for movement strategy."
+  },
+  {
+   "title": "Congress Moves on Arms Control",
+   "authors": [
+    "David Lewis"
+   ],
+   "department": "Nation",
+   "category": "National News",
+   "leaf": 13,
+   "topics": [
+    "Congress & Lobbying",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Les Aspin"
+   ],
+   "summary": "An emboldened Congress is increasingly willing to restrain Reagan's nuclear programs amid scandal and budget pressure."
+  },
+  {
+   "title": "Brinksmanship in the Pacific",
+   "authors": [
+    "Lyuba Zarsky",
+    "Peter Hayes",
+    "Walden Bello"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 16,
+   "topics": [
+    "Asia & Pacific",
+    "Nuclear Weapons & Delivery Systems",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "The U.S. drive for maritime supremacy fuels a Pacific nuclear buildup that regional movements and states are challenging."
+  },
+  {
+   "title": "Aquino, U.S. Bases and Counterinsurgency",
+   "authors": [],
+   "department": "",
+   "category": "International News",
+   "leaf": 17,
+   "topics": [
+    "Asia & Pacific",
+    "Military Intervention & War"
+   ],
+   "people": [
+    "Corazon Aquino"
+   ],
+   "summary": "The new Philippine government keeps the door open to American bases despite popular pressure to remove them."
+  },
+  {
+   "title": "U.S. Target Practice in the North Pacific",
+   "authors": [],
+   "department": "",
+   "category": "International News",
+   "leaf": 37,
+   "topics": [
+    "Asia & Pacific",
+    "Nuclear Testing",
+    "Human Rights"
+   ],
+   "people": [],
+   "summary": "American nuclear testing and strategic control have shaped Micronesia, where islanders, notably in Palau, resist militarization."
+  },
+  {
+   "title": "Rocking the Boat in the South Pacific",
+   "authors": [],
+   "department": "",
+   "category": "International News",
+   "leaf": 38,
+   "topics": [
+    "Asia & Pacific",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "David Lange"
+   ],
+   "summary": "New Zealand's ban on nuclear warships strains its U.S. alliance and raises American fears of contagion."
+  },
+  {
+   "title": "Thinking Globally, Acting Locally",
+   "authors": [
+    "Jeb Brugmann",
+    "Michael Shuman"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 39,
+   "topics": [
+    "Grassroots Activism",
+    "Arms Control & Treaties",
+    "Labor & Business"
+   ],
+   "people": [],
+   "summary": "More than 1,000 local governments now act on foreign policy through peace commissions, sister cities, investment rules and conversion projects."
+  },
+  {
+   "title": "New Soviet Thinking",
+   "authors": [
+    "George Perkovich"
+   ],
+   "department": "Research & Analysis",
+   "category": "Features",
+   "leaf": 42,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Arms Control & Treaties",
+    "Star Wars & Missile Defense"
+   ],
+   "people": [
+    "Mikhail Gorbachev"
+   ],
+   "summary": "Prominent American Sovietologists say the Kremlin appears serious about reversing the arms race."
+  },
+  {
+   "title": "Resources",
+   "authors": [],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 46,
+   "topics": [
+    "Peace Movement Strategy",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "Short reviews of booklets and books on movement building, citizen diplomacy, Soviet-American perceptions and local foreign policy."
+  },
+  {
+   "title": "Network: Organization News and Comment",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 48,
+   "topics": [
+    "Peace Movement Strategy",
+    "Youth, Students & Schools",
+    "Civil Defense"
+   ],
+   "people": [],
+   "summary": "Peace organizations report on war toys, a lantern project, civil defense exercises, lobbying coalitions and other efforts."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 54,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Listings of spring protests, conferences and other peace events."
+  },
+  {
+   "title": "Conventional Balance Coverage: Reporters on the Record",
+   "authors": [
+    "George Perkovich"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 22,
+   "topics": [
+    "Press & Television",
+    "Europe"
+   ],
+   "people": [],
+   "summary": "Reporters concede that coverage portraying Warsaw Pact conventional superiority often rests on superficial numerical comparisons."
+  },
+  {
+   "title": "Tracking the Arms Control Story: What's New? What's True?",
+   "authors": [
+    "David M. Rubin"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 24,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Ronald Reagan",
+    "Mikhail Gorbachev"
+   ],
+   "summary": "A critique of how arms control news relies on leaks, unnamed sources and shifting stories."
+  },
+  {
+   "title": "Some Who Did the Story Well: Winners of the 1987 Olive Branch Awards",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 25,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties",
+    "Star Wars & Missile Defense"
+   ],
+   "people": [
+    "Robert Toth"
+   ],
+   "summary": "The center honors newspapers, broadcasters and magazines for outstanding 1986 coverage of nuclear and U.S.-Soviet issues."
+  },
+  {
+   "title": "Wyoming's Press Covers the MX",
+   "authors": [
+    "Michael Kirkhorn"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 28,
+   "topics": [
+    "Press & Television",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [],
+   "summary": "National outlets depicted Wyoming as resigned to the MX, and this piece examines how local reporting treats it."
+  },
+  {
+   "title": "What's in a Number? Annotating the Conventional Balance in Europe",
+   "authors": [
+    "Lee Feinstein"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 29,
+   "topics": [
+    "Europe",
+    "Press & Television"
+   ],
+   "people": [],
+   "summary": "Annotations show a widely published New York Times table overstated Warsaw Pact conventional strength relative to NATO."
+  },
+  {
+   "title": "Deadline Letters",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Letters",
+   "leaf": 31,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Nicholas Daniloff",
+    "David Perlman"
+   ],
+   "summary": "Readers defend Daniloff and debate the use of unnamed sources."
+  },
+  {
+   "title": "Public Knowledge Update",
+   "authors": [
+    "Jay Rosen"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 32,
+   "topics": [
+    "Press & Television"
+   ],
+   "people": [],
+   "summary": "A brief follow-up to the earlier analysis of what polls reveal about public knowledge."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Elliott Negin",
+   "role": "Editor"
+  },
+  {
+   "name": "Robert Schaeffer",
+   "role": "Senior Editor"
+  },
+  {
+   "name": "Christine Riddiough",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Renata Rizzo-Harvi",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Walden Bello",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Jeb Brugmann",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Michael Ferber",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Peter Hayes",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "David Lewis",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "George Perkovich",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Michael Shuman",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Lyuba Zarsky",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Robert Richie",
+   "role": "Intern"
+  },
+  {
+   "name": "Leon Tune",
+   "role": "Intern"
+  },
+  {
+   "name": "Elliott Negin",
+   "role": "Art Director"
+  },
+  {
+   "name": "Ellen Cohen",
+   "role": "Design Consultant"
+  },
+  {
+   "name": "Richard Healey",
+   "role": "Executive Director"
+  },
+  {
+   "name": "Christine Riddiough",
+   "role": "Business Manager"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

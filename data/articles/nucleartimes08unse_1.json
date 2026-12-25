@@ -1,0 +1,415 @@
+{
+ "item": "nucleartimes08unse_1",
+ "cover": "Toxic Travels: The Military's Environmental Nightmare",
+ "about": "The Autumn 1990 issue centers on military toxic contamination and the communities organizing against it, with reporting on Kazakhstan's anti-testing movement and the future of nuclear deterrence. It also addresses the Persian Gulf crisis, nuclear-free zones, European peace activism and nonproliferation.",
+ "articles": [
+  {
+   "title": "After the Berlin Wall",
+   "authors": [],
+   "department": "",
+   "category": "Editor's Notes",
+   "leaf": 5,
+   "topics": [
+    "Middle East & Africa",
+    "Science, Medicine & Environment",
+    "Military Intervention & War"
+   ],
+   "people": [],
+   "summary": "The editors weigh the Gulf confrontation and environmental damage as tests of the post-Cold War world."
+  },
+  {
+   "title": "The Guns of August",
+   "authors": [
+    "John Tirman"
+   ],
+   "department": "Dispatches",
+   "category": "International News",
+   "leaf": 6,
+   "topics": [
+    "Middle East & Africa",
+    "Military Intervention & War",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Saddam Hussein",
+    "Michael Klare"
+   ],
+   "summary": "The Gulf deployment raises troubling questions about US intervention and possible nuclear use, which peace activists must be ready to address."
+  },
+  {
+   "title": "Nuclear Navy Challenged",
+   "authors": [
+    "Shawna Moos"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 9,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Protest & Civil Disobedience",
+    "Asia & Pacific"
+   ],
+   "people": [
+    "Brian Hinman",
+    "David Dinkins"
+   ],
+   "summary": "Activists and officials target nuclear-armed ships and home ports as budget pressure mounts on the Navy."
+  },
+  {
+   "title": "Downsizing SANE/FREEZE",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 10,
+   "topics": [
+    "Nuclear Freeze",
+    "Grassroots Activism",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Nick Carter",
+    "Monica Green"
+   ],
+   "summary": "SANE/FREEZE cuts its national staff and loses its executive director as interest in peace work declines."
+  },
+  {
+   "title": "NFZs Lose Ground",
+   "authors": [
+    "Shawna Moos"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 11,
+   "topics": [
+    "Grassroots Activism",
+    "Congress & Lobbying",
+    "Labor & Business"
+   ],
+   "people": [
+    "Robert Hager"
+   ],
+   "summary": "Nuclear-free zone laws face federal preemption arguments, court challenges and heavy industry campaign spending."
+  },
+  {
+   "title": "News to Use",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "Resources & Calendar",
+   "leaf": 11,
+   "topics": [
+    "Grassroots Activism",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "Short items on aid to Angola and El Salvador, test ban talks, divestment, court cases and new activist resources."
+  },
+  {
+   "title": "Victims of National Security",
+   "authors": [
+    "Leslie Fraser"
+   ],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 12,
+   "topics": [
+    "Weapons Production & Waste",
+    "Science, Medicine & Environment",
+    "Nuclear Testing"
+   ],
+   "people": [
+    "James Watkins",
+    "Thomas Cochran",
+    "Tim Connor"
+   ],
+   "summary": "A study confirms Hanford neighbors received dangerous radiation doses from secret releases, raising questions about other weapons plants."
+  },
+  {
+   "title": "Kazakhs Stop Soviet Testing",
+   "authors": [
+    "James Lerager"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 14,
+   "topics": [
+    "Nuclear Testing",
+    "Asia & Pacific",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Olzhas Suleimenov"
+   ],
+   "summary": "The Nevada-Semipalatinsk movement halted tests in Kazakhstan and now speaks for nuclear victims worldwide."
+  },
+  {
+   "title": "The Decline of the Cold War and the Future of Nuclear Weapons",
+   "authors": [
+    "John Tirman"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 19,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Arms Control & Treaties",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Sidney Drell",
+    "Michele Flournoy"
+   ],
+   "summary": "With the US-Soviet confrontation fading, strategists are starting to reconsider how many nuclear weapons deterrence requires."
+  },
+  {
+   "title": "Toxic Travels",
+   "authors": [
+    "Seth Shulman"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 23,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Weapons Production & Waste",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "John Glenn"
+   ],
+   "summary": "Military toxic contamination at thousands of US sites, from Indiana's Jefferson Proving Ground outward, has seen little real cleanup."
+  },
+  {
+   "title": "A Black Box Overseas",
+   "authors": [
+    "Seth Shulman"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 26,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Military Intervention & War",
+    "Europe"
+   ],
+   "people": [],
+   "summary": "The Pentagon keeps reports on contamination at overseas bases classified, though evidence from Europe and Guam has surfaced."
+  },
+  {
+   "title": "Communities Organize Against Military Toxics",
+   "authors": [
+    "Lenny Siegel"
+   ],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 27,
+   "topics": [
+    "Grassroots Activism",
+    "Science, Medicine & Environment",
+    "Race & Social Justice"
+   ],
+   "people": [],
+   "summary": "Three local campaigns, including one near Kirtland Air Force Base, show residents organizing against military pollution."
+  },
+  {
+   "title": "Bold Acts and the Politics of Survival",
+   "authors": [
+    "Richard L. Grossman"
+   ],
+   "department": "Tactics",
+   "category": "Features",
+   "leaf": 37,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Peace Movement Strategy",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Daniel Berrigan",
+    "Philip Berrigan",
+    "Molly Rush"
+   ],
+   "summary": "From Plowshares to Earth First!, direct action shows how moral imperatives can join with effective organizing strategy."
+  },
+  {
+   "title": "Linda Stout: Bringing Peace to the Piedmont",
+   "authors": [
+    "Leslie Fraser"
+   ],
+   "department": "Peacemaker Profile",
+   "category": "Interviews",
+   "leaf": 41,
+   "topics": [
+    "Grassroots Activism",
+    "Race & Social Justice",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Linda Stout"
+   ],
+   "summary": "Stout's multiracial Piedmont Peace Project organizes rural North Carolinians to change national budget priorities despite Klan hostility."
+  },
+  {
+   "title": "European Activists Face New Challenges",
+   "authors": [
+    "Joergen Dragsdahl"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 44,
+   "topics": [
+    "Europe",
+    "Soviet Union & East-West Relations",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "The ninth European Nuclear Disarmament convention, held in Finland and Estonia, confronts nationalism and new tasks."
+  },
+  {
+   "title": "Tair Tairov: Declarations of Independence",
+   "authors": [
+    "John Tirman"
+   ],
+   "department": "Interview",
+   "category": "Interviews",
+   "leaf": 46,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Europe",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Tair Tairov"
+   ],
+   "summary": "The head of Civic Peace discusses Soviet nationalities, their independence movements and his break with the Soviet Peace Committee."
+  },
+  {
+   "title": "Crusading Against Nuclear Proliferation",
+   "authors": [
+    "Miranda Spencer"
+   ],
+   "department": "Research & Analysis",
+   "category": "Interviews",
+   "leaf": 48,
+   "topics": [
+    "Proliferation",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Gary Milhollin"
+   ],
+   "summary": "Gary Milhollin tracks exports that help developing nations build bombs and urges Congress to open sales records."
+  },
+  {
+   "title": "Creative Conflict Resolution",
+   "authors": [
+    "Tracey Cohen"
+   ],
+   "department": "Peace Education",
+   "category": "Features",
+   "leaf": 52,
+   "topics": [
+    "Youth, Students & Schools"
+   ],
+   "people": [],
+   "summary": "New York City's Resolving Conflict Creatively Program trains students as mediators despite conservative attacks on peace education."
+  },
+  {
+   "title": "Tennessee Coalition Tackles the Federal Budget",
+   "authors": [
+    "Verna M. Fausey"
+   ],
+   "department": "Peace Economy",
+   "category": "Movement & Organizing",
+   "leaf": 54,
+   "topics": [
+    "Military Budget & Economy",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Chris Atwood"
+   ],
+   "summary": "The Tennessee Alliance for Strong Communities shows residents what military spending costs their state."
+  },
+  {
+   "title": "Honey, I Shrunk the Pentagon: The Peace Dividend Stories the News Media Miss",
+   "authors": [
+    "Joseph J. Romm"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 56,
+   "topics": [
+    "Press & Television",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "News coverage has missed how painful defense cuts will be and how drastically the Pentagon may shrink."
+  },
+  {
+   "title": "Resources",
+   "authors": [],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 59,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Addresses for organizations mentioned in the issue."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Leslie Fraser",
+   "role": "Editor"
+  },
+  {
+   "name": "John Tirman",
+   "role": "Editor"
+  },
+  {
+   "name": "Susan Isenstein",
+   "role": "Copy Editor"
+  },
+  {
+   "name": "David Gerratt",
+   "role": "Design"
+  },
+  {
+   "name": "James Brogioli",
+   "role": "Advertising Manager"
+  },
+  {
+   "name": "Nancy Stockford",
+   "role": "Business Manager"
+  },
+  {
+   "name": "Warren Reed",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Shawna Moos",
+   "role": "Intern"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Richard Healey",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  }
+ ]
+}

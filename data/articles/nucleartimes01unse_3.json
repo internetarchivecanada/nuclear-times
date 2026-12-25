@@ -1,0 +1,449 @@
+{
+ "item": "nucleartimes01unse_3",
+ "cover": "From Earth Mother to Expert: Women and the Movement",
+ "about": "May 1983 looks at women's changing roles in the peace movement, from the Seneca and Greenham camps to defense expertise, and covers the U.S. Peace Council controversy, nuclear free zones, deterrence and Seymour Melman.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "Norman Solomon",
+    "Fred Kaplan"
+   ],
+   "summary": "Readers respond on atomic bomb footage and freeze strategy, and a columnist corrects editing changes to his previous column."
+  },
+  {
+   "title": "Early Warnings",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 2,
+   "topics": [
+    "Grassroots Activism",
+    "Religion & Faith",
+    "Press & Television"
+   ],
+   "people": [
+    "Dorothy Granada"
+   ],
+   "summary": "Short items on an open-ended peace fast, coverage of the bishops' letter, a proposed peace burger and the film WarGames."
+  },
+  {
+   "title": "Praise and Allegations",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Movement Politics",
+   "category": "Movement & Organizing",
+   "leaf": 6,
+   "topics": [
+    "Peace Movement Strategy",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Randall Forsberg",
+    "David McReynolds"
+   ],
+   "summary": "Corn examines the U.S. Peace Council, its Communist Party ties and whether the broader movement should work with it."
+  },
+  {
+   "title": "MX Redux: Opponents Lobby Congress, Plan Protests",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 8,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Congress & Lobbying",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Anti-MX groups in Wyoming and Nebraska regroup after the Scowcroft commission recommends deploying new missiles."
+  },
+  {
+   "title": "Nuclear Free Zones",
+   "authors": [
+    "John P. Demeter"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 9,
+   "topics": [
+    "Grassroots Activism",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [],
+   "summary": "Stetson, Maine, and Cambridge, Massachusetts, join the campaign to ban nuclear weapons production and deployment within their boundaries."
+  },
+  {
+   "title": "Officers Seek C.O. Status",
+   "authors": [
+    "Eric Nadler"
+   ],
+   "department": "Military Protest",
+   "category": "National News",
+   "leaf": 10,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Military Intervention & War"
+   ],
+   "people": [
+    "Steven Moctezuma",
+    "Tricia Critchfield"
+   ],
+   "summary": "Two Air Force lieutenants who joined a disarmament rally seek discharge as conscientious objectors."
+  },
+  {
+   "title": "Texas Bound",
+   "authors": [],
+   "department": "Peace March",
+   "category": "Movement & Organizing",
+   "leaf": 10,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Religion & Faith",
+    "Weapons Production & Waste"
+   ],
+   "people": [
+    "Luke Hill"
+   ],
+   "summary": "Pax Christi members set out to walk from the Pentagon to the Pantex weapons plant in Amarillo."
+  },
+  {
+   "title": "Freeze Bill \"Refined\" During House Floor Debate",
+   "authors": [
+    "Walter Lew"
+   ],
+   "department": "Round-Up",
+   "category": "National News",
+   "leaf": 11,
+   "topics": [
+    "Nuclear Freeze",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Clement Zablocki"
+   ],
+   "summary": "House floor debate clarifies the freeze resolution in ways that would still allow replacement of existing weapons."
+  },
+  {
+   "title": "Maryland State House Rejects FEMA Funding",
+   "authors": [],
+   "department": "Round-Up",
+   "category": "National News",
+   "leaf": 11,
+   "topics": [
+    "Civil Defense"
+   ],
+   "people": [
+    "Julian Lapides",
+    "Albert Donnay"
+   ],
+   "summary": "Maryland becomes the first state to turn down federal civil defense money for nuclear war planning."
+  },
+  {
+   "title": "From Earth Mother to Expert",
+   "authors": [
+    "Suzanne Gordon"
+   ],
+   "department": "Women & the Movement",
+   "category": "Features",
+   "leaf": 12,
+   "topics": [
+    "Women & Peace",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Randall Forsberg",
+    "Cora Weiss"
+   ],
+   "summary": "Gordon traces how women moved from support roles to leadership and expertise in the antinuclear movement, and the barriers remaining."
+  },
+  {
+   "title": "The Greenham of America",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "Seneca Falls Peace Camp",
+   "category": "Movement & Organizing",
+   "leaf": 20,
+   "topics": [
+    "Women & Peace",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Shirley Doherity"
+   ],
+   "summary": "Organizers scout land and neighbors near the Seneca Army Depot as they prepare a women's peace camp."
+  },
+  {
+   "title": "Greenham Women: Why They Will Not Be Moved",
+   "authors": [
+    "Robert K. Musil"
+   ],
+   "department": "International",
+   "category": "Interviews",
+   "leaf": 23,
+   "topics": [
+    "Women & Peace",
+    "Missile Deployment in Europe",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Simone Wilkinson",
+    "Susan Lamb"
+   ],
+   "summary": "Two Greenham Common campers describe how the camp began, their arrests and their determination to stop cruise missiles."
+  },
+  {
+   "title": "Greenham Common Easter Protest",
+   "authors": [
+    "Jonathan Birchall"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 25,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Europe",
+    "Women & Peace"
+   ],
+   "people": [
+    "Michael Heseltine"
+   ],
+   "summary": "Tens of thousands link arms around British nuclear sites in an Easter demonstration that revives public debate."
+  },
+  {
+   "title": "Will Greens Gain Allies?",
+   "authors": [
+    "Phil Hill"
+   ],
+   "department": "West Germany",
+   "category": "International News",
+   "leaf": 26,
+   "topics": [
+    "Europe",
+    "Missile Deployment in Europe",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Rudolf Bahro",
+    "Oskar Lafontaine"
+   ],
+   "summary": "West German Easter marches show wide opposition to new missiles despite strains over Communist participation."
+  },
+  {
+   "title": "A Freeze on Weapons or Nunn?",
+   "authors": [
+    "Fred Kaplan"
+   ],
+   "department": "Washington Report",
+   "category": "Opinion & Commentary",
+   "leaf": 27,
+   "topics": [
+    "Nuclear Freeze",
+    "Arms Control & Treaties",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Albert Gore"
+   ],
+   "summary": "Kaplan warns that establishment figures are co-opting arms control language in ways that stop short of a freeze."
+  },
+  {
+   "title": "Interview With Seymour Melman",
+   "authors": [],
+   "department": "Forum",
+   "category": "Interviews",
+   "leaf": 28,
+   "topics": [
+    "Labor & Business",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Seymour Melman"
+   ],
+   "summary": "Industrial engineering professor Seymour Melman discusses the military economy and how to plan conversion to civilian production."
+  },
+  {
+   "title": "The Gospel of Deterrence",
+   "authors": [
+    "Robert Friedman"
+   ],
+   "department": "Media Watch",
+   "category": "Media",
+   "leaf": 30,
+   "topics": [
+    "Press & Television",
+    "Peace Movement Strategy",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Robert Manoff"
+   ],
+   "summary": "Friedman argues that American news media have long helped propagate faith in nuclear deterrence."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 31,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "Notes on new books, guides and a speakers bureau."
+  },
+  {
+   "title": "Calendar",
+   "authors": [
+    "Walter Lew",
+    "Renata Rizzo"
+   ],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 32,
+   "topics": [
+    "Grassroots Activism",
+    "Religion & Faith"
+   ],
+   "people": [],
+   "summary": "May and June events, including Peace With Justice Week and an international disarmament day."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Walter Lew",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Fred Kaplan",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Rosenberg",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Cindy Milstein",
+   "role": "Art Director"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Publisher"
+  },
+  {
+   "name": "Cynthia Kling-Jones",
+   "role": "Associate Publisher"
+  },
+  {
+   "name": "Pamela Abrams",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Andrea Doremus",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Alex Sichel",
+   "role": "Intern"
+  },
+  {
+   "name": "Bruce Komarow",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas M. Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

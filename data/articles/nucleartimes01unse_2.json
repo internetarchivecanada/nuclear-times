@@ -1,0 +1,450 @@
+{
+ "item": "nucleartimes01unse_2",
+ "cover": "Peace Economics",
+ "about": "April 1983 examines the economics of the arms race, including jobs campaigns, organized labor and the military budget, alongside the freeze lobby days, shareholder resolutions, the 1984 presidential field and West German elections.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Peace Movement Strategy",
+    "Religion & Faith",
+    "Nuclear Power"
+   ],
+   "people": [
+    "Eugenia Durland",
+    "Thomas C. Fox"
+   ],
+   "summary": "Readers discuss war tax resistance, linking nuclear power with weapons, and other responses to recent articles."
+  },
+  {
+   "title": "Early Warnings",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Press & Television",
+    "Film, Music, Art & Literature",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Kenneth Adelman",
+    "Thomas Downey"
+   ],
+   "summary": "Short items on ABC's The Day After, the Adelman confirmation fight, atomic widows organizing and movement funding."
+  },
+  {
+   "title": "Charging Up Hill",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Nuclear Freeze",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Randall Forsberg",
+    "Alfonse D'Amato",
+    "Reuben McCormack"
+   ],
+   "summary": "Thousands of activists lobby Washington for the freeze as the campaign turns toward a tougher fight in the Senate."
+  },
+  {
+   "title": "Shareholder Resolutions",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 8,
+   "topics": [
+    "Labor & Business",
+    "Religion & Faith",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Velma Shearer",
+    "John Hanley"
+   ],
+   "summary": "Church groups and others file a record number of shareholder resolutions challenging corporations' military business."
+  },
+  {
+   "title": "Playing Nuclear War and Peace",
+   "authors": [],
+   "department": "Ground Zero Game",
+   "category": "Movement & Organizing",
+   "leaf": 9,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Elections & Politics",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Walter Mondale"
+   ],
+   "summary": "Ground Zero invites church and civic groups to play a war and peace simulation game over several weeks."
+  },
+  {
+   "title": "Activists Protest Soviet Arrest",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "At U.S.S.R. Mission",
+   "category": "International News",
+   "leaf": 9,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Human Rights"
+   ],
+   "people": [
+    "Leonid Bidni"
+   ],
+   "summary": "New York peace and human rights groups press a Soviet diplomat about harassment of the independent Moscow Trust Group."
+  },
+  {
+   "title": "A \"Nuclear Times\" Guide to the Presidential Candidates",
+   "authors": [
+    "Katherine Magraw",
+    "John Isaacs"
+   ],
+   "department": "Politics",
+   "category": "National News",
+   "leaf": 10,
+   "topics": [
+    "Elections & Politics",
+    "Arms Control & Treaties",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "Alan Cranston",
+    "John Glenn",
+    "Gary Hart",
+    "Walter Mondale"
+   ],
+   "summary": "A candidate-by-candidate guide to the 1984 contenders' records and positions on arms control and military spending."
+  },
+  {
+   "title": "\"More Serious Polarization\"",
+   "authors": [
+    "Walter Lew"
+   ],
+   "department": "Interview",
+   "category": "Interviews",
+   "leaf": 13,
+   "topics": [
+    "Missile Deployment in Europe",
+    "Europe",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Andreas Zumach",
+    "Helmut Kohl"
+   ],
+   "summary": "West German organizer Andreas Zumach discusses Kohl's election victory and what it means for resisting new missiles."
+  },
+  {
+   "title": "West Pacific: Still Fighting for a Nuclear-Free Region",
+   "authors": [
+    "Giff Johnson"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 14,
+   "topics": [
+    "Asia & Pacific",
+    "Nuclear Testing",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Barak Sope"
+   ],
+   "summary": "Pacific islanders press for a nuclear-free region, citing health harm from testing and foreign military plans."
+  },
+  {
+   "title": "Jobs With Peace Week",
+   "authors": [
+    "Michael Kazin"
+   ],
+   "department": "Cover",
+   "category": "Movement & Organizing",
+   "leaf": 15,
+   "topics": [
+    "Labor & Business",
+    "Military Budget & Economy",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Laurence Locke",
+    "Arthur Osborne"
+   ],
+   "summary": "The Jobs With Peace campaign stages hearings and events nationwide linking military spending to social cuts and unemployment."
+  },
+  {
+   "title": "Movement Looks for the Union Label",
+   "authors": [
+    "Bruce Shapiro"
+   ],
+   "department": "Labor & the Bomb",
+   "category": "Features",
+   "leaf": 20,
+   "topics": [
+    "Labor & Business",
+    "Nuclear Freeze",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Larry Frank",
+    "William Winpisinger",
+    "Lane Kirkland",
+    "Gene Carroll"
+   ],
+   "summary": "Some unions embrace the freeze out of concern for jobs, while the AFL-CIO leadership and others keep their distance."
+  },
+  {
+   "title": "America Held Hostage",
+   "authors": [
+    "Gordon Adams"
+   ],
+   "department": "The Military Economy",
+   "category": "Features",
+   "leaf": 22,
+   "topics": [
+    "Military Budget & Economy",
+    "Labor & Business"
+   ],
+   "people": [
+    "Gordon Adams"
+   ],
+   "summary": "Adams argues that record military budgets sustain fewer jobs and that national security must be separated from economic policy."
+  },
+  {
+   "title": "The Trouble With Thinking About the Unthinkable",
+   "authors": [
+    "Fred Kaplan"
+   ],
+   "department": "Washington Report",
+   "category": "Opinion & Commentary",
+   "leaf": 25,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Arms Control & Treaties",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "Kaplan explains doubts about missile accuracy that undermine counterforce and limited nuclear war theories."
+  },
+  {
+   "title": "Nuclear Arms, the Law and You",
+   "authors": [
+    "James Munves"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 26,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Human Rights",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Munves argues that international law bears on nuclear weapons and that citizens must take a side."
+  },
+  {
+   "title": "One Man's Conversion",
+   "authors": [
+    "Suzanne Gordon"
+   ],
+   "department": "Books",
+   "category": "Books & Reviews",
+   "leaf": 27,
+   "topics": [
+    "Labor & Business",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Mike Cooley",
+    "Hilary Wainwright"
+   ],
+   "summary": "Review of books on the Lucas Aerospace workers' plan to convert military production to socially useful goods."
+  },
+  {
+   "title": "A Hell of an Explosion",
+   "authors": [
+    "Robert Friedman"
+   ],
+   "department": "Media Watch",
+   "category": "Media",
+   "leaf": 29,
+   "topics": [
+    "Press & Television",
+    "Film, Music, Art & Literature",
+    "Human Rights"
+   ],
+   "people": [
+    "Ronald Reagan",
+    "Helen Caldicott"
+   ],
+   "summary": "Friedman examines Justice Department labeling of Canadian films as propaganda, including one showing a young Reagan's wartime role."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 30,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Georgi Arbatov",
+    "Thomas Merton"
+   ],
+   "summary": "Notes on films, slide shows, books and guides, including a book presenting a Soviet official's views."
+  },
+  {
+   "title": "Calendar",
+   "authors": [
+    "Walter Lew",
+    "Renata Rizzo",
+    "Alex Sichel"
+   ],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 31,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "April and early May events around the country."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Walter Lew",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Fred Kaplan",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Rosenberg",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Cindy Milstein",
+   "role": "Art Director"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Publisher"
+  },
+  {
+   "name": "Cynthia Kling-Jones",
+   "role": "Associate Publisher"
+  },
+  {
+   "name": "Andrea Doremus",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Alex Sichel",
+   "role": "Intern"
+  },
+  {
+   "name": "Bruce Komarow",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas M. Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

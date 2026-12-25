@@ -1,0 +1,568 @@
+{
+ "item": "nuclear-times_1989-04_7_4",
+ "cover": "What Next?",
+ "about": "The March/April 1989 issue asks leaders of peace and environmental groups about their plans in light of Gorbachev's initiatives and a new U.S. administration. It also examines the Army's worry about soldiers' fear on a nuclear battlefield and how the military views peace activists.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 3,
+   "topics": [
+    "Human Rights",
+    "Soviet Union & East-West Relations",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "SANE/FREEZE leaders and other readers argue over George Perkovich's article on human rights and the Soviet Peace Committee."
+  },
+  {
+   "title": "War-Tax Resisters",
+   "authors": [
+    "William Triplett"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Military Budget & Economy",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Carolyn Stevens"
+   ],
+   "summary": "Thousands of Americans withhold income or telephone taxes to protest military spending, while a peace tax fund bill languishes."
+  },
+  {
+   "title": "Blips",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Nuclear Testing",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Brief items on test site protests, tax day actions, a European peace movement meeting, SANE/FREEZE's new director and a military-free phone service."
+  },
+  {
+   "title": "Protest in India",
+   "authors": [
+    "Paul Routledge"
+   ],
+   "department": "Dispatches",
+   "category": "International News",
+   "leaf": 5,
+   "topics": [
+    "Asia & Pacific",
+    "Proliferation",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Villagers in Orissa have blocked a proposed missile testing range for three years, facing blockades and arrests."
+  },
+  {
+   "title": "Four Key Bushmen",
+   "authors": [
+    "David Lewis"
+   ],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Elections & Politics",
+    "Arms Control & Treaties",
+    "Weapons Production & Waste"
+   ],
+   "people": [
+    "James Baker",
+    "George Bush"
+   ],
+   "summary": "A look at four Cabinet officials whose views will shape the new administration's nuclear weapons and arms control policy."
+  },
+  {
+   "title": "Fear of Frying",
+   "authors": [
+    "Geoffrey Aronson"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 7,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Nuclear Weapons & Delivery Systems",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Richard Gabriel"
+   ],
+   "summary": "Army planners study how to keep frightened or irradiated soldiers fighting on a future nuclear battlefield."
+  },
+  {
+   "title": "Time for Deep Cuts",
+   "authors": [
+    "John Isaacs"
+   ],
+   "department": "What Next?",
+   "category": "Opinion & Commentary",
+   "leaf": 13,
+   "topics": [
+    "Arms Control & Treaties",
+    "Soviet Union & East-West Relations",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Council for a Livable World outlines arms reduction goals it will pursue with Congress and the new administration."
+  },
+  {
+   "title": "You Can't Eat Bombs",
+   "authors": [
+    "Maureen T. Thornton"
+   ],
+   "department": "What Next?",
+   "category": "Opinion & Commentary",
+   "leaf": 14,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Weapons Production & Waste",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "Physicians for Social Responsibility plans a domestic speakers program linking national security to weapons-plant hazards and neglected social needs."
+  },
+  {
+   "title": "She Who Defines, Wins",
+   "authors": [
+    "M. Calien Lewis"
+   ],
+   "department": "What Next?",
+   "category": "Opinion & Commentary",
+   "leaf": 14,
+   "topics": [
+    "Women & Peace",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Women's Action for Nuclear Disarmament plans to redefine national security, including through a new simulation game."
+  },
+  {
+   "title": "To Finish START",
+   "authors": [
+    "Howard Ris"
+   ],
+   "department": "What Next?",
+   "category": "Opinion & Commentary",
+   "leaf": 15,
+   "topics": [
+    "Arms Control & Treaties",
+    "Congress & Lobbying",
+    "Science, Medicine & Environment"
+   ],
+   "people": [],
+   "summary": "The Union of Concerned Scientists sets out its legislative and public campaigns for deep arsenal cuts as it turns twenty."
+  },
+  {
+   "title": "Reclaim the Test Site",
+   "authors": [
+    "Nancy Heskett",
+    "Roy Morrison"
+   ],
+   "department": "What Next?",
+   "category": "Opinion & Commentary",
+   "leaf": 15,
+   "topics": [
+    "Nuclear Testing",
+    "Protest & Civil Disobedience",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "American Peace Test plans April direct action in Nevada and continued nonviolent resistance to weapons testing."
+  },
+  {
+   "title": "Grassroots Mandate",
+   "authors": [
+    "Nick Carter"
+   ],
+   "department": "What Next?",
+   "category": "Opinion & Commentary",
+   "leaf": 29,
+   "topics": [
+    "Military Budget & Economy",
+    "Labor & Business",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "SANE/FREEZE members make a peace economy the group's top program, alongside work on test bans and weapons materials."
+  },
+  {
+   "title": "War Toys and War Taxes",
+   "authors": [
+    "David McReynolds"
+   ],
+   "department": "What Next?",
+   "category": "Opinion & Commentary",
+   "leaf": 29,
+   "topics": [
+    "Youth, Students & Schools",
+    "Protest & Civil Disobedience",
+    "Military Intervention & War"
+   ],
+   "people": [],
+   "summary": "The War Resisters League plans campaigns on war toys, tax resistance, Third World wars, draft counter-recruitment and nonviolence training."
+  },
+  {
+   "title": "Building a Movement",
+   "authors": [
+    "Bruce Birchard",
+    "Michael Simmons",
+    "Chris Wing"
+   ],
+   "department": "What Next?",
+   "category": "Opinion & Commentary",
+   "leaf": 30,
+   "topics": [
+    "Race & Social Justice",
+    "Soviet Union & East-West Relations",
+    "Military Intervention & War"
+   ],
+   "people": [],
+   "summary": "The American Friends Service Committee plans work against foreign military bases and to build a multiracial peace movement."
+  },
+  {
+   "title": "Stop the Tests; Free the Seas",
+   "authors": [
+    "Peter Bahouth"
+   ],
+   "department": "What Next?",
+   "category": "Opinion & Commentary",
+   "leaf": 30,
+   "topics": [
+    "Nuclear Testing",
+    "Nuclear Weapons & Delivery Systems",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "Greenpeace will push for a comprehensive test ban and continue its campaign against nuclear weapons at sea."
+  },
+  {
+   "title": "New Nukes Is Bad Nukes",
+   "authors": [
+    "Stephen Brown"
+   ],
+   "department": "Letter from Europe",
+   "category": "International News",
+   "leaf": 31,
+   "topics": [
+    "Europe",
+    "Missile Deployment in Europe",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Mikhail Gorbachev",
+    "Margaret Thatcher"
+   ],
+   "summary": "Gorbachev's arms initiatives strengthen Western European opposition to NATO's planned modernization of short-range nuclear weapons."
+  },
+  {
+   "title": "Teaching for a Better World",
+   "authors": [
+    "Susan Alexander"
+   ],
+   "department": "What Next?",
+   "category": "Opinion & Commentary",
+   "leaf": 31,
+   "topics": [
+    "Youth, Students & Schools",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "Educators for Social Responsibility describes plans for conflict resolution and U.S.-Soviet teaching programs in a changing world."
+  },
+  {
+   "title": "Too Much Is Enough",
+   "authors": [
+    "S. Jacob Scherr",
+    "Thomas B. Cochran"
+   ],
+   "department": "What Next?",
+   "category": "Opinion & Commentary",
+   "leaf": 32,
+   "topics": [
+    "Weapons Production & Waste",
+    "Science, Medicine & Environment"
+   ],
+   "people": [],
+   "summary": "The Natural Resources Defense Council targets weapons production hazards and continues joint verification work with Soviet scientists."
+  },
+  {
+   "title": "The Chemical Weapons Crisis: A Debate Denied",
+   "authors": [
+    "William A. Dorman"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 16,
+   "topics": [
+    "Press & Television",
+    "Middle East & Africa",
+    "Military Intervention & War"
+   ],
+   "people": [
+    "Ronald Reagan"
+   ],
+   "summary": "Coverage of the Libya chemical weapons confrontation largely missed Washington's own record and yielded only half a debate."
+  },
+  {
+   "title": "Guide to the U.S. Moscow Press Corps",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 18,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "A who's who of American news correspondents in Moscow, with their assignments, training and career histories."
+  },
+  {
+   "title": "The Bipartisanship Boomlet",
+   "authors": [
+    "Robert Karl Manoff"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 22,
+   "topics": [
+    "Press & Television",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Ted Koppel"
+   ],
+   "summary": "Journalists covering government too often succumb to the urge to run it, embracing bipartisanship in foreign policy."
+  },
+  {
+   "title": "Games Peaceniks Play",
+   "authors": [
+    "J. Peter Nixon"
+   ],
+   "department": "Ideas That Work",
+   "category": "Arts & Culture",
+   "leaf": 33,
+   "topics": [
+    "Youth, Students & Schools",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Michelle Alexander"
+   ],
+   "summary": "New cooperative board and computer games teach children and adults negotiation and peacemaking skills."
+  },
+  {
+   "title": "How \"They\" See \"Us\"",
+   "authors": [
+    "Julie Morrissey",
+    "William Arkin"
+   ],
+   "department": "Research & Analysis",
+   "category": "Features",
+   "leaf": 35,
+   "topics": [
+    "Peace Movement Strategy",
+    "Grassroots Activism",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "Military writings often portray peace activists as crusaders, criminals, crazies or instruments of Moscow."
+  },
+  {
+   "title": "Losing an Editor, Winning Awards",
+   "authors": [],
+   "department": "",
+   "category": "Editor's Notes",
+   "leaf": 38,
+   "topics": [
+    "Press & Television"
+   ],
+   "people": [],
+   "summary": "The magazine bids farewell to senior editor Robert Schaeffer and reports three design awards for its covers."
+  },
+  {
+   "title": "Books and Videos",
+   "authors": [
+    "Robert Schaeffer",
+    "Elise Holland",
+    "J. Peter Nixon"
+   ],
+   "department": "Resources",
+   "category": "Books & Reviews",
+   "leaf": 40,
+   "topics": [
+    "Military Budget & Economy",
+    "Star Wars & Missile Defense",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Melissa Everett"
+   ],
+   "summary": "Reviews of works on military spending and cities, Star Wars, defense-industry defectors, ethical shopping and a public opinion video."
+  },
+  {
+   "title": "Calendar",
+   "authors": [
+    "Archer Maness"
+   ],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 42,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Selected actions, lectures and workshops for March and April."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Elliott Negin",
+   "role": "Editor"
+  },
+  {
+   "name": "Donna Eberwine",
+   "role": "Senior Editor"
+  },
+  {
+   "name": "Joergen Dragsdahl",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Renata Rizzo-Harvi",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Robert Schaeffer",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "William Arkin",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Geoffrey Aronson",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Elise Holland",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "David Lewis",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Julie Morrissey",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "J. Peter Nixon",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Paul Routledge",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "William Triplett",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Archer Maness",
+   "role": "Intern"
+  },
+  {
+   "name": "Elliott Negin",
+   "role": "Art Director"
+  },
+  {
+   "name": "Ruth Reeder",
+   "role": "Associate Art Director"
+  },
+  {
+   "name": "Richard Healey",
+   "role": "Executive Director"
+  },
+  {
+   "name": "Leah Perry",
+   "role": "Business Manager"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "Gwen Missouri",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

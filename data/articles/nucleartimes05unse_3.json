@@ -1,0 +1,515 @@
+{
+ "item": "nucleartimes05unse_3",
+ "cover": "An Oscar for Peace",
+ "about": "The cover profiles filmmaker Vivienne Verdon-Roe, whose documentary on women and the nuclear threat won an Academy Award. Other pieces cover the Sierra Club's vote on disarmament work, women's peace organizations, peace poster design, framing language and INF treaty prospects.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 3,
+   "topics": [
+    "Peace Movement Strategy",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Ed Glennon",
+    "David Cortright"
+   ],
+   "summary": "Readers discuss arms control versus disarmament language, movement focus, candid coverage of peace leaders and Soviet compliance."
+  },
+  {
+   "title": "Shooting in the Dark",
+   "authors": [
+    "Jennifer Scarlott"
+   ],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Robert Sims",
+    "John Kerry"
+   ],
+   "summary": "An American Physical Society panel casts serious doubt on the feasibility of Star Wars laser and particle beam weapons."
+  },
+  {
+   "title": "Nuclear Classroom",
+   "authors": [
+    "Scott Ridley"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 7,
+   "topics": [
+    "Youth, Students & Schools",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Celina Samuels",
+    "Eric Chivian",
+    "Roberta Snow"
+   ],
+   "summary": "A high school student organizes a New England conference where teenagers discuss growing up with the nuclear threat."
+  },
+  {
+   "title": "Taking Credit",
+   "authors": [
+    "Elliott Negin"
+   ],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 8,
+   "topics": [
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Kenneth Adelman"
+   ],
+   "summary": "The arms control agency director tells students the United States rejects a Soviet proposal because of who would get credit."
+  },
+  {
+   "title": "Strategy for 1988 Elections",
+   "authors": [
+    "Chris Riddiough"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 8,
+   "topics": [
+    "Elections & Politics",
+    "Military Budget & Economy",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "A World Policy Institute analysis urges alternative security ideas for the 1988 campaign, challenging deterrence and heavy military spending."
+  },
+  {
+   "title": "Peace Up, Defense Stocks Down",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 9,
+   "topics": [
+    "Military Budget & Economy",
+    "Labor & Business",
+    "Star Wars & Missile Defense"
+   ],
+   "people": [],
+   "summary": "Prospects for arms reductions depress defense stocks, though contractor profits remain high and California dominates Star Wars research money."
+  },
+  {
+   "title": "Gorbachev Out-Polls Reagan",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "Dispatches",
+   "category": "International News",
+   "leaf": 9,
+   "topics": [
+    "Europe",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Mikhail Gorbachev",
+    "Ronald Reagan"
+   ],
+   "summary": "Polls show Western Europeans trusting Gorbachev over Reagan as a force for peace."
+  },
+  {
+   "title": "Strange Bedfellows: Will Reagan Need the Peace Movement to Get an INF Treaty Past the Senate?",
+   "authors": [
+    "David Lewis"
+   ],
+   "department": "The Nation",
+   "category": "National News",
+   "leaf": 10,
+   "topics": [
+    "Arms Control & Treaties",
+    "Congress & Lobbying",
+    "Missile Deployment in Europe"
+   ],
+   "people": [
+    "Ronald Reagan"
+   ],
+   "summary": "Ratifying a treaty on medium-range missiles may require Reagan to rely on support from peace and arms control advocates."
+  },
+  {
+   "title": "The Ultimate Threat to the Environment?",
+   "authors": [
+    "Jeff Johnson"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 11,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "David Brower"
+   ],
+   "summary": "As Sierra Club members vote on funding antinuclear work, environmentalists debate how far to join disarmament campaigns."
+  },
+  {
+   "title": "A Passion for Facts",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 15,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Women & Peace"
+   ],
+   "people": [
+    "Vivienne Verdon-Roe"
+   ],
+   "summary": "Vivienne Verdon-Roe went from Freeze volunteer with no film experience to Academy Award-winning documentary maker in five years."
+  },
+  {
+   "title": "Women's Work",
+   "authors": [
+    "Renata Rizzo-Harvi"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 18,
+   "topics": [
+    "Women & Peace",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Patricia Schroeder",
+    "Nina Solarz",
+    "Leslie Cagan"
+   ],
+   "summary": "Women's peace organizations challenge their exclusion from military and foreign policy decisions and debate their distinct role."
+  },
+  {
+   "title": "Designing for Peace",
+   "authors": [
+    "Yusaku Kamekura"
+   ],
+   "department": "",
+   "category": "Arts & Culture",
+   "leaf": 39,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Yusaku Kamekura"
+   ],
+   "summary": "Japan's leading graphic designer discusses what makes a peace poster work and the Hiroshima Appeals campaign."
+  },
+  {
+   "title": "Reframing the Debate: The Struggle for Peace and Disarmament",
+   "authors": [
+    "William A. Gamson"
+   ],
+   "department": "Research & Analysis",
+   "category": "Features",
+   "leaf": 42,
+   "topics": [
+    "Peace Movement Strategy",
+    "Press & Television",
+    "Star Wars & Missile Defense"
+   ],
+   "people": [],
+   "summary": "A sociologist argues the movement must contest official language and frames, warning against surrendering terms like Star Wars."
+  },
+  {
+   "title": "Going Nuclear",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "Books",
+   "category": "Books & Reviews",
+   "leaf": 46,
+   "topics": [
+    "Proliferation"
+   ],
+   "people": [
+    "Leonard Spector"
+   ],
+   "summary": "A review of Leonard Spector's survey of countries seeking nuclear weapons and the weakness of superpower curbs."
+  },
+  {
+   "title": "Short Book Reviews",
+   "authors": [
+    "Robert Schaeffer",
+    "Leon Tune"
+   ],
+   "department": "Books",
+   "category": "Books & Reviews",
+   "leaf": 46,
+   "topics": [
+    "Arms Control & Treaties",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Ronald Powaski",
+    "Morton Halperin"
+   ],
+   "summary": "Brief reviews cover March to Armageddon, Nuclear Fallacy and Nuclear Voices."
+  },
+  {
+   "title": "Network: Organization News and Comment",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 48,
+   "topics": [
+    "Peace Movement Strategy",
+    "Central America",
+    "Women & Peace"
+   ],
+   "people": [
+    "Eleanor Milroy",
+    "Dee Rowland"
+   ],
+   "summary": "Peace groups report on contra aid lobbying, 1988 election work, nurses, a Utah Peace Links activist and more."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 54,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Selected actions, lectures and workshops for July, August and early September."
+  },
+  {
+   "title": "ABC's Walter Rodgers: Maverick in Moscow",
+   "authors": [
+    "David M. Rubin"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 22,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Walter Rodgers"
+   ],
+   "summary": "ABC's Moscow correspondent stands apart from network rivals with sharper, more skeptical and feature-rich reporting."
+  },
+  {
+   "title": "Medium-Range Missiles and the Media: Roundup on Press Coverage of INF",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 24,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties",
+    "Missile Deployment in Europe"
+   ],
+   "people": [
+    "John Steinbruner",
+    "Frederick Kroesen"
+   ],
+   "summary": "Military, academic and political figures assess what the press misses in covering the Euromissile negotiations."
+  },
+  {
+   "title": "Samuel Rachlin's Russia: Reporting from the Bottom Up",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 27,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Samuel Rachlin"
+   ],
+   "summary": "A Danish correspondent's intimate portraits of ordinary Soviet life draw interest from American networks."
+  },
+  {
+   "title": "Is Defense Reporting a Martial Art?",
+   "authors": [
+    "George Perkovich"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 28,
+   "topics": [
+    "Press & Television"
+   ],
+   "people": [
+    "Bernard Trainor",
+    "Max Frankel"
+   ],
+   "summary": "The New York Times and Chicago Tribune have hired retired military officers as reporters, raising questions of independence."
+  },
+  {
+   "title": "Just Another Atomic Anniversary",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 30,
+   "topics": [
+    "Press & Television",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Harry Truman"
+   ],
+   "summary": "Journalists rarely question the claim that atomic bombing saved huge numbers of American lives, despite contrary documentary evidence."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Elliott Negin",
+   "role": "Editor"
+  },
+  {
+   "name": "Robert Schaeffer",
+   "role": "Senior Editor"
+  },
+  {
+   "name": "Christine Riddiough",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Renata Rizzo-Harvi",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "William A. Gamson",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Jeff Johnson",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Yusaku Kamekura",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "David Lewis",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Scott Ridley",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Jennifer Scarlott",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Robert Richie",
+   "role": "Intern"
+  },
+  {
+   "name": "Leon Tune",
+   "role": "Intern"
+  },
+  {
+   "name": "Elliott Negin",
+   "role": "Art Director"
+  },
+  {
+   "name": "Ellen Cohen",
+   "role": "Design Consultant"
+  },
+  {
+   "name": "Richard Healey",
+   "role": "Executive Director"
+  },
+  {
+   "name": "Christine Riddiough",
+   "role": "Business Manager"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

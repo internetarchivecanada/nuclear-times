@@ -1,0 +1,350 @@
+{
+ "item": "nucleartimes02unse_2",
+ "cover": "We Need A Common Voice",
+ "about": "This June 1984 issue features Randy Kehler's call for movement unity, the push for nuclear moratoria, citizen-to-citizen contact with Soviets and Campaign Report '84 on convention delegates, Jesse Jackson and key races.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Elections & Politics",
+    "Peace Movement Strategy",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Jesse Jackson",
+    "Gary Hart"
+   ],
+   "summary": "Readers criticize coverage of Jackson and Hart, discuss the white train and poll questions on accidental nuclear war."
+  },
+  {
+   "title": "Alarming Statistics",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [],
+   "summary": "Rising numbers of false attack alerts and missile display conferences at NORAD raise concern."
+  },
+  {
+   "title": "Rather Switch Than Fight",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 3,
+   "topics": [
+    "Labor & Business",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Tony Mullaney",
+    "Nicholas Mavroules"
+   ],
+   "summary": "Economic conversion from military to civilian production gains attention ahead of an international conference."
+  },
+  {
+   "title": "Book 'Em Danno",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Grassroots Activism",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Velma Santos"
+   ],
+   "summary": "Maui County's nuclear free zone runs into conflict with the Navy over nuclear-powered ships in local waters."
+  },
+  {
+   "title": "Homeporting",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Seattle activists win a mixed victory when the Navy chooses nearby Everett for a new carrier battle group."
+  },
+  {
+   "title": "Big Ban On Campus",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Proliferation",
+    "Youth, Students & Schools"
+   ],
+   "people": [],
+   "summary": "Regulators move to get weapons-grade uranium out of university research reactors over theft and bomb concerns."
+  },
+  {
+   "title": "Women At The Top",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Women & Peace",
+    "Congress & Lobbying"
+   ],
+   "people": [],
+   "summary": "Organizers plan the first National Women's Conference on Preventing Nuclear War in Washington this September."
+  },
+  {
+   "title": "Plant Suits",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Weapons Production & Waste",
+    "Labor & Business",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "LeRoy Krumback"
+   ],
+   "summary": "Court and commission rulings on nuclear weapons plants include a finding that permitted radiation levels killed a worker."
+  },
+  {
+   "title": "Blueprints",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "Blueprints",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "A column on research groups' alternatives and critiques, including analysis of Reagan's ballistic missile defense plans."
+  },
+  {
+   "title": "\"Quick\" End To The Arms Race?",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Nuclear Freeze",
+    "Congress & Lobbying",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Paul Warnke",
+    "Thomas Downey"
+   ],
+   "summary": "Congressional moratorium proposals gain support while some allies question their wisdom and constitutional fit."
+  },
+  {
+   "title": "The Nuclear North",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 7,
+   "topics": [
+    "Europe",
+    "Nuclear Weapons & Delivery Systems",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "A new U.S. naval strategy militarizes North Atlantic nations, prompting activists to build a regional network."
+  },
+  {
+   "title": "We Need A Common Voice",
+   "authors": [
+    "Randy Kehler"
+   ],
+   "department": "",
+   "category": "Opinion & Commentary",
+   "leaf": 8,
+   "topics": [
+    "Peace Movement Strategy",
+    "Nuclear Freeze",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Randy Kehler"
+   ],
+   "summary": "The freeze campaign's coordinator argues that separate disarmament organizations must collaborate far more closely to succeed."
+  },
+  {
+   "title": "Citizens Back Detente From Below",
+   "authors": [
+    "Rima Shore"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 10,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Alexander Sakharov"
+   ],
+   "summary": "Exchanges, simulcasts and other citizen diplomacy bring Americans and Soviets together despite chilly official relations."
+  },
+  {
+   "title": "Human Chains",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 17,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Grassroots Activism",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "Carolyn Bninski"
+   ],
+   "summary": "Activists increasingly link hands in human chains as a visible, easy-to-join protest and outreach tool."
+  },
+  {
+   "title": "Activists Vie For Delegate Slots",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Campaign Report '84",
+   "category": "Movement & Organizing",
+   "leaf": 18,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Paul Zimmerman"
+   ],
+   "summary": "Freeze activists in both parties compete for delegate seats to carry arms control to the conventions."
+  },
+  {
+   "title": "Jackson Draws Peace Support",
+   "authors": [
+    "John Trinkl"
+   ],
+   "department": "Campaign Report '84",
+   "category": "National News",
+   "leaf": 19,
+   "topics": [
+    "Elections & Politics",
+    "Race & Social Justice",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Jesse Jackson",
+    "Howard Morland",
+    "Paul Mayer"
+   ],
+   "summary": "Jesse Jackson offers strong peace positions, yet many activists back others for practical reasons."
+  },
+  {
+   "title": "PACs Hit The Oregon Trail",
+   "authors": [
+    "Gordon Oliver"
+   ],
+   "department": "Campaign Report '84",
+   "category": "National News",
+   "leaf": 20,
+   "topics": [
+    "Elections & Politics",
+    "Congress & Lobbying",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Les AuCoin",
+    "Denny Smith",
+    "Robert Smith"
+   ],
+   "summary": "Arms control PACs target three Oregon House races, including defense of freeze advocate Les AuCoin."
+  },
+  {
+   "title": "Minnesota Canvass Pays Off",
+   "authors": [
+    "Karen Branan"
+   ],
+   "department": "Campaign Report '84",
+   "category": "Movement & Organizing",
+   "leaf": 21,
+   "topics": [
+    "Nuclear Freeze",
+    "Grassroots Activism",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Brad Abelow"
+   ],
+   "summary": "In one year the Minnesota Freeze Campaign built a large budget and supporter base through door-to-door canvassing."
+  },
+  {
+   "title": "Corps Kick Off",
+   "authors": [],
+   "department": "Campaign Report '84",
+   "category": "Movement & Organizing",
+   "leaf": 22,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Freeze",
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Katherine Magraw"
+   ],
+   "summary": "Freeze Voter '84 recruits volunteers to relocate and work on closely contested races."
+  },
+  {
+   "title": "Calendar",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 25,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience",
+    "Religion & Faith"
+   ],
+   "people": [],
+   "summary": "Listings of the atomic veterans tour, Peace Pentecost, white train actions and other late spring events."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 26,
+   "topics": [
+    "Peace Movement Strategy",
+    "Youth, Students & Schools",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "New books, parenting materials, directories and films for activists."
+  }
+ ],
+ "masthead": []
+}

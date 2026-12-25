@@ -1,0 +1,619 @@
+{
+ "item": "nucleartimes03unse_0",
+ "cover": "Looking Ahead: Test Ban, MX, a New Freeze and a March on Washington",
+ "about": "Takes stock after Reagan's reelection: plans for 1985 including a test ban drive and April march, the MX outlook, election and ballot results, and four views on movement strategy.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Peace Movement Strategy",
+    "Nuclear Power"
+   ],
+   "people": [],
+   "summary": "Readers argue over direct action, abolition, movement centralization and electromagnetic pollution."
+  },
+  {
+   "title": "Red Alert",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "International News",
+   "leaf": 2,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Michael Barnes"
+   ],
+   "summary": "Japanese reports reveal a brief unauthorized Soviet war alert after Reagan's joke about bombing Russia."
+  },
+  {
+   "title": "Lord Has Mercy",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 2,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Miles Lord",
+    "John LaForge",
+    "Barbara Katt"
+   ],
+   "summary": "Judge Miles Lord gives suspended sentences to two activists who damaged weapons computer parts."
+  },
+  {
+   "title": "The Bear Truth",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 2,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Jim Terr"
+   ],
+   "summary": "Photographer Jim Terr's calendar of ordinary Soviet and American people wins admirers across the political spectrum."
+  },
+  {
+   "title": "Things Are Tough All Over",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "International News",
+   "leaf": 2,
+   "topics": [
+    "Proliferation",
+    "Middle East & Africa",
+    "Asia & Pacific"
+   ],
+   "people": [
+    "Leonard Spector"
+   ],
+   "summary": "A Carnegie report finds 1984 a very bad year for nuclear proliferation."
+  },
+  {
+   "title": "Straphangers Strategy",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Media",
+   "leaf": 3,
+   "topics": [
+    "Press & Television",
+    "Youth, Students & Schools",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Patricia Brady"
+   ],
+   "summary": "Bus and subway ads about children's fear of nuclear war reach commuters in nearly thirty cities."
+  },
+  {
+   "title": "Getting Their Ollies",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Media",
+   "leaf": 3,
+   "topics": [
+    "Press & Television"
+   ],
+   "people": [
+    "Harry Belafonte",
+    "Thomas Powers"
+   ],
+   "summary": "The second Olive Branch Awards honor magazine coverage of the nuclear arms issue."
+  },
+  {
+   "title": "Rainbow Not Over",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 3,
+   "topics": [
+    "Race & Social Justice",
+    "Elections & Politics",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Jack O'Dell",
+    "Jesse Jackson"
+   ],
+   "summary": "Jesse Jackson's Rainbow Coalition incorporates and forms a peace caucus."
+  },
+  {
+   "title": "If I Had a Jackhammer",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Religion & Faith",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Carl Kabat",
+    "Paul Kabat",
+    "Helen Woodson"
+   ],
+   "summary": "Four Catholic activists take a jackhammer to a Minuteman missile silo in Missouri."
+  },
+  {
+   "title": "Statutory Rape",
+   "authors": [
+    "Cathy Cevoli",
+    "Agnieszka Fryszman",
+    "Alex Miller",
+    "Mordecai Specktor"
+   ],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Nuclear Testing",
+    "Human Rights",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Gordon Erspamer",
+    "Dorothy Legarreta"
+   ],
+   "summary": "A provision in the defense bill blocks radiation suits against private contractors over atomic tests."
+  },
+  {
+   "title": "The Cost of Star Wars",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "Blueprints",
+   "category": "Features",
+   "leaf": 4,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Military Budget & Economy",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Robert DeGrasse",
+    "Jeremy Stone"
+   ],
+   "summary": "Robert DeGrasse estimates the huge cost of missile defense; Jeremy Stone proposes congressional control over nuclear first use."
+  },
+  {
+   "title": "A March and Ban",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Nuclear Testing",
+    "Grassroots Activism",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Eric Fersht",
+    "Susan Pines",
+    "Raoul Rosenberg"
+   ],
+   "summary": "Coalitions plan a test ban campaign and an April mass march on Washington for 1985."
+  },
+  {
+   "title": "New Congress May Axe MX",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Congress & Lobbying",
+    "Nuclear Weapons & Delivery Systems",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Jay Rockefeller",
+    "Albert Gore"
+   ],
+   "summary": "Counting likely votes on the MX missile in the newly elected House and Senate."
+  },
+  {
+   "title": "Sticky Subject: Should Lobbyists Tackle Trident II?",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 7,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Congress & Lobbying",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Howard Morland",
+    "Christopher Paine"
+   ],
+   "summary": "The movement debates whether to mount a serious campaign against the Trident II missile."
+  },
+  {
+   "title": "Ribbon 'Round the Pentagon",
+   "authors": [
+    "Agnieszka Fryszman"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 7,
+   "topics": [
+    "Grassroots Activism",
+    "Women & Peace",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Justine Merritt"
+   ],
+   "summary": "Organizers plan to wrap the Pentagon in miles of peace ribbon for the fortieth Hiroshima anniversary."
+  },
+  {
+   "title": "Freeze to Debate Structure, Action",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "1985 Agenda",
+   "category": "Movement & Organizing",
+   "leaf": 8,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "The national Freeze Campaign will weigh membership structure, legislative strategy and contentious direct action proposals."
+  },
+  {
+   "title": "The Trucks of Our Fears",
+   "authors": [
+    "Sam Day"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 9,
+   "topics": [
+    "Weapons Production & Waste",
+    "Grassroots Activism",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Sam Day"
+   ],
+   "summary": "Nukewatch volunteers track unmarked trucks carrying nuclear warheads on interstate highways."
+  },
+  {
+   "title": "Wrap-Up",
+   "authors": [],
+   "department": "National",
+   "category": "National News",
+   "leaf": 9,
+   "topics": [
+    "Arms Control & Treaties",
+    "Labor & Business"
+   ],
+   "people": [],
+   "summary": "Brief news items on arms control, labor endorsements, awards, radiation standards and Plowshares actions."
+  },
+  {
+   "title": "Notes From Abroad",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "Notes From Abroad",
+   "category": "International News",
+   "leaf": 10,
+   "topics": [
+    "Asia & Pacific",
+    "Europe",
+    "Human Rights"
+   ],
+   "people": [
+    "Mahmut Dikerdem"
+   ],
+   "summary": "Palau keeps its nuclear-free constitution, plus news of a Pacific nuclear-free zone, Turkish peace prisoners and British Labor policy."
+  },
+  {
+   "title": "Election Lessons to Build On",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Campaign Report",
+   "category": "Features",
+   "leaf": 11,
+   "topics": [
+    "Elections & Politics",
+    "Peace Movement Strategy",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Paul Simon",
+    "Tom Harkin",
+    "Randy Kehler"
+   ],
+   "summary": "What Reagan's landslide and several arms control victories teach the movement."
+  },
+  {
+   "title": "Winning Propositions: Local Ballot Tests Taken",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "Campaign Report",
+   "category": "National News",
+   "leaf": 14,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "Kelly Hayes-Raitt",
+    "Albert Donnay"
+   ],
+   "summary": "Results of Jobs with Peace, nuclear free zone and freeze ballot measures."
+  },
+  {
+   "title": "More for Les",
+   "authors": [],
+   "department": "Campaign Report",
+   "category": "National News",
+   "leaf": 16,
+   "topics": [
+    "Congress & Lobbying",
+    "Military Budget & Economy",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Les Aspin"
+   ],
+   "summary": "Defense contractor political money flows to Les Aspin after his help saving the MX."
+  },
+  {
+   "title": "Cyanide Pills on Campus",
+   "authors": [],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 16,
+   "topics": [
+    "Youth, Students & Schools",
+    "Press & Television",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Jason Salzman"
+   ],
+   "summary": "Brown University students' vote to stockpile cyanide pills for nuclear war draws worldwide media attention."
+  },
+  {
+   "title": "Handy Dandy Across the Country",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Ideas That Work",
+   "category": "Arts & Culture",
+   "leaf": 16,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Grassroots Activism",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "William Gibson",
+    "Robert Teague"
+   ],
+   "summary": "Community readings of William Gibson's antinuclear play drew large audiences over Freeze Weekend."
+  },
+  {
+   "title": "Celebrate Diversity",
+   "authors": [
+    "Bruce Cronin"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 17,
+   "topics": [
+    "Peace Movement Strategy",
+    "Race & Social Justice"
+   ],
+   "people": [
+    "Randy Kehler"
+   ],
+   "summary": "Bruce Cronin argues for coalitions that respect many issues rather than a single-focus federation."
+  },
+  {
+   "title": "Centralization: Not a Dirty Word",
+   "authors": [
+    "Gordon Clark"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 17,
+   "topics": [
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Howard Ehrlich"
+   ],
+   "summary": "Gordon Clark argues that the paradox of unifying a decentralized movement must be solved."
+  },
+  {
+   "title": "Local Resistance",
+   "authors": [
+    "Albert Donnay"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 18,
+   "topics": [
+    "Peace Movement Strategy",
+    "Protest & Civil Disobedience",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Albert Donnay"
+   ],
+   "summary": "Albert Donnay urges civil disobedience and local resistance instead of a top-down national peace organization."
+  },
+  {
+   "title": "Build the Grassroots",
+   "authors": [
+    "John Rosen"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 18,
+   "topics": [
+    "Peace Movement Strategy",
+    "Grassroots Activism",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "John Rosen"
+   ],
+   "summary": "A Virginia organizer calls for moving national Freeze resources into local grassroots organizing."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 19,
+   "topics": [
+    "Arms Control & Treaties",
+    "Star Wars & Missile Defense",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Strobe Talbott"
+   ],
+   "summary": "Reviews of books, calendars, posters, software and other materials on arms control and peace."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "",
+   "category": "Resources & Calendar",
+   "leaf": 22,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Listing of peace events for December 1984 and early January 1985."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Lloyd Dangle",
+   "role": "Art Director"
+  },
+  {
+   "name": "Cynthia Kling-Jones",
+   "role": "Publisher"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Circulation/Advertising"
+  },
+  {
+   "name": "Agnieszka Fryszman",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

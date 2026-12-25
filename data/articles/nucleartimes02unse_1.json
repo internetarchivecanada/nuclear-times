@@ -1,0 +1,426 @@
+{
+ "item": "nucleartimes02unse_1",
+ "cover": "MX Battle Resumes In Congress",
+ "about": "This March 1984 issue covers the renewed MX fight and Pentagon budget, launches a Campaign Report '84 section on how arms issues are playing in the elections, and interviews Herbert Scoville.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Peace Movement Strategy",
+    "Elections & Politics",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Readers suggest new media tools for grassroots campaigns and react to the AVCO Plowshares trial."
+  },
+  {
+   "title": "Editor's Note",
+   "authors": [],
+   "department": "Editor's Note",
+   "category": "Editor's Notes",
+   "leaf": 1,
+   "topics": [
+    "Elections & Politics"
+   ],
+   "people": [],
+   "summary": "The magazine announces a redesigned cover, a Blueprints column and a monthly Campaign Report '84, while dropping the Kaplan and Friedman columns."
+  },
+  {
+   "title": "Postwar Fiction",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 2,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Whitley Strieber",
+    "James Kunetka"
+   ],
+   "summary": "Advance copies of Warday, a novel traveling through post-nuclear America, go out to antinuclear activists."
+  },
+  {
+   "title": "The Pope Speaks",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Media",
+   "leaf": 2,
+   "topics": [
+    "Press & Television",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Tony Schwartz"
+   ],
+   "summary": "The creator of the 1964 Daisy-style campaign commercial produces a new antinuclear radio spot."
+  },
+  {
+   "title": "Theater Nuclear Weapon",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 3,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Arthur Kopit"
+   ],
+   "summary": "Playwright Arthur Kopit's commissioned play about nuclear war heads to the Kennedy Center and Broadway."
+  },
+  {
+   "title": "Engineer Quits Weapons Work",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 3,
+   "topics": [
+    "Labor & Business",
+    "Protest & Civil Disobedience",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Mark Paquette"
+   ],
+   "summary": "A Honeywell engineer leaves his job over work on Pershing 2 guidance and turns to civil disobedience."
+  },
+  {
+   "title": "A \"History\" Lesson",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 3,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Religion & Faith",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Thomas Ambrogini"
+   ],
+   "summary": "Organizers build outreach and fundraising around showings of the film Stopping History."
+  },
+  {
+   "title": "Vets Join Test Ban Fight",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Nuclear Testing",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Atomic veterans exposed to 1950s testing are being drawn into the push for a comprehensive test ban."
+  },
+  {
+   "title": "Alarming Incident",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Civil Defense",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Thomas Nervine"
+   ],
+   "summary": "A mistaken attack warning leads an Allentown civil defense official to sound the city's sirens."
+  },
+  {
+   "title": "Blueprints",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "Blueprints",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Peace Movement Strategy",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Jerry Sanders",
+    "Frank von Hippel"
+   ],
+   "summary": "A new column surveys research projects designing alternatives to current nuclear policy, including minimal deterrence."
+  },
+  {
+   "title": "MX Fight Resumes On Hill",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Les Aspin"
+   ],
+   "summary": "MX opponents prepare to block new production money and rescind last year's funds as Congress takes up the missile again."
+  },
+  {
+   "title": "Blue Fridays And A \"Quick Freeze\"",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Campaign Plans",
+   "category": "Movement & Organizing",
+   "leaf": 6,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Randall Forsberg",
+    "Barbara Roche"
+   ],
+   "summary": "The freeze campaign plans monthly outreach days and a new legislative push for an immediate testing and deployment halt."
+  },
+  {
+   "title": "Reagan's Military Budget Attracts Bipartisan Foes",
+   "authors": [
+    "Jonathan King"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 7,
+   "topics": [
+    "Military Budget & Economy",
+    "Congress & Lobbying",
+    "Labor & Business"
+   ],
+   "people": [
+    "Stephen Daggett",
+    "William Roth",
+    "Gordon Adams"
+   ],
+   "summary": "Republican military reformers and arms control lobbyists find common ground against Pentagon waste and a soaring budget."
+  },
+  {
+   "title": "Notes From Abroad",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 9,
+   "topics": [
+    "Europe",
+    "Missile Deployment in Europe",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Pierre Trudeau",
+    "Olga Medvedkova"
+   ],
+   "summary": "News from the Netherlands, Britain, Canada, Greece and the Soviet Union on missiles, peace campaigns and repressed activists."
+  },
+  {
+   "title": "The New PAC On The Block",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Campaign Report '84",
+   "category": "Movement & Organizing",
+   "leaf": 10,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Freeze",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "William Curry"
+   ],
+   "summary": "Freeze Voter '84 builds a volunteer political action operation to endorse candidates and reach over a million voters."
+  },
+  {
+   "title": "Will Arms Issues Matter?",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Campaign Report '84",
+   "category": "National News",
+   "leaf": 11,
+   "topics": [
+    "Elections & Politics",
+    "Soviet Union & East-West Relations",
+    "Nuclear Freeze"
+   ],
+   "people": [],
+   "summary": "Opinion polls reveal contradictions about the freeze, Soviet trust and the gender gap, leaving many swing voters up for grabs."
+  },
+  {
+   "title": "Talking Straight To Movement?",
+   "authors": [],
+   "department": "Campaign Report '84",
+   "category": "National News",
+   "leaf": 17,
+   "topics": [
+    "Elections & Politics",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Walter Mondale"
+   ],
+   "summary": "Walter Mondale is the first candidate to meet a roundtable of national freeze and arms control groups."
+  },
+  {
+   "title": "In Search Of The Right Themes",
+   "authors": [],
+   "department": "Campaign Report '84",
+   "category": "Movement & Organizing",
+   "leaf": 17,
+   "topics": [
+    "Peace Movement Strategy",
+    "Press & Television",
+    "Elections & Politics"
+   ],
+   "people": [],
+   "summary": "Peace Media commissions polling to find the nuclear war and peace messages that move the public most."
+  },
+  {
+   "title": "Primary Lessons For Activists",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Campaign Report '84",
+   "category": "Movement & Organizing",
+   "leaf": 18,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Randall Forsberg"
+   ],
+   "summary": "Early caucuses and primaries offer peace groups lessons on raising nuclear issues with candidates."
+  },
+  {
+   "title": "California Dems Build Peace Platform",
+   "authors": [
+    "David Newdorf"
+   ],
+   "department": "Campaign Report '84",
+   "category": "National News",
+   "leaf": 19,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Freeze",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Patrick O'Heffernan"
+   ],
+   "summary": "California Democrats adopt a strongly antinuclear state platform expected to shape the national convention debate."
+  },
+  {
+   "title": "Activists Target Delegates",
+   "authors": [],
+   "department": "Campaign Report '84",
+   "category": "Movement & Organizing",
+   "leaf": 19,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Freeze organizers plan to identify delegates who will push arms control at both party conventions."
+  },
+  {
+   "title": "Movement Links Up With Registration Drives",
+   "authors": [],
+   "department": "Campaign Report '84",
+   "category": "Movement & Organizing",
+   "leaf": 19,
+   "topics": [
+    "Elections & Politics",
+    "Race & Social Justice",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Peace groups join voter registration efforts such as Project Vote."
+  },
+  {
+   "title": "Pentagon Christmas Tree",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "",
+   "category": "National News",
+   "leaf": 20,
+   "topics": [
+    "Military Budget & Economy",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "William Roth"
+   ],
+   "summary": "Senator William Roth decorates a tree with overpriced spare parts to dramatize Pentagon waste."
+  },
+  {
+   "title": "Inside View On The Arms Race: Herbert Scoville",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "",
+   "category": "Interviews",
+   "leaf": 21,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Arms Control & Treaties",
+    "Nuclear Testing"
+   ],
+   "people": [
+    "Herbert Scoville"
+   ],
+   "summary": "The former CIA and arms control official discusses the MX, test bans, nuclear winter and pressure for arms control."
+  },
+  {
+   "title": "Calendar",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 25,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience",
+    "Central America"
+   ],
+   "people": [],
+   "summary": "Listings for Central America Week, tax resistance, the white train speaking tour and other spring actions."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 26,
+   "topics": [
+    "Military Budget & Economy",
+    "Peace Movement Strategy",
+    "Youth, Students & Schools"
+   ],
+   "people": [],
+   "summary": "Handbooks and guides on the defense budget, military research, Reagan policy assumptions and Soviet children."
+  }
+ ],
+ "masthead": []
+}

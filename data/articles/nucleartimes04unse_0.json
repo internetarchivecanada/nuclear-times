@@ -1,0 +1,548 @@
+{
+ "item": "nucleartimes04unse_0",
+ "cover": "Advice for Activists: Shedding Light on Burn-out",
+ "about": "This January-February 1986 issue takes stock after the Geneva summit, the Nobel Prize for the physicians' movement and the Freeze Campaign's Chicago conference. It also covers activist burn-out, ABC's planned Amerika miniseries, and the case for making the 1986 Senate races a movement priority.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Peace Movement Strategy",
+    "Press & Television"
+   ],
+   "people": [],
+   "summary": "Readers debate Randy Kehler's case for patriotism and last issue's feature on the movement's use of free and paid media."
+  },
+  {
+   "title": "Star Wars: No Sequel",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 2,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "George Lucas",
+    "Richard Pollock"
+   ],
+   "summary": "A federal judge rejects Lucasfilm's bid to stop commercials using the Star Wars name for Reagan's missile defense program."
+  },
+  {
+   "title": "Planet Waves",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 2,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Joel Schatz"
+   ],
+   "summary": "Joel Schatz wins Commerce Department approval for a computer link to the Soviet Union and helps groups connect with Soviet counterparts."
+  },
+  {
+   "title": "No Synchronicity",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Sting"
+   ],
+   "summary": "A New York Times poll suggests Americans doubt that Russians love their children as much as Americans do."
+  },
+  {
+   "title": "Five Continent Video Initiative",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "International News",
+   "leaf": 3,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "A live five-continent satellite broadcast presents the Beyond War Award to a disarmament initiative led by six heads of state."
+  },
+  {
+   "title": "Campaign Results",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Sam Abbott",
+    "Patricia Axelrod"
+   ],
+   "summary": "Local election results on nuclear free zones, no-first-use policy and Navy homeports show a mix of movement wins and losses."
+  },
+  {
+   "title": "Boise Peace Quilters",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 4,
+   "topics": [
+    "Women & Peace",
+    "Soviet Union & East-West Relations",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Barbara Herbich"
+   ],
+   "summary": "Idaho quilters work with Soviet women on a quilt of American and Soviet children, intended for the Geneva arms talks site."
+  },
+  {
+   "title": "Twice In A Life Time",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Opinion & Commentary",
+   "leaf": 5,
+   "topics": [
+    "Nuclear Testing",
+    "Press & Television"
+   ],
+   "people": [],
+   "summary": "An old LIFE editorial dismissing a Soviet test moratorium as propaganda is quoted to show how little official arguments have changed."
+  },
+  {
+   "title": "The Bottom Line",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Military Budget & Economy",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Jobs with Peace organizes local hearings on how the federal budget affects cities, preparing the issue for 1986 elections and referendums."
+  },
+  {
+   "title": "New Research On The Soviet Military",
+   "authors": [
+    "Katherine Magraw"
+   ],
+   "department": "Blueprints",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Randall Forsberg",
+    "Michael MccGwire",
+    "William Arkin",
+    "David Holloway"
+   ],
+   "summary": "Independent researchers are preparing major studies of Soviet forces and doctrine, offering alternatives to U.S. government publications."
+  },
+  {
+   "title": "The New Nuclear Nations",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "Blueprints",
+   "category": "Books & Reviews",
+   "leaf": 6,
+   "topics": [
+    "Proliferation",
+    "Middle East & Africa",
+    "Asia & Pacific"
+   ],
+   "people": [
+    "Leonard Spector"
+   ],
+   "summary": "Leonard Spector's annual proliferation report finds several countries advancing toward weapons and describes a nuclear black market."
+  },
+  {
+   "title": "After The Summit: What Lies Ahead For The Movement",
+   "authors": [
+    "Jacqueline Orr",
+    "Greg Mitchell"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 8,
+   "topics": [
+    "Peace Movement Strategy",
+    "Arms Control & Treaties",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Howard Ris",
+    "Jane Gruenebaum"
+   ],
+   "summary": "Nearly two dozen movement leaders weigh public complacency, summit timing and Congress in the year ahead, most voicing cautious optimism."
+  },
+  {
+   "title": "Canadian Alliance Breaks New Ground",
+   "authors": [
+    "Robert Penner"
+   ],
+   "department": "National",
+   "category": "International News",
+   "leaf": 9,
+   "topics": [
+    "Grassroots Activism",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "William Arkin"
+   ],
+   "summary": "The organizer of a Toronto convention describes how more than 250 groups formed the Canadian Peace Alliance."
+  },
+  {
+   "title": "Despite Criticism, Peace Prize Boosts PSR",
+   "authors": [
+    "Alex Miller"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 10,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Press & Television",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Bernard Lown",
+    "Raoul Rosenberg"
+   ],
+   "summary": "The physicians' Nobel Peace Prize brings members, attention and new respect, despite editorial attacks on their Soviet partners."
+  },
+  {
+   "title": "PRO-Peace Marches Ahead, But Recruitment Lags",
+   "authors": [
+    "Joan Walsh"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 11,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "David Mixner",
+    "Leslie Cagan",
+    "Madonna"
+   ],
+   "summary": "Organizers of the cross-country Great Peace March have celebrity backing and Freeze endorsement but far fewer marchers than planned."
+  },
+  {
+   "title": "The Freeze Carries On",
+   "authors": [
+    "Beth Jackendoff"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 13,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Nancy Heskett",
+    "Jane Gruenebaum",
+    "Joe Sternlieb"
+   ],
+   "summary": "The Freeze Campaign's Chicago conference sets 1986 goals while divisions over focus, structure and civil disobedience persist."
+  },
+  {
+   "title": "The Russians Are Coming",
+   "authors": [
+    "Barbara Bedway"
+   ],
+   "department": "National",
+   "category": "Media",
+   "leaf": 15,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Donald Wrye",
+    "Betty Olson",
+    "Robert Jervis"
+   ],
+   "summary": "Peace groups and others object to Amerika, ABC's planned miniseries depicting the United States under Soviet occupation."
+  },
+  {
+   "title": "INFACT Puts Heat On G.E.",
+   "authors": [
+    "Jacqueline Orr"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 21,
+   "topics": [
+    "Labor & Business",
+    "Nuclear Weapons & Delivery Systems",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Nancy Cole"
+   ],
+   "summary": "INFACT, fresh from the Nestle boycott, targets General Electric to push it out of the nuclear weapons business."
+  },
+  {
+   "title": "2-4-1: Summit Up",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Ideas That Work",
+   "category": "Arts & Culture",
+   "leaf": 22,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Jim Punkre",
+    "Keith Haring"
+   ],
+   "summary": "Pennsylvania activists quickly produce a professional pop song and video urging Reagan and Gorbachev to negotiate seriously."
+  },
+  {
+   "title": "Shedding Light On Burn-out",
+   "authors": [
+    "Cathy Cevoli"
+   ],
+   "department": "Feature",
+   "category": "Features",
+   "leaf": 23,
+   "topics": [
+    "Peace Movement Strategy",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Randy Kehler",
+    "Joe Sternlieb",
+    "Carolyn Cottom"
+   ],
+   "summary": "First of two parts on activist exhaustion: its symptoms and causes, and how organizers are learning to recover and pace themselves."
+  },
+  {
+   "title": "Tracking Space Weapons",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "Star Struck",
+   "category": "National News",
+   "leaf": 26,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Nuclear Testing"
+   ],
+   "people": [],
+   "summary": "A highly touted nuclear-pumped X-ray laser test is now being called a failure, setting off a scandal and funding cuts."
+  },
+  {
+   "title": "1986: Capture The Senate",
+   "authors": [
+    "Chip Reynolds"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 27,
+   "topics": [
+    "Elections & Politics",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Jesse Helms"
+   ],
+   "summary": "Freeze Voter's director argues the movement must make defeating the Senate class of 1980 its top electoral priority."
+  },
+  {
+   "title": "1988: Sweep The Country",
+   "authors": [
+    "David Schmidt"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 28,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism",
+    "Nuclear Freeze"
+   ],
+   "people": [],
+   "summary": "Proposes a coordinated national referendum on the arms race in 1988, building on the success of the freeze votes."
+  },
+  {
+   "title": "Notes From Abroad",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "Notes From Abroad",
+   "category": "International News",
+   "leaf": 30,
+   "topics": [
+    "Europe",
+    "Star Wars & Missile Defense",
+    "Missile Deployment in Europe"
+   ],
+   "people": [
+    "E.P. Thompson",
+    "Gene LaRocque"
+   ],
+   "summary": "European peace movements confront Star Wars, Dutch and Belgian missile decisions, renewed demonstrations and nuclear-armed port calls."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 31,
+   "topics": [
+    "Grassroots Activism",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [],
+   "summary": "Reviews and listings of new books and materials, including an antinuclear literary anthology and a peace resource book."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 34,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "National and state events for January and February, including exhibits, contests, conferences and actions."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Richard Healey",
+   "role": "Executive Director"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Meg Richichi",
+   "role": "Art Director"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Publisher"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Circulation/Advertising"
+  },
+  {
+   "name": "Charles de Kay",
+   "role": "Intern"
+  },
+  {
+   "name": "Francine Meyer",
+   "role": "Intern"
+  },
+  {
+   "name": "Jacqueline Orr",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

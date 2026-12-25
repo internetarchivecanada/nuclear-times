@@ -1,0 +1,752 @@
+{
+ "item": "nucleartimes06unse_0",
+ "cover": "A Peace Candidate?",
+ "about": "The January/February 1988 issue weighs how peace groups should approach the presidential election and whether civil disobedience works, alongside the INF Treaty aftermath, Pakistan's bomb program, deterrence theory, common security, and an insert on press coverage.",
+ "articles": [
+  {
+   "title": "Out of the Gate",
+   "authors": [
+    "Richard Healey"
+   ],
+   "department": "Behind the Lines",
+   "category": "Opinion & Commentary",
+   "leaf": 3,
+   "topics": [
+    "Grassroots Activism",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "William Sloane Coffin"
+   ],
+   "summary": "The magazine's executive director reports from the first SANE/FREEZE congress and weighs the organizational and political challenges facing the merged group."
+  },
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 4,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "Readers debate Soviet military spending figures, alternative television projects, and the previous issue's coverage of naval nuclear disarmament."
+  },
+  {
+   "title": "War on War Toys Heats Up",
+   "authors": [
+    "Elliott Negin"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 6,
+   "topics": [
+    "Grassroots Activism",
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Jerry Rubin",
+    "Michelle Phillips"
+   ],
+   "summary": "Campaigns against toy weapons gain ground as California cities vote to restrict replica guns and protests spread around the holiday shopping season."
+  },
+  {
+   "title": "Palau Ends Atom-Arms Ban",
+   "authors": [
+    "Michael Bedford"
+   ],
+   "department": "Dispatches",
+   "category": "International News",
+   "leaf": 7,
+   "topics": [
+    "Asia & Pacific",
+    "Nuclear Weapons & Delivery Systems",
+    "Human Rights"
+   ],
+   "people": [
+    "Lazarus Salii"
+   ],
+   "summary": "Palauan voters drop their constitution's anti-nuclear clause to clear a military compact with the United States, amid legal challenges and violence."
+  },
+  {
+   "title": "Selling Russkies",
+   "authors": [
+    "Miranda Spencer"
+   ],
+   "department": "Dispatches",
+   "category": "Arts & Culture",
+   "leaf": 8,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Josh Baran"
+   ],
+   "summary": "A film distributor courts peace groups to promote a movie about friendship between American boys and a stranded Soviet sailor."
+  },
+  {
+   "title": "China & the INF Treaty",
+   "authors": [
+    "Kari Huus"
+   ],
+   "department": "Dispatches",
+   "category": "International News",
+   "leaf": 9,
+   "topics": [
+    "Asia & Pacific",
+    "Arms Control & Treaties",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Qian Qichen"
+   ],
+   "summary": "An assessment of how China's nuclear policy and military modernization might respond to the superpowers removing intermediate-range missiles."
+  },
+  {
+   "title": "Fast Talk",
+   "authors": [
+    "Bruce Durward"
+   ],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 10,
+   "topics": [
+    "Grassroots Activism",
+    "Science, Medicine & Environment"
+   ],
+   "people": [],
+   "summary": "PeaceNet links with Britain's GreenNet, giving disarmament activists in many countries a quick way to share information by computer."
+  },
+  {
+   "title": "Pakistan's Bomb and Congress",
+   "authors": [
+    "Geoffrey Aronson"
+   ],
+   "department": "Congress",
+   "category": "National News",
+   "leaf": 11,
+   "topics": [
+    "Proliferation",
+    "Congress & Lobbying",
+    "Asia & Pacific"
+   ],
+   "people": [
+    "John Glenn",
+    "Stephen Solarz"
+   ],
+   "summary": "Despite evidence that Pakistan is building a bomb, Congress hesitates to cut aid because of the country's role in supporting Afghan guerrillas."
+  },
+  {
+   "title": "The Tell-Tale Heart",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "Public Opinion",
+   "category": "National News",
+   "leaf": 14,
+   "topics": [
+    "Elections & Politics",
+    "Soviet Union & East-West Relations",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Stanley Greenberg"
+   ],
+   "summary": "Pollster Stanley Greenberg uses focus groups to learn how voters feel about the Soviet Union, military spending and Star Wars."
+  },
+  {
+   "title": "A Peace Candidate?",
+   "authors": [
+    "Donna Eberwine"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 16,
+   "topics": [
+    "Elections & Politics",
+    "Peace Movement Strategy",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Jesse Jackson",
+    "Albert Gore",
+    "Richard Gephardt"
+   ],
+   "summary": "Peace groups choose between backing a candidate and building influence across campaigns as the 1988 presidential race takes shape."
+  },
+  {
+   "title": "12 on Defense",
+   "authors": [],
+   "department": "",
+   "category": "Features",
+   "leaf": 17,
+   "topics": [
+    "Elections & Politics",
+    "Arms Control & Treaties",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "George Bush",
+    "Michael Dukakis",
+    "Jesse Jackson",
+    "Robert Dole"
+   ],
+   "summary": "A rundown of where the twelve Democratic and Republican presidential hopefuls stand on defense and arms control."
+  },
+  {
+   "title": "The Long & Winding Road to Atlanta",
+   "authors": [
+    "Christine Riddiough"
+   ],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 20,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "A guide to becoming a national convention delegate and the training that peace groups offer activists who want to try."
+  },
+  {
+   "title": "Acts of Conscience",
+   "authors": [
+    "Mel Friedman"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 21,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Peace Movement Strategy",
+    "Nuclear Testing"
+   ],
+   "people": [
+    "Brian Willson"
+   ],
+   "summary": "A survey of civil disobedience campaigns in several states asks whether acts rooted in conviction are also effective political strategy."
+  },
+  {
+   "title": "Reporting the Other by Denying the Self",
+   "authors": [
+    "Robert Karl Manoff"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 26,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "A close reading of news photos and stories shows how American coverage casts Soviet life as alien and leaves assumptions about ourselves unexamined."
+  },
+  {
+   "title": "Arms Control Questions for the Campaign Trail",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 29,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Strobe Talbott",
+    "Walter Pincus"
+   ],
+   "summary": "National security reporters propose the questions they would put to presidential candidates, drawn from interviews by Michele Flournoy."
+  },
+  {
+   "title": "Human Rights Reporting: Letting Nations Off the Hook",
+   "authors": [
+    "Miranda Spencer"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 31,
+   "topics": [
+    "Press & Television",
+    "Human Rights"
+   ],
+   "people": [],
+   "summary": "Many news outlets ignored or slanted Amnesty International's annual report, often turning a global survey into a story about one country."
+  },
+  {
+   "title": "Reporters' Views on SDI and Nuclear War",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 33,
+   "topics": [
+    "Press & Television",
+    "Star Wars & Missile Defense",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "National security correspondents answer further questions about Star Wars and the chances of nuclear war between the superpowers."
+  },
+  {
+   "title": "Summit Survey: Forty Ways to Frame an Agreement",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 35,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Ronald Reagan",
+    "Mikhail Gorbachev"
+   ],
+   "summary": "A chart compares how forty news organizations framed the first day of the Washington summit and the signing of the INF Treaty."
+  },
+  {
+   "title": "Deadline Letters",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Letters",
+   "leaf": 36,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "David Rubin"
+   ],
+   "summary": "A CBS response disputes an earlier critique of the network's coverage of the September 1987 agreement on an INF deal."
+  },
+  {
+   "title": "Does Deterrence Work?",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "Research and Analysis",
+   "category": "Features",
+   "leaf": 45,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Nuclear War & Its Effects",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Richard Lebow",
+    "Robert Jervis",
+    "Janice Stein",
+    "Richard Betts"
+   ],
+   "summary": "Scholars argue that psychological pressures on leaders undermine deterrence theory, while defenders say it still works and has no substitute."
+  },
+  {
+   "title": "Protective Defense",
+   "authors": [
+    "Dietrich Fischer"
+   ],
+   "department": "",
+   "category": "Opinion & Commentary",
+   "leaf": 47,
+   "topics": [
+    "Peace Movement Strategy",
+    "Europe",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [],
+   "summary": "Fischer argues that a purely defensive military posture would improve security for all nations and offers the peace movement a positive alternative."
+  },
+  {
+   "title": "Pedal Politics",
+   "authors": [
+    "Donna Eberwine"
+   ],
+   "department": "Alternative Security",
+   "category": "Movement & Organizing",
+   "leaf": 49,
+   "topics": [
+    "Youth, Students & Schools",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Dominic Kulik",
+    "David Yaskulka"
+   ],
+   "summary": "Two Williams College graduates tour campuses by bicycle, promoting common security, nonviolent defense and student-run courses."
+  },
+  {
+   "title": "A Critique of Common Security",
+   "authors": [
+    "Christine Wing"
+   ],
+   "department": "",
+   "category": "Opinion & Commentary",
+   "leaf": 50,
+   "topics": [
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Wing contends that the common security idea is too broad and politically ungrounded to guide the disarmament movement."
+  },
+  {
+   "title": "Corn Flakes and Pershings",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "Public Opinion",
+   "category": "National News",
+   "leaf": 53,
+   "topics": [
+    "Elections & Politics",
+    "Press & Television"
+   ],
+   "people": [
+    "Stanley Greenberg"
+   ],
+   "summary": "A sidebar explains how pollsters borrowed advertising focus groups to probe voter attitudes on nuclear war and the Soviet Union."
+  },
+  {
+   "title": "Hope in Hard Times",
+   "authors": [
+    "Elliott Negin"
+   ],
+   "department": "Books",
+   "category": "Books & Reviews",
+   "leaf": 54,
+   "topics": [
+    "Grassroots Activism",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Paul Rogat Loeb"
+   ],
+   "summary": "A favorable review of Paul Loeb's portraits of local peace activists and the obstacles they face in the Reagan era."
+  },
+  {
+   "title": "Conventional Deterrence",
+   "authors": [
+    "Nancy Latham"
+   ],
+   "department": "Books",
+   "category": "Books & Reviews",
+   "leaf": 54,
+   "topics": [
+    "Europe",
+    "Military Intervention & War"
+   ],
+   "people": [
+    "John Mearsheimer"
+   ],
+   "summary": "A review of Mearsheimer's study of what would lead the Warsaw Pact to attack in Europe, beyond simple weapons counts."
+  },
+  {
+   "title": "Ban the Bomb: A History of SANE, 1957-85",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "Books",
+   "category": "Books & Reviews",
+   "leaf": 54,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Milton Katz"
+   ],
+   "summary": "A review finds Milton Katz's history of SANE solid on description but reluctant to analyze the organization's disputes and effectiveness."
+  },
+  {
+   "title": "SANE/FREEZE: Making the International Connection",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 55,
+   "topics": [
+    "Grassroots Activism",
+    "Soviet Union & East-West Relations",
+    "Europe"
+   ],
+   "people": [
+    "David Cortright",
+    "Cora Weiss",
+    "Carolyn Cottom",
+    "Bob Musil"
+   ],
+   "summary": "Leaders of the merged group travel to Europe and the Soviet Union to build a stronger international focus."
+  },
+  {
+   "title": "Soviet Architects Tour the United States",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 56,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Yuri Platonov"
+   ],
+   "summary": "Architects/Designers/Planners for Social Responsibility hosts a Soviet delegation, ending with an exchange agreement between the two groups."
+  },
+  {
+   "title": "News from Western Europe",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 56,
+   "topics": [
+    "Europe",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "The American Friends Service Committee shares a joint statement by European peace groups welcoming the agreement on medium-range missiles."
+  },
+  {
+   "title": "Coalition Targets the Trident D-5 Missile",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 57,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Congress & Lobbying",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Patricia Schroeder"
+   ],
+   "summary": "A coalition plans to limit the number of Trident II missiles and warheads, arguing that first-strike capability matters for arms control."
+  },
+  {
+   "title": "PSR: The Work Goes On",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 58,
+   "topics": [
+    "Arms Control & Treaties",
+    "Nuclear Testing",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Maureen Thornton"
+   ],
+   "summary": "Physicians for Social Responsibility looks past the INF Treaty to a test ban and deeper cuts, and names a new executive director."
+  },
+  {
+   "title": "Historic U.S.-Soviet Education Agreement Announced",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 58,
+   "topics": [
+    "Youth, Students & Schools",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Alan Shapiro"
+   ],
+   "summary": "Educators for Social Responsibility signs a cooperation pact with the Soviet education ministry on materials, exchanges and summer camps."
+  },
+  {
+   "title": "Peace Links with Soviet Women",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 59,
+   "topics": [
+    "Women & Peace",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Betty Bumpers"
+   ],
+   "summary": "A Peace Links delegation, including wives of members of Congress, visits the Soviet Union and agrees to further cooperation with Soviet women."
+  },
+  {
+   "title": "Women, Democracy and Disarmament",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 59,
+   "topics": [
+    "Women & Peace",
+    "Elections & Politics",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Calien Lewis",
+    "Helen Caldicott"
+   ],
+   "summary": "WAND previews its Los Angeles membership conference, meant to prepare activists for the 1988 elections."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 61,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Listings of peace-related talks, conferences and broadcasts around the country for early 1988."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Elliott Negin",
+   "role": "Editor"
+  },
+  {
+   "name": "Robert Schaeffer",
+   "role": "Senior Editor"
+  },
+  {
+   "name": "Donna Eberwine",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Christine Riddiough",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Corrina Gardner",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Renata Rizzo-Harvi",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Geoffrey Aronson",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Michael Bedford",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Dietrich Fischer",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Mel Friedman",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Kari Huus",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Miranda Spencer",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Christine Wing",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Bruce Durward",
+   "role": "Intern"
+  },
+  {
+   "name": "Lori A. Pellnitz",
+   "role": "Intern"
+  },
+  {
+   "name": "Elliott Negin",
+   "role": "Art Director"
+  },
+  {
+   "name": "Ellen Cohen",
+   "role": "Design Consultant"
+  },
+  {
+   "name": "Ruth Reeder",
+   "role": "Production Assistant"
+  },
+  {
+   "name": "Richard Healey",
+   "role": "Executive Director"
+  },
+  {
+   "name": "Leah Perry",
+   "role": "Business Manager"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "Nancy Latham",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

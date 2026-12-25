@@ -1,0 +1,413 @@
+{
+ "item": "nucleartimes01unse_4",
+ "cover": "Direct Action Has Its Day",
+ "about": "June 1983 focuses on nonviolent direct action, from the Livermore blockade to Trident train and Honeywell protests, with the Catholic bishops' final letter, an E.P. Thompson interview and a jailed Soviet activist.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Race & Social Justice",
+    "Elections & Politics",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Robert Roth",
+    "Renee Tajima",
+    "Rustum Roy"
+   ],
+   "summary": "Readers raise Mondale's first-use stance, neglect of Japanese and Third World atomic victims, economics and other points."
+  },
+  {
+   "title": "Early Warnings",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Youth, Students & Schools",
+    "Press & Television",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Derek Bok",
+    "Kanji Kuramoto",
+    "Berkley Bedell"
+   ],
+   "summary": "Short items on a Harvard nuclear book and curricula, missile countdown posters, American hibakusha and an Iowa peace group."
+  },
+  {
+   "title": "Direct Action Has Its Day",
+   "authors": [
+    "Tim Redmond"
+   ],
+   "department": "Cover",
+   "category": "Features",
+   "leaf": 7,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Weapons Production & Waste",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "The Livermore Action Group prepares a mass blockade of the weapons laboratory amid debate over civil disobedience and next steps."
+  },
+  {
+   "title": "Stopping Trident on Its Tracks",
+   "authors": [
+    "Simeon Dreyfuss"
+   ],
+   "department": "From Amarillo to Bangor",
+   "category": "Movement & Organizing",
+   "leaf": 9,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Nuclear Weapons & Delivery Systems",
+    "Weapons Production & Waste"
+   ],
+   "people": [
+    "Shelley Douglass"
+   ],
+   "summary": "Ground Zero activists near the Bangor submarine base resist warhead trains and the Trident system with patient nonviolent action."
+  },
+  {
+   "title": "Behind the Honeywell Blockade",
+   "authors": [
+    "Samuel H. Day Jr."
+   ],
+   "department": "Arresting Strategies",
+   "category": "Movement & Organizing",
+   "leaf": 10,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Labor & Business"
+   ],
+   "people": [
+    "Marv Davidov"
+   ],
+   "summary": "Day follows the planning and execution of the Honeywell Project's blockade of the Minneapolis military contractor."
+  },
+  {
+   "title": "A Network of Nuclear Resisters",
+   "authors": [],
+   "department": "Creative Nonviolence",
+   "category": "Movement & Organizing",
+   "leaf": 11,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Jack Cohen-Joppa",
+    "Felice Cohen-Joppa"
+   ],
+   "summary": "Profiles people and projects practicing sustained nonviolent resistance, including a Tucson-area archive of nuclear resisters."
+  },
+  {
+   "title": "Catching the King's Conscience",
+   "authors": [
+    "Joe Peacock"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 13,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Peacock argues, drawing on Gandhi and King, that civil disobedience should not be treated merely as a last resort."
+  },
+  {
+   "title": "Bishops' Letter",
+   "authors": [
+    "Patty Edmonds"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 15,
+   "topics": [
+    "Religion & Faith",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Joseph Fahey"
+   ],
+   "summary": "U.S. Catholic bishops debate amendments and overwhelmingly approve The Challenge of Peace pastoral letter."
+  },
+  {
+   "title": "House Passes Freeze Amid Confusion Over Amendment",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Round-Up",
+   "category": "National News",
+   "leaf": 20,
+   "topics": [
+    "Nuclear Freeze",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Thomas O'Neill"
+   ],
+   "summary": "The House passes the freeze resolution, but amendments leave observers disputing who actually won."
+  },
+  {
+   "title": "Boston Fleet Proposal Draws Fire",
+   "authors": [
+    "John P. Demeter"
+   ],
+   "department": "Round-Up",
+   "category": "National News",
+   "leaf": 20,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Michael Dukakis"
+   ],
+   "summary": "Boston activists oppose a proposed naval fleet basing plan, calling it an affront to voters' peace referendums."
+  },
+  {
+   "title": "Trust-Busting Soviet Style",
+   "authors": [
+    "Mark H. Bowers"
+   ],
+   "department": "Peace Activist Jailed",
+   "category": "International News",
+   "leaf": 21,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Human Rights"
+   ],
+   "people": [
+    "Alexander Shatravka",
+    "Vladimir Mishenko"
+   ],
+   "summary": "A former Moscow interpreter describes the arrest of an independent Soviet peace activist and his wife's campaign."
+  },
+  {
+   "title": "Interview: E.P. Thompson",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Interview",
+   "category": "Interviews",
+   "leaf": 23,
+   "topics": [
+    "Europe",
+    "Missile Deployment in Europe",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "E.P. Thompson"
+   ],
+   "summary": "Historian E.P. Thompson discusses European disarmament, Soviet SS-20s, deterrence and ending the division of Europe."
+  },
+  {
+   "title": "Pentagon Policy: Out to Launch?",
+   "authors": [
+    "Fred Kaplan"
+   ],
+   "department": "Washington Report",
+   "category": "Opinion & Commentary",
+   "leaf": 27,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "John Politi"
+   ],
+   "summary": "Kaplan warns that launch-on-warning talk and new command systems could make catastrophic accidents more likely."
+  },
+  {
+   "title": "How to Win a Pulitzer Prize",
+   "authors": [
+    "Robert Friedman"
+   ],
+   "department": "Media Watch",
+   "category": "Media",
+   "leaf": 28,
+   "topics": [
+    "Press & Television",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Jonathan Fine",
+    "Michael Janeway"
+   ],
+   "summary": "Friedman shows how concerned citizens helped spur The Boston Globe's prizewinning nuclear weapons coverage."
+  },
+  {
+   "title": "Verisimilar Views",
+   "authors": [
+    "Susan Kellam"
+   ],
+   "department": "Books & Television",
+   "category": "Books & Reviews",
+   "leaf": 29,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Robert Ludlum"
+   ],
+   "summary": "Kellam examines how popular thrillers and a television movie portray nuclear terrorism and war."
+  },
+  {
+   "title": "Calendar",
+   "authors": [
+    "Walter Lew"
+   ],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 32,
+   "topics": [
+    "Grassroots Activism",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "June and July events, including medical clinics for American atomic bomb survivors."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 34,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Science, Medicine & Environment"
+   ],
+   "people": [],
+   "summary": "Notes on new books and materials about nuclear weapons and peace."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Walter Lew",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Fred Kaplan",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Rosenberg",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Cindy Milstein",
+   "role": "Art Director"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Publisher"
+  },
+  {
+   "name": "Cynthia Kling-Jones",
+   "role": "Associate Publisher"
+  },
+  {
+   "name": "Pamela Abrams",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Andrea Doremus",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Bruce Komarow",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas M. Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

@@ -1,0 +1,557 @@
+{
+ "item": "nuclear-times_1984-01_2_3",
+ "cover": "Elections '84: The Movement Goes On The Campaign Trail",
+ "about": "This January 1984 issue looks at how antinuclear groups are turning to the 1984 elections, plus the freeze convention, The Day After's aftermath, a cruise missile base visit and peace activism in Eastern Europe and Turkey.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Peace Movement Strategy",
+    "Proliferation",
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Abbie Hoffman",
+    "Milton Sutton"
+   ],
+   "summary": "Readers call for movement unity, warn about spent nuclear fuel shipments and report on nuclear education in medical schools."
+  },
+  {
+   "title": "MX Marks The Spot",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Science, Medicine & Environment"
+   ],
+   "people": [],
+   "summary": "The Air Force prepares a final environmental statement on the MX, with deployment construction likely to follow in spring."
+  },
+  {
+   "title": "War Game II",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 3,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Peter Watkins"
+   ],
+   "summary": "The director of The War Game begins a new nuclear war film funded, written and performed with wide public participation."
+  },
+  {
+   "title": "Art For Freeze Sake",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 3,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "Louise Nevelson"
+   ],
+   "summary": "Prominent artists and artists' estates donate work to one of the largest antinuclear fundraising efforts so far."
+  },
+  {
+   "title": "Hold The Mayo",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Court appearances and another civil disobedience action keep an activist's international law defense in view."
+  },
+  {
+   "title": "Strategic Talks",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Activists who see the movement as too scattered discuss coordinating long-range strategy."
+  },
+  {
+   "title": "Meeting The Klan",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Race & Social Justice"
+   ],
+   "people": [],
+   "summary": "Antinuclear protesters at a Trident submarine launching in Connecticut find the Klan demonstrating across police lines."
+  },
+  {
+   "title": "Central America",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Central America",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Open letters show some peace activists drawing closer links between antinuclear and anti-intervention causes."
+  },
+  {
+   "title": "Taking The Initiatives",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism",
+    "Nuclear Freeze"
+   ],
+   "people": [],
+   "summary": "Voters pass at least ten antinuclear referenda in November, with Cambridge's nuclear free zone the lone defeat."
+  },
+  {
+   "title": "No Restrooms For The Weary?",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 6,
+   "topics": [
+    "Civil Defense",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [],
+   "summary": "Mock civil defense posters placed in Northern California restrooms satirize official nuclear attack instructions."
+  },
+  {
+   "title": "Olive Branch Extended",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Editor's Notes",
+   "leaf": 7,
+   "topics": [
+    "Press & Television"
+   ],
+   "people": [],
+   "summary": "Nuclear Times reports receiving an award that praises its regular coverage of the peace movement."
+  },
+  {
+   "title": "Scientific Scruples",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 10,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "Fourteen thousand physicists petition for a halt to testing, producing and deploying nuclear weapons."
+  },
+  {
+   "title": "What's In Store For '84?",
+   "authors": [
+    "Renata Rizzo",
+    "Douglas Lavin",
+    "David Corn"
+   ],
+   "department": "Cover",
+   "category": "Movement & Organizing",
+   "leaf": 11,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism",
+    "Youth, Students & Schools"
+   ],
+   "people": [],
+   "summary": "Antinuclear groups map voter registration, endorsements, education and PAC plans for the 1984 campaigns."
+  },
+  {
+   "title": "Senate Race In Washington: A Test Of Things To Come",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Cover",
+   "category": "National News",
+   "leaf": 13,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Mike Lowry",
+    "Daniel Evans"
+   ],
+   "summary": "Mike Lowry's losing Senate bid offers lessons on making arms control a central election issue."
+  },
+  {
+   "title": "Six Views On The Elections: To Campaign Or Not To Campaign",
+   "authors": [],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 15,
+   "topics": [
+    "Elections & Politics",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Randall Forsberg",
+    "Helen Caldicott",
+    "Molly Rush",
+    "Jim Leach"
+   ],
+   "summary": "Forsberg, Caldicott, Marcy Darnovsky, Michael Mawby, Molly Rush and Jim Leach weigh the value and risks of electoral work."
+  },
+  {
+   "title": "Going Beyond Convention: Freeze Sets New Strategy",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 17,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy",
+    "Elections & Politics"
+   ],
+   "people": [],
+   "summary": "The freeze campaign's fourth annual convention in St. Louis charts a new course."
+  },
+  {
+   "title": "Michigan Group Faces Conspiracy Charges",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "Round-Up",
+   "category": "Movement & Organizing",
+   "leaf": 18,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Mary Girard"
+   ],
+   "summary": "Sheriff's detectives raid a Pontiac church and Covenant for Peace members face charges that could bring jail."
+  },
+  {
+   "title": "\"Peace Bishops\" Survive Church Probe",
+   "authors": [
+    "Patty Edmonds"
+   ],
+   "department": "Round-Up",
+   "category": "National News",
+   "leaf": 18,
+   "topics": [
+    "Religion & Faith"
+   ],
+   "people": [
+    "Raymond Hunthausen"
+   ],
+   "summary": "Two Catholic bishops known for antinuclear stances come through Vatican investigations without their positions being challenged."
+  },
+  {
+   "title": "\"Day After\" Aftermath: Movement Recruits",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 19,
+   "topics": [
+    "Press & Television",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Wendy Roberts"
+   ],
+   "summary": "Early results suggest The Day After brought many newcomers to antinuclear gatherings, though lasting action is uncertain."
+  },
+  {
+   "title": "MX In Doubt, Budget Way Out",
+   "authors": [
+    "Fred Kaplan"
+   ],
+   "department": "Washington Report",
+   "category": "Opinion & Commentary",
+   "leaf": 20,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Military Budget & Economy",
+    "Congress & Lobbying"
+   ],
+   "people": [],
+   "summary": "Kaplan previews the new congressional session, where the MX faces doubts and the military budget keeps swelling."
+  },
+  {
+   "title": "A Visit To The Nuclear Front",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 21,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Military Intervention & War"
+   ],
+   "people": [
+    "Walter Webb III"
+   ],
+   "summary": "At Griffiss Air Force Base, B-52s carrying cruise missiles have changed base routines while officers court community goodwill."
+  },
+  {
+   "title": "Sleeping Off A Bomb Scare",
+   "authors": [
+    "Robert Friedman"
+   ],
+   "department": "Media Watch",
+   "category": "Media",
+   "leaf": 24,
+   "topics": [
+    "Press & Television",
+    "Military Intervention & War",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "Friedman contrasts restricted coverage of a real war with saturation coverage of a televised imaginary one."
+  },
+  {
+   "title": "The View From The East",
+   "authors": [
+    "Suzanne Gordon"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 25,
+   "topics": [
+    "Missile Deployment in Europe",
+    "Soviet Union & East-West Relations",
+    "Human Rights"
+   ],
+   "people": [],
+   "summary": "Euromissile deployment and Eastern countermeasures squeeze independent peace groups in Hungary and East Germany."
+  },
+  {
+   "title": "Turkey: Where Peace Is Treason",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 26,
+   "topics": [
+    "Human Rights",
+    "Middle East & Africa"
+   ],
+   "people": [],
+   "summary": "Members of the Turkish Peace Association are imprisoned as the military government treats peace work as a crime."
+  },
+  {
+   "title": "Forecasting A Nuclear Winter",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 27,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Nuclear War & Its Effects",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Carl Sagan"
+   ],
+   "summary": "Organizers draw on the new nuclear winter findings and the scientists' conference that publicized them."
+  },
+  {
+   "title": "Holly Near: Making Music With A Message",
+   "authors": [
+    "Pamela Abrams",
+    "Renata Rizzo"
+   ],
+   "department": "Culture",
+   "category": "Interviews",
+   "leaf": 29,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Women & Peace",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Holly Near"
+   ],
+   "summary": "Singer Holly Near discusses joining music with activism, her antinuclear tours and reaching audiences beyond the converted."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 36,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Nationwide listings of January peace events, campaigns, conferences and war tax resistance actions."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 38,
+   "topics": [
+    "Peace Movement Strategy",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [],
+   "summary": "Reports, new books, calendars and other materials for activists."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Senior Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Fred Kaplan",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Cindy Milstein",
+   "role": "Art Director"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Director"
+  },
+  {
+   "name": "Cynthia Kling-Jones",
+   "role": "Publisher"
+  },
+  {
+   "name": "Pamela Abrams",
+   "role": "Advertising Sales"
+  },
+  {
+   "name": "Cynthia Lapp",
+   "role": "Advertising Sales"
+  },
+  {
+   "name": "Kippie Norris",
+   "role": "Circulation"
+  },
+  {
+   "name": "Tracey Cohen",
+   "role": "Intern"
+  },
+  {
+   "name": "Douglas Lavin",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

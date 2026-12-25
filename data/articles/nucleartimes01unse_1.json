@@ -1,0 +1,475 @@
+{
+ "item": "nucleartimes01unse_1",
+ "cover": "Atomic Film Cover-Up",
+ "about": "March 1983 reveals the long suppression of color footage from Hiroshima and Nagasaki, covers the freeze campaign's St. Louis convention, civil defense in schools, the military budget, and links between nuclear power and weapons.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 2,
+   "topics": [
+    "Nuclear Freeze",
+    "Nuclear Power",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "David McReynolds",
+    "George Derringer"
+   ],
+   "summary": "Readers debate Communists in the movement, Soviet test counts and whether to cover the anti-nuclear power movement."
+  },
+  {
+   "title": "Early Warnings",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Grassroots Activism",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "Yuri Andropov",
+    "Joe Moakley"
+   ],
+   "summary": "Short items include a peace groups' appeal to Andropov, freeze promotion in North Carolina and a bill in Congress."
+  },
+  {
+   "title": "Freeze Sets Daring Strategy",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Moving on New Fronts",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Randy Kehler",
+    "Gene LaRocque"
+   ],
+   "summary": "The third national freeze convention in St. Louis debates and adopts a legislative strategy, including delaying European missile deployment."
+  },
+  {
+   "title": "Atomic Film Cover-Up",
+   "authors": [
+    "Susan Jaffe"
+   ],
+   "department": "National",
+   "category": "Features",
+   "leaf": 9,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Film, Music, Art & Literature",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Herbert Sussan",
+    "Daniel McGovern",
+    "Harry S. Truman"
+   ],
+   "summary": "Color footage of Hiroshima and Nagasaki stayed classified for decades while cameraman Herbert Sussan campaigned to get it shown."
+  },
+  {
+   "title": "Japanese Film Suppressed",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 11,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Film, Music, Art & Literature",
+    "Press & Television"
+   ],
+   "people": [
+    "Akira Iwasaki"
+   ],
+   "summary": "American occupation authorities halted and confiscated a Japanese documentary record of the atomic bombings."
+  },
+  {
+   "title": "Survivalism in the Schools",
+   "authors": [
+    "Metta Winter"
+   ],
+   "department": "Civil Defense Curriculum",
+   "category": "National News",
+   "leaf": 16,
+   "topics": [
+    "Civil Defense",
+    "Youth, Students & Schools",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "A federal curriculum teaches schoolchildren that nuclear war is survivable while omitting key evidence about weapons' effects."
+  },
+  {
+   "title": "20 Arrested at El Toro",
+   "authors": [
+    "Alex Sichel"
+   ],
+   "department": "Round-Up",
+   "category": "Movement & Organizing",
+   "leaf": 17,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "Demonstrators blockade a California Marine base to disrupt a defense electronics conference."
+  },
+  {
+   "title": "N.Y. Hospitals Reject Pentagon Emergency Plan",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Round-Up",
+   "category": "National News",
+   "leaf": 17,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Civil Defense",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "Physicians organize New York hospitals to refuse a military contingency plan for treating casualties of a European nuclear war."
+  },
+  {
+   "title": "Target Seattle to Send Delegates to Soviet City",
+   "authors": [
+    "Bruce Komarow"
+   ],
+   "department": "Round-Up",
+   "category": "Movement & Organizing",
+   "leaf": 17,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "A Seattle coalition sends a delegation to Tashkent as a citizen diplomacy exchange."
+  },
+  {
+   "title": "Protesters Block MX Base",
+   "authors": [
+    "John Raymond"
+   ],
+   "department": "Round-Up",
+   "category": "Movement & Organizing",
+   "leaf": 17,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [],
+   "summary": "Scores are arrested blockading Vandenberg Air Force Base, the MX test site."
+  },
+  {
+   "title": "How America Gets Up in Arms",
+   "authors": [
+    "Robert Friedman"
+   ],
+   "department": "Media Watch",
+   "category": "Media",
+   "leaf": 18,
+   "topics": [
+    "Press & Television",
+    "Labor & Business"
+   ],
+   "people": [],
+   "summary": "Friedman looks at weapons makers' advocacy advertising about freedom and the news media."
+  },
+  {
+   "title": "Converting Plants to Peace",
+   "authors": [
+    "Suzanne Gordon"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 19,
+   "topics": [
+    "Labor & Business",
+    "Europe",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "West German trade unionists explore converting arms production to civilian work amid elections and the missile debate."
+  },
+  {
+   "title": "East Germany: Bishops Condemn Rising Militarism",
+   "authors": [
+    "Frank Lipsius"
+   ],
+   "department": "Round-Up",
+   "category": "International News",
+   "leaf": 20,
+   "topics": [
+    "Religion & Faith",
+    "Europe",
+    "Youth, Students & Schools"
+   ],
+   "people": [],
+   "summary": "East German Catholic bishops issue a rare pastoral letter against the arms race and militarized education."
+  },
+  {
+   "title": "Canada: Police Raids on Activists",
+   "authors": [
+    "Walter Lew"
+   ],
+   "department": "Round-Up",
+   "category": "International News",
+   "leaf": 20,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Human Rights"
+   ],
+   "people": [],
+   "summary": "Police searching for a bombing group raid Canadian peace activists' homes and offices."
+  },
+  {
+   "title": "West Pacific: Palau Still Nuclear Free",
+   "authors": [],
+   "department": "Round-Up",
+   "category": "International News",
+   "leaf": 20,
+   "topics": [
+    "Asia & Pacific",
+    "Proliferation",
+    "Elections & Politics"
+   ],
+   "people": [],
+   "summary": "Palauans vote again to keep nuclear, chemical and biological weapons off their islands."
+  },
+  {
+   "title": "Ties That Bind Arms and Energy",
+   "authors": [
+    "Anna Gyorgy",
+    "John Clewett"
+   ],
+   "department": "Essay",
+   "category": "Opinion & Commentary",
+   "leaf": 21,
+   "topics": [
+    "Nuclear Power",
+    "Proliferation",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Anna Gyorgy"
+   ],
+   "summary": "The authors argue that nuclear power and weapons are linked through fuel, technology and politics, so the movements should join."
+  },
+  {
+   "title": "Weinberger's Budget Deceit",
+   "authors": [
+    "Fred Kaplan"
+   ],
+   "department": "Washington Report",
+   "category": "Opinion & Commentary",
+   "leaf": 23,
+   "topics": [
+    "Military Budget & Economy",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Caspar Weinberger"
+   ],
+   "summary": "Kaplan argues the new Reagan defense budget misleads on conventional shortfalls and real costs."
+  },
+  {
+   "title": "And How to Attack It",
+   "authors": [
+    "Betsy Taylor"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 24,
+   "topics": [
+    "Military Budget & Economy",
+    "Congress & Lobbying",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Betsy Taylor"
+   ],
+   "summary": "Taylor urges peace activists to unite on politically workable positions for cutting the military budget."
+  },
+  {
+   "title": "On Calling a Bomb a Bomb",
+   "authors": [
+    "Robert K. Musil"
+   ],
+   "department": "Nuclear Culture",
+   "category": "Arts & Culture",
+   "leaf": 25,
+   "topics": [
+    "Press & Television",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Robert Jay Lifton",
+    "David Lilienthal"
+   ],
+   "summary": "Musil examines how secrecy and sanitized language about nuclear weapons sustain the arms race."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 28,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Nuclear Power"
+   ],
+   "people": [
+    "Harold Brown",
+    "Joan Harvey"
+   ],
+   "summary": "Notes on new books and a film on national security and nuclear dangers."
+  },
+  {
+   "title": "Calendar",
+   "authors": [
+    "Walter Lew",
+    "Renata Rizzo",
+    "Alex Sichel"
+   ],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 29,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "March events and continuing programs, listed by state."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Walter Lew",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Fred Kaplan",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Rosenberg",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Cindy Milstein",
+   "role": "Art Director"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Publisher"
+  },
+  {
+   "name": "Cynthia Kling-Jones",
+   "role": "Associate Publisher"
+  },
+  {
+   "name": "Andrea Doremus",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Alex Sichel",
+   "role": "Intern"
+  },
+  {
+   "name": "Bruce Komarow",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas M. Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

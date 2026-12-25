@@ -1,0 +1,575 @@
+{
+ "item": "nuclear-times_1983-07_1_9",
+ "cover": "The Arts of Protest",
+ "about": "The July 1983 issue has a special section on artists, poets, musicians, filmmakers and celebrities working against the arms race, plus accidental nuclear war risks, the freeze's future, a Randy Kehler interview and Comiso.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Peace Movement Strategy",
+    "Women & Peace",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "John Trinkl",
+    "David Corn",
+    "Jennifer Tiffany",
+    "James Munves"
+   ],
+   "summary": "Readers debate Communists in the movement and the treatment of lesbian feminists at the Seneca camp, with a reply from David Corn."
+  },
+  {
+   "title": "Early Warnings",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Nuclear Weapons & Delivery Systems",
+    "Proliferation"
+   ],
+   "people": [],
+   "summary": "Short items on a mock automobile cruise missile, a proposed Energy Department secrecy rule, a Honeywell trespass acquittal and more."
+  },
+  {
+   "title": "No More \"Easy Victories\"",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Movement Politics",
+   "category": "Movement & Organizing",
+   "leaf": 7,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy",
+    "Congress & Lobbying"
+   ],
+   "people": [],
+   "summary": "With the freeze stalled in the Senate and the MX revived, activists debate next steps and reject talk of decline."
+  },
+  {
+   "title": "No Home on the Range",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 8,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Congress & Lobbying",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Anti-MX activists respond after President Reagan's success in advancing plans to base the missile in the West."
+  },
+  {
+   "title": "The \"Opium Stockpile\"",
+   "authors": [
+    "David C. Morrison"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 9,
+   "topics": [
+    "Civil Defense",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "Morrison describes a federal store of opium poppy seed kept for treating pain after a nuclear war."
+  },
+  {
+   "title": "Accidental \"Doomsday\": New Weapons Wired for War",
+   "authors": [
+    "David C. Morrison"
+   ],
+   "department": "Feature",
+   "category": "Features",
+   "leaf": 11,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Nuclear War & Its Effects",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Herman Kahn"
+   ],
+   "summary": "New first-strike and space weapons shorten warning times and raise the danger of unintended nuclear war."
+  },
+  {
+   "title": "Doing Better Than the Freeze",
+   "authors": [
+    "Norman Solomon",
+    "Ada Sanchez"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 15,
+   "topics": [
+    "Peace Movement Strategy",
+    "Protest & Civil Disobedience",
+    "Nuclear Testing"
+   ],
+   "people": [],
+   "summary": "Solomon and Sanchez argue that lobbying and elections are not enough and urge more direct challenges to the arms race."
+  },
+  {
+   "title": "Interview With Randy Kehler",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Interview",
+   "category": "Interviews",
+   "leaf": 16,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Randy Kehler"
+   ],
+   "summary": "Freeze coordinator Randy Kehler reflects on the campaign's progress, expectations, Washington politics and lessons from Europe."
+  },
+  {
+   "title": "Reagan Gores Liberals on MX",
+   "authors": [
+    "Fred Kaplan"
+   ],
+   "department": "Washington Report",
+   "category": "Opinion & Commentary",
+   "leaf": 18,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Les Aspin",
+    "Albert Gore"
+   ],
+   "summary": "Kaplan criticizes liberal Democrats whose bargain with Reagan kept the MX missile alive."
+  },
+  {
+   "title": "Inspecting the Troupes",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "The Arts of Protest",
+   "category": "Arts & Culture",
+   "leaf": 19,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Grassroots Activism",
+    "Civil Defense"
+   ],
+   "people": [
+    "Paul Zaloom",
+    "Rebecca Wells"
+   ],
+   "summary": "A traveling caravan of theater performers helps build a grassroots disarmament coalition in Syracuse."
+  },
+  {
+   "title": "Back to Grass Roots",
+   "authors": [
+    "John P. Demeter"
+   ],
+   "department": "Film/Video",
+   "category": "Arts & Culture",
+   "leaf": 22,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Grassroots Activism",
+    "Press & Television"
+   ],
+   "people": [
+    "Lorraine Garcia"
+   ],
+   "summary": "Activists use films and video in house meetings and self-produced media to reach new audiences."
+  },
+  {
+   "title": "Icons and Images for Peace",
+   "authors": [
+    "Peter Bates"
+   ],
+   "department": "Protest Artists",
+   "category": "Arts & Culture",
+   "leaf": 28,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Robert Cumming"
+   ],
+   "summary": "Painters, poster makers and photographers bring antinuclear art to banners, galleries and the streets."
+  },
+  {
+   "title": "Antinuclear Stars Come Out",
+   "authors": [
+    "Cathy Cevoli"
+   ],
+   "department": "Celebrity Status",
+   "category": "Arts & Culture",
+   "leaf": 30,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Press & Television",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Susan Sarandon",
+    "Meryl Streep",
+    "Paul Newman",
+    "Martin Sheen"
+   ],
+   "summary": "Actors use their fame to support disarmament groups, with some wary of the limits of celebrity."
+  },
+  {
+   "title": "Well-Versed Activists Speak Out",
+   "authors": [
+    "Daniel Barry"
+   ],
+   "department": "Poetry",
+   "category": "Arts & Culture",
+   "leaf": 33,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Race & Social Justice"
+   ],
+   "people": [
+    "Galway Kinnell",
+    "Aaron Kramer"
+   ],
+   "summary": "Poets discuss writing about nuclear war, political verse and its limited audience."
+  },
+  {
+   "title": "Disarming Approaches",
+   "authors": [],
+   "department": "Short Subjects",
+   "category": "Arts & Culture",
+   "leaf": 34,
+   "topics": [
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Tony Price"
+   ],
+   "summary": "A survey of antinuclear arts projects, opening with a film about a sculptor who works with Los Alamos scrap."
+  },
+  {
+   "title": "From Pete Seeger to U2",
+   "authors": [],
+   "department": "Museum",
+   "category": "Arts & Culture",
+   "leaf": 34,
+   "topics": [
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Marianne Philbin",
+    "Pete Seeger"
+   ],
+   "summary": "Chicago's Peace Museum prepares an exhibit on peace music of the twentieth century."
+  },
+  {
+   "title": "Antinuclear Minstrel",
+   "authors": [],
+   "department": "Music",
+   "category": "Arts & Culture",
+   "leaf": 35,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Mark Levy"
+   ],
+   "summary": "Folksinger Mark Levy tours the country in a camper singing for peace."
+  },
+  {
+   "title": "Bringing the Message Home",
+   "authors": [],
+   "department": "Video",
+   "category": "Arts & Culture",
+   "leaf": 35,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Press & Television"
+   ],
+   "people": [],
+   "summary": "Atlanta performing artists receive a city grant to produce a cable television video series."
+  },
+  {
+   "title": "Laughs on the Road",
+   "authors": [],
+   "department": "Comedy",
+   "category": "Arts & Culture",
+   "leaf": 36,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Nuclear Testing"
+   ],
+   "people": [
+    "Barbara George"
+   ],
+   "summary": "Performer Barbara George tours a solo comedy about nuclear weapons."
+  },
+  {
+   "title": "Yard Work",
+   "authors": [],
+   "department": "Art",
+   "category": "Arts & Culture",
+   "leaf": 36,
+   "topics": [
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Alan Gussow"
+   ],
+   "summary": "Artist Alan Gussow's LifeYard project offers living installations as an answer to the idea of a nuclear graveyard."
+  },
+  {
+   "title": "Peace Child Attends School",
+   "authors": [],
+   "department": "Theater",
+   "category": "Arts & Culture",
+   "leaf": 38,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "David Woollcombe"
+   ],
+   "summary": "The musical Peace Child heads into American schools with a study guide."
+  },
+  {
+   "title": "A Visual Petition",
+   "authors": [],
+   "department": "Art",
+   "category": "Arts & Culture",
+   "leaf": 38,
+   "topics": [
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "George Lane-Laumann"
+   ],
+   "summary": "An artist plans a giant mushroom cloud mosaic made from supporters' photographs."
+  },
+  {
+   "title": "Selling Disarmament",
+   "authors": [],
+   "department": "Communicators",
+   "category": "Arts & Culture",
+   "leaf": 38,
+   "topics": [
+    "Press & Television",
+    "Film, Music, Art & Literature",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Patricia Brady"
+   ],
+   "summary": "Communicators for Nuclear Disarmament offers professional design and publicity skills to antinuclear groups at cost."
+  },
+  {
+   "title": "Interview: Giacomo Cagnes",
+   "authors": [
+    "Walter Lew"
+   ],
+   "department": "International",
+   "category": "Interviews",
+   "leaf": 39,
+   "topics": [
+    "Missile Deployment in Europe",
+    "Protest & Civil Disobedience",
+    "Europe"
+   ],
+   "people": [
+    "Giacomo Cagnes"
+   ],
+   "summary": "The founder of Comiso's disarmament committee discusses resisting cruise missiles in Sicily."
+  },
+  {
+   "title": "Drinking the Unthinkable",
+   "authors": [
+    "Robert Friedman"
+   ],
+   "department": "Media Watch",
+   "category": "Media",
+   "leaf": 41,
+   "topics": [
+    "Press & Television",
+    "Film, Music, Art & Literature",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Nicholas Meyer"
+   ],
+   "summary": "Friedman examines how advertisers treat nuclear war, from a beer commercial to sponsorship of The Day After."
+  },
+  {
+   "title": "Calendar",
+   "authors": [
+    "Walter Lew",
+    "David Kallick",
+    "Renata Rizzo"
+   ],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 44,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "July events, including plans for the August march for jobs, peace and freedom."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 46,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Star Wars & Missile Defense",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Andrew Cockburn"
+   ],
+   "summary": "Notes on new books, bibliographies and materials on the Soviet military, arms control and space weapons."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Walter Lew",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Fred Kaplan",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Cindy Milstein",
+   "role": "Art Director"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Publisher"
+  },
+  {
+   "name": "Cynthia Kling-Jones",
+   "role": "Associate Publisher"
+  },
+  {
+   "name": "Pamela Abrams",
+   "role": "Advertising Sales"
+  },
+  {
+   "name": "Andrea Doremus",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "David Kallick",
+   "role": "Intern"
+  },
+  {
+   "name": "Bruce Komarow",
+   "role": "Intern"
+  },
+  {
+   "name": "Laura Wolfe",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas M. Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

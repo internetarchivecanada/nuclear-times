@@ -1,0 +1,536 @@
+{
+ "item": "nuclear-times_1988-12_6_8",
+ "cover": "Harboring Doubts: The Navy's New Home Ports",
+ "about": "The November/December 1988 issue looks at opposition to the Navy's plan for new nuclear-capable home ports and debates whether peace activists should champion human rights in the Soviet bloc. It also carries a post-election strategy essay, a critique of the freeze campaign and the Deadline press-review insert.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "",
+   "category": "Letters",
+   "leaf": 3,
+   "topics": [
+    "Middle East & Africa",
+    "Soviet Union & East-West Relations",
+    "Elections & Politics"
+   ],
+   "people": [],
+   "summary": "Readers dispute the American Friends Service Committee's Middle East position and object to peace leaders who did not back Jesse Jackson."
+  },
+  {
+   "title": "MX Needs EIS",
+   "authors": [
+    "David Lewis"
+   ],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Science, Medicine & Environment"
+   ],
+   "people": [],
+   "summary": "An appeals court upholds review of MX silo hazards under environmental law, a precedent activists may use against rail basing."
+  },
+  {
+   "title": "U.S.-Soviet ABM Treaty Review Ends in Dispute",
+   "authors": [
+    "Michele A. Flournoy"
+   ],
+   "department": "Dispatches",
+   "category": "International News",
+   "leaf": 4,
+   "topics": [
+    "Arms Control & Treaties",
+    "Star Wars & Missile Defense",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Spurgeon Keeny"
+   ],
+   "summary": "The five-year ABM Treaty review splits over the Krasnoyarsk radar, with each side accusing the other of violations."
+  },
+  {
+   "title": "Stop That Train",
+   "authors": [
+    "Elliott Negin"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Race & Social Justice",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Buck Jones",
+    "Jim Douglass"
+   ],
+   "summary": "A civil rights minister and a peace activist tour the Trident missile propellant train route, linking military spending to poverty."
+  },
+  {
+   "title": "SANE/FREEZE Shakeout",
+   "authors": [
+    "Elliott Negin"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Grassroots Activism",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "David Cortright",
+    "William Sloane Coffin"
+   ],
+   "summary": "A large budget deficit forces the merged peace group into layoffs and pay cuts as other organizations also struggle."
+  },
+  {
+   "title": "Cracking Up at the Test Site",
+   "authors": [
+    "John Hanrahan"
+   ],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Nuclear Testing",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Preston Truman",
+    "Jack Evernden",
+    "Carl Johnson"
+   ],
+   "summary": "Critics warn that years of underground blasts have fractured Rainier Mesa in Nevada, while federal officials deny a safety problem."
+  },
+  {
+   "title": "Blips",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "Resources & Calendar",
+   "leaf": 6,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience",
+    "Asia & Pacific"
+   ],
+   "people": [],
+   "summary": "Brief items on war-toy protests, the Honeywell Project's twentieth anniversary and Palau's fight over its nuclear-free constitution."
+  },
+  {
+   "title": "Harboring Doubts",
+   "authors": [
+    "Miranda Spencer"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 7,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Grassroots Activism",
+    "Science, Medicine & Environment"
+   ],
+   "people": [],
+   "summary": "The Navy's plan to disperse nuclear-capable ships to new home ports meets local resistance, particularly in Stapleton, Staten Island."
+  },
+  {
+   "title": "Peace and Freedom",
+   "authors": [
+    "George Perkovich"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 13,
+   "topics": [
+    "Human Rights",
+    "Soviet Union & East-West Relations",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Joanne Landy",
+    "David Cortright"
+   ],
+   "summary": "Activists debate whether peace work must include defending human rights in the Soviet Union and Eastern Europe."
+  },
+  {
+   "title": "Coverage of the Pentagon Scandal: Letting the Justice Department Off the Hook... Again",
+   "authors": [
+    "Richard F. Kaufman"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 16,
+   "topics": [
+    "Press & Television",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "Reporters chasing the Ill Wind procurement scandal missed the Justice Department's weak and slow handling of the investigation."
+  },
+  {
+   "title": "Is Anybody Listening?",
+   "authors": [
+    "Jay Rosen"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 18,
+   "topics": [
+    "Press & Television",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Robert Dahl"
+   ],
+   "summary": "Secrecy and press habits have kept nuclear weapons policy outside real public debate despite extensive reporting."
+  },
+  {
+   "title": "CBS's Wyatt Andrews: Using Glasnost for All It's Worth",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Interviews",
+   "leaf": 21,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Wyatt Andrews",
+    "Mikhail Gorbachev"
+   ],
+   "summary": "A CBS correspondent reflects on two years reporting from Moscow and how glasnost changed what journalists could cover."
+  },
+  {
+   "title": "Deadline Letters",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Letters",
+   "leaf": 26,
+   "topics": [
+    "Press & Television"
+   ],
+   "people": [],
+   "summary": "Correspondents dispute a critique of Philadelphia Inquirer reporting and describe limits on public access to missile destruction."
+  },
+  {
+   "title": "Post-Election Plans",
+   "authors": [
+    "Pam Solo"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 30,
+   "topics": [
+    "Peace Movement Strategy",
+    "Elections & Politics",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "A veteran activist charts a political strategy for the peace movement's next decade, built around a broad idea of common security."
+  },
+  {
+   "title": "All but a Gun",
+   "authors": [
+    "John Feffer"
+   ],
+   "department": "Alternative Security",
+   "category": "Features",
+   "leaf": 32,
+   "topics": [
+    "Middle East & Africa",
+    "Protest & Civil Disobedience",
+    "Human Rights"
+   ],
+   "people": [
+    "Mubarak Awad"
+   ],
+   "summary": "Mubarak Awad argues that nonviolent civil disobedience is the strongest tool Palestinians have during the intifada."
+  },
+  {
+   "title": "Melted Freeze",
+   "authors": [
+    "Richard Healey"
+   ],
+   "department": "Research & Analysis",
+   "category": "Books & Reviews",
+   "leaf": 34,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Pam Solo"
+   ],
+   "summary": "A review of Pam Solo's From Protest to Policy, which argues that an insider strategy drained the freeze movement's power."
+  },
+  {
+   "title": "Books in Brief",
+   "authors": [
+    "Robert Schaeffer",
+    "Susan C. Strong",
+    "Louise Seeley",
+    "Elliott Negin"
+   ],
+   "department": "Books",
+   "category": "Books & Reviews",
+   "leaf": 36,
+   "topics": [
+    "Arms Control & Treaties",
+    "Science, Medicine & Environment",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Short reviews cover civil resistance law, verification satellites, environmental economics, atomic humor and work in the bomb's shadow."
+  },
+  {
+   "title": "Third World Americans Want Peace Too",
+   "authors": [
+    "Michael Sinn"
+   ],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 37,
+   "topics": [
+    "Race & Social Justice",
+    "Soviet Union & East-West Relations",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Michael Simmons"
+   ],
+   "summary": "The American Friends Service Committee works to draw Black and other minority communities into East-West peace work."
+  },
+  {
+   "title": "ESR U.S.-Soviet Teachers' Institute",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 37,
+   "topics": [
+    "Youth, Students & Schools",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "Educators for Social Responsibility brings American and Soviet teachers together to rethink how each country teaches about the other."
+  },
+  {
+   "title": "New Language for the Security Debate",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 38,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Howard Hiatt"
+   ],
+   "summary": "Physicians for Social Responsibility pushes to make health and social well-being part of how national security is defined."
+  },
+  {
+   "title": "ADPSR Reaches Out at Home and Abroad",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 39,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Architects and designers working for social responsibility report on outreach in the United States and overseas."
+  },
+  {
+   "title": "Witnessing the Destruction of Soviet Missiles",
+   "authors": [
+    "Bernice Bild"
+   ],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 39,
+   "topics": [
+    "Arms Control & Treaties",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "An Illinois SANE/FREEZE leader describes watching the first Soviet missiles destroyed under the INF agreement."
+  },
+  {
+   "title": "WAND Grassroots Action",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 40,
+   "topics": [
+    "Women & Peace",
+    "Grassroots Activism",
+    "Weapons Production & Waste"
+   ],
+   "people": [],
+   "summary": "Members of Women's Action for Nuclear Disarmament take on local weapons projects, from missile fuel transport to emergency network towers."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 42,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Selected actions, lectures and workshops scheduled for November and December."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Elliott Negin",
+   "role": "Editor"
+  },
+  {
+   "name": "Robert Schaeffer",
+   "role": "Senior Editor"
+  },
+  {
+   "name": "Donna Eberwine",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Joergen Dragsdahl",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Renata Rizzo-Harvi",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "John Feffer",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Michele A. Flournoy",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "John Hanrahan",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "David Lewis",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "George Perkovich",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Louise Seeley",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Pam Solo",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Miranda Spencer",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Susan C. Strong",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Archer Maness",
+   "role": "Intern"
+  },
+  {
+   "name": "J. Peter Nixon",
+   "role": "Intern"
+  },
+  {
+   "name": "Elliott Negin",
+   "role": "Art Director"
+  },
+  {
+   "name": "Ruth Reeder",
+   "role": "Associate Art Director"
+  },
+  {
+   "name": "Richard Healey",
+   "role": "Executive Director"
+  },
+  {
+   "name": "Leah Perry",
+   "role": "Business Manager"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "Gwen Missouri",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

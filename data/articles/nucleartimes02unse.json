@@ -1,0 +1,568 @@
+{
+ "item": "nucleartimes02unse",
+ "cover": "The Day After",
+ "about": "This November/December 1983 issue centers on ABC's nuclear war film The Day After and how activists plan to use it, plus Star Wars, Cambridge's nuclear free zone vote, cruise missile crews and women's peace camps.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 3,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Soviet Union & East-West Relations",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Gary Houser",
+    "Homer A. Jack"
+   ],
+   "summary": "Readers respond on computer error and accidental nuclear war, and on official versus independent Soviet peace groups."
+  },
+  {
+   "title": "Conservatives Kick CAN",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Peace Movement Strategy",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "Randall Forsberg",
+    "Jack Geiger"
+   ],
+   "summary": "Conservatives object to Citizens Against Nuclear War's program for a national security congress in St. Louis."
+  },
+  {
+   "title": "Washington Slept Here",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Congress & Lobbying",
+    "Missile Deployment in Europe"
+   ],
+   "people": [],
+   "summary": "Congress shows little sign of stopping Euromissile deployment, though a few members still seek a delay."
+  },
+  {
+   "title": "Conventional Wisdom",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "More than a hundred peace and environmental groups plan to greet the 1984 Democratic convention in San Francisco."
+  },
+  {
+   "title": "Less Is More",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Ronald Reagan"
+   ],
+   "summary": "Arms control activists raise verification concerns about Reagan's proposed nuclear build-down."
+  },
+  {
+   "title": "A Novel Approach",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 5,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Marian Wood"
+   ],
+   "summary": "The publisher Holt stakes heavily on Warday, a new novel about nuclear war."
+  },
+  {
+   "title": "Clay Feat",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 5,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Barbara Donachy"
+   ],
+   "summary": "A Denver artist turns her worry about limited nuclear war talk into an art project."
+  },
+  {
+   "title": "Disarmament Doctrine",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Religion & Faith",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Eight denominations in Washington State launch a two-year dialogue for peace, following the Catholic bishops' letter."
+  },
+  {
+   "title": "Crazy Arms",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "A Center for Defense Information study projects far more new nuclear weapons than retirements in the coming decade."
+  },
+  {
+   "title": "The Days And Years After",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Science, Medicine & Environment"
+   ],
+   "people": [],
+   "summary": "Two new reports suggest the long-term ecological effects of nuclear war may be worse than previously thought."
+  },
+  {
+   "title": "The Air Force Story",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Editor's Notes",
+   "leaf": 7,
+   "topics": [
+    "Press & Television",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [],
+   "summary": "The magazine describes being denied access to Griffiss Air Force Base while reporting on cruise missile deployment."
+  },
+  {
+   "title": "Will Millions Get The Message?",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Cover",
+   "category": "Movement & Organizing",
+   "leaf": 10,
+   "topics": [
+    "Press & Television",
+    "Grassroots Activism",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Josh Baran",
+    "Nicholas Meyer"
+   ],
+   "summary": "Peace groups organize nationwide to turn the audience for The Day After into new activists."
+  },
+  {
+   "title": "Reject Pentagon Screen Play: Filmmakers Stick To Script",
+   "authors": [],
+   "department": "Cover",
+   "category": "Media",
+   "leaf": 13,
+   "topics": [
+    "Press & Television",
+    "Film, Music, Art & Literature",
+    "Military Intervention & War"
+   ],
+   "people": [
+    "Nicholas Meyer"
+   ],
+   "summary": "The Day After's makers gave up Pentagon help rather than accept changes to their script."
+  },
+  {
+   "title": "The Real Day After: Film Rebuts Postwar Visions",
+   "authors": [
+    "Edward Zuckerman"
+   ],
+   "department": "Cover",
+   "category": "Media",
+   "leaf": 15,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Civil Defense",
+    "Press & Television"
+   ],
+   "people": [
+    "Edward Zuckerman"
+   ],
+   "summary": "The film's grim picture clashes with official government plans that assume orderly recovery after a nuclear attack."
+  },
+  {
+   "title": "A Movie Without Sequel",
+   "authors": [
+    "Robert Friedman"
+   ],
+   "department": "Media Watch",
+   "category": "Media",
+   "leaf": 16,
+   "topics": [
+    "Press & Television",
+    "Weapons Production & Waste"
+   ],
+   "people": [
+    "Robert Friedman"
+   ],
+   "summary": "Friedman argues that television drama cannot by itself convey or follow through on the realities of nuclear weapons."
+  },
+  {
+   "title": "Reagan's \"Star Wars\": The Movement Strikes Back",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 17,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Arms Control & Treaties",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Larry Pressler",
+    "Paul Tsongas"
+   ],
+   "summary": "Activists and members of Congress mobilize against anti-satellite weapons and Reagan's space defense plans."
+  },
+  {
+   "title": "Nuclear Free Zone Vote: Cambridge Strikes Up The Ban",
+   "authors": [
+    "John Demeter"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 18,
+   "topics": [
+    "Grassroots Activism",
+    "Labor & Business",
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Eric Segal"
+   ],
+   "summary": "Cambridge voters face a referendum banning nuclear weapons work, fiercely opposed by Draper Laboratory and others."
+  },
+  {
+   "title": "Heading For Europe: Cruise Crews Train In Desert",
+   "authors": [
+    "Edmund Lawler"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 21,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Missile Deployment in Europe",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "At an Arizona base, Air Force crews train to operate ground-launched cruise missiles while protesters gather outside."
+  },
+  {
+   "title": "Peace Academy Vote Due",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "Round-Up",
+   "category": "National News",
+   "leaf": 23,
+   "topics": [
+    "Congress & Lobbying",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Congress nears a vote on creating a Washington-based national Peace Academy."
+  },
+  {
+   "title": "Michigan Court Tries To Halt Civil Disobedience",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "Round-Up",
+   "category": "Movement & Organizing",
+   "leaf": 23,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Peter Dougherty"
+   ],
+   "summary": "A judge bans protests at a Michigan cruise missile engine plant, but organizers intend to proceed."
+  },
+  {
+   "title": "Philly Activists Protest Bush-Carstens Meeting",
+   "authors": [
+    "Bob Sanders"
+   ],
+   "department": "Round-Up",
+   "category": "Movement & Organizing",
+   "leaf": 24,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Missile Deployment in Europe"
+   ],
+   "people": [
+    "George Bush",
+    "Karl Carstens"
+   ],
+   "summary": "Philadelphia demonstrators turn out when the Vice President meets West Germany's president."
+  },
+  {
+   "title": "Beating The Spread: Resisting Reagan's Proliferation",
+   "authors": [
+    "William Sweet"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 25,
+   "topics": [
+    "Proliferation",
+    "Nuclear Power",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Ronald Reagan"
+   ],
+   "summary": "The Non-Proliferation Treaty regime faces new strains as the Reagan administration loosens nuclear export policy and critics push back."
+  },
+  {
+   "title": "The Man Who Fell From Space",
+   "authors": [
+    "Fred Kaplan"
+   ],
+   "department": "Washington Report",
+   "category": "Opinion & Commentary",
+   "leaf": 26,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Military Intervention & War"
+   ],
+   "people": [
+    "Robert Bowman"
+   ],
+   "summary": "A former Air Force space program director now warns that Reagan's space weapons agenda is dangerous."
+  },
+  {
+   "title": "The Best Offense: Civil Defense?",
+   "authors": [
+    "Barry M. Casper"
+   ],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 27,
+   "topics": [
+    "Civil Defense",
+    "Grassroots Activism",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Local crisis relocation plans give organizers an effective but underused way to challenge preparations for nuclear war."
+  },
+  {
+   "title": "Can Peace Camps Go To Town?",
+   "authors": [
+    "Andrea Doremus"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 28,
+   "topics": [
+    "Women & Peace",
+    "Protest & Civil Disobedience",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "A participant weighs how the Seneca women's peace encampment's radical style affected relations with the surrounding community."
+  },
+  {
+   "title": "New Books On The Bomb: Pressing The Nuclear Issue",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Books",
+   "category": "Books & Reviews",
+   "leaf": 31,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [],
+   "summary": "A survey of the fall season's books on nuclear weapons and war, without a runaway best seller."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 36,
+   "topics": [
+    "Grassroots Activism",
+    "Press & Television",
+    "Nuclear Freeze"
+   ],
+   "people": [],
+   "summary": "Listings of freeze events, The Day After activities, education week and other actions for November and beyond."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 38,
+   "topics": [
+    "Peace Movement Strategy",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "Reports, handbooks, kits, calendars, films and books useful to peace activists."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Senior Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Fred Kaplan",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Cindy Milstein",
+   "role": "Art Director"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Director"
+  },
+  {
+   "name": "Cynthia Kling-Jones",
+   "role": "Publisher"
+  },
+  {
+   "name": "Pamela Abrams",
+   "role": "Advertising Sales"
+  },
+  {
+   "name": "Kippie Norris",
+   "role": "Circulation"
+  },
+  {
+   "name": "Tracey Cohen",
+   "role": "Intern"
+  },
+  {
+   "name": "Amalia Duarte",
+   "role": "Intern"
+  },
+  {
+   "name": "Douglas Lavin",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

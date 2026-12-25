@@ -1,0 +1,509 @@
+{
+ "item": "nuclear-times_1982-12_1_2",
+ "cover": "Atomic Veterans: Victims as Soldiers of Peace",
+ "about": "The issue reads the 1982 freeze election results, follows atomic veterans, downwinders and Rocky Flats workers seeking redress, and covers the Catholic bishops' letter, a George Kennan interview and international protest.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 2,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Readers respond to the first issue, debating the freeze's scope and offering praise, criticism and corrections."
+  },
+  {
+   "title": "Early Warnings",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Nuclear Freeze",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Randy Kehler",
+    "Gene LaRocque"
+   ],
+   "summary": "Short items include Kehler leaving the freeze coordinator post, a questionable peace fund, lobby day planning and other movement news."
+  },
+  {
+   "title": "Bishops' Next Move: Nuclear Ban?",
+   "authors": [
+    "Thomas C. Fox"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Religion & Faith",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Leroy Matthiesen"
+   ],
+   "summary": "A second draft of the Catholic bishops' pastoral letter delivers the hierarchy's strongest condemnation yet of the nuclear arms race."
+  },
+  {
+   "title": "Elections Won, Key Votes Ahead",
+   "authors": [
+    "Michael Kazin"
+   ],
+   "department": "Freeze Politics",
+   "category": "National News",
+   "leaf": 7,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Freeze",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "John Isaacs",
+    "David Cortright",
+    "Gene Carroll"
+   ],
+   "summary": "Freeze supporters tally November referendum and congressional victories and turn their attention to votes on Capitol Hill."
+  },
+  {
+   "title": "A Mandate to Keep Up Pressure",
+   "authors": [
+    "Howard Kohn",
+    "Diana Sperrazza"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 8,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Freeze",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "David Cortright"
+   ],
+   "summary": "Organizers weigh what the freeze vote showed and plan the national campaign's lobbying and grassroots agenda for the coming year."
+  },
+  {
+   "title": "Freeze Vote Chills Dunn",
+   "authors": [
+    "Alex Kotlowitz"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 9,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Freeze",
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Bob Carr",
+    "Jim Dunn"
+   ],
+   "summary": "In Michigan, freeze supporters help Bob Carr win back a congressional seat from incumbent Jim Dunn."
+  },
+  {
+   "title": "Local Planner Takes On FEMA",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 10,
+   "topics": [
+    "Civil Defense",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Marilyn Braun"
+   ],
+   "summary": "A Greensboro emergency coordinator refuses to plan for nuclear war, putting federal civil defense funds at risk."
+  },
+  {
+   "title": "Trident Protesters Sentenced",
+   "authors": [
+    "Bruce Shapiro"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 11,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Ann Montgomery",
+    "James Cunningham"
+   ],
+   "summary": "Nine activists who entered Electric Boat and damaged a Trident submarine receive fines and jail terms."
+  },
+  {
+   "title": "Round-Up: Grassroots Notes",
+   "authors": [],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 13,
+   "topics": [
+    "Grassroots Activism",
+    "Weapons Production & Waste",
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Molly Lawrence"
+   ],
+   "summary": "Brief items include Ernest Lawrence's widow breaking with Livermore lab, campus teach-ins and other local actions."
+  },
+  {
+   "title": "Military Observers: Atomic Vets",
+   "authors": [
+    "Howard Rosenberg"
+   ],
+   "department": "Victims",
+   "category": "Features",
+   "leaf": 14,
+   "topics": [
+    "Nuclear Testing",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "E. Cooper Brown"
+   ],
+   "summary": "Veterans exposed in atmospheric nuclear tests organize to press the government to recognize their illnesses."
+  },
+  {
+   "title": "Billions at Stake in Fallout Trial",
+   "authors": [
+    "Anne Wilson"
+   ],
+   "department": "Downwinders",
+   "category": "National News",
+   "leaf": 16,
+   "topics": [
+    "Nuclear Testing",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "JoAnn Workman",
+    "Richard Schweiker"
+   ],
+   "summary": "A federal trial in Salt Lake City weighs whether fallout from Nevada bomb tests caused cancers among downwind residents."
+  },
+  {
+   "title": "Mystery at Rocky Flats",
+   "authors": [
+    "Phil Reed"
+   ],
+   "department": "Atomic Workers",
+   "category": "National News",
+   "leaf": 17,
+   "topics": [
+    "Weapons Production & Waste",
+    "Science, Medicine & Environment",
+    "Labor & Business"
+   ],
+   "people": [],
+   "summary": "A lawsuit over a Rocky Flats worker's fatal brain tumor raises charges that evidence of radiation exposure was destroyed or withheld."
+  },
+  {
+   "title": "Avoiding the \"Probable\" War",
+   "authors": [
+    "Yorick Blumenfeld"
+   ],
+   "department": "Interview",
+   "category": "Interviews",
+   "leaf": 19,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Arms Control & Treaties",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "George Kennan"
+   ],
+   "summary": "Diplomat and historian George Kennan discusses Soviet secrecy, American responsibility for stalled arms control and the danger of nuclear war."
+  },
+  {
+   "title": "The ABM: Another Big Mistake",
+   "authors": [
+    "Fred Kaplan"
+   ],
+   "department": "Washington Report",
+   "category": "Opinion & Commentary",
+   "leaf": 21,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Arms Control & Treaties",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Ronald Reagan"
+   ],
+   "summary": "Kaplan argues that Reagan's costly anti-ballistic missile plans are unlikely to work and threaten an important arms control treaty."
+  },
+  {
+   "title": "England Swings to Unilateralism?",
+   "authors": [
+    "Francis Wheen"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 22,
+   "topics": [
+    "Europe",
+    "Peace Movement Strategy",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Margaret Thatcher",
+    "Michael Foot"
+   ],
+   "summary": "Britain's Labor Party and a Church of England working group move toward supporting unilateral nuclear disarmament."
+  },
+  {
+   "title": "Bomb Attacks Bruise Brain",
+   "authors": [
+    "Walter Lew"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 23,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [],
+   "summary": "After a bombing at a Toronto cruise missile guidance factory, peace activists respond to suspicions about their movement."
+  },
+  {
+   "title": "Round-Up: International Notes",
+   "authors": [],
+   "department": "International",
+   "category": "International News",
+   "leaf": 23,
+   "topics": [
+    "Missile Deployment in Europe",
+    "Protest & Civil Disobedience",
+    "Women & Peace"
+   ],
+   "people": [],
+   "summary": "Brief items cover a West German citizens' initiative and women at Greenham Common vowing to stay despite evictions."
+  },
+  {
+   "title": "Rees to Barron to Reagan",
+   "authors": [
+    "Robert Friedman"
+   ],
+   "department": "Media Watch",
+   "category": "Media",
+   "leaf": 24,
+   "topics": [
+    "Press & Television",
+    "Nuclear Freeze",
+    "Human Rights"
+   ],
+   "people": [
+    "John Rees",
+    "John Barron",
+    "Ronald Reagan"
+   ],
+   "summary": "Friedman traces claims of Soviet manipulation of the freeze movement through Reader's Digest to the President."
+  },
+  {
+   "title": "Atomic Music",
+   "authors": [
+    "Charles Wolfe"
+   ],
+   "department": "Nuclear Culture",
+   "category": "Arts & Culture",
+   "leaf": 25,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Religion & Faith",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Fred Kirby"
+   ],
+   "summary": "Wolfe recalls the country, gospel and pop songs of the late 1940s and 1950s that responded to the atomic bomb."
+  },
+  {
+   "title": "Forcing the MAD \"Show\" Off the Road",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Nuclear Culture",
+   "category": "Books & Reviews",
+   "leaf": 26,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Europe",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "E.P. Thompson"
+   ],
+   "summary": "Review of E.P. Thompson's book urging the disarmament movement to dismantle Cold War politics on both sides."
+  },
+  {
+   "title": "Will the Nuclear Circle Be Unbroken?",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Nuclear Culture",
+   "category": "Arts & Culture",
+   "leaf": 27,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Weapons Production & Waste",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Judy Irving",
+    "Ruth Landy"
+   ],
+   "summary": "Review of a documentary showing how nuclear weapons production has already harmed the citizens it was meant to protect."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 28,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Alva Myrdal"
+   ],
+   "summary": "Notes on new books about disarmament and atomic veterans, plus an excerpt from a parody booklet."
+  },
+  {
+   "title": "Calendar",
+   "authors": [
+    "Walter Lew"
+   ],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 29,
+   "topics": [
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Late November and December events and continuing programs, listed by state."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Walter Lew",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Review Editor"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Fred Kaplan",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Rosenberg",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Pegi Goodman",
+   "role": "Design Consultant"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Publisher"
+  },
+  {
+   "name": "Cynthia Kling-Jones",
+   "role": "Associate Publisher"
+  },
+  {
+   "name": "Andrea Doremus",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Sara Matson",
+   "role": "Intern"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas M. Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

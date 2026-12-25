@@ -1,0 +1,641 @@
+{
+ "item": "nuclear-times_1988-04_6_4",
+ "cover": "War Play",
+ "about": "The March/April 1988 issue covers peace tours to the Soviet Union and the war-game craze, with departments on courts and campus protest, election policy projects, French neutron weapons, alternative security, START, and an insert on press coverage.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 3,
+   "topics": [
+    "Arms Control & Treaties",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Richard Healey"
+   ],
+   "summary": "Readers argue over who deserves credit for the INF Treaty, the anti-intervention movement's origins, alternative security and the 1988 election."
+  },
+  {
+   "title": "Court Rules for Activists",
+   "authors": [
+    "Mel Friedman"
+   ],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Labor & Business"
+   ],
+   "people": [
+    "James Thorburn"
+   ],
+   "summary": "Michigan's Supreme Court rejects a judge's practice of jailing protesters at a cruise missile engine maker until they pledged to stay away."
+  },
+  {
+   "title": "Students Say 'No' to Star Wars",
+   "authors": [
+    "John Feffer"
+   ],
+   "department": "Dispatches",
+   "category": "Movement & Organizing",
+   "leaf": 6,
+   "topics": [
+    "Youth, Students & Schools",
+    "Star Wars & Missile Defense"
+   ],
+   "people": [],
+   "summary": "Student groups plan a national day of campus actions against Pentagon-funded space weapons research."
+  },
+  {
+   "title": "Blips",
+   "authors": [],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 7,
+   "topics": [
+    "Youth, Students & Schools",
+    "Press & Television"
+   ],
+   "people": [
+    "Brian Willson"
+   ],
+   "summary": "Short items on a lawsuit against an injured protester, a military flight stunt, audiences booing Rambo, and teenagers' nuclear worries."
+  },
+  {
+   "title": "City Votes Against Star Wars",
+   "authors": [
+    "Elise Holland"
+   ],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 7,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Grassroots Activism",
+    "Elections & Politics"
+   ],
+   "people": [],
+   "summary": "Santa Barbara voters approve the country's first local initiative opposing the Strategic Defense Initiative despite local defense contracts."
+  },
+  {
+   "title": "From the Freeze to the House",
+   "authors": [
+    "Bruce Auster"
+   ],
+   "department": "Dispatches",
+   "category": "National News",
+   "leaf": 8,
+   "topics": [
+    "Europe",
+    "Congress & Lobbying",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Pam Solo",
+    "Patricia Schroeder"
+   ],
+   "summary": "Longtime activist Pam Solo directs a House Armed Services panel reassessing America's role in NATO and the sharing of costs."
+  },
+  {
+   "title": "Funding Out of Moscow",
+   "authors": [
+    "John Feffer"
+   ],
+   "department": "Dispatches",
+   "category": "International News",
+   "leaf": 8,
+   "topics": [
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Andrei Sakharov",
+    "Armand Hammer"
+   ],
+   "summary": "A new international private foundation wins legal independence to operate from Moscow, funding work on environment, security and development."
+  },
+  {
+   "title": "Advising the Next President",
+   "authors": [
+    "Bob Guldin"
+   ],
+   "department": "Elections",
+   "category": "National News",
+   "leaf": 9,
+   "topics": [
+    "Elections & Politics",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Jane Wales"
+   ],
+   "summary": "Three progressive groups are preparing arms control policy recommendations for whoever wins the 1988 presidential race."
+  },
+  {
+   "title": "The Hades Angle",
+   "authors": [
+    "Diana Johnstone"
+   ],
+   "department": "Europe",
+   "category": "International News",
+   "leaf": 11,
+   "topics": [
+    "Europe",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [],
+   "summary": "France considers offering West Germany neutron warheads on a new missile to bind it more closely to Western Europe."
+  },
+  {
+   "title": "To Russia, With Love",
+   "authors": [
+    "Miranda Spencer"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 15,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "A guide to tours of the Soviet Union, from peace cruises to specialized trips, and how to meet ordinary people along the way."
+  },
+  {
+   "title": "The Expanding Universe of John Pike",
+   "authors": [
+    "Anne E. Rumsey"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 20,
+   "topics": [
+    "Press & Television",
+    "Star Wars & Missile Defense"
+   ],
+   "people": [
+    "John Pike"
+   ],
+   "summary": "A profile of the Federation of American Scientists analyst who became the news media's favorite independent source on space weapons."
+  },
+  {
+   "title": "An Interview with Kenneth Adelman",
+   "authors": [
+    "David M. Rubin",
+    "Lee Feinstein"
+   ],
+   "department": "Deadline",
+   "category": "Interviews",
+   "leaf": 22,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Kenneth Adelman"
+   ],
+   "summary": "The former arms control agency director discusses reporters, treaty compliance, and how Washington and Moscow fared with the media."
+  },
+  {
+   "title": "Campaign Coverage That Hits the Target",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 29,
+   "topics": [
+    "Press & Television",
+    "Elections & Politics",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Jack Kemp"
+   ],
+   "summary": "Praise for the few reporters producing strong analyses of presidential candidates' arms control positions."
+  },
+  {
+   "title": "War Play",
+   "authors": [
+    "Howard Kohn"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 33,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "Kohn joins weekend combat games in the Virginia woods and asks what their popularity says about American culture and war."
+  },
+  {
+   "title": "Natural Security",
+   "authors": [
+    "Hal Harvey"
+   ],
+   "department": "Alternative Security",
+   "category": "Opinion & Commentary",
+   "leaf": 35,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Peace Movement Strategy",
+    "Nuclear Power"
+   ],
+   "people": [],
+   "summary": "Harvey argues that energy and resource policy is central to avoiding war and that nuclear power deepens vulnerability."
+  },
+  {
+   "title": "Lessons From Abroad",
+   "authors": [
+    "Joergen Dragsdahl"
+   ],
+   "department": "Alternative Security",
+   "category": "International News",
+   "leaf": 37,
+   "topics": [
+    "Europe",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Randall Forsberg"
+   ],
+   "summary": "A look at European thinking on non-offensive defense, which has been debated there far longer than in the United States."
+  },
+  {
+   "title": "Reagan and START",
+   "authors": [
+    "Ronald Powaski"
+   ],
+   "department": "Research and Analysis",
+   "category": "Features",
+   "leaf": 39,
+   "topics": [
+    "Arms Control & Treaties",
+    "Nuclear Weapons & Delivery Systems",
+    "Star Wars & Missile Defense"
+   ],
+   "people": [
+    "Ronald Reagan",
+    "Mikhail Gorbachev"
+   ],
+   "summary": "A history of six stop-and-go years of strategic arms reduction talks and the obstacles to a deal before Reagan leaves office."
+  },
+  {
+   "title": "Asian Arms Race",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "Research and Analysis",
+   "category": "International News",
+   "leaf": 41,
+   "topics": [
+    "Proliferation",
+    "Asia & Pacific"
+   ],
+   "people": [
+    "Leonard Spector"
+   ],
+   "summary": "A Carnegie Endowment task force urges India, Pakistan and outside powers to halt a nuclear arms race before it takes hold."
+  },
+  {
+   "title": "Gorbachev and Economic Reform in the Age of High Technology",
+   "authors": [
+    "Lori Pellnitz"
+   ],
+   "department": "Resources",
+   "category": "Books & Reviews",
+   "leaf": 43,
+   "topics": [
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Zhores Medvedev",
+    "Marshall Goldman"
+   ],
+   "summary": "Two books on Gorbachev's rise and economic restructuring are both hopeful about him while detailing the obstacles he faces."
+  },
+  {
+   "title": "Low Intensity Warfare",
+   "authors": [
+    "Robert Schaeffer"
+   ],
+   "department": "Resources",
+   "category": "Books & Reviews",
+   "leaf": 43,
+   "topics": [
+    "Military Intervention & War",
+    "Central America"
+   ],
+   "people": [
+    "Michael Klare",
+    "Peter Kornbluh"
+   ],
+   "summary": "A review praises essays on how Pentagon planners use counterinsurgency and proxy forces against Third World movements and states."
+  },
+  {
+   "title": "The Harriman Institute Forum",
+   "authors": [],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 43,
+   "topics": [
+    "Europe",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Robert Levgold"
+   ],
+   "summary": "A brief recommendation of a new newsletter and its article on Soviet approaches to conventional arms control."
+  },
+  {
+   "title": "Between Co-optation and Cop-Out",
+   "authors": [
+    "Bob Musil"
+   ],
+   "department": "Network",
+   "category": "Opinion & Commentary",
+   "leaf": 44,
+   "topics": [
+    "Peace Movement Strategy",
+    "Grassroots Activism",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Randall Forsberg"
+   ],
+   "summary": "SANE/FREEZE answers a Progressive editorial, defending support for the INF Treaty and pointing to alternative defense as a middle path."
+  },
+  {
+   "title": "Philly Chapter Turns Five",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 45,
+   "topics": [
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Steven Weimar",
+    "Paula Paul"
+   ],
+   "summary": "The Philadelphia chapter of Educators for Social Responsibility marks five years of growth and classroom programs."
+  },
+  {
+   "title": "Europe Watch",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 45,
+   "topics": [
+    "Europe",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "The American Friends Service Committee reports on a Brussels seminar about NATO's future and openings for disarmament after the INF Treaty."
+  },
+  {
+   "title": "Prescribing a Broader Vision of National Security",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 46,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Military Budget & Economy",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Jack Geiger"
+   ],
+   "summary": "Physicians for Social Responsibility frames its 1988 program around a broader idea of security that includes health and the economy."
+  },
+  {
+   "title": "Beyond Containment",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 46,
+   "topics": [
+    "Peace Movement Strategy",
+    "Elections & Politics",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "The Coalition for a New Foreign Policy launches a project to use the election year to challenge containment doctrine."
+  },
+  {
+   "title": "Women's Work That's Never Done",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 47,
+   "topics": [
+    "Women & Peace",
+    "Elections & Politics",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Nancy Donaldson",
+    "Suzy Kerr"
+   ],
+   "summary": "WAND moves into a new phase, focusing on the elections, the INF Treaty, legislation and alternative defense ideas."
+  },
+  {
+   "title": "Spreading the Word: Soviets Want Peace, Too",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 47,
+   "topics": [
+    "Women & Peace",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Linda Carlson Shaw"
+   ],
+   "summary": "A Phoenix counselor shares impressions from a Peace Links trip to Soviet Georgia and urges neighbors to act."
+  },
+  {
+   "title": "Homeless Design Charrettes",
+   "authors": [],
+   "department": "Network",
+   "category": "Movement & Organizing",
+   "leaf": 49,
+   "topics": [
+    "Race & Social Justice"
+   ],
+   "people": [
+    "Leon Whiteson",
+    "Judith Sheine"
+   ],
+   "summary": "ADPSR chapters in Los Angeles and New York run student design workshops on housing for the homeless."
+  },
+  {
+   "title": "Calendar",
+   "authors": [
+    "Elise Holland"
+   ],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 50,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Listings of actions, lectures, conferences, exhibits and hotlines for March through May 1988."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Elliott Negin",
+   "role": "Editor"
+  },
+  {
+   "name": "Robert Schaeffer",
+   "role": "Senior Editor"
+  },
+  {
+   "name": "Donna Eberwine",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Renata Rizzo-Harvi",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Bruce Auster",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Joergen Dragsdahl",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Mel Friedman",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Bob Guldin",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Hal Harvey",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Diana Johnstone",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Lori Pellnitz",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Ronald Powaski",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Miranda Spencer",
+   "role": "Contributing Writer"
+  },
+  {
+   "name": "Elise Holland",
+   "role": "Intern"
+  },
+  {
+   "name": "John Feffer",
+   "role": "Visiting Fellow"
+  },
+  {
+   "name": "Elliott Negin",
+   "role": "Art Director"
+  },
+  {
+   "name": "Ellen Cohen",
+   "role": "Design Consultant"
+  },
+  {
+   "name": "Ruth Reeder",
+   "role": "Production Assistant"
+  },
+  {
+   "name": "Richard Healey",
+   "role": "Executive Director"
+  },
+  {
+   "name": "Leah Perry",
+   "role": "Business Manager"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "Nancy Latham",
+   "role": "Publishing Assistant"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

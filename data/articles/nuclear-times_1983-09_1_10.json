@@ -1,0 +1,545 @@
+{
+ "item": "nuclear-times_1983-09_1_10",
+ "cover": "Will the King March Bridge Gaps?",
+ "about": "This August/September 1983 issue looks at coalitions between the peace, civil rights and labor movements around the King anniversary march, professional groups joining the cause, and the nuclear buildup in the Pacific.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Nuclear Power",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "George Kistiakowsky"
+   ],
+   "summary": "Readers respond on freeze strategy, celebrity announcements, the tie between nuclear power and weapons, and independent Soviet peace activists."
+  },
+  {
+   "title": "Risks For Peace",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 2,
+   "topics": [
+    "Nuclear Freeze",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Jane Jackson"
+   ],
+   "summary": "A South Dakota physics professor who backed the freeze in print has faced repeated vandalism at her home."
+  },
+  {
+   "title": "Bernstein's Band Stand",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 2,
+   "topics": [
+    "Nuclear Freeze",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Leonard Bernstein"
+   ],
+   "summary": "Leonard Bernstein's 65th birthday celebration in Massachusetts becomes a show of support for a nuclear freeze, marked by blue armbands."
+  },
+  {
+   "title": "Pershing Accident",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "International News",
+   "leaf": 2,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Missile Deployment in Europe",
+    "Europe"
+   ],
+   "people": [],
+   "summary": "Army records obtained by the magazine detail a fatal West German crash involving a truck towing a Pershing missile launcher."
+  },
+  {
+   "title": "Posting A Threat",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Media",
+   "leaf": 2,
+   "topics": [
+    "Press & Television",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Peter Dykstra"
+   ],
+   "summary": "Greenpeace disputes a Washington Post account that wrongly portrayed one of its protest props as a nuclear terrorism threat."
+  },
+  {
+   "title": "Siting Precedents",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 3,
+   "topics": [
+    "Women & Peace",
+    "Protest & Civil Disobedience",
+    "Missile Deployment in Europe"
+   ],
+   "people": [],
+   "summary": "Women's peace camps in Washington State and near New York's Seneca Army Depot protest cruise and Pershing 2 missiles."
+  },
+  {
+   "title": "No Plan, No Funds",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Civil Defense",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Marilyn Braun"
+   ],
+   "summary": "A Greensboro emergency coordinator loses federal funds after refusing to update plans for surviving nuclear war."
+  },
+  {
+   "title": "There Goes The Neighborhood",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Media",
+   "leaf": 3,
+   "topics": [
+    "Press & Television",
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Fred Rogers"
+   ],
+   "summary": "Mister Rogers' Neighborhood prepares a week of programs that introduces young children to conflict, weapons and peacemaking."
+  },
+  {
+   "title": "Not Now Lyndon",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Lyndon LaRouche"
+   ],
+   "summary": "Lyndon LaRouche's organization attacks the antinuclear movement with far-fetched conspiracy theories."
+  },
+  {
+   "title": "No Nukes In The North",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "International News",
+   "leaf": 4,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Pierre Trudeau"
+   ],
+   "summary": "Canadians and Americans protest Ottawa's decision to let the United States test cruise missiles over Canada."
+  },
+  {
+   "title": "War College And Peace",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Peace Movement Strategy",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [],
+   "summary": "A research report by National Defense University students advises the government on countering antinuclear dissent."
+  },
+  {
+   "title": "Groups Rally Around TV Movie",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "National",
+   "category": "Media",
+   "leaf": 5,
+   "topics": [
+    "Press & Television",
+    "Nuclear War & Its Effects",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Josh Baran",
+    "Nicholas Meyer"
+   ],
+   "summary": "Peace groups plan to turn ABC's nuclear war film The Day After into a nationwide organizing opportunity."
+  },
+  {
+   "title": "Iowans Debate \"Bombs Plant\": Weapons On The Edge Of Town",
+   "authors": [
+    "Ken Fuson"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Weapons Production & Waste",
+    "Labor & Business",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Jerry Rigdon",
+    "Sally McMillan"
+   ],
+   "summary": "Burlington, Iowa, splits over a possible return of nuclear weapons assembly, with its mayor opposing the promised jobs."
+  },
+  {
+   "title": "Congress Approves MX But Support Is Slipping",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Round-Up",
+   "category": "National News",
+   "leaf": 8,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Les Aspin",
+    "Gary Hart"
+   ],
+   "summary": "The House narrowly backs MX missile production, and opponents see an opening in the coming appropriations fight."
+  },
+  {
+   "title": "LAG Protesters Win Showdown With Judge",
+   "authors": [
+    "Tim Redmond"
+   ],
+   "department": "Round-Up",
+   "category": "Movement & Organizing",
+   "leaf": 8,
+   "topics": [
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Arrested Livermore Action Group demonstrators hold together and win concessions from a judge."
+  },
+  {
+   "title": "Electric Boat Fires Nuclear Freeze Activist",
+   "authors": [
+    "Susan Jaffe"
+   ],
+   "department": "Round-Up",
+   "category": "National News",
+   "leaf": 8,
+   "topics": [
+    "Labor & Business",
+    "Nuclear Freeze"
+   ],
+   "people": [],
+   "summary": "A freeze activist is dismissed by submarine builder Electric Boat."
+  },
+  {
+   "title": "Guilding The Movement: Professional Approach To Peace",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 9,
+   "topics": [
+    "Grassroots Activism",
+    "Peace Movement Strategy",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Jane Wales",
+    "Helen Caldicott"
+   ],
+   "summary": "Doctors, lawyers, teachers and other professionals form antinuclear groups and move from self-education to outreach and lobbying."
+  },
+  {
+   "title": "Coalition-Building I: Will King March Bridge Gaps?",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Cover",
+   "category": "Features",
+   "leaf": 13,
+   "topics": [
+    "Race & Social Justice",
+    "Peace Movement Strategy",
+    "Labor & Business"
+   ],
+   "people": [
+    "Coretta Scott King",
+    "Joseph Lowery"
+   ],
+   "summary": "The 20th anniversary March on Washington tries to join peace, civil rights and labor demands, amid some friction."
+  },
+  {
+   "title": "Coalition-Building II: The Movement In Black & White",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "Cover",
+   "category": "Features",
+   "leaf": 14,
+   "topics": [
+    "Race & Social Justice",
+    "Peace Movement Strategy",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Ron Dellums"
+   ],
+   "summary": "Activists examine why the antinuclear movement remains largely white and middle class, and what efforts seek to change that."
+  },
+  {
+   "title": "Arms Across The Ocean: The \"Hidden\" Weapons Race",
+   "authors": [
+    "Walter Lew"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 25,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Asia & Pacific",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "The U.S. nuclear network across the Pacific and East Asia draws little attention despite posing serious flashpoints, notably Korea."
+  },
+  {
+   "title": "Islands Find Center Of Resistance",
+   "authors": [
+    "Michel Bongiovani",
+    "Walter Lew"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 26,
+   "topics": [
+    "Asia & Pacific",
+    "Nuclear Testing",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Pacific islanders organize against weapons testing and military bases while pressing for independence and a nuclear-free region."
+  },
+  {
+   "title": "Does Midgetman Fall Short?",
+   "authors": [
+    "Fred Kaplan"
+   ],
+   "department": "Washington Report",
+   "category": "Opinion & Commentary",
+   "leaf": 27,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Arms Control & Treaties",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Albert Gore",
+    "Les Aspin",
+    "Ronald Reagan"
+   ],
+   "summary": "The compromise trading MX support for a small single-warhead missile looks shaky because nobody has defined Midgetman."
+  },
+  {
+   "title": "The Bomb And Jerry Show",
+   "authors": [
+    "Robert Friedman"
+   ],
+   "department": "Media Watch",
+   "category": "Media",
+   "leaf": 28,
+   "topics": [
+    "Press & Television",
+    "Nuclear Freeze",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Jerry Falwell"
+   ],
+   "summary": "Televangelist Jerry Falwell uses his broadcasts to portray the freeze movement as serving Soviet interests."
+  },
+  {
+   "title": "What About The Soviets?: Trust-Busting American Style",
+   "authors": [
+    "Roberta T. Manning"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 29,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "A response argues that coverage of independent Soviet peace activists omits vital context and the role of official Soviet peace organizations."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 32,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "National and state listings of marches, freeze walks, Euromissile demonstrations and other events for late summer and fall."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 34,
+   "topics": [
+    "Peace Movement Strategy",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [],
+   "summary": "Directories, film lists, reports and other materials for activists, including presidential candidates' arms control records."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Senior Editor"
+  },
+  {
+   "name": "Walter Lew",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Editorial Assistant"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Fred Kaplan",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Cindy Milstein",
+   "role": "Art Director"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Director"
+  },
+  {
+   "name": "Cynthia Kling-Jones",
+   "role": "Publisher"
+  },
+  {
+   "name": "Pamela Abrams",
+   "role": "Advertising Sales"
+  },
+  {
+   "name": "Kippie Norris",
+   "role": "Circulation"
+  },
+  {
+   "name": "Laura Goldman",
+   "role": "Intern"
+  },
+  {
+   "name": "David Kallick",
+   "role": "Intern"
+  },
+  {
+   "name": "Laura Wolfe",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

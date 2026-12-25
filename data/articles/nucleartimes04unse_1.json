@@ -1,0 +1,736 @@
+{
+ "item": "nucleartimes04unse_1",
+ "cover": "The Search for Solutions: Transforming the Superpower Struggle",
+ "about": "An expanded March-April 1986 issue that adds Research & Analysis and movement-written Interactions sections plus the NYU press-criticism supplement Deadline. The cover package asks activists and analysts how to move beyond short-term arms control toward lasting security.",
+ "articles": [
+  {
+   "title": "Letter To Our Readers",
+   "authors": [
+    "Richard Healey",
+    "Greg Mitchell"
+   ],
+   "department": "",
+   "category": "Editor's Notes",
+   "leaf": 2,
+   "topics": [
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "The executive director and editor introduce the expanded magazine, its new sections, new readership and the Deadline press supplement."
+  },
+  {
+   "title": "An Amerikan Tragedy",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Media",
+   "leaf": 3,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Marc Cooper",
+    "Donald Wrye"
+   ],
+   "summary": "A journalist who obtained the Amerika miniseries script describes its conservative portrayal of Soviet occupation and collaborating liberals."
+  },
+  {
+   "title": "Invitation To Disaster?",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Arms Control & Treaties",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Caspar Weinberger",
+    "Richard Perle"
+   ],
+   "summary": "New weapons dismantlement deadlines under SALT II give Pentagon officials another chance to push Reagan to abandon the treaty."
+  },
+  {
+   "title": "War Game: The Sequel",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 5,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Peter Watkins"
+   ],
+   "summary": "Peter Watkins's new film The Journey records families and communities in a dozen countries discussing the arms race."
+  },
+  {
+   "title": "Nuclear Culture",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Nuclear Culture",
+   "category": "Arts & Culture",
+   "leaf": 6,
+   "topics": [
+    "Film, Music, Art & Literature"
+   ],
+   "people": [],
+   "summary": "A new column notes studios shelving nuclear films, the revived Amerika, and a hit computer game about superpower brinkmanship."
+  },
+  {
+   "title": "Congress Targets New Budget",
+   "authors": [
+    "David Halperin"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 7,
+   "topics": [
+    "Congress & Lobbying",
+    "Military Budget & Economy",
+    "Star Wars & Missile Defense"
+   ],
+   "people": [
+    "Les AuCoin",
+    "John Pike"
+   ],
+   "summary": "After winning a ban on antisatellite testing, arms control advocates expect deficit pressure to help restrain Star Wars and new weapons."
+  },
+  {
+   "title": "Election Season Opens Early",
+   "authors": [
+    "Joan Walsh"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 9,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "David Cortright",
+    "Jerry Hartz"
+   ],
+   "summary": "Peace PACs plan to raise more money for 1986 while targeting fewer, more winnable races with fewer expected volunteers."
+  },
+  {
+   "title": "Campaign To Win The U.S. Senate: Freeze Voter Countdown '86",
+   "authors": [],
+   "department": "Freeze Voter",
+   "category": "Movement & Organizing",
+   "leaf": 12,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Freeze"
+   ],
+   "people": [],
+   "summary": "Freeze Voter pages outline its field organizers, fundraising parties and a chart of 1986 Senate races."
+  },
+  {
+   "title": "No-First-Use Debate Widens",
+   "authors": [
+    "Susan Subak"
+   ],
+   "department": "Research & Analysis",
+   "category": "National News",
+   "leaf": 14,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Arms Control & Treaties",
+    "Europe"
+   ],
+   "people": [
+    "Morton Halperin",
+    "Jeremy Stone"
+   ],
+   "summary": "Legal scholars and analysts explore renouncing first use of nuclear weapons as activist interest in the question grows."
+  },
+  {
+   "title": "Good Morning Moscow: Schools Tune In To Soviet TV",
+   "authors": [
+    "Tracey Dewart",
+    "Michel Eckersley"
+   ],
+   "department": "Research & Analysis",
+   "category": "National News",
+   "leaf": 16,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Press & Television",
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Kenny Schaffer",
+    "Jonathan Sanders"
+   ],
+   "summary": "Universities use satellite dishes to watch live Soviet television, opening a new window for studying the Soviet Union."
+  },
+  {
+   "title": "Expert Meets The Press",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Research & Analysis",
+   "category": "Media",
+   "leaf": 17,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Michael Krepon"
+   ],
+   "summary": "Arms control expert Michael Krepon shows how briefing editorial writers can improve newspaper commentary on nuclear issues."
+  },
+  {
+   "title": "Finding Common Ground",
+   "authors": [
+    "Frank von Hippel"
+   ],
+   "department": "Research & Analysis",
+   "category": "Opinion & Commentary",
+   "leaf": 20,
+   "topics": [
+    "Peace Movement Strategy",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Frank von Hippel"
+   ],
+   "summary": "A physicist argues activists and analysts need each other and suggests reviving the freeze, expanded to cover space weapons."
+  },
+  {
+   "title": "Uncovering Nuclear Illusion",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "Research & Analysis",
+   "category": "Interviews",
+   "leaf": 22,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "Steven Kull"
+   ],
+   "summary": "Profile of a psychologist interviewing officials and analysts about the often irrational reasoning behind the nuclear arms race."
+  },
+  {
+   "title": "Star Struck",
+   "authors": [],
+   "department": "Star Struck",
+   "category": "National News",
+   "leaf": 24,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Jerome Grossman",
+    "Howard Morland",
+    "Daniel Deudney"
+   ],
+   "summary": "Some arms control advocates question making Star Wars the movement's top target and propose alternatives such as peaceful space exploration."
+  },
+  {
+   "title": "The Search For Solutions: Transforming The Superpower Struggle",
+   "authors": [
+    "Thomas Powers"
+   ],
+   "department": "Cover Story",
+   "category": "Features",
+   "leaf": 26,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Argues that lasting safety from nuclear war requires changing the Cold War rivalry itself, not merely managing it."
+  },
+  {
+   "title": "Short-term Plans, Long-range Visions",
+   "authors": [
+    "Katherine Magraw"
+   ],
+   "department": "Cover Story",
+   "category": "Features",
+   "leaf": 30,
+   "topics": [
+    "Peace Movement Strategy",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Pam Solo",
+    "Gordon Adams",
+    "Stephen Van Evera"
+   ],
+   "summary": "Surveys activist and academic efforts to define a long-range vision of security, and why both find it difficult."
+  },
+  {
+   "title": "Getting There From Here: An Academic/Activist Dialogue",
+   "authors": [
+    "Albert Carnesale",
+    "Betsy Taylor"
+   ],
+   "department": "Cover Story",
+   "category": "Interviews",
+   "leaf": 33,
+   "topics": [
+    "Arms Control & Treaties",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Albert Carnesale"
+   ],
+   "summary": "Harvard's Albert Carnesale and Betsy Taylor discuss the technical and political obstacles to reducing reliance on nuclear weapons."
+  },
+  {
+   "title": "Beyond The Bomb: Imagining A Non-Nuclear Defense",
+   "authors": [
+    "Mark Sommer"
+   ],
+   "department": "Cover Story",
+   "category": "Features",
+   "leaf": 35,
+   "topics": [
+    "Peace Movement Strategy",
+    "Civil Defense",
+    "Europe"
+   ],
+   "people": [
+    "Charles Osgood"
+   ],
+   "summary": "Reviews alternative defense and security proposals that could give the antinuclear movement a positive program rather than only protest."
+  },
+  {
+   "title": "Physicians For Social Responsibility",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 37,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "PSR's column looks back on 25 years of medical activism against nuclear weapons and ahead to its next phase."
+  },
+  {
+   "title": "SANE Peace Award For Bishop Tutu",
+   "authors": [
+    "Bob Musil"
+   ],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 37,
+   "topics": [
+    "Race & Social Justice",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Desmond Tutu",
+    "David Cortright"
+   ],
+   "summary": "SANE's communications director describes the benefit dinner where Desmond Tutu received its Peace Award."
+  },
+  {
+   "title": "Peace Links' 1986 Agenda: Global Awareness And Vote Peace",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 38,
+   "topics": [
+    "Women & Peace",
+    "Elections & Politics"
+   ],
+   "people": [],
+   "summary": "The women's network describes its Soviet exchange, election-year forums and efforts to bring mainstream women into peace work."
+  },
+  {
+   "title": "Nuclear Weapons Freeze Campaign",
+   "authors": [
+    "Marguerite Beck-Rex"
+   ],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 38,
+   "topics": [
+    "Nuclear Freeze",
+    "Nuclear Testing",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "The Freeze column outlines spring and summer plans to press for a comprehensive test ban, including resolutions and Nevada actions."
+  },
+  {
+   "title": "Coalition For A New Foreign And Military Policy",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 39,
+   "topics": [
+    "Military Budget & Economy",
+    "Military Intervention & War",
+    "Central America"
+   ],
+   "people": [],
+   "summary": "The Coalition links the arms buildup to intervention forces and conventional spending that peace groups often leave unexamined."
+  },
+  {
+   "title": "Architects, Designers And Planners For Social Responsibility",
+   "authors": [
+    "Tician Papachristou"
+   ],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 39,
+   "topics": [
+    "Peace Movement Strategy",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "ADPSR reports on chapter activities and urges continued pressure for arms control after the Geneva summit."
+  },
+  {
+   "title": "Citizens Against Nuclear War",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 40,
+   "topics": [
+    "Grassroots Activism",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Terry Herndon",
+    "Karen Mulhauser"
+   ],
+   "summary": "The coalition of national membership organizations explains how it equips members to reach mainstream Americans and lobby Congress."
+  },
+  {
+   "title": "Educators For Social Responsibility",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 40,
+   "topics": [
+    "Youth, Students & Schools",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "ESR describes its work helping teachers and communities bring nuclear age education into schools."
+  },
+  {
+   "title": "The Monthly Planet: Publish Your Own Newspaper",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Ideas That Work",
+   "category": "Media",
+   "leaf": 41,
+   "topics": [
+    "Press & Television",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "A Santa Cruz Freeze chapter's self-supporting tabloid and a traveling Peacemobile bus offer outreach models for local groups."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 42,
+   "topics": [
+    "Europe",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Diana Johnstone"
+   ],
+   "summary": "Reviews and listings of books, guides, reports and newsletters, including works on Euromissiles and nuclear free zones."
+  },
+  {
+   "title": "Notes From Abroad",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "Notes From Abroad",
+   "category": "International News",
+   "leaf": 44,
+   "topics": [
+    "Asia & Pacific",
+    "Europe",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Felipe Gonzalez"
+   ],
+   "summary": "Opposition to nuclear-armed warships in the Pacific and Canada, Spain's NATO referendum and other international movement news."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 46,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Events for March and April, including the Great Peace March route, tax protests and exhibits."
+  },
+  {
+   "title": "A Range Of Opinion As Narrow As Scarlett O'Hara's Waist",
+   "authors": [
+    "David M. Rubin"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 48,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Mikhail Gorbachev"
+   ],
+   "summary": "Criticizes news coverage of Gorbachev's proposal to eliminate nuclear weapons for largely repeating the administration's dismissive view."
+  },
+  {
+   "title": "Playing Musical Chairs On The Network News Interview Shows",
+   "authors": [
+    "Tony Kaye"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 49,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "George Shultz",
+    "Roald Sagdeyev"
+   ],
+   "summary": "Shows how network interview programs rotate the same officials on arms control and rarely air independent experts."
+  },
+  {
+   "title": "Consider The Source: A Survey Of National Security Reporters",
+   "authors": [
+    "Karen Wishod"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 51,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Fred Kaplan",
+    "Leslie Gelb"
+   ],
+   "summary": "A count of how often eleven national security reporters hid their sources finds anonymity has become routine."
+  },
+  {
+   "title": "AP Carrier Pigeon",
+   "authors": [
+    "Sylvia Steinert"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 53,
+   "topics": [
+    "Press & Television",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Caspar Weinberger"
+   ],
+   "summary": "Faults an Associated Press story for uncritically relaying Pentagon claims about a new Soviet aircraft carrier."
+  },
+  {
+   "title": "The Weinberger Letter: Anatomy Of A Leak",
+   "authors": [
+    "Robert Karl Manoff"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 53,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Robert McFarlane",
+    "Caspar Weinberger"
+   ],
+   "summary": "Reconstructs how reporters handled the leak of Weinberger's pre-summit letter and McFarlane's background remark calling it sabotage."
+  },
+  {
+   "title": "NBC's Food For Thought At The Geneva Summit",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 56,
+   "topics": [
+    "Press & Television"
+   ],
+   "people": [],
+   "summary": "A short item tallies the vast quantities of food and drink NBC's staff consumed while covering the summit."
+  },
+  {
+   "title": "Getting It Right In Philly",
+   "authors": [
+    "Pamela Supplee"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 56,
+   "topics": [
+    "Press & Television",
+    "Star Wars & Missile Defense",
+    "Europe"
+   ],
+   "people": [],
+   "summary": "Only the Philadelphia Inquirer headlined correctly that West Germany had not yet signed a Star Wars research agreement."
+  },
+  {
+   "title": "Suppose They Held A Summit And No Reporters Came",
+   "authors": [
+    "Jay Rosen"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 56,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "Asks why thousands of journalists flocked to Geneva and suggests the press should question the summit as a staged event."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Susan Subak",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "John Eric Ligon",
+   "role": "Design Assistant"
+  },
+  {
+   "name": "Christine R. Riddiough",
+   "role": "Business Manager"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "Richard Healey",
+   "role": "Executive Director"
+  },
+  {
+   "name": "Ron Calogeras",
+   "role": "Intern"
+  },
+  {
+   "name": "David Singband",
+   "role": "Intern"
+  },
+  {
+   "name": "Gregory J. Tobias",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

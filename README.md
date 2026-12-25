@@ -1,0 +1,37 @@
+# Nuclear Times Explorer
+
+Read and search *Nuclear Times*, the magazine of the movement to stop the nuclear arms race, 1982 to 1990,
+from the scans in the [Nuclear Times collection](https://archive.org/details/nuclear-times) at the Internet
+Archive. Browse by issue, topic, category, writer and person covered.
+
+Live: <https://internetarchivecanada.github.io/nuclear-times/> (GitHub Pages; "serverless").
+Tile: Wayback Machine Labs, <https://wayback-labs.sf.archive.org/>.
+
+## How it was built
+
+```sh
+python3 build/harvest.py   # archive.org: item list, metadata, page text (djvu.xml) into raw/, covers
+python3 build/build.py     # data/ + raw/ -> docs/ (the published site)
+```
+
+- `data/items.json`: one record per item in the collection.
+- `data/articles/<item>.json`: for each issue, the articles (title, byline, department, category, topics,
+  people, starting page, one-sentence summary) and the staff box. **Claude, an AI model, compiled these by
+  reading the OCR text in December 2026.** They can contain mistakes; correct them here and rebuild.
+- `data/aliases.tsv`: variant spelling of a name, tab, the name to use.
+- `docs/data/words/`: which words appear on which page, for the page search. The magazine's text is not
+  copied into this repository (`raw/` is ignored).
+- `cover/make.py`: the Labs tile cover.
+
+Python standard library, plus Pillow for covers. The site is plain HTML, CSS and JavaScript with no server
+and no third-party scripts. Pages are published from `main`, folder `/docs`.
+
+Built by Claude (Anthropic), working in Claude Code at the direction of Mark Graham (Internet Archive).
+
+## Run it on your Mac
+
+```sh
+python3 -m http.server -d docs 8765
+```
+
+Then open <http://localhost:8765/>.

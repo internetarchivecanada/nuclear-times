@@ -1,0 +1,435 @@
+{
+ "item": "nuclear-times_1984-04_2_6",
+ "cover": "White Train Protest Grows",
+ "about": "This April 1984 issue follows the campaign to track and protest the white train carrying warheads, the MX showdown, Tomahawk cruise missiles bound for Japan, the gender gap and peace groups' 1984 electoral work.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Peace Movement Strategy",
+    "Military Intervention & War",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Albert Donnay"
+   ],
+   "summary": "Readers correct a nuclear free zone error, fault the novel Warday and argue for linking disarmament to anti-intervention work."
+  },
+  {
+   "title": "Spring Planning",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 2,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Randy Kehler"
+   ],
+   "summary": "The freeze campaign's coordinator urges early planning for a very large antinuclear action in spring 1985."
+  },
+  {
+   "title": "Horton Hatches A Bomb",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Arts & Culture",
+   "leaf": 2,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Youth, Students & Schools",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Theodore Geisel"
+   ],
+   "summary": "Dr. Seuss's The Butter Battle Book turns a quarrel over buttering bread into a parable of the arms race."
+  },
+  {
+   "title": "Watch This Space",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 2,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Congress & Lobbying"
+   ],
+   "people": [],
+   "summary": "Several bills against space weapons set up a possible May fight over Star Wars in the Pentagon authorization."
+  },
+  {
+   "title": "Bad Marks For Test Site",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 3,
+   "topics": [
+    "Nuclear Testing",
+    "Science, Medicine & Environment",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Accidents and unannounced blasts harden citizen opposition around the Nevada Test Site."
+  },
+  {
+   "title": "Party To An Agreement",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 3,
+   "topics": [
+    "Nuclear Testing",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Gene La Rocque"
+   ],
+   "summary": "Retired admiral Gene La Rocque proposes a symbolic worldwide celebration marking an end to nuclear testing."
+  },
+  {
+   "title": "Taking The Initiative",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Military Budget & Economy",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "A Los Angeles initiative to shift military spending to social programs is set back when thousands of signatures are stolen."
+  },
+  {
+   "title": "Woman To Woman",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Women & Peace",
+    "Grassroots Activism",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Helen Caldicott",
+    "Randall Forsberg",
+    "Patricia Schroeder",
+    "Ariela Gross"
+   ],
+   "summary": "Women's Initiatives for Peace grows from a meeting at Caldicott's home into a decentralized multistate effort."
+  },
+  {
+   "title": "School's In",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Youth, Students & Schools",
+    "Human Rights"
+   ],
+   "people": [
+    "Stephen Gold"
+   ],
+   "summary": "A federal court lets a student peace group hold its fair on a Pennsylvania high school's grounds."
+  },
+  {
+   "title": "Blueprints",
+   "authors": [
+    "Corinna Gardner"
+   ],
+   "department": "Blueprints",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Peace Movement Strategy",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Leon Wieseltier",
+    "Richard Barnet",
+    "Richard Garwin"
+   ],
+   "summary": "A column on debates over alternatives to deterrence, including a Wieseltier-Barnet exchange on whether it can be transcended."
+  },
+  {
+   "title": "Crucial Vote Due: Showdown On MX",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Thomas O'Neill"
+   ],
+   "summary": "MX opponents court the House Speaker and organize widely ahead of a close vote on missile funding."
+  },
+  {
+   "title": "Tracks Campaign Widens: Who'll Stop The Train?",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "National",
+   "category": "Movement & Organizing",
+   "leaf": 8,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Protest & Civil Disobedience",
+    "Religion & Faith"
+   ],
+   "people": [
+    "Don Mosley"
+   ],
+   "summary": "A spreading network tracks and holds vigils along the route of the white train carrying nuclear warheads."
+  },
+  {
+   "title": "Cruise To Japan",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 10,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Asia & Pacific",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "Plans for sea-launched Tomahawk cruise missiles draw concern in Japan and pose serious arms control verification problems."
+  },
+  {
+   "title": "Will Gender Gap Become A Gulf?",
+   "authors": [
+    "Cathy Cevoli"
+   ],
+   "department": "Campaign Report '84",
+   "category": "Movement & Organizing",
+   "leaf": 11,
+   "topics": [
+    "Women & Peace",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Helen Caldicott",
+    "Jan Meriwether"
+   ],
+   "summary": "Peace and women's groups form coalitions to turn women's concern about nuclear war into votes."
+  },
+  {
+   "title": "Cranston Presses \"Peace Plank\"",
+   "authors": [
+    "Cathy Cevoli"
+   ],
+   "department": "Campaign Report '84",
+   "category": "National News",
+   "leaf": 14,
+   "topics": [
+    "Elections & Politics",
+    "Arms Control & Treaties",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "Alan Cranston",
+    "Harris Wofford"
+   ],
+   "summary": "Senator Alan Cranston circulates a proposed Democratic platform plank built around halting testing and deployment."
+  },
+  {
+   "title": "Freeze Voter '84: Growing Pains?",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "Campaign Report '84",
+   "category": "Movement & Organizing",
+   "leaf": 15,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Freeze",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Freeze Voter's fast-growing canvass raises large sums while straining relations between national and local groups."
+  },
+  {
+   "title": "Teaching Campaign Clout",
+   "authors": [
+    "James Bradley Burke"
+   ],
+   "department": "Campaign Report '84",
+   "category": "Movement & Organizing",
+   "leaf": 15,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Janet Kelsey",
+    "Wendy Georges"
+   ],
+   "summary": "A Chicago institute trains peace groups in electoral organizing skills."
+  },
+  {
+   "title": "Local Races Spur Grass Roots",
+   "authors": [],
+   "department": "Campaign Report '84",
+   "category": "Movement & Organizing",
+   "leaf": 16,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Jim Baker",
+    "Linda Stout"
+   ],
+   "summary": "Local coalitions, some newly formed, set out to unseat hawkish members of Congress."
+  },
+  {
+   "title": "Conducting A Hart Exam",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Campaign Report '84",
+   "category": "National News",
+   "leaf": 17,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Freeze",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Gary Hart",
+    "Walter Mondale",
+    "Jesse Jackson"
+   ],
+   "summary": "Activists scrutinize Gary Hart's arms control record and weigh him against Mondale and Jackson."
+  },
+  {
+   "title": "The Picks Of The PACs",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Campaign Report '84",
+   "category": "National News",
+   "leaf": 19,
+   "topics": [
+    "Elections & Politics",
+    "Congress & Lobbying",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Arms control PACs choose Senate and House races where they will back or oppose incumbents."
+  },
+  {
+   "title": "Peace To Show In San Francisco",
+   "authors": [
+    "David Newdorf"
+   ],
+   "department": "Campaign Report '84",
+   "category": "Movement & Organizing",
+   "leaf": 20,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Patrick O'Heffernan"
+   ],
+   "summary": "Organizers plan a peace center with exhibits and performances to reach delegates at the Democratic convention."
+  },
+  {
+   "title": "24 Hours For Survival",
+   "authors": [],
+   "department": "",
+   "category": "Arts & Culture",
+   "leaf": 21,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Anne Bernays"
+   ],
+   "summary": "Writers in Cambridge hold a marathon public reading about war and peace that draws wide attention."
+  },
+  {
+   "title": "A Conference Canceled",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "",
+   "category": "Movement & Organizing",
+   "leaf": 21,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Labor & Business"
+   ],
+   "people": [],
+   "summary": "Boston euromissile opponents persuade a hotel to cancel a missile marketing conference."
+  },
+  {
+   "title": "Calendar",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 23,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience",
+    "Elections & Politics"
+   ],
+   "people": [],
+   "summary": "Listings of Peace with Justice Week, pilgrimages, voter registration drives and other April events."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 24,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Peace Movement Strategy",
+    "Nuclear Testing"
+   ],
+   "people": [],
+   "summary": "Radio programs, books, videos, workcamps and study guides for activists."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Fred Kaplan",
+   "role": "Contributing Editor"
+  }
+ ]
+}

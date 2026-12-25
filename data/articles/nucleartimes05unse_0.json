@@ -1,0 +1,680 @@
+{
+ "item": "nucleartimes05unse_0",
+ "cover": "The Future of Citizen Diplomacy",
+ "about": "A Soviet-focused issue on citizen diplomacy, covering exchanges, space bridges, joint science and grassroots travel, plus the Reykjavik summit aftermath and Congress's retreat on arms control. It includes the Deadline media newsletter on summit coverage and ABC's Amerika.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 2,
+   "topics": [
+    "Arms Control & Treaties",
+    "Press & Television",
+    "Elections & Politics"
+   ],
+   "people": [],
+   "summary": "Readers respond on Democratic weapons policy and the Amerika miniseries, praise the Deadline insert, and the editors add a correction."
+  },
+  {
+   "title": "Will 2 Into 1 Go?",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 3,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Nick Carter",
+    "William Reynolds"
+   ],
+   "summary": "The Freeze Campaign weighs competing proposals to merge with SANE or with Freeze Voter ahead of its Chicago conference."
+  },
+  {
+   "title": "Less, Then Zero",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 3,
+   "topics": [
+    "Arms Control & Treaties",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Chris Wing",
+    "Howard Hallman"
+   ],
+   "summary": "Peace groups consider rallying around a campaign for nuclear disarmament by the year 2000."
+  },
+  {
+   "title": "Amerikana",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Media",
+   "leaf": 3,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Jeff Cohen"
+   ],
+   "summary": "A coalition of groups organizes against ABC's Amerika miniseries, which depicts the United States under Soviet occupation."
+  },
+  {
+   "title": "New Test Pattern",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Nuclear Testing",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Carl Sagan",
+    "Jack Geiger",
+    "Victor Sidel",
+    "Jessie Cocks"
+   ],
+   "summary": "American Peace Test plans larger civil disobedience after health professionals were arrested at the Nevada test site."
+  },
+  {
+   "title": "Cold Remedy",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "International News",
+   "leaf": 4,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Theodore Mala",
+    "Jay Hammond"
+   ],
+   "summary": "Alaskans reach across the Bering Strait to Siberia through Eskimo cultural performances and scientific health exchanges."
+  },
+  {
+   "title": "Watch Band",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Nathaniel Batchelder"
+   ],
+   "summary": "Nukewatch activists track the first MX missile deployments in Wyoming and set up a peace camp beside a silo."
+  },
+  {
+   "title": "The End of March",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 6,
+   "topics": [
+    "Peace Movement Strategy",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Alan Affeldt"
+   ],
+   "summary": "As the Great Peace March nears Washington, organizers debate how to turn its arrival into legislative and movement momentum."
+  },
+  {
+   "title": "Soviet Rock 'n' Roll",
+   "authors": [
+    "Kathy McNulty"
+   ],
+   "department": "Nuclear Culture",
+   "category": "Arts & Culture",
+   "leaf": 7,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Soviet Union & East-West Relations",
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Joanna Stingray",
+    "Boris Grebenschikov"
+   ],
+   "summary": "A Los Angeles singer brings out an album by unofficial Soviet rock bands to connect American teenagers with Russian youth."
+  },
+  {
+   "title": "Warming Trend or Big Chill?",
+   "authors": [
+    "Richard Blow"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 8,
+   "topics": [
+    "Arms Control & Treaties",
+    "Star Wars & Missile Defense",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Ronald Reagan",
+    "Mikhail Gorbachev"
+   ],
+   "summary": "Peace and arms control groups struggle to set goals after the Reykjavik summit's sweeping but failed proposals."
+  },
+  {
+   "title": "Arms Experts: Post \"Game\" Analysis",
+   "authors": [],
+   "department": "National",
+   "category": "National News",
+   "leaf": 9,
+   "topics": [
+    "Arms Control & Treaties",
+    "Star Wars & Missile Defense"
+   ],
+   "people": [
+    "Gerard Smith",
+    "John Rhinelander"
+   ],
+   "summary": "Arms control experts assess what Reykjavik's radical proposals may mean, including for the dispute over the ABM Treaty."
+  },
+  {
+   "title": "House of Cards Collapses",
+   "authors": [
+    "Martin Hamburger"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 10,
+   "topics": [
+    "Congress & Lobbying",
+    "Arms Control & Treaties",
+    "Nuclear Testing"
+   ],
+   "people": [
+    "Edward Markey"
+   ],
+   "summary": "House negotiators surrender most arms control provisions in the defense bill as the Reykjavik summit is announced."
+  },
+  {
+   "title": "Citizen Diplomacy",
+   "authors": [
+    "Susan Subak"
+   ],
+   "department": "Cover",
+   "category": "Features",
+   "leaf": 11,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Steven Kull"
+   ],
+   "summary": "Private exchanges with the Soviet Union are booming, but cultural differences, official limits and unclear goals complicate their promise."
+  },
+  {
+   "title": "From Logan to Reagan",
+   "authors": [
+    "Michael Shuman"
+   ],
+   "department": "Cover",
+   "category": "Features",
+   "leaf": 13,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Human Rights"
+   ],
+   "people": [
+    "George Logan"
+   ],
+   "summary": "The Logan Act and Reagan-era restrictions show the government's mixed feelings about private Americans conducting diplomacy."
+  },
+  {
+   "title": "Michael Murphy: New Wave Diplomat",
+   "authors": [
+    "Craig Comstock",
+    "Gordon Feller"
+   ],
+   "department": "Cover",
+   "category": "Interviews",
+   "leaf": 15,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Michael Murphy"
+   ],
+   "summary": "Esalen's founder discusses psychology, popular culture, trade and exchanges as ways to change U.S.-Soviet relations."
+  },
+  {
+   "title": "Detente by Satellite",
+   "authors": [
+    "Tony Kaye"
+   ],
+   "department": "Cover",
+   "category": "Features",
+   "leaf": 21,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Women & Peace",
+    "Press & Television"
+   ],
+   "people": [
+    "Phil Donahue"
+   ],
+   "summary": "A televised space bridge between women in Boston and Leningrad shows both the potential and limits of satellite diplomacy."
+  },
+  {
+   "title": "Bringing in the Sheep",
+   "authors": [
+    "Teresa Tritch"
+   ],
+   "department": "Cover",
+   "category": "Features",
+   "leaf": 24,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Labor & Business"
+   ],
+   "people": [
+    "Peter Hagerty",
+    "Marty Tracy Hagerty"
+   ],
+   "summary": "A Maine farm couple blends Soviet and American wool into Peace Fleece yarn to build cooperation through business."
+  },
+  {
+   "title": "Journey to the Red Planet",
+   "authors": [
+    "Susan Subak"
+   ],
+   "department": "Research & Analysis",
+   "category": "Features",
+   "leaf": 25,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Spark Matsunaga",
+    "Russell Schweickart",
+    "Louis Friedman"
+   ],
+   "summary": "Scientists and lawmakers promote a joint U.S.-Soviet mission to Mars as a way to ease military competition."
+  },
+  {
+   "title": "Superpower Exchanges: A Scientific Approach",
+   "authors": [
+    "Susan Subak"
+   ],
+   "department": "Research & Analysis",
+   "category": "Features",
+   "leaf": 27,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Soviet Union & East-West Relations",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Allen Kassof"
+   ],
+   "summary": "Official and private scientific exchanges yield practical benefits and arms control dialogue despite periodic political interruptions."
+  },
+  {
+   "title": "The Other Side",
+   "authors": [
+    "Thomas Powers"
+   ],
+   "department": "The Other Side",
+   "category": "Books & Reviews",
+   "leaf": 32,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Vasily Grossman",
+    "Mikhail Suslov"
+   ],
+   "summary": "Vasily Grossman's once-suppressed novel Life and Fate is presented as an essential portrait of Soviet experience."
+  },
+  {
+   "title": "Americans Invade Soviet Union",
+   "authors": [
+    "Renata Rizzo-Harvi"
+   ],
+   "department": "Grass Roots",
+   "category": "Movement & Organizing",
+   "leaf": 33,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Rosanne Royer",
+    "Barbara Wiedner",
+    "Bob McGlynn",
+    "Steven Kalishman"
+   ],
+   "summary": "Citizen travelers, sister-city organizers and independent activists pursue unofficial contacts with Soviets, meeting both warmth and official constraints."
+  },
+  {
+   "title": "Ideas That Work",
+   "authors": [
+    "Renata Rizzo-Harvi"
+   ],
+   "department": "Grass Roots",
+   "category": "Movement & Organizing",
+   "leaf": 36,
+   "topics": [
+    "Grassroots Activism",
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Paul Van DeCarr"
+   ],
+   "summary": "A student group's methods for raising money to travel to the Soviet Union offer a model for other activists."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Grass Roots",
+   "category": "Resources & Calendar",
+   "leaf": 37,
+   "topics": [
+    "Press & Television",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "A guide to new activist materials, including an Amerika organizing packet, a television newsletter, Star Wars references and a buyers' guide."
+  },
+  {
+   "title": "Interactions: Reports from NT Organizations",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 39,
+   "topics": [
+    "Peace Movement Strategy",
+    "Nuclear Testing"
+   ],
+   "people": [
+    "Susan Alexander"
+   ],
+   "summary": "Peace organizations report on student polls, Peace Links materials, the constitutional bicentennial, Belau, anti-submarine warfare and the test ban campaign."
+  },
+  {
+   "title": "Iceland: An Editorial",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 46,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Ronald Reagan",
+    "Mikhail Gorbachev"
+   ],
+   "summary": "An editorial faults press coverage of Reykjavik for assigning blame and quickly treating elimination of missiles as a bad idea."
+  },
+  {
+   "title": "It's as Simple as ABC, Amerika: The TV Russians Are Coming",
+   "authors": [
+    "Thomas Powers"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 48,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations",
+    "Europe"
+   ],
+   "people": [
+    "Donald Wrye"
+   ],
+   "summary": "A reading of the Amerika script argues it disguises the real Cold War stakes, which concern Europe, not invasion of America."
+  },
+  {
+   "title": "The Selling of Amerika",
+   "authors": [
+    "Richard Pollak"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 50,
+   "topics": [
+    "Press & Television",
+    "Labor & Business"
+   ],
+   "people": [],
+   "summary": "ABC's promotional tape shows the network wooing advertisers to Amerika with patriotism and anti-Soviet imagery."
+  },
+  {
+   "title": "U.S. News' Nicholas Daniloff: How \"Exemplary\" a Correspondent?",
+   "authors": [
+    "Tony Kaye",
+    "Robert Karl Manoff"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 52,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Nicholas Daniloff"
+   ],
+   "summary": "A review of Daniloff's Moscow reporting questions the glowing portrayals of him that followed his Soviet arrest."
+  },
+  {
+   "title": "The Pruning Hooks Go to Prison",
+   "authors": [
+    "William A. Dorman"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 55,
+   "topics": [
+    "Press & Television",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [
+    "Carl Kabat",
+    "Paul Kabat",
+    "Martin Holladay"
+   ],
+   "summary": "Harsh sabotage sentences for protesters who damaged Missouri missile sites drew strikingly little national news coverage."
+  },
+  {
+   "title": "\"No Quick Fix\": An Annotated Editorial",
+   "authors": [
+    "Kosta Tsipis"
+   ],
+   "department": "Deadline",
+   "category": "Opinion & Commentary",
+   "leaf": 57,
+   "topics": [
+    "Nuclear Testing",
+    "Press & Television",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Les Aspin"
+   ],
+   "summary": "A physicist rebuts point by point a New York Times editorial opposing a congressional nuclear test ban."
+  },
+  {
+   "title": "Media Fallout",
+   "authors": [
+    "Ellen McGrath"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 59,
+   "topics": [
+    "Press & Television",
+    "Nuclear Power"
+   ],
+   "people": [
+    "Stuart Diamond",
+    "Lynn Anspaugh"
+   ],
+   "summary": "A New York Times headline comparing Chernobyl fallout with all weapons tests rested on a miscalculation."
+  },
+  {
+   "title": "Deadline Letters",
+   "authors": [],
+   "department": "Deadline",
+   "category": "Letters",
+   "leaf": 59,
+   "topics": [
+    "Press & Television",
+    "Nuclear Power"
+   ],
+   "people": [
+    "Tom Gervasi"
+   ],
+   "summary": "Readers and a contributor debate coverage of U.S. nuclear accidents and Soviet handling of Chernobyl news."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 62,
+   "topics": [
+    "Grassroots Activism",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Upcoming events include a teach-in on the USSR, a Star Wars conference, the peace march's arrival and a nonviolence gathering."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Renata Rizzo-Harvi",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Susan Subak",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Andrij Borys",
+   "role": "Art Director"
+  },
+  {
+   "name": "Christine R. Riddiough",
+   "role": "Business Manager"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "Kathy McNulty",
+   "role": "Intern"
+  },
+  {
+   "name": "Miranda Spencer",
+   "role": "Intern"
+  },
+  {
+   "name": "Kimberly Thompson",
+   "role": "Intern"
+  },
+  {
+   "name": "Richard Healey",
+   "role": "Executive Director"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

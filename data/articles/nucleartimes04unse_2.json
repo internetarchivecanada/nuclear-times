@@ -1,0 +1,841 @@
+{
+ "item": "nucleartimes04unse_2",
+ "cover": "Real Security: Redefining National Security",
+ "about": "The May-June 1986 issue asks what real national security means, covering economics, military budgets and Europe. It also chronicles the collapse and rebirth of the Great Peace March, the test ban fight, the Pennsylvania Senate primary and a second Deadline press supplement.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 2,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Press & Television"
+   ],
+   "people": [
+    "Jeremy Stone"
+   ],
+   "summary": "A reader challenges a no-first-use proposal and Jeremy Stone replies; also a note that Nuclear Times won an Olive Branch Award."
+  },
+  {
+   "title": "PBS Drops Film",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Media",
+   "leaf": 4,
+   "topics": [
+    "Press & Television",
+    "Weapons Production & Waste"
+   ],
+   "people": [
+    "Judy Irving",
+    "Chris Beaver"
+   ],
+   "summary": "PBS withdraws its offer to broadcast Dark Circle, a documentary about people harmed by the nuclear weapons industry."
+  },
+  {
+   "title": "Talking Heads",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Nuclear Freeze",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Cora Weiss",
+    "Jane Gruenebaum"
+   ],
+   "summary": "SANE and the Freeze Campaign form a commission on unity, leaving open whether the two groups should merge or federate."
+  },
+  {
+   "title": "Mike/Hammer",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Press & Television"
+   ],
+   "people": [
+    "Mike Wallace"
+   ],
+   "summary": "Plowshares activists hammering on Missouri missile silos find a 60 Minutes crew paying unusual attention to their protest."
+  },
+  {
+   "title": "Tall Story",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Press & Television",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "Reports that the Pentagon plants disinformation about weapons programs raise the question of whether Congress is being misled too."
+  },
+  {
+   "title": "House Probes FBI",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Human Rights",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Samantha Smith"
+   ],
+   "summary": "Classified FBI material mentioning Samantha Smith prompts a House subcommittee to examine surveillance of national peace groups."
+  },
+  {
+   "title": "Hold The SALT",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 6,
+   "topics": [
+    "Arms Control & Treaties",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Les Aspin"
+   ],
+   "summary": "Lobbyists, analysts and congressional staff cooperated in an effort to save the SALT II treaty."
+  },
+  {
+   "title": "Nuclear Culture",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Nuclear Culture",
+   "category": "Arts & Culture",
+   "leaf": 7,
+   "topics": [
+    "Film, Music, Art & Literature"
+   ],
+   "people": [
+    "Sting",
+    "Gunter Grass"
+   ],
+   "summary": "A column on Sting's Soviet enthusiasm, Gunter Grass's apocalyptic novel and other nuclear themes in popular culture."
+  },
+  {
+   "title": "Test Ban Issue Comes To Life",
+   "authors": [
+    "David Halperin"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 9,
+   "topics": [
+    "Nuclear Testing",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Pat Schroeder",
+    "Edward Markey"
+   ],
+   "summary": "New House and Senate measures revive the fight to halt nuclear testing as Reagan's post-summit support fades."
+  },
+  {
+   "title": "SDI Budget Gymnastics Take Center Stage",
+   "authors": [
+    "David Halperin"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 10,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "John Pike",
+    "Richard Perle"
+   ],
+   "summary": "The 1987 Star Wars request sets up a budget fight, alongside a dispute over reinterpreting the ABM Treaty."
+  },
+  {
+   "title": "Across The Great Divide: The Fall And Rise Of The Great Peace March",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "National",
+   "category": "Features",
+   "leaf": 11,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "David Mixner"
+   ],
+   "summary": "PRO-Peace collapses in the California desert, and hundreds of marchers reorganize on their own to continue toward Washington."
+  },
+  {
+   "title": "Ted Turner Has A Better Idea",
+   "authors": [
+    "Cathy Cevoli"
+   ],
+   "department": "",
+   "category": "Media",
+   "leaf": 13,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Ted Turner"
+   ],
+   "summary": "Cable owner Ted Turner's Better World Society aims to use television to confront the arms race and other global problems."
+  },
+  {
+   "title": "Rambo vs. The Preacher",
+   "authors": [
+    "M.B. Christie"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 14,
+   "topics": [
+    "Elections & Politics",
+    "Labor & Business"
+   ],
+   "people": [
+    "Bob Edgar",
+    "Don Bailey"
+   ],
+   "summary": "Pennsylvania's Democratic Senate primary between Bob Edgar and Don Bailey is viewed as a test of peace movement strength."
+  },
+  {
+   "title": "Star Struck",
+   "authors": [
+    "Douglas Lavin"
+   ],
+   "department": "Star Struck",
+   "category": "National News",
+   "leaf": 15,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "Reports that Star Wars research has produced no breakthroughs and that missile defense technology would double as antisatellite weaponry."
+  },
+  {
+   "title": "Strategists Evade Nuclear Winter",
+   "authors": [
+    "Susan Subak"
+   ],
+   "department": "Research & Analysis",
+   "category": "National News",
+   "leaf": 17,
+   "topics": [
+    "Nuclear War & Its Effects",
+    "Science, Medicine & Environment"
+   ],
+   "people": [
+    "William Proxmire",
+    "Richard Perle"
+   ],
+   "summary": "The Pentagon calls nuclear winter science too undeveloped to change policy, and few analysts have studied its strategic implications."
+  },
+  {
+   "title": "Command Out Of Control?",
+   "authors": [
+    "Bob Guldin"
+   ],
+   "department": "Research & Analysis",
+   "category": "Interviews",
+   "leaf": 21,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Bruce Blair"
+   ],
+   "summary": "Profile of Bruce Blair, whose studies warn that vulnerable nuclear command systems push the United States toward launch-on-warning."
+  },
+  {
+   "title": "The CIA Goes To College",
+   "authors": [
+    "Philip Laurence",
+    "Tracey Dewart"
+   ],
+   "department": "Research & Analysis",
+   "category": "National News",
+   "leaf": 22,
+   "topics": [
+    "Youth, Students & Schools",
+    "Military Intervention & War"
+   ],
+   "people": [
+    "Samuel Huntington",
+    "Richard Betts"
+   ],
+   "summary": "A Harvard controversy exposes CIA funding and review of academic research as the agency seeks more scholarly input."
+  },
+  {
+   "title": "Real Security: What Is It?",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "The Search For Solutions",
+   "category": "Features",
+   "leaf": 24,
+   "topics": [
+    "Military Budget & Economy",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Les Aspin",
+    "Lester Brown"
+   ],
+   "summary": "Surveys the many groups and thinkers trying to redefine national security to include economic and social strength."
+  },
+  {
+   "title": "Redefining National Security: America Will Sink Or Swim With Its Economy, Not Its Military",
+   "authors": [
+    "Lester R. Brown"
+   ],
+   "department": "The Search For Solutions",
+   "category": "Opinion & Commentary",
+   "leaf": 26,
+   "topics": [
+    "Military Budget & Economy",
+    "Science, Medicine & Environment"
+   ],
+   "people": [],
+   "summary": "The Worldwatch founder argues that debt and environmental decline now threaten security more than military weakness does."
+  },
+  {
+   "title": "Beyond Budget Bashing: Experts And Activists Press New Priorities",
+   "authors": [
+    "Beth Baker"
+   ],
+   "department": "The Search For Solutions",
+   "category": "Features",
+   "leaf": 31,
+   "topics": [
+    "Military Budget & Economy",
+    "Congress & Lobbying"
+   ],
+   "people": [
+    "Patricia Schroeder",
+    "Ronald Dellums"
+   ],
+   "summary": "Groups move past attacking the Pentagon budget to propose alternative spending plans and foreign policy priorities."
+  },
+  {
+   "title": "Intervention vs. Isolation: The Central Dilemma Must Be Settled First",
+   "authors": [
+    "Thomas Powers"
+   ],
+   "department": "The Search For Solutions",
+   "category": "Opinion & Commentary",
+   "leaf": 33,
+   "topics": [
+    "Europe",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "Argues that real progress on nuclear arms depends on resolving the political confrontation that divides Europe."
+  },
+  {
+   "title": "Why Not Take 'Yes' For An Answer?",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 35,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Paul Warnke",
+    "Mikhail Gorbachev"
+   ],
+   "summary": "PSR's column reports from its 25th anniversary meeting, where Paul Warnke questioned dismissals of Gorbachev's arms proposals."
+  },
+  {
+   "title": "Peace Links: A Campaign For The Children",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 35,
+   "topics": [
+    "Women & Peace",
+    "Youth, Students & Schools"
+   ],
+   "people": [],
+   "summary": "Peace Links considers why women may be a natural constituency for confronting nuclear fears on behalf of children."
+  },
+  {
+   "title": "Nevada Actions",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 36,
+   "topics": [
+    "Nuclear Testing",
+    "Protest & Civil Disobedience",
+    "Nuclear Freeze"
+   ],
+   "people": [],
+   "summary": "The Freeze column announces a May 31 convergence at the Nevada Test Site after Reagan rejected a joint test moratorium."
+  },
+  {
+   "title": "We Are Winning",
+   "authors": [
+    "Bob Musil"
+   ],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 36,
+   "topics": [
+    "Peace Movement Strategy",
+    "Race & Social Justice"
+   ],
+   "people": [],
+   "summary": "SANE's column reports an upbeat mood of peace and justice activism at its national conference."
+  },
+  {
+   "title": "Indiscreet Funding",
+   "authors": [
+    "Matthew Walker"
+   ],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 37,
+   "topics": [
+    "Military Intervention & War",
+    "Central America",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Ronald Reagan"
+   ],
+   "summary": "The Coalition attacks the Reagan Doctrine's funding of insurgencies from Nicaragua to Afghanistan and its budgetary costs."
+  },
+  {
+   "title": "Educators For Social Responsibility: 1986 National Programs",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 37,
+   "topics": [
+    "Youth, Students & Schools"
+   ],
+   "people": [
+    "Tony Wagner",
+    "Susan Alexander"
+   ],
+   "summary": "ESR outlines its 1986 education programs and announces a change in executive leadership."
+  },
+  {
+   "title": "ADPSR: International Alliance",
+   "authors": [],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 38,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Tician Papachristou"
+   ],
+   "summary": "Soviet architects invite ADPSR leaders to Moscow and propose an international Architects for Peace association."
+  },
+  {
+   "title": "Women's Action For Nuclear Disarmament: The Human Cost",
+   "authors": [
+    "John Loretz"
+   ],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 38,
+   "topics": [
+    "Military Budget & Economy",
+    "Women & Peace"
+   ],
+   "people": [],
+   "summary": "WAND's first column urges readers to oppose first-strike weapons spending that drains money from human needs."
+  },
+  {
+   "title": "Health Professionals Taking Part",
+   "authors": [
+    "Georgianna Rathbun"
+   ],
+   "department": "Interactions",
+   "category": "Movement & Organizing",
+   "leaf": 39,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Nuclear Freeze"
+   ],
+   "people": [],
+   "summary": "A Citizens Against Nuclear War column describes the American Public Health Association's role against the arms race."
+  },
+  {
+   "title": "Local Councils Pass The Test",
+   "authors": [
+    "Alex Miller"
+   ],
+   "department": "Grass Roots",
+   "category": "Movement & Organizing",
+   "leaf": 40,
+   "topics": [
+    "Nuclear Testing",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Michael Immerso"
+   ],
+   "summary": "Freeze activists revive 1982 tactics, winning local and state resolutions for a comprehensive test ban despite scant national coverage."
+  },
+  {
+   "title": "Activism After Hours: Burnout (Part II), Romance And The Movement",
+   "authors": [
+    "Henry Epstein"
+   ],
+   "department": "Grass Roots",
+   "category": "Features",
+   "leaf": 41,
+   "topics": [
+    "Peace Movement Strategy",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Wendy Forman"
+   ],
+   "summary": "Activists and a family therapist discuss how long hours and intense commitment strain romantic relationships in the movement."
+  },
+  {
+   "title": "Windy City Goes Nuclear-Free",
+   "authors": [
+    "Ron Calogeras"
+   ],
+   "department": "Grass Roots",
+   "category": "Movement & Organizing",
+   "leaf": 42,
+   "topics": [
+    "Grassroots Activism",
+    "Elections & Politics"
+   ],
+   "people": [],
+   "summary": "Chicago becomes the largest U.S. nuclear free zone, with a binding ordinance, as other states and cities consider similar measures."
+  },
+  {
+   "title": "Ideas That Work",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 43,
+   "topics": [
+    "Press & Television",
+    "Grassroots Activism"
+   ],
+   "people": [
+    "Helen Seidman"
+   ],
+   "summary": "Local groups win media coverage by enlisting members of Congress and issuing timely statements on breaking news."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 44,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "E.P. Thompson"
+   ],
+   "summary": "Listings of slide shows, filmstrips, budget briefing materials, books on Star Wars and summer peace education programs."
+  },
+  {
+   "title": "What We Know About Arms Race Is More Than A Matter Of Opinion",
+   "authors": [
+    "Jay Rosen"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 46,
+   "topics": [
+    "Press & Television",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "A poll shows large gaps in public knowledge of nuclear basics, and argues news organizations should test knowledge, not just opinion."
+  },
+  {
+   "title": "Why Not Declare The N.Y. Times A Nuclear Proliferation Zone?",
+   "authors": [
+    "David M. Rubin"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 47,
+   "topics": [
+    "Press & Television",
+    "Nuclear Testing"
+   ],
+   "people": [
+    "Bernard Lown",
+    "Mikhail Gorbachev"
+   ],
+   "summary": "Accuses The New York Times of resisting a test ban and sidelining Nobel laureate Bernard Lown."
+  },
+  {
+   "title": "Unlikely Leads",
+   "authors": [
+    "Roy Blount Jr.",
+    "Art Buchwald",
+    "James Fallows",
+    "Molly Ivins",
+    "Neil Postman",
+    "Thomas Powers"
+   ],
+   "department": "Deadline",
+   "category": "Opinion & Commentary",
+   "leaf": 49,
+   "topics": [
+    "Press & Television",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Ronald Reagan",
+    "Caspar Weinberger"
+   ],
+   "summary": "Six writers invent implausibly candid news leads about Reagan, the Pentagon and the arms race."
+  },
+  {
+   "title": "Gorbachev As Corporate CEO: The Making And Trashing Of An Image",
+   "authors": [
+    "Michael Kirkhorn"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 50,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Mikhail Gorbachev"
+   ],
+   "summary": "Traces how the press first cast Gorbachev as a modern executive, then portrayed him as an ignorant adversary."
+  },
+  {
+   "title": "Canada's Cruise Missile Test Crashes",
+   "authors": [
+    "Steven Bram"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 51,
+   "topics": [
+    "Press & Television",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Joe Clark"
+   ],
+   "summary": "Canadian newspapers covered failed cruise missile tests closely while U.S. dailies showed little interest."
+  },
+  {
+   "title": "The Aura Around The News",
+   "authors": [
+    "Robert Karl Manoff"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 53,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [],
+   "summary": "Argues that peripheral stories and popular culture shape how audiences read arms control news, and calls for unconventional questions."
+  },
+  {
+   "title": "The 27th Soviet Party Congress As Seen On U.S. Television",
+   "authors": [
+    "Tony Kaye"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 55,
+   "topics": [
+    "Press & Television",
+    "Soviet Union & East-West Relations"
+   ],
+   "people": [
+    "Shellie Karabell"
+   ],
+   "summary": "Finds Entertainment Tonight's segments from the Soviet Union more revealing than ABC's and CBS's ambitious news series."
+  },
+  {
+   "title": "Thank You, Mr. President",
+   "authors": [
+    "Richard Pollak"
+   ],
+   "department": "Deadline",
+   "category": "Media",
+   "leaf": 56,
+   "topics": [
+    "Press & Television",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Ronald Reagan"
+   ],
+   "summary": "Newspaper editors meeting with Reagan failed to ask anything about arms control, nuclear testing or Star Wars."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 58,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Events for May and June, including test site actions, essay contest awards and peace walks."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Susan Subak",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "John Eric Ligon",
+   "role": "Art Director"
+  },
+  {
+   "name": "Christine R. Riddiough",
+   "role": "Business Manager"
+  },
+  {
+   "name": "Robin Wien",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "Richard Healey",
+   "role": "Executive Director"
+  },
+  {
+   "name": "Ron Calogeras",
+   "role": "Intern"
+  },
+  {
+   "name": "M.B. Christie",
+   "role": "Intern"
+  },
+  {
+   "name": "Gregory Tobias",
+   "role": "Intern"
+  },
+  {
+   "name": "David Wofford",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}

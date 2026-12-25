@@ -1,0 +1,514 @@
+{
+ "item": "nucleartimes02unse_0",
+ "cover": "Candidates Vie For Peace Votes",
+ "about": "This February 1984 issue weighs the Democratic presidential field on nuclear issues, the coming space weapons fight, whether to link intervention to disarmament, a Plowshares trial and European movements after the missiles arrived.",
+ "articles": [
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 1,
+   "topics": [
+    "Soviet Union & East-West Relations",
+    "Arms Control & Treaties",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Readers discuss the Eastern Bloc, business leaders' role and the need to press the Soviets to return to arms talks."
+  },
+  {
+   "title": "Warmaking To Pacemaking?",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Youth, Students & Schools",
+    "Nuclear Weapons & Delivery Systems",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "Faculty and activists challenge Johns Hopkins over heavy military research at its Applied Physics Laboratory."
+  },
+  {
+   "title": "Later Than You Think Dept.",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 4,
+   "topics": [
+    "Arms Control & Treaties",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [],
+   "summary": "The Bulletin of the Atomic Scientists moves its Doomsday Clock closer to midnight."
+  },
+  {
+   "title": "Major League Pitch",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 4,
+   "topics": [
+    "Elections & Politics",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "The League of Women Voters takes a new interest in the arms race, though it still endorses no candidates."
+  },
+  {
+   "title": "Warhead Count",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [],
+   "summary": "A detailed new study accounts for the shape and size of the entire U.S. nuclear arsenal."
+  },
+  {
+   "title": "Get Your Scorecard",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "National News",
+   "leaf": 5,
+   "topics": [
+    "Congress & Lobbying",
+    "Arms Control & Treaties"
+   ],
+   "people": [],
+   "summary": "A Council for a Livable World voting index shows far more senators scoring zero than perfect."
+  },
+  {
+   "title": "Summer Job",
+   "authors": [],
+   "department": "Early Warnings",
+   "category": "Movement & Organizing",
+   "leaf": 5,
+   "topics": [
+    "Youth, Students & Schools",
+    "Grassroots Activism",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "Plans would send thousands of students door to door this summer to argue against the arms race and military spending."
+  },
+  {
+   "title": "Presidential Race: Candidates Vie For Peace Votes",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Cover",
+   "category": "Features",
+   "leaf": 6,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Freeze",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Alan Cranston",
+    "Gary Hart",
+    "Walter Mondale",
+    "George McGovern"
+   ],
+   "summary": "Democratic contenders court the peace movement, while Freeze Voter '84 and others weigh whether and whom to endorse."
+  },
+  {
+   "title": "Weapons Issues: Where The Democrats Stand",
+   "authors": [],
+   "department": "Cover",
+   "category": "National News",
+   "leaf": 8,
+   "topics": [
+    "Elections & Politics",
+    "Nuclear Weapons & Delivery Systems",
+    "Nuclear Freeze"
+   ],
+   "people": [
+    "Jesse Jackson",
+    "George McGovern"
+   ],
+   "summary": "A comparison of the Democratic candidates on the freeze, military budget, no first use, Euromissiles and weapons systems."
+  },
+  {
+   "title": "The Heavens Can Wait: Star Wars Fight Coming Soon",
+   "authors": [
+    "David Corn"
+   ],
+   "department": "Cover",
+   "category": "National News",
+   "leaf": 9,
+   "topics": [
+    "Star Wars & Missile Defense",
+    "Congress & Lobbying",
+    "Arms Control & Treaties"
+   ],
+   "people": [
+    "Paul Tsongas",
+    "Larry Pressler"
+   ],
+   "summary": "Opponents of space weapons see a chance to curb Reagan's Star Wars funding in this year's Congress."
+  },
+  {
+   "title": "Intervention: Missing Link?",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "Cover",
+   "category": "Movement & Organizing",
+   "leaf": 10,
+   "topics": [
+    "Military Intervention & War",
+    "Middle East & Africa",
+    "Peace Movement Strategy"
+   ],
+   "people": [
+    "Chap Morrison"
+   ],
+   "summary": "The war in Lebanon sharpens debate over whether antinuclear groups should oppose U.S. military intervention."
+  },
+  {
+   "title": "Defuse The Nuclear Triggers",
+   "authors": [
+    "Joseph Gerson"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 12,
+   "topics": [
+    "Middle East & Africa",
+    "Military Intervention & War",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Gerson argues that the disarmament movement must confront intervention, especially in the Middle East, to succeed."
+  },
+  {
+   "title": "Don't Confuse The Issue",
+   "authors": [
+    "Theo Brown"
+   ],
+   "department": "Forum",
+   "category": "Opinion & Commentary",
+   "leaf": 12,
+   "topics": [
+    "Peace Movement Strategy",
+    "Military Intervention & War"
+   ],
+   "people": [
+    "Theo Brown"
+   ],
+   "summary": "Brown argues against tying the effort to prevent nuclear war to movements opposing U.S. intervention."
+  },
+  {
+   "title": "K.T. Facing Nuclear Future?",
+   "authors": [
+    "Fred Kaplan"
+   ],
+   "department": "Washington Report",
+   "category": "Opinion & Commentary",
+   "leaf": 13,
+   "topics": [
+    "Nuclear Weapons & Delivery Systems",
+    "Military Budget & Economy"
+   ],
+   "people": [
+    "Edward Kennedy",
+    "Sam Nunn"
+   ],
+   "summary": "Kaplan examines the Pentagon's push for a futuristic battlefield technology program and its implications for nuclear strategy."
+  },
+  {
+   "title": "Bishops Bridge Issues: Antibomb Equals Antichoice?",
+   "authors": [
+    "Patty Edmonds"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 14,
+   "topics": [
+    "Religion & Faith",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Some Catholic bishops link opposition to nuclear war with opposition to abortion, unsettling potential allies."
+  },
+  {
+   "title": "On Wisconsin: Governor Urges Civil Disobedience",
+   "authors": [
+    "Sam Day"
+   ],
+   "department": "National",
+   "category": "National News",
+   "leaf": 14,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Elections & Politics"
+   ],
+   "people": [
+    "Anthony Earl"
+   ],
+   "summary": "Wisconsin's governor surprises a university class by calling on peace activists to take to the streets."
+  },
+  {
+   "title": "Plowshares Trial: Taking Weapons To Court",
+   "authors": [
+    "Renata Rizzo"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 16,
+   "topics": [
+    "Protest & Civil Disobedience",
+    "Religion & Faith",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Mary Lyons",
+    "John Schuchardt",
+    "Jean Holladay"
+   ],
+   "summary": "Seven Plowshares activists who damaged weapons equipment at an AVCO plant in Massachusetts argue their case and are convicted."
+  },
+  {
+   "title": "Sagan Plays \"TTAPS\" For Policymakers",
+   "authors": [],
+   "department": "Round-Up",
+   "category": "National News",
+   "leaf": 17,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Nuclear War & Its Effects"
+   ],
+   "people": [
+    "Carl Sagan",
+    "Richard Turco"
+   ],
+   "summary": "Carl Sagan works to carry the nuclear winter findings from public attention into policymaking circles."
+  },
+  {
+   "title": "Against Nuclear Dollars",
+   "authors": [
+    "John Demeter"
+   ],
+   "department": "Round-Up",
+   "category": "Movement & Organizing",
+   "leaf": 17,
+   "topics": [
+    "Grassroots Activism",
+    "Labor & Business",
+    "Nuclear Weapons & Delivery Systems"
+   ],
+   "people": [
+    "Albert Donnay"
+   ],
+   "summary": "Takoma Park's nuclear free zone adds a pledge not to do business with nuclear weapons makers."
+  },
+  {
+   "title": "Taxation With Representation",
+   "authors": [
+    "Barry M. Casper"
+   ],
+   "department": "Ideas That Work",
+   "category": "Movement & Organizing",
+   "leaf": 18,
+   "topics": [
+    "Military Budget & Economy",
+    "Grassroots Activism"
+   ],
+   "people": [],
+   "summary": "Baltimore voters require their city council to report each year what residents pay in taxes for the military."
+  },
+  {
+   "title": "West German Movement: Post-Missile Maneuvers",
+   "authors": [
+    "Phil Hill"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 19,
+   "topics": [
+    "Europe",
+    "Missile Deployment in Europe",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "With missiles now in place, West German activists debate their next strategy."
+  },
+  {
+   "title": "Notes From Abroad",
+   "authors": [
+    "Maria Margaronis"
+   ],
+   "department": "International",
+   "category": "International News",
+   "leaf": 20,
+   "topics": [
+    "Europe",
+    "Missile Deployment in Europe",
+    "Protest & Civil Disobedience"
+   ],
+   "people": [],
+   "summary": "A roundup of how European peace movements, from Britain onward, plan to change policy after the first missiles arrived."
+  },
+  {
+   "title": "Calendar",
+   "authors": [],
+   "department": "Calendar",
+   "category": "Resources & Calendar",
+   "leaf": 22,
+   "topics": [
+    "Grassroots Activism",
+    "Protest & Civil Disobedience",
+    "Press & Television"
+   ],
+   "people": [],
+   "summary": "Listings for February and March, including Central America Week, tax resistance, trainings and a televised town meeting."
+  },
+  {
+   "title": "Resources",
+   "authors": [
+    "Ann Marie Cunningham"
+   ],
+   "department": "Resources",
+   "category": "Resources & Calendar",
+   "leaf": 26,
+   "topics": [
+    "Film, Music, Art & Literature",
+    "Peace Movement Strategy"
+   ],
+   "people": [],
+   "summary": "Films, new books and music about the arms race for activists."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Greg Mitchell",
+   "role": "Editor"
+  },
+  {
+   "name": "Corinna Gardner",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "David Corn",
+   "role": "Senior Editor"
+  },
+  {
+   "name": "Maria Margaronis",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Renata Rizzo",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Ann Marie Cunningham",
+   "role": "Resources Editor"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Suzanne Gordon",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Fred Kaplan",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Howard Kohn",
+   "role": "Contributing Editor"
+  },
+  {
+   "name": "Cindy Milstein",
+   "role": "Art Director"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Director"
+  },
+  {
+   "name": "Cynthia Kling-Jones",
+   "role": "Publisher"
+  },
+  {
+   "name": "Pamela Abrams",
+   "role": "Advertising Sales"
+  },
+  {
+   "name": "Cynthia Lapp",
+   "role": "Advertising Sales"
+  },
+  {
+   "name": "Kippie Norris",
+   "role": "Circulation"
+  },
+  {
+   "name": "Tracey Cohen",
+   "role": "Intern"
+  },
+  {
+   "name": "Douglas Lavin",
+   "role": "Intern"
+  },
+  {
+   "name": "Henry Smeal",
+   "role": "Intern"
+  },
+  {
+   "name": "Jack Berkowitz",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Hodding Carter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Robert Friedman",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Wade Greene",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Colin Greer",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Adam Hochschild",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Jonathan Z. Larsen",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas B. Morgan",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Thomas Powers",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne Mollegen Smith",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Susan Margolis Winter",
+   "role": "Board of Directors"
+  },
+  {
+   "name": "Anne B. Zill",
+   "role": "Board of Directors"
+  }
+ ]
+}
