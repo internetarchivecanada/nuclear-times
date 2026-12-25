@@ -1,0 +1,30 @@
+{
+ "checked": "December 25, 2026",
+ "volume_fixes": {
+  "nuclear-times_1985-10_3_8": ["4", "1"],
+  "nuclear-times_1988-10_6_7": ["7", "1"],
+  "nuclear-times_1988-12_6_8": ["7", "2"]
+ },
+ "missing": [
+  {"volume": 6, "issue": "2", "date": "November/December 1987", "certain": true,
+   "evidence": "Readers’ letters and an article in 1988 issues cite it, the Network section among other things, and the 1992 anthology reprints an article from it. The issues before and after are numbers 1 and 3.",
+   "reprints": [["A New Agenda", "Bruce Birchard and Rob Leavitt", 135]]},
+  {"volume": 8, "issue": "4", "date": "Winter 1990–91", "certain": true,
+   "evidence": "The 1992 anthology reprints two pieces from it.",
+   "reprints": [["How We Helped End the Cold War (and Let Someone Else Take All the Credit)", "David S. Meyer", 107], ["The Gulf Crisis and American Activists: What Should Be Done?", "a Nuclear Times roundtable", 230]]},
+  {"volume": 9, "issue": "1", "date": "Spring 1991", "certain": true,
+   "evidence": "The 1992 anthology reprints two pieces from it.",
+   "reprints": [["On Hold: Test Ban Amendment Conference", "Jim Wurst", 242], ["Where Did We Go Wrong?", "", 298]]},
+  {"volume": 9, "issue": "2", "date": "Summer 1991", "certain": true,
+   "evidence": "The 1992 anthology reprints four pieces from it.",
+   "reprints": [["Covering the Peace Movement", "Tracey Cohen", 195], ["The Peace Movement’s New Frontier", "Elliott Negin", 215], ["A Dangerous Victory", "David Callahan", 246], ["What Do We Do Now?", "David Cortright", 302]]},
+  {"volume": 9, "issue": "3", "date": "Autumn 1991", "certain": false,
+   "evidence": "No direct evidence found. Expected if the quarterly schedule held, since publication went on into 1992.", "reprints": []},
+  {"volume": 9, "issue": "4", "date": "Winter 1991–92", "certain": false,
+   "evidence": "No direct evidence found. Expected if the quarterly schedule held, since publication went on into 1992.", "reprints": []},
+  {"volume": 10, "issue": "1", "date": "Spring 1992", "certain": false,
+   "evidence": "A search excerpt of Stanford University Libraries’ catalog listed holdings up to volume 10, number 1 (Spring 1992). The catalog page did not open when checked, so this is unconfirmed.", "reprints": []},
+  {"volume": 10, "issue": "2–3", "date": "1992, combined issue", "certain": false,
+   "evidence": "A search result shows a 1996 journal article citing John Tirman, “Nuclear decrepitude,” Nuclear Times 10 (2–3): 21–24, 1992. The article itself could not be opened to check.", "reprints": []}
+ ]
+}

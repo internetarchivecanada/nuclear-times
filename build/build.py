@@ -28,6 +28,8 @@ DESC = ("Read and search Nuclear Times, the magazine of the movement to stop the
         "1982 to 1990. Browse by topic, category and writer.")
 # Set only after the accessibility checker passes, e.g. "Meets WCAG 2.2 Level AA ..., checked <date> ..."
 A11Y_FILE = ROOT / "data/accessibility.txt"
+# what is known about issues that are not in the collection, and volume numbers the item records have wrong
+INVENTORY = json.loads((ROOT / "data/inventory.json").read_text())
 
 BOOK = "betweenfearhoped0000unse"
 # second scans of an issue already in the list: extra item -> item shown
@@ -91,6 +93,9 @@ def load():
             continue
         rec = json.loads((ROOT / "data/articles" / f"{ident}.json").read_text())
         year, month = int(it["date"][:4]), int(it["date"][5:7])
+        if ident in INVENTORY["volume_fixes"]:
+            volume, number = INVENTORY["volume_fixes"][ident]
+            it = dict(it, volume=volume, issue=number)
         issue = dict(it, year=year, label=f"{MONTHS[month]} {year}", cover=rec.get("cover", ""),
                      about=rec.get("about", ""), slug=f"{it['date'][:7]}-v{it['volume']}n{it['issue']}",
                      scans=[d for d, k in DUPLICATES.items() if k == ident], articles=[], masthead=[])
@@ -123,7 +128,7 @@ def built_at():
 
 STAMP = built_at()
 NAV = [("issues.html", "Issues"), ("topics.html", "Topics"), ("categories.html", "Categories"),
-       ("writers.html", "Writers"), ("people.html", "People covered"), ("about.html", "About")]
+       ("writers.html", "Writers"), ("people.html", "People covered"), ("missing.html", "Missing issues"), ("about.html", "About")]
 written = []
 
 
@@ -235,6 +240,64 @@ def cover_card(i, rel):
 
 
 # ---------------------------------------------------------------- pages
+def missing_page(issues):
+    missing = INVENTORY["missing"]
+    certain = [m for m in missing if m["certain"]]
+
+    def entry(m):
+        reprints = "".join(
+            f'<li>{read_link(BOOK, leaf, E(title), "Between Fear and Hope", "read")}{" by " + E(who) if who else ""}</li>'
+            for title, who, leaf in m["reprints"])
+        return (f'<li><h3>{E(m["date"])} <span class="vol">volume {m["volume"]}, number {E(m["issue"])}</span></h3>'
+                f'<p>{E(m["evidence"])}</p>'
+                + (f'<p>Read what was reprinted:</p><ul>{reprints}</ul>' if reprints else "") + "</li>")
+
+    volumes = ""
+    for v in range(1, 11):
+        held = [i for i in issues if i["volume"] == str(v)]
+        run = [(int(i["issue"]), f'<li><a href="issues/{i["slug"]}.html">{E(i["issue"])}. {E(i["label"])}</a></li>')
+               for i in held]
+        run += [(int(m["issue"][0]), f'<li class="gap">{E(m["issue"])}. {E(m["date"])}: '
+                 f'<strong>{"missing" if m["certain"] else "probably missing"}</strong></li>')
+                for m in missing if m["volume"] == v]
+        volumes += (f'<h3>Volume {v} <span class="vol">{len(held)} in the collection</span></h3>'
+                    f'<ul class="run">{"".join(x for _, x in sorted(run, key=lambda r: r[0]))}</ul>')
+
+    body = f"""<h1>Missing issues</h1>
+<p class="lede">The collection has {plural(len(issues), "issue")} of <em>Nuclear Times</em>. At least {len(certain)} more were published and are not in it, and there are probably {len(missing) - len(certain)} others.</p>
+<p>All the missing issues found date from late 1987 or later. If you have a copy of one, please <a href="mailto:info@archive.org?subject=Nuclear%20Times%20missing%20issue">email info@archive.org</a> about adding it to the collection.</p>
+<h2>Published, and not in the collection</h2>
+<ul class="gaps">{"".join(entry(m) for m in certain)}</ul>
+<h2>Probably published, less certain</h2>
+<ul class="gaps">{"".join(entry(m) for m in missing if not m["certain"])}</ul>
+<h2>Every volume, issue by issue</h2>
+<p>Numbers are volume and issue as printed in the magazine. For missing issues they are worked out from the issues on either side or from the citations above.</p>
+{volumes}
+<h2>Gaps that are not missing issues</h2>
+<ul>
+<li><strong>Skipped dates, 1982 to 1984.</strong> The magazine came out ten times a year, so some months share an issue or have none.</li>
+<li><strong>March/April 1987.</strong> No issue is expected: January/February 1987 is volume 5, number 3, and May/June is number 4.</li>
+<li><strong>Volume 4, number 1</strong> is September/October 1985. The collection’s item record calls it volume 3, number 8.</li>
+<li><strong>Volume 7, numbers 1 and 2</strong> are September/October and November/December 1988. The item records call them volume 6, numbers 7 and 8.</li>
+<li><strong>The rest of 1989.</strong> The magazine says publication was suspended in April 1989. No issue dated between March/April 1989 and Spring 1990 has been found.</li>
+</ul>
+<h2>Publication history</h2>
+<ul>
+<li><strong>October 1982.</strong> First issue, from New York. Greg Mitchell was the first editor (<a href="https://en.wikipedia.org/wiki/Nuclear_Times">Wikipedia</a>). Published ten times a year.</li>
+<li><strong>July/August 1985.</strong> By this issue it was published six times a year.</li>
+<li><strong>April 1989.</strong> Publication suspended “to redesign the magazine and find a new institutional home,” as the {read_link("nucleartimes08unse", 5, "Spring 1990 issue", "Spring 1990", "read")} puts it. Wikipedia dates the suspension to August 1989.</li>
+<li><strong>Spring 1990.</strong> Back as a quarterly based in Boston, with the Winston Foundation for World Peace, edited by John Tirman, with a wider scope.</li>
+<li><strong>1992.</strong> <em>Between Fear and Hope</em>, an anthology of the magazine’s articles edited by managing editor Sonia Shah, was published.</li>
+<li><strong>August 1992.</strong> A letter from Shah, {read_link(BOOK, 307, "bound into the scanned copy of the anthology", "Between Fear and Hope", "read")}, says the magazine is “closing shop” after ten years.</li>
+</ul>
+<h2>Related publications not counted here</h2>
+<p><em>Alternative Security</em>, a monthly bulletin that an advertisement in the September/October 1988 issue says Nuclear Times published, is not in the collection. <em>Deadline</em>, a bulletin from the Center for War, Peace, and the News Media, appears as an insert inside some issues. A website at <a href="https://www.nucleartimes.com/about/">nucleartimes.com</a> has announced a relaunch under the same name; it is not part of this inventory.</p>
+<h2>How this was worked out</h2>
+<p>From the contents pages, staff boxes, letters and notices in the scans; from the 1992 anthology; and from web sources: <a href="https://en.wikipedia.org/wiki/Nuclear_Times">Wikipedia</a>, an <a href="https://scarc.library.oregonstate.edu/coll/energy/catalogue/energy5.html">Oregon State University Libraries catalogue</a> that lists a file from volume 1, number 1 to volume 7, number 2, and a <a href="https://journals.sagepub.com/doi/10.1177/089124196025001007">1996 journal article</a>. No publisher’s index or complete library checklist was found, so there may be other gaps. Researched by Claude, an AI model, and checked {E(INVENTORY["checked"])}.</p>"""
+    page("missing.html", "Missing issues", body, here="missing.html",
+         desc="Which issues of Nuclear Times are not yet in the Internet Archive collection, and what is known about them.")
+
+
 def build_site(items, issues, articles, staff):
     years = sorted({i["year"] for i in issues})
     topics, cats, writers, covered = defaultdict(list), defaultdict(list), defaultdict(list), defaultdict(list)
@@ -287,7 +350,7 @@ def build_site(items, issues, articles, staff):
 
     book = items[BOOK]
     body = f"""<h1>Issues</h1>
-<p class="lede">{plural(len(issues), "issue")}, {issues[0]["label"]} to {issues[-1]["label"]}. Choose a cover to see what is inside.</p>
+<p class="lede">{plural(len(issues), "issue")}, {issues[0]["label"]} to {issues[-1]["label"]}. Choose a cover to see what is inside. <a href="missing.html">Some issues are missing</a>.</p>
 {jump}{shelf.replace("<h3 ", "<h2 ").replace("</h3>", "</h2>")}
 <h2>A related book</h2>
 <p>{read_link(BOOK, 0, "<em>" + E(book["title"]) + "</em>", book["title"], "read")} is in the same collection. Its pages are included in the page search.</p>"""
@@ -441,7 +504,7 @@ def build_site(items, issues, articles, staff):
 <h2>When the numbers were taken</h2>
 <p>From the collection as it was on the date in the footer. Counts change if issues are added.</p>
 <h2>What is left out</h2>
-<p>This covers only what has been scanned into the collection, so issues are missing. Advertisements and classified listings are not indexed. Where an issue was scanned twice it is listed once. The related book in the collection is in the page search but not the article index.</p>
+<p>This covers only what has been scanned into the collection, so <a href="missing.html">some issues are missing</a>. Advertisements and classified listings are not indexed. Where an issue was scanned twice it is listed once. The related book in the collection is in the page search but not the article index.</p>
 <h2>How it was built</h2>
 <p>A program written in Python builds plain HTML, CSS and JavaScript pages from the collection’s item records and the text read from the scans by optical character recognition (OCR). Article titles, bylines, categories, topics and the short summaries were compiled by Claude, an AI model, reading that text. They can contain mistakes. The scanned page is the authority, and we welcome corrections.</p>
 <p>This site was made by Claude, an AI model made by Anthropic, working in Claude Code at the direction of Mark Graham (Internet Archive). Mark Graham decided what it should be and what it should cover; Claude did the research and wrote the code.</p>
@@ -454,6 +517,7 @@ def build_site(items, issues, articles, staff):
 <h2>Web archives</h2>
 <p>Web archives are welcome to capture this site. If your crawler has trouble capturing it, contact info@archive.org.</p>"""
     page("about.html", "About", body, here="about.html")
+    missing_page(issues)
 
     page("404.html", "Page not found", "<h1>Page not found</h1><p>Try the <a href='index.html'>front page</a>.</p>",
          search_box=False)

@@ -2,7 +2,7 @@
 
 - Live: https://internetarchivecanada.github.io/nuclear-times/
 - Date: 2026-12-25. First checked at commit `b79388c3be`, before first publication; re-run after the statement was added (commit in the checks report). Details: `security-accessibility-checks.md`.
-- Pages checked: 12 (front page, one issue, topics, one topic, categories, one category, writers, one writer, search, people, about, issues).
+- Pages checked: 14 (front page, two issues, topics, one topic, categories, one category, writers, one writer, search, people, about, issues, missing issues). Re-run after the Missing issues page was added on 2026-12-25; passed.
 
 | Category | Must fix |
 |---|---:|

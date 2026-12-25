@@ -91,3 +91,12 @@ dialog iframe{flex:1;border:0;width:100%}
 .readbar .wait{color:var(--mute);font-size:.85rem}
 @media (max-width:40rem){h1{font-size:1.6rem}.topfind{width:100%}.topfind input{flex:1;min-width:0}.covers{grid-template-columns:repeat(auto-fill,minmax(7.5rem,1fr))}}
 .art h2 a,.art h3 a,.by a,.meta a{display:inline-block;min-height:24px}
+.gaps,.run{list-style:none;padding:0;margin:0}
+.gaps>li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.8rem 1rem;margin:0 0 1rem}
+.gaps h3{margin:0}
+.run{display:flex;flex-wrap:wrap;gap:.4rem}
+.run li{border:1px solid var(--line);border-radius:6px;padding:.2rem .6rem}
+.run a{display:inline-block;min-height:24px}
+.run .gap{border:2px dashed currentColor}
+h3 .vol{font-weight:400;font-size:.9rem}
+.gaps li li{margin:.3rem 0}
