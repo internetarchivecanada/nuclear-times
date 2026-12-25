@@ -1,18 +1,14 @@
 #!/usr/bin/env python3
 """Fetch the collection listing, item metadata, page text and covers from archive.org.
 
-Writes raw/ (not committed), data/items.json and docs/img/covers/. Standard library only,
-except that covers are resized with Pillow. Run:  python3 build/harvest.py
+Writes raw/ (not committed), data/items.json and docs/img/covers/. Standard library only. Run:  python3 build/harvest.py
 """
 import concurrent.futures as cf
-import io
 import json
 import pathlib
 import time
 import urllib.parse
 import urllib.request
-
-from PIL import Image
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 RAW = ROOT / "raw"
@@ -32,6 +28,17 @@ def get(url, tries=5):
             time.sleep(5 * (attempt + 1))
 
 
+def jpeg_height(data):
+    """The height recorded in a JPEG's start-of-frame segment."""
+    at = 2
+    while at + 9 < len(data) and data[at] == 0xFF:
+        marker = data[at + 1]
+        if 0xC0 <= marker <= 0xC3:
+            return int.from_bytes(data[at + 5:at + 7], "big")
+        at += 2 + int.from_bytes(data[at + 2:at + 4], "big")
+    raise ValueError("not a JPEG we understand")
+
+
 def item(doc):
     ident = doc["identifier"]
     meta = json.loads(get(f"https://archive.org/metadata/{ident}"))
@@ -41,10 +48,8 @@ def item(doc):
         path.write_bytes(get(f"https://archive.org/download/{ident}/{urllib.parse.quote(name)}"))
     cover = ROOT / "docs/img/covers" / f"{ident}.jpg"
     if not cover.exists():
-        img = Image.open(io.BytesIO(get(f"https://archive.org/download/{ident}/page/cover_w400.jpg")))
-        img.convert("RGB").resize((300, round(300 * img.height / img.width))).save(cover, quality=78, optimize=True)
-    with Image.open(cover) as img:
-        height = img.height
+        cover.write_bytes(get(f"https://archive.org/download/{ident}/page/cover_w300.jpg"))
+    height = jpeg_height(cover.read_bytes())
     return {"id": ident, "title": doc["title"], "date": doc.get("date", "")[:10],
             "volume": doc.get("volume", ""), "issue": doc.get("issue", ""), "cover_h": height}
 

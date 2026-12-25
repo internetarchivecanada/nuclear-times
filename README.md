@@ -21,9 +21,8 @@ python3 build/build.py     # data/ + raw/ -> docs/ (the published site)
 - `data/aliases.tsv`: variant spelling of a name, tab, the name to use.
 - `docs/data/words/`: which words appear on which page, for the page search. The magazine's text is not
   copied into this repository (`raw/` is ignored).
-- `cover/make.py`: the Labs tile cover.
 
-Python standard library, plus Pillow for covers (`pip install -r requirements.txt`). The site is plain HTML, CSS and JavaScript with no server
+Python standard library only. The site is plain HTML, CSS and JavaScript with no server
 and no third-party scripts. Pages are published from `main`, folder `/docs`.
 
 Built by Claude (Anthropic), working in Claude Code at the direction of Mark Graham (Internet Archive).
