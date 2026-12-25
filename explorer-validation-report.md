@@ -1,7 +1,7 @@
 # Explorer validation report: Nuclear Times Explorer
 
 - Live: https://internetarchivecanada.github.io/nuclear-times/
-- Date: 2026-12-25. Checked at commit `b79388c3be`, before first publication. Details: `security-accessibility-checks.md`.
+- Date: 2026-12-25. First checked at commit `b79388c3be`, before first publication; re-run after the statement was added (commit in the checks report). Details: `security-accessibility-checks.md`.
 - Pages checked: 12 (front page, one issue, topics, one topic, categories, one category, writers, one writer, search, people, about, issues).
 
 | Category | Must fix |
@@ -18,4 +18,4 @@ known vulnerability (removed; the build now uses the Python standard library onl
 **Looked at, not failing:** two "no integrity hash" notes are for the site's own files on 404.html.
 
 **Not done:** testing with people who use assistive technology; the controls inside archive.org's page viewer.
-The dated accessibility statement has not been added to the site.
+The dated accessibility statement was added to the site on 2026-12-25, after a keyboard and 200% zoom pass; the checks were re-run with it in place and passed.
