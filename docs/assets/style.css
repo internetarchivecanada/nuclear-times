@@ -90,3 +90,4 @@ dialog::backdrop{background:rgba(0,0,0,.7)}
 dialog iframe{flex:1;border:0;width:100%}
 .readbar .wait{color:var(--mute);font-size:.85rem}
 @media (max-width:40rem){h1{font-size:1.6rem}.topfind{width:100%}.topfind input{flex:1;min-width:0}.covers{grid-template-columns:repeat(auto-fill,minmax(7.5rem,1fr))}}
+.art h2 a,.art h3 a,.by a,.meta a{display:inline-block;min-height:24px}
