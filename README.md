@@ -19,8 +19,7 @@ python3 build/build.py     # data/ + raw/ -> docs/ (the published site)
   people, starting page, one-sentence summary) and the staff box. **Claude, an AI model, compiled these by
   reading the OCR text in December 2026.** They can contain mistakes; correct them here and rebuild.
 - `data/aliases.tsv`: variant spelling of a name, tab, the name to use.
-- `data/inventory.json`: issues not in the collection, the evidence for each, and volume numbers the item
-  records have wrong. It drives the Missing issues page.
+- `data/inventory.json`: issues not in the collection, the evidence for each. It drives the Missing issues page.
 - `docs/data/words/`: which words appear on which page, for the page search. The magazine's text is not
   copied into this repository (`raw/` is ignored).
 

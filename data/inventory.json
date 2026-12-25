@@ -1,10 +1,5 @@
 {
  "checked": "December 25, 2026",
- "volume_fixes": {
-  "nuclear-times_1985-10_3_8": ["4", "1"],
-  "nuclear-times_1988-10_6_7": ["7", "1"],
-  "nuclear-times_1988-12_6_8": ["7", "2"]
- },
  "missing": [
   {"volume": 6, "issue": "2", "date": "November/December 1987", "certain": true,
    "evidence": "Readers’ letters and an article in 1988 issues cite it, the Network section among other things, and the 1992 anthology reprints an article from it. The issues before and after are numbers 1 and 3.",

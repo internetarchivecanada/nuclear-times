@@ -28,7 +28,7 @@ DESC = ("Read and search Nuclear Times, the magazine of the movement to stop the
         "1982 to 1990. Browse by topic, category and writer.")
 # Set only after the accessibility checker passes, e.g. "Meets WCAG 2.2 Level AA ..., checked <date> ..."
 A11Y_FILE = ROOT / "data/accessibility.txt"
-# what is known about issues that are not in the collection, and volume numbers the item records have wrong
+# what is known about issues that are not in the collection
 INVENTORY = json.loads((ROOT / "data/inventory.json").read_text())
 
 BOOK = "betweenfearhoped0000unse"
@@ -93,9 +93,6 @@ def load():
             continue
         rec = json.loads((ROOT / "data/articles" / f"{ident}.json").read_text())
         year, month = int(it["date"][:4]), int(it["date"][5:7])
-        if ident in INVENTORY["volume_fixes"]:
-            volume, number = INVENTORY["volume_fixes"][ident]
-            it = dict(it, volume=volume, issue=number)
         issue = dict(it, year=year, label=f"{MONTHS[month]} {year}", cover=rec.get("cover", ""),
                      about=rec.get("about", ""), slug=f"{it['date'][:7]}-v{it['volume']}n{it['issue']}",
                      scans=[d for d, k in DUPLICATES.items() if k == ident], articles=[], masthead=[])
@@ -277,8 +274,8 @@ def missing_page(issues):
 <ul>
 <li><strong>Skipped dates, 1982 to 1984.</strong> The magazine came out ten times a year, so some months share an issue or have none.</li>
 <li><strong>March/April 1987.</strong> No issue is expected: January/February 1987 is volume 5, number 3, and May/June is number 4.</li>
-<li><strong>Volume 4, number 1</strong> is September/October 1985. The collection’s item record calls it volume 3, number 8.</li>
-<li><strong>Volume 7, numbers 1 and 2</strong> are September/October and November/December 1988. The item records call them volume 6, numbers 7 and 8.</li>
+<li><strong>Volume 4, number 1</strong> is September/October 1985, the first issue of that volume.</li>
+<li><strong>Volume 7, numbers 1 and 2</strong> are September/October and November/December 1988.</li>
 <li><strong>The rest of 1989.</strong> The magazine says publication was suspended in April 1989. No issue dated between March/April 1989 and Spring 1990 has been found.</li>
 </ul>
 <h2>Publication history</h2>
