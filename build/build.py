@@ -46,7 +46,8 @@ she him you your our out all one can will would could should what when who which
 than then into over also some such only other about after before because between through during where
 these those how any may might must very just like even most much many well here each""".split())
 
-E = lambda s: html.escape(str(s), quote=True)
+def E(s):
+    return html.escape(str(s), quote=True)
 
 
 def slug(text):
@@ -73,7 +74,16 @@ def load():
             if line and not line.startswith("#"):
                 old, new = line.split("\t")
                 aliases[old] = new
-    name = lambda n: aliases.get(n.strip(), n.strip())
+
+    def name(n):
+        return aliases.get(n.strip(), n.strip())
+
+    # harvested values go into file names and addresses: stop on anything unexpected
+    for ident, it in items.items():
+        if not (re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9._-]*", ident) and re.fullmatch(r"\d{4}-\d\d-\d\d", it["date"])
+                and re.fullmatch(r"\d*", it["volume"]) and re.fullmatch(r"\d*", it["issue"])
+                and isinstance(it["cover_h"], int)):
+            raise SystemExit(f"unexpected item record: {it}")
 
     issues, articles, staff = [], [], defaultdict(list)
     for ident, it in sorted(items.items(), key=lambda kv: (kv[1]["date"], kv[0])):
@@ -121,7 +131,7 @@ def page(path, title, body, *, here="", desc=DESC, search_box=True, script=""):
     rel = "../" * path.count("/")
     current = ' aria-current="page"'
     nav = "".join(f'<a href="{rel}{h}"{current if h == here else ""}>{t}</a>' for h, t in NAV)
-    find = (f'<form class="topfind" action="{rel}search.html" method="get" role="search">'
+    find = (f'<form class="topfind" action="{rel}search.html" method="get" role="search" aria-label="All issues">'
             f'<label class="vh" for="topq">Search all issues</label>'
             f'<input id="topq" name="q" type="search" placeholder="Search all issues" autocomplete="off">'
             f'<button>Search</button></form>') if search_box else ""
@@ -183,7 +193,7 @@ def writer_links(names, rel):
     return ", ".join(f'<a href="{rel}writers/{slug(n)}.html">{E(n)}</a>' for n in names)
 
 
-def article_li(a, rel, *, with_issue=True):
+def article_li(a, rel, *, with_issue=True, h="h2"):
     i = a["issue"]
     by = f'<p class="by">By {writer_links(a["authors"], rel)}</p>' if a["authors"] else ""
     meta = [f'<a class="cat" href="{rel}categories/{slug(a["category"])}.html">{E(a["category"])}</a>']
@@ -192,7 +202,7 @@ def article_li(a, rel, *, with_issue=True):
              else E(a["department"]))
     label = f'{a["title"]}, {i["label"]}'
     return (f'<li class="art" data-year="{i["year"]}">'
-            f'<h3>{read_link(i["id"], a["leaf"], E(a["title"]), label)}</h3>{by}'
+            f'<{h}>{read_link(i["id"], a["leaf"], E(a["title"]), label)}</{h}>{by}'
             f'<p class="sum">{E(a["summary"])}</p>'
             f'<p class="meta">{f"<span>{where}</span>" if where else ""}{"".join(meta)}</p></li>')
 
@@ -201,7 +211,7 @@ def filtered_list(arts, rel, *, noun="article"):
     """A list of articles, newest year groups in reading order, with in-page filtering."""
     years = sorted({a["issue"]["year"] for a in arts})
     options = "".join(f'<option value="{y}">{y}</option>' for y in years)
-    tools = (f'<form class="filter" data-filter role="search" hidden>'
+    tools = (f'<form class="filter" data-filter role="search" aria-label="This list" hidden>'
              f'<label>Filter this list <input type="search" name="f" autocomplete="off"></label>'
              f'<label>Year <select name="y"><option value="">All years</option>{options}</select></label>'
              f'<label>Order <select name="o"><option value="old">Oldest first</option>'
@@ -302,7 +312,7 @@ def build_site(items, issues, articles, staff):
 <p><a href="{scan(i["id"])}">View on archive.org</a> · <a href="https://archive.org/download/{i["id"]}">Download</a>{scans}</p>
 </div></div>
 <h2>In this issue</h2>
-<ul class="arts">{"".join(article_li(a, "../", with_issue=False) for a in i["articles"])}</ul>
+<ul class="arts">{"".join(article_li(a, "../", with_issue=False, h="h3") for a in i["articles"])}</ul>
 {f'<details class="masthead"><summary>Who made this issue ({len(i["masthead"])})</summary><ul>{masthead}</ul></details>' if masthead else ""}"""
         page(f"issues/{i['slug']}.html", i["label"], body, here="issues.html",
              desc=f"Nuclear Times, {i['label']}: {i['about']}")
@@ -355,7 +365,7 @@ def build_site(items, issues, articles, staff):
                  + "".join(person_li(p) for p in v) + "</ul></section>" for k, v in sorted(letters.items()))
     body = f"""<h1>Writers</h1>
 <p class="lede">{plural(len(writers), "writer")} with bylines, and the editors, artists and staff named in the magazine.</p>
-<form class="filter" data-names role="search" hidden>
+<form class="filter" data-names role="search" aria-label="Names on this page" hidden>
 <label>Find a name <input type="search" name="f" autocomplete="off"></label>
 <label>Show <select name="k"><option value="">Everyone</option><option value="writer">Writers only</option><option value="staff">Staff without bylines</option></select></label>
 <label>Order <select name="o"><option value="az">A to Z</option><option value="count">Most articles</option></select></label>
@@ -393,7 +403,7 @@ def build_site(items, issues, articles, staff):
            if p in writers else "</ul></details></li>") for p in order)
     page("people.html", "People covered", f"""<h1>People covered</h1>
 <p class="lede">People the articles are about or who are interviewed in them. Most mentioned first.</p>
-<form class="filter" data-names role="search" hidden><label>Find a name <input type="search" name="f" autocomplete="off"></label>
+<form class="filter" data-names role="search" aria-label="Names on this page" hidden><label>Find a name <input type="search" name="f" autocomplete="off"></label>
 <p class="count" role="status">{plural(len(order), "name")}</p></form>
 <ul class="people">{rows}</ul>""", here="people.html")
 
@@ -438,18 +448,18 @@ def build_site(items, issues, articles, staff):
 <h2>Data</h2>
 <p><a href="data/articles.csv">Download the article index</a> (CSV).</p>
 <h2>Keyboard</h2>
-<p>Press <kbd>/</kbd> to jump to the search box. Press <kbd>Esc</kbd> to close the reader.</p>
+<p>Every control works with the keyboard. <kbd>Esc</kbd> or the Close button closes the page viewer.</p>
 <h2>Accessibility</h2>
-<p>{E(A11Y_FILE.read_text().strip()) if A11Y_FILE.exists() else "Accessibility review is in progress."} If something does not work for you, please email info@archive.org.</p>
+<p>{E(A11Y_FILE.read_text().strip()) if A11Y_FILE.exists() else "Tested with automated tools and by hand; not yet tested with people who use assistive technology."} If something does not work for you, please email info@archive.org.</p>
 <h2>Web archives</h2>
 <p>Web archives are welcome to capture this site. If your crawler has trouble capturing it, contact info@archive.org.</p>"""
     page("about.html", "About", body, here="about.html")
 
-    page("404.html", "Page not found", "<h1>Page not found</h1><p>Try the <a href='/nuclear-times/'>front page</a>.</p>",
+    page("404.html", "Page not found", "<h1>Page not found</h1><p>Try the <a href='index.html'>front page</a>.</p>",
          search_box=False)
     # 404 is served at any depth, so its links must be absolute
     p404 = DOCS / "404.html"
-    p404.write_text(re.sub(r'(href|src)="(?!https:|mailto:|#|/)', r'\1="/nuclear-times/', p404.read_text()))
+    p404.write_text(re.sub(r'(href|src)="(?!https:|mailto:|#|/)', rf'\1="{BASE}', p404.read_text()))
     return years
 
 
@@ -468,7 +478,9 @@ def build_data(items, issues, articles):
     with open(data / "articles.csv", "w", newline="") as f:
         out = csv.writer(f)
         out.writerow(["issue", "date", "title", "authors", "department", "category", "topics", "summary", "url"])
-        safe = lambda s: "'" + s if s[:1] in "=+-@" else s  # no spreadsheet formulas
+
+        def safe(s):  # no spreadsheet formulas
+            return "'" + s if s[:1] in "=+-@" else s
         for a in articles:
             i = a["issue"]
             out.writerow([safe(x) for x in [i["label"], i["date"], a["title"], "; ".join(a["authors"]),

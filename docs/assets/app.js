@@ -50,13 +50,6 @@ document.addEventListener("click", (e) => {
   openReader(a.dataset.item, a.dataset.leaf, a.dataset.label, a.href, a.dataset.query);
 });
 
-// ---- "/" goes to the search box
-document.addEventListener("keydown", (e) => {
-  if (e.key !== "/" || e.metaKey || e.ctrlKey || /^(INPUT|SELECT|TEXTAREA)$/.test(document.activeElement.tagName)) return;
-  const box = document.querySelector("#q, #sq, #topq");
-  if (box) { e.preventDefault(); box.focus(); }
-});
-
 const fold = (s) => s.normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
 // ---- filter and sort a list of articles

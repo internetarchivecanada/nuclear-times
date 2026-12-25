@@ -30,7 +30,9 @@ button,.button{background:#a8140f;color:#fff;border-color:#a8140f;cursor:pointer
 .find>label{display:block;font-weight:600;margin-bottom:.4rem}
 .find>div{display:flex;gap:.4rem}
 .find>div input{flex:1;min-width:0;font-size:1.15rem}
-fieldset{border:0;padding:0;margin:.8rem 0 0;display:flex;flex-wrap:wrap;gap:.5rem 1rem}
+fieldset{border:0;padding:0;margin:.8rem 0 0;min-width:0;display:flex;flex-wrap:wrap;gap:.5rem 1rem}
+fieldset label,.filter label{max-width:100%}
+fieldset select{max-width:100%;width:100%}
 legend{font-size:.9rem;color:var(--mute);padding:0}
 .doors,.chips,.covers,.arts,.cards,.names,.people,.pagehits,.roles,.hist{list-style:none;padding:0;margin:0}
 .doors{display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
@@ -53,7 +55,7 @@ legend{font-size:.9rem;color:var(--mute);padding:0}
 .pager{display:flex;justify-content:space-between;gap:1rem;margin-top:1rem}
 .arts{display:grid;gap:.7rem}
 .art{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.7rem .9rem}
-.art h3{margin:0;font-size:1.1rem}
+.art h2,.art h3{margin:0;font-size:1.1rem;border:0;padding:0}
 .art p{margin:.2rem 0}
 .by{font-weight:600;font-size:.95rem}
 .meta{display:flex;flex-wrap:wrap;gap:.35rem .5rem;align-items:center;font-size:.85rem}
