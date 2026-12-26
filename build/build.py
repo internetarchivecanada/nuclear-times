@@ -132,7 +132,10 @@ NAV = [("issues.html", "Issues"), ("topics.html", "Topics"), ("categories.html",
 written = []
 
 
-def page(path, title, body, *, here="", desc=DESC, search_box=True, script=""):
+PLATE = '<span class="band">Nuclear</span> <span class="times">Times</span> <span class="ex">Explorer</span>'
+
+
+def page(path, title, body, *, here="", desc=DESC, search_box=True, script="", brand=True):
     rel = "../" * path.count("/")
     current = ' aria-current="page"'
     nav = "".join(f'<a href="{rel}{h}"{current if h == here else ""}>{t}</a>' for h, t in NAV)
@@ -142,6 +145,7 @@ def page(path, title, body, *, here="", desc=DESC, search_box=True, script=""):
             f'<button>Search</button></form>') if search_box else ""
     full = title if title == TITLE else f"{title} · {TITLE}"
     a11y = f"<p>{E(A11Y_FILE.read_text().strip())}</p>" if A11Y_FILE.exists() else ""
+    home = f'<a class="brand" href="{rel}index.html">{PLATE}</a>' if brand else ""
     out = f"""<!doctype html>
 <html lang="en">
 <head>
@@ -157,10 +161,10 @@ def page(path, title, body, *, here="", desc=DESC, search_box=True, script=""):
 </head>
 <body data-root="{rel}">
 <a class="skip" href="#main">Skip to content</a>
-<header class="top">
+<header class="top{" inner" if brand else ""}">
 <div class="wrap">
 <a class="ia" href="https://archive.org/"><img src="{rel}img/internet-archive.png" alt="Internet Archive" width="36" height="36"></a>
-<a class="brand" href="{rel}index.html">Nuclear Times <span>Explorer</span></a>
+{home}
 <nav aria-label="Site">{nav}</nav>
 {find}
 </div>
@@ -322,31 +326,68 @@ def build_site(items, issues, articles, staff):
                     + "".join(cover_card(i, "") for i in issues if i["year"] == y) + "</ul>" for y in years)
     jump = '<p class="jump">Jump to: ' + " ".join(f'<a href="#y{y}">{y}</a>' for y in years) + "</p>"
 
-    chips = "".join(f'<li><a href="topics/{slug(t)}.html">{E(t)} <span>{len(topics[t])}</span></a></li>'
-                    for t in topic_order)
-    top_writers = sorted(writers, key=lambda w: (-len(writers[w]), surname(w)))[:14]
-    body = f"""<h1>{TITLE}</h1>
-<p class="lede">{E(DESC)} Scans from the <a href="https://archive.org/details/nuclear-times">Internet Archive</a>.</p>
+    # front page, laid out like a 1984 cover: nameplate and lead story, a rail of teasers, then the issue index
+    def teaser(cls, heading, rows, href, more):
+        return (f'<section class="teaser {cls}"><h2>{heading}</h2><ol>{rows}</ol>'
+                f'<p class="more"><a href="{href}">{more}</a></p></section>')
+
+    def counted(href, text, n):
+        return f'<li><a href="{href}">{E(text)}</a> <span>{n}<span class="vh"> articles</span></span></li>'
+
+    top_writers = sorted(writers, key=lambda w: (-len(writers[w]), surname(w)))[:7]
+    rail = (teaser("pink", "Topics",
+                   "".join(counted(f"topics/{slug(t)}.html", t, len(topics[t])) for t in topic_order[:8]),
+                   "topics.html", f"All {len(topics)} topics")
+            + teaser("blue", "Frequent writers",
+                     "".join(counted(f"writers/{slug(w)}.html", w, len(writers[w])) for w in top_writers),
+                     "writers.html", f"All {len(writers):,} writers"))
+    def slashes(cls, ident, heading, links):
+        """A run of links set off by slashes, as on the 1987-89 covers."""
+        return (f'<div class="slashes {cls}"><strong id="{ident}">{heading}</strong><ul aria-labelledby="{ident}">'
+                + "".join(f'<li><a href="{h}">{E(t)}</a></li>' for h, t in links) + "</ul></div>")
+
+    tries = slashes("try", "l-try", "Try", [(f"search.html?q={quote(q)}", q) for q in
+                                            ("freeze", "Helen Caldicott", "Comiso", "Nevada Test Site", "Star Wars")])
+    kinds = slashes("kinds", "l-kinds", "Browse by category",
+                    [(f"categories/{slug(c)}.html", c) for c in CATEGORIES if c in cats])
+
+    def chip(i):
+        small = f'img/thumbs/{i["id"]}.jpg'
+        if not (DOCS / small).exists():  # harvest.py fetches these; the full cover does until then
+            small = f'img/covers/{i["id"]}.jpg'
+        return (f'<li><a{" class=on" if i is issues[0] else ""} href="issues/{i["slug"]}.html" data-cover="img/covers/{i["id"]}.jpg" data-h="{i["cover_h"]}" '
+                f'data-label="{E(i["label"])}" data-line="{E(i["cover"])}">'
+                f'<img src="{small}" alt="" width="24" height="32" loading="lazy">'
+                f'{MONTHS[int(i["date"][5:7])][:3]}<span class="vh"> {i["year"]}: {E(i["cover"])}</span></a></li>')
+
+    rows = "".join(f'<div class="yr"><h3 id="y{y}">{y}</h3><ul>'
+                   + "".join(chip(i) for i in issues if i["year"] == y) + "</ul></div>" for y in years)
+    first = issues[0]
+    body = f"""<div class="front">
+<div class="lead">
+<h1 class="plate">{PLATE}</h1>
+<p class="dateline">{E(first["label"])} to {E(issues[-1]["label"])} <span>{len(issues)} issues</span> <span>{len(articles):,} articles</span></p>
+<div class="story">
+<p class="kicker">The magazine of the movement to stop the nuclear arms race</p>
 <form class="find" action="search.html" method="get" role="search">
 <label for="q">Search every article and every page</label>
-<div><input id="q" name="q" type="search" placeholder="Try: freeze, Helen Caldicott, Comiso, Nevada Test Site" autocomplete="off"><button>Search</button></div>
+<div><input id="q" name="q" type="search" autocomplete="off"><button>Search</button></div>
 </form>
-<ul class="doors">
-<li><a href="issues.html"><strong>{len(issues)}</strong> issues</a></li>
-<li><a href="search.html"><strong>{len(articles):,}</strong> articles</a></li>
-<li><a href="topics.html"><strong>{len(topics)}</strong> topics</a></li>
-<li><a href="categories.html"><strong>{len(cats)}</strong> categories</a></li>
-<li><a href="writers.html"><strong>{len(writers):,}</strong> writers</a></li>
-</ul>
-<p><button type="button" class="surprise" data-random hidden>Surprise me with an article</button></p>
-<h2>Topics</h2>
-<ul class="chips">{chips}</ul>
-<h2>Frequent writers</h2>
-<ul class="chips">{"".join(f'<li><a href="writers/{slug(w)}.html">{E(w)} <span>{len(writers[w])}</span></a></li>' for w in top_writers)}
-<li><a href="writers.html">All writers</a></li></ul>
-<h2>Issues</h2>
-{jump}{shelf}"""
-    page("index.html", TITLE, body, search_box=False)
+{tries}
+{kinds}
+<p class="extra"><button type="button" class="surprise" data-random hidden>Surprise me with an article</button> <span>Scans from the <a href="https://archive.org/details/nuclear-times">Internet Archive</a></span></p>
+</div>
+</div>
+<div class="rail">{rail}</div>
+</div>
+<section class="index" aria-labelledby="h-issues">
+<div class="indexhead"><h2 id="h-issues">Issues</h2><p><a href="issues.html">See all {len(issues)} covers</a> <a href="missing.html">Missing issues</a></p></div>
+<div class="indexbody">
+<div class="years">{rows}</div>
+<a class="preview" href="issues/{first["slug"]}.html" aria-hidden="true" tabindex="-1"><img src="img/covers/{first["id"]}.jpg" alt="" width="300" height="{first["cover_h"]}"><strong>{E(first["label"])}</strong><span>{E(first["cover"])}</span></a>
+</div>
+</section>"""
+    page("index.html", TITLE, body, search_box=False, brand=False)
 
     book = items[BOOK]
     body = f"""<h1>Issues</h1>
@@ -508,6 +549,8 @@ def build_site(items, issues, articles, staff):
 <h2>How it was built</h2>
 <p>A program written in Python builds plain HTML, CSS and JavaScript pages from the collection’s item records and the text read from the scans by optical character recognition (OCR). Article titles, bylines, categories, topics and the short summaries were compiled by Claude, an AI model, reading that text. They can contain mistakes. The scanned page is the authority, and we welcome corrections.</p>
 <p>This site was made by Claude, an AI model made by Anthropic, working in Claude Code at the direction of Mark Graham (Internet Archive). Mark Graham decided what it should be and what it should cover; Claude did the research and wrote the code.</p>
+<h2>Design</h2>
+<p>The look borrows from the magazine itself: the boxed nameplate of 1982 to 1986, the pastel column of teasers on the 1984 and 1985 covers, and the cover lines separated by slashes of 1987 to 1989. It is drawn with fonts already on your device. Apart from the cover scans, no artwork from the magazine is used, and this site is not the magazine.</p>
 <h2>Data</h2>
 <p><a href="data/articles.csv">Download the article index</a> (CSV).</p>
 <h2>Keyboard</h2>
@@ -568,7 +611,7 @@ def build_data(items, issues, articles):
         ordered = sorted(pages)
         shards[word[:2]][word] = [b - a for a, b in zip([0] + ordered, ordered)]
     for key, words in shards.items():
-        (data / "words" / f"{key}.json").write_text(json.dumps(words, separators=(",", ":")))
+        (data / "words" / f"{key}.json").write_text(json.dumps(words, separators=(",", ":"), sort_keys=True))
     (data / "shards.json").write_text(json.dumps(sorted(shards)))
     print(f"{len(index):,} words in {len(shards)} shards")
 

@@ -10,7 +10,7 @@ Tile: Wayback Machine Labs, <https://wayback-labs.sf.archive.org/>.
 ## How it was built
 
 ```sh
-python3 build/harvest.py   # archive.org: item list, metadata, page text (djvu.xml) into raw/, covers
+python3 build/harvest.py   # archive.org: item list, metadata, page text (djvu.xml) into raw/, covers, small covers
 python3 build/build.py     # data/ + raw/ -> docs/ (the published site)
 ```
 
@@ -22,6 +22,11 @@ python3 build/build.py     # data/ + raw/ -> docs/ (the published site)
 - `data/inventory.json`: issues not in the collection, the evidence for each. It drives the Missing issues page.
 - `docs/data/words/`: which words appear on which page, for the page search. The magazine's text is not
   copied into this repository (`raw/` is ignored).
+
+**Design.** The look borrows from the magazine: the boxed nameplate with its letterspaced band (1982 to 1986),
+the pastel teaser column of the 1984 and 1985 covers, the slash-separated cover lines of 1987 to 1989, and the
+thick-and-thin rules of the inside pages. It is drawn in CSS (`docs/assets/style.css`) with fonts already on the
+reader's device: no web fonts, and no artwork from the magazine other than the cover scans.
 
 Python standard library only. The site is plain HTML, CSS and JavaScript with no server
 and no third-party scripts. Pages are published from `main`, folder `/docs`.

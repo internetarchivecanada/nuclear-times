@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Fetch the collection listing, item metadata, page text and covers from archive.org.
 
-Writes raw/ (not committed), data/items.json and docs/img/covers/. Standard library only. Run:  python3 build/harvest.py
+Writes raw/ (not committed), data/items.json, docs/img/covers/ and docs/img/thumbs/. Standard library only. Run:  python3 build/harvest.py
 """
 import concurrent.futures as cf
 import json
@@ -49,6 +49,9 @@ def item(doc):
     cover = ROOT / "docs/img/covers" / f"{ident}.jpg"
     if not cover.exists():
         cover.write_bytes(get(f"https://archive.org/download/{ident}/page/cover_w300.jpg"))
+    thumb = ROOT / "docs/img/thumbs" / f"{ident}.jpg"  # small, for the front page's issue index
+    if not thumb.exists():
+        thumb.write_bytes(get(f"https://archive.org/download/{ident}/page/cover_w72.jpg"))
     height = jpeg_height(cover.read_bytes())
     return {"id": ident, "title": doc["title"], "date": doc.get("date", "")[:10],
             "volume": doc.get("volume", ""), "issue": doc.get("issue", ""), "cover_h": height}
@@ -57,6 +60,7 @@ def item(doc):
 def main():
     RAW.mkdir(exist_ok=True)
     (ROOT / "docs/img/covers").mkdir(parents=True, exist_ok=True)
+    (ROOT / "docs/img/thumbs").mkdir(parents=True, exist_ok=True)
     query = urllib.parse.urlencode([("q", "collection:nuclear-times"), ("fl[]", "identifier"), ("fl[]", "title"),
                                     ("fl[]", "date"), ("fl[]", "volume"), ("fl[]", "issue"),
                                     ("sort[]", "date asc"), ("rows", "500"), ("output", "json")])

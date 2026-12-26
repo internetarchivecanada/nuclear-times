@@ -130,3 +130,27 @@ if (random) {
       "https://archive.org/details/" + issue[0] + "/page/n" + a[1] + "/mode/2up");
   });
 }
+
+// ---- front page: show the cover of the issue under the pointer or the keyboard focus
+const preview = document.querySelector("a.preview");
+if (preview) {
+  const img = preview.querySelector("img");
+  const name = preview.querySelector("strong");
+  const line = preview.querySelector("span");
+  let on = document.querySelector(".yr a.on");
+  const show = (e) => {
+    const a = e.target.closest("a[data-cover]");
+    if (!a || a === on) return;
+    if (on) on.classList.remove("on");
+    on = a;
+    a.classList.add("on");
+    img.src = ROOT + a.dataset.cover;
+    img.height = Number(a.dataset.h);
+    preview.href = a.href;
+    name.textContent = a.dataset.label;
+    line.textContent = a.dataset.line;
+  };
+  const years = document.querySelector(".years");
+  years.addEventListener("mouseover", show);
+  years.addEventListener("focusin", show);
+}

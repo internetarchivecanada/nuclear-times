@@ -1,20 +1,20 @@
 # Security and accessibility checks
 
-**Status: passing.** All three checks passed on 2026-12-25 at commit `7999d73b8c`. Nothing is open. Advisory items below are optional.
+**Status: passing.** All three checks passed on 2026-12-26 at commit `af6d159485`. Nothing is open. Advisory items below are optional.
 
 > The checkout had uncommitted changes when this ran, so it describes a working tree, not a commit.
 
 | | |
 |---|---|
 | Explorer | https://github.com/internetarchivecanada/nuclear-times |
-| Commit | `7999d73b8c` on `main` |
-| Date | 2026-12-25 |
+| Commit | `af6d159485` on `main` |
+| Date | 2026-12-26 |
 | Pages checked | `docs/index.html`, `docs/issues.html`, `docs/issues/1982-10-v1n1.html`, `docs/issues/1988-10-v7n1.html`, `docs/topics.html`, `docs/topics/nuclear-freeze.html`, `docs/categories.html`, `docs/categories/features.html`, `docs/writers.html`, `docs/writers/david-corn.html`, `docs/people.html`, `docs/about.html`, `docs/missing.html`, `docs/search.html?q=graham` |
 | Served from | repository root, served locally |
 | Standard | WCAG 2.2 Level AA |
 | Security references | OWASP Top 10:2025 and ASVS 5.0.0 |
 | Tools | axe-core 4.14.1, html5lib, ruff, bandit, pip-audit, headless Chromium |
-| Reviewed by | Claude (claude-sonnet-5-6) via the explorer-checks skill |
+| Reviewed by | Claude (claude-fable-5-2) via the explorer-checks skill |
 | Skill version | 2026.11.30.1 |
 
 ## Summary
@@ -27,7 +27,7 @@
 
 ## Standards met
 
-Checked December 25, 2026 at commit `7999d73b8c`, on the pages listed above:
+Checked December 26, 2026 at commit `af6d159485`, on the pages listed above:
 
 - **WCAG 2.2 Level AA**: every Level A and AA success criterion, by automated tests and a manual review of each criterion (checklists under each check below).
 - **WCAG 2.1 Level AA** and **WCAG 2.0 Level AA**, which WCAG 2.2 includes. 4.1.1 Parsing, dropped from 2.2 but still in 2.0 and 2.1, is covered by the code validity check (no HTML parse errors, no duplicate ids).
@@ -67,7 +67,7 @@ No open items.
 
 No open items.
 
-<details><summary>Manual checklist (35 pass, 0 fail, 16 n/a)</summary>
+<details><summary>Manual checklist (36 pass, 0 fail, 15 n/a)</summary>
 
 | Item | Result | Note |
 |---|---|---|
@@ -75,21 +75,21 @@ No open items.
 | 1.3.1 Info and relationships | pass | Real headings, lists and fieldset. |
 | 1.3.2 Meaningful sequence | pass | Source order is reading order. |
 | 1.4.1 Use of color | pass | Charts carry numbers; current page is underlined. |
-| 1.4.11 Non-text contrast | pass | Borders, focus ring and bars distinct in light and dark. |
+| 1.4.11 Non-text contrast | pass | Ink borders on fields and panels; the focus ring (#c2410c light, #ffb454 dark) was viewed on paper, the pastel panels and the black bar. |
 | 1.4.4 Resize text / 1.4.12 Text spacing | pass | No fixed text heights; 320 px reflow passes. |
-| 1.4.10 Reflow | pass | Automated check at 320 px; phone width viewed. |
-| 1.4.3 Contrast (minimum) | pass | axe found none; light and dark viewed. |
+| 1.4.10 Reflow | pass | Automated check at 320 px; viewed at 320, 375, 768 and 1280 px. The issue index wraps; nothing scrolls sideways. |
+| 1.4.3 Contrast (minimum) | pass | axe found none in light mode (14 pages) or in dark mode (10 pages, desktop and phone width); the thick-and-thin rules are borders, not background gradients, so every text background was measurable. |
 | 2.4.4 Link purpose | pass | Page numbers sit beside the issue name and have aria-label. |
 | 2.4.6 Headings and labels | pass | Descriptive. |
 | 3.1.1 Language of page | pass | lang=en. |
-| 2.1.1 Keyboard | pass | Native controls only. |
+| 2.1.1 Keyboard | pass | Native controls only. The cover preview is a pointer-only duplicate (aria-hidden, tabindex -1) of issue links that are all reachable by keyboard; focus on a link updates it. |
 | 2.1.2 No keyboard trap | pass | Tabbed by keyboard: Escape closes the viewer and focus returns. Controls inside the archive.org viewer were not tested. |
 | 2.4.1 Bypass blocks | pass | Skip link and landmarks. |
 | 2.4.3 Focus order | pass | Show more moves focus to first new result. |
 | 2.4.7 Focus visible | pass | Visible outline. |
 | 2.4.11 Focus not obscured | pass | No sticky bars. |
-| 2.5.8 Target size | pass | List links given 24 px height; other inline links are spaced. |
-| 1.4.13 Content on hover or focus | n/a | No popups. |
+| 2.5.8 Target size | pass | Measured on the front page and a topic page: every link and button outside running sentences is at least 24 px in both directions, including the issue chips, slash lists and teaser links. |
+| 1.4.13 Content on hover or focus | pass | The front page's cover preview changes in place on hover or focus; it stays visible, covers nothing and is a duplicate of the issue links. |
 | 2.2.2 Pause, stop, hide | n/a | Nothing moves. |
 | 3.2.2 On input | pass | Filters only filter. |
 | 3.3.2 Labels or instructions | pass | Every field labelled. |
@@ -101,7 +101,7 @@ No open items.
 | 1.3.3 Sensory characteristics | pass | None sensory-only. |
 | 1.3.4 Orientation | pass | Fluid layout. |
 | 1.3.5 Identify input purpose | n/a | No personal fields. |
-| 1.4.5 Images of text | pass | Only logo and scans. |
+| 1.4.5 Images of text | pass | The nameplate is live text styled with CSS; only the logo and the cover scans are images. |
 | 2.1.4 Character key shortcuts | pass | None. |
 | 2.2.1 Timing adjustable | n/a | No time limits. |
 | 2.3.1 Three flashes or below threshold | pass | No flashing. |
@@ -113,7 +113,7 @@ No open items.
 | 2.5.4 Motion actuation | n/a | None. |
 | 2.5.7 Dragging movements | n/a | None. |
 | 3.1.2 Language of parts | n/a | English. |
-| 3.2.1 On focus | pass | No change on focus. |
+| 3.2.1 On focus | pass | Focus on an issue link swaps the preview picture; no change of context. |
 | 3.2.3 Consistent navigation | pass | Same order. |
 | 3.2.4 Consistent identification | pass | Same names. |
 | 3.2.6 Consistent help | pass | Feedback link in every footer. |
@@ -134,4 +134,4 @@ Optional. These items never block a pass.
 | `S-84226f` | security | Third-party link without integrity hash: internetarchivecanada.github.io/nuclear-times/assets/style.css | `docs/404.html:11` | A08:2025 · ASVS V3 | Pin an exact version and add integrity="sha384-..." crossorigin="anonymous", or vendor the file into the repository. |
 | `S-41a6d3` | security | Third-party script without integrity hash: internetarchivecanada.github.io/nuclear-times/assets/app.js | `docs/404.html:12` | A08:2025 · ASVS V3 | Pin an exact version and add integrity="sha384-..." crossorigin="anonymous", or vendor the file into the repository. |
 
-<!-- explorer-checks:state {"passing": true, "date": "2026-12-25", "commit": "7999d73b8cd65d8c20cb0ce78abb7bec11cf4168", "open": [], "titles": {}} -->
+<!-- explorer-checks:state {"passing": true, "date": "2026-12-26", "commit": "af6d1594853ddcabb4dcf69dc74c69bd9d626e58", "open": [], "titles": {}} -->

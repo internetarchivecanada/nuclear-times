@@ -19,3 +19,12 @@ known vulnerability (removed; the build now uses the Python standard library onl
 
 **Not done:** testing with people who use assistive technology; the controls inside archive.org's page viewer.
 The dated accessibility statement was added to the site on 2026-12-25, after a keyboard and 200% zoom pass; the checks were re-run with it in place and passed.
+
+**Redesign, 2026-12-26.** The front page was rebuilt to be much shorter (about 1,400 px tall at desktop width, from
+about 5,500) and the whole site restyled after the magazine's own covers. All 14 pages were checked again and passed:
+accessibility 0, security 0, code validity 0. Also run by hand for the redesign: axe-core in dark mode and at phone
+width on 10 pages (0 findings), sideways-scroll check at 320, 375, 768 and 1280 px, target sizes measured, and a
+keyboard pass through the new issue index. Found and fixed on the way: the thick-and-thin rules were first drawn as
+background gradients, which stopped axe measuring text contrast on 16 headings (now borders); three links were under
+24 px tall. The accessibility statement on the site was re-dated to December 26, 2026. Still not done: testing with
+people who use assistive technology; the controls inside archive.org's page viewer.
