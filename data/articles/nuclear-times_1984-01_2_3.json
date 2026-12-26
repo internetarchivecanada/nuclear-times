@@ -16,7 +16,8 @@
    ],
    "people": [
     "Abbie Hoffman",
-    "Milton Sutton"
+    "Milton Sutton",
+    "Michael McCally"
    ],
    "summary": "Readers call for movement unity, warn about spent nuclear fuel shipments and report on nuclear education in medical schools."
   },
@@ -59,9 +60,25 @@
     "Nuclear Freeze"
    ],
    "people": [
-    "Louise Nevelson"
+    "Louise Nevelson",
+    "Ben Shahn",
+    "Milton Avery",
+    "Isamu Noguchi",
+    "Claes Oldenburg",
+    "Jasper Johns",
+    "Robert Rauschenberg",
+    "David Hockney",
+    "Alex Katz",
+    "Robert Motherwell",
+    "Michael Mazur",
+    "Richard Gere",
+    "Joanne Woodward"
    ],
-   "summary": "Prominent artists and artists' estates donate work to one of the largest antinuclear fundraising efforts so far."
+   "summary": "Prominent artists and artists' estates donate work to one of the largest antinuclear fundraising efforts so far.",
+   "mentions": [
+    "Stuart Davis",
+    "Orrin Hatch"
+   ]
   },
   {
    "title": "Hold The Mayo",
@@ -72,7 +89,10 @@
    "topics": [
     "Protest & Civil Disobedience"
    ],
-   "people": [],
+   "people": [
+    "Ronald Mayo",
+    "William Phipps"
+   ],
    "summary": "Court appearances and another civil disobedience action keep an activist's international law defense in view."
   },
   {
@@ -84,7 +104,9 @@
    "topics": [
     "Peace Movement Strategy"
    ],
-   "people": [],
+   "people": [
+    "Richard Healey"
+   ],
    "summary": "Activists who see the movement as too scattered discuss coordinating long-range strategy."
   },
   {
@@ -97,7 +119,9 @@
     "Protest & Civil Disobedience",
     "Race & Social Justice"
    ],
-   "people": [],
+   "people": [
+    "Steve Thornton"
+   ],
    "summary": "Antinuclear protesters at a Trident submarine launching in Connecticut find the Klan demonstrating across police lines."
   },
   {
@@ -110,7 +134,11 @@
     "Central America",
     "Peace Movement Strategy"
    ],
-   "people": [],
+   "people": [
+    "Randall Forsberg",
+    "Randy Kehler",
+    "Xabier Gorostiaga"
+   ],
    "summary": "Open letters show some peace activists drawing closer links between antinuclear and anti-intervention causes."
   },
   {
@@ -124,7 +152,11 @@
     "Grassroots Activism",
     "Nuclear Freeze"
    ],
-   "people": [],
+   "people": [
+    "Wilson Goode",
+    "Tip O'Neill",
+    "Walter Mondale"
+   ],
    "summary": "Voters pass at least ten antinuclear referenda in November, with Cambridge's nuclear free zone the lone defeat."
   },
   {
@@ -149,7 +181,14 @@
    "topics": [
     "Press & Television"
    ],
-   "people": [],
+   "people": [
+    "Jane Alexander",
+    "John Irving",
+    "Judd Hirsch",
+    "John Shea",
+    "Judith Rossner",
+    "Lawrence Eagleburger"
+   ],
    "summary": "Nuclear Times reports receiving an award that praises its regular coverage of the peace movement."
   },
   {
@@ -162,7 +201,11 @@
     "Science, Medicine & Environment",
     "Arms Control & Treaties"
    ],
-   "people": [],
+   "people": [
+    "Nina Byers",
+    "Robert Park",
+    "William Fowler"
+   ],
    "summary": "Fourteen thousand physicists petition for a halt to testing, producing and deploying nuclear weapons."
   },
   {
@@ -180,8 +223,26 @@
     "Grassroots Activism",
     "Youth, Students & Schools"
    ],
-   "people": [],
-   "summary": "Antinuclear groups map voter registration, endorsements, education and PAC plans for the 1984 campaigns."
+   "people": [
+    "Mike Mawby",
+    "Roger Molander",
+    "Chip Reynolds",
+    "Stephen Coleman",
+    "John Looney",
+    "Kerry Cooke",
+    "Erica Fox",
+    "Bill Christofferson",
+    "Ed Hedemann",
+    "Jerome Grossman"
+   ],
+   "summary": "Antinuclear groups map voter registration, endorsements, education and PAC plans for the 1984 campaigns.",
+   "mentions": [
+    "Bob Carr",
+    "Jim Dunn",
+    "John Glenn",
+    "James McClure",
+    "Jesse Jackson"
+   ]
   },
   {
    "title": "Senate Race In Washington: A Test Of Things To Come",
@@ -198,9 +259,30 @@
    ],
    "people": [
     "Mike Lowry",
-    "Daniel Evans"
+    "Daniel Evans",
+    "Helena Knapp",
+    "Betsy Taylor",
+    "Peter Deccy",
+    "Nancy Stin",
+    "John Packs",
+    "Dick Clever",
+    "Katherine Magraw"
    ],
-   "summary": "Mike Lowry's losing Senate bid offers lessons on making arms control a central election issue."
+   "summary": "Mike Lowry's losing Senate bid offers lessons on making arms control a central election issue.",
+   "mentions": [
+    "Charles Royer",
+    "Henry Jackson",
+    "Frank Fahrenkopf",
+    "Tom Harkin",
+    "Carl Levin",
+    "Barbara Boxer",
+    "Bob Mrazek",
+    "Jesse Helms",
+    "Bill Chappell Jr.",
+    "Edward Kennedy",
+    "Edward Markey",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Six Views On The Elections: To Campaign Or Not To Campaign",
@@ -216,9 +298,21 @@
     "Randall Forsberg",
     "Helen Caldicott",
     "Molly Rush",
-    "Jim Leach"
+    "Jim Leach",
+    "Marcy Darnovsky",
+    "Michael Mawby"
    ],
-   "summary": "Forsberg, Caldicott, Marcy Darnovsky, Michael Mawby, Molly Rush and Jim Leach weigh the value and risks of electoral work."
+   "summary": "Forsberg, Caldicott, Marcy Darnovsky, Michael Mawby, Molly Rush and Jim Leach weigh the value and risks of electoral work.",
+   "mentions": [
+    "Ronald Reagan",
+    "Woodrow Wilson",
+    "Lyndon Johnson",
+    "Jimmy Carter",
+    "Jesse Jackson",
+    "Walter Mondale",
+    "John Glenn",
+    "Richard Nixon"
+   ]
   },
   {
    "title": "Going Beyond Convention: Freeze Sets New Strategy",
@@ -233,7 +327,12 @@
     "Peace Movement Strategy",
     "Elections & Politics"
    ],
-   "people": [],
+   "people": [
+    "Randy Kehler",
+    "Bill Curry",
+    "Alan Cranston",
+    "Randall Forsberg"
+   ],
    "summary": "The freeze campaign's fourth annual convention in St. Louis charts a new course."
   },
   {
@@ -249,7 +348,9 @@
     "Religion & Faith"
    ],
    "people": [
-    "Mary Girard"
+    "Mary Girard",
+    "Elizabeth Walters",
+    "Peter Dougherty"
    ],
    "summary": "Sheriff's detectives raid a Pontiac church and Covenant for Peace members face charges that could bring jail."
   },
@@ -265,9 +366,18 @@
     "Religion & Faith"
    ],
    "people": [
-    "Raymond Hunthausen"
+    "Raymond Hunthausen",
+    "Jim Wallis",
+    "Walter Sullivan",
+    "John May",
+    "James Hickey"
    ],
-   "summary": "Two Catholic bishops known for antinuclear stances come through Vatican investigations without their positions being challenged."
+   "summary": "Two Catholic bishops known for antinuclear stances come through Vatican investigations without their positions being challenged.",
+   "mentions": [
+    "William Proxmire",
+    "Patrick Coy",
+    "Carl Kabat"
+   ]
   },
   {
    "title": "\"Day After\" Aftermath: Movement Recruits",
@@ -282,9 +392,16 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Wendy Roberts"
+    "Wendy Roberts",
+    "Abram Claude",
+    "Mike Jendrzejczyk",
+    "Theo Brown",
+    "Walter Mondale"
    ],
-   "summary": "Early results suggest The Day After brought many newcomers to antinuclear gatherings, though lasting action is uncertain."
+   "summary": "Early results suggest The Day After brought many newcomers to antinuclear gatherings, though lasting action is uncertain.",
+   "mentions": [
+    "Jerry Falwell"
+   ]
   },
   {
    "title": "MX In Doubt, Budget Way Out",
@@ -299,8 +416,17 @@
     "Military Budget & Economy",
     "Congress & Lobbying"
    ],
-   "people": [],
-   "summary": "Kaplan previews the new congressional session, where the MX faces doubts and the military budget keeps swelling."
+   "people": [
+    "Sam Nunn",
+    "Edward Markey",
+    "Ronald Reagan"
+   ],
+   "summary": "Kaplan previews the new congressional session, where the MX faces doubts and the military budget keeps swelling.",
+   "mentions": [
+    "Patricia Schroeder",
+    "Caspar Weinberger",
+    "Scoop Jackson"
+   ]
   },
   {
    "title": "A Visit To The Nuclear Front",
@@ -315,9 +441,17 @@
     "Military Intervention & War"
    ],
    "people": [
-    "Walter Webb III"
+    "Walter Webb III",
+    "Jay Strobel",
+    "Tom Sterner",
+    "Carl Eilenberg",
+    "Ed Burton"
    ],
-   "summary": "At Griffiss Air Force Base, B-52s carrying cruise missiles have changed base routines while officers court community goodwill."
+   "summary": "At Griffiss Air Force Base, B-52s carrying cruise missiles have changed base routines while officers court community goodwill.",
+   "mentions": [
+    "Sparky Lyle",
+    "Elizabeth McAlister"
+   ]
   },
   {
    "title": "Sleeping Off A Bomb Scare",
@@ -332,8 +466,24 @@
     "Military Intervention & War",
     "Nuclear War & Its Effects"
    ],
-   "people": [],
-   "summary": "Friedman contrasts restricted coverage of a real war with saturation coverage of a televised imaginary one."
+   "people": [
+    "Edwin Diamond",
+    "Ronald Reagan",
+    "George Shultz",
+    "Ted Koppel",
+    "Johnny Carson",
+    "Carl Sagan"
+   ],
+   "summary": "Friedman contrasts restricted coverage of a real war with saturation coverage of a televised imaginary one.",
+   "mentions": [
+    "Jason Robards",
+    "Walter Mondale",
+    "Edward Hume",
+    "Albert Shanker",
+    "Woody Allen",
+    "Robert McNamara",
+    "Elie Wiesel"
+   ]
   },
   {
    "title": "The View From The East",
@@ -348,8 +498,19 @@
     "Soviet Union & East-West Relations",
     "Human Rights"
    ],
-   "people": [],
-   "summary": "Euromissile deployment and Eastern countermeasures squeeze independent peace groups in Hungary and East Germany."
+   "people": [
+    "Reinhard Klingenberg",
+    "Christina Klingenberg",
+    "Margaret Manale",
+    "Alan Wolfe",
+    "Ladislav Lis",
+    "Lothar Rothau"
+   ],
+   "summary": "Euromissile deployment and Eastern countermeasures squeeze independent peace groups in Hungary and East Germany.",
+   "mentions": [
+    "Erich Honecker",
+    "Etta Cameron"
+   ]
   },
   {
    "title": "Turkey: Where Peace Is Treason",
@@ -364,7 +525,10 @@
     "Middle East & Africa"
    ],
    "people": [],
-   "summary": "Members of the Turkish Peace Association are imprisoned as the military government treats peace work as a crime."
+   "summary": "Members of the Turkish Peace Association are imprisoned as the military government treats peace work as a crime.",
+   "mentions": [
+    "Richard Perle"
+   ]
   },
   {
    "title": "Forecasting A Nuclear Winter",
@@ -380,9 +544,19 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "Carl Sagan"
+    "Carl Sagan",
+    "Paul Ehrlich",
+    "Chaplin Barnes",
+    "Walter Anderson",
+    "Robert Allen",
+    "Edward Teller"
    ],
-   "summary": "Organizers draw on the new nuclear winter findings and the scientists' conference that publicized them."
+   "summary": "Organizers draw on the new nuclear winter findings and the scientists' conference that publicized them.",
+   "mentions": [
+    "Ronald Reagan",
+    "Yuri Andropov",
+    "Kathleen Szymanski"
+   ]
   },
   {
    "title": "Holly Near: Making Music With A Message",
@@ -399,9 +573,23 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Holly Near"
+    "Holly Near",
+    "Ronnie Gilbert"
    ],
-   "summary": "Singer Holly Near discusses joining music with activism, her antinuclear tours and reaching audiences beyond the converted."
+   "summary": "Singer Holly Near discusses joining music with activism, her antinuclear tours and reaching audiences beyond the converted.",
+   "mentions": [
+    "Paul Robeson",
+    "Jane Fonda",
+    "Donald Sutherland",
+    "Stevie Wonder",
+    "Dolly Parton",
+    "Bruce Springsteen",
+    "Billy Joel",
+    "Graham Nash",
+    "Bonnie Raitt",
+    "John Hall",
+    "Johanna Hall"
+   ]
   },
   {
    "title": "Calendar",
@@ -414,7 +602,64 @@
     "Protest & Civil Disobedience"
    ],
    "people": [],
-   "summary": "Nationwide listings of January peace events, campaigns, conferences and war tax resistance actions."
+   "summary": "Nationwide listings of January peace events, campaigns, conferences and war tax resistance actions.",
+   "mentions": [
+    "Brenda Myerson",
+    "Kathy Levine",
+    "David McReynolds",
+    "Sally Watson",
+    "Bill Briggs",
+    "Francine Wall",
+    "Leonard Bernstein",
+    "Larry Smarr",
+    "Bob Cleland",
+    "Betty Blake",
+    "Steve Dapp",
+    "Jeff Prather",
+    "Juli Loesch",
+    "Jerry Folk",
+    "Mitties McDonald",
+    "Jayne Fraese",
+    "Robert Jay Lifton",
+    "Richard Farkas",
+    "Brian Findley",
+    "Sarah Barsel",
+    "Holly Near",
+    "John McCutcheon",
+    "Martin Luther King Jr.",
+    "Patrick Coy",
+    "Janet McKennis",
+    "Joan Driscoll",
+    "Marci Ameluxen",
+    "Denny Sanderson",
+    "Karen Krout",
+    "Dennis Kepka",
+    "Billie Frazier",
+    "Lukas Foss",
+    "Booker Ashe",
+    "Tom Clements",
+    "John Worcester",
+    "Frank Kromkowski",
+    "Brian Barry",
+    "Charles Schwartz",
+    "C.I. Van Hudson",
+    "Marvin Goldberger",
+    "Sanford Gottleib",
+    "Bernice Reagon",
+    "Helen Case-Kolff",
+    "Bryan Hehir",
+    "Sande Bishop",
+    "Theresa Tipton",
+    "Richard Kent",
+    "Mary Lord",
+    "Janet Gordon",
+    "Phyllis Jones",
+    "Arnie Alpert",
+    "Gene LaRocque",
+    "Mary Kaufman",
+    "Gwen Hennessey",
+    "Philip Fey"
+   ]
   },
   {
    "title": "Resources",
@@ -428,7 +673,29 @@
     "Peace Movement Strategy",
     "Film, Music, Art & Literature"
    ],
-   "people": [],
+   "people": [
+    "Ruth Leger Sivard",
+    "David Bradley",
+    "Seymour Melman",
+    "John S. Friedman",
+    "Gore Vidal",
+    "Homer A. Jack",
+    "Ian Kellas",
+    "Gary Krane",
+    "Martin Sheen",
+    "Mark Freeman",
+    "Bernard Mayes",
+    "Philip Rosenthal",
+    "Robert Richter",
+    "Stanley Warnow",
+    "James Taylor",
+    "Rita Marley",
+    "Holly Near",
+    "Meryl Streep",
+    "Steve Rauh",
+    "Harry Belafonte",
+    "Ronald Dellums"
+   ],
    "summary": "Reports, new books, calendars and other materials for activists."
   }
  ],

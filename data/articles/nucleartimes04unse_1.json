@@ -30,9 +30,22 @@
    ],
    "people": [
     "Marc Cooper",
-    "Donald Wrye"
+    "Donald Wrye",
+    "James Abrahamson",
+    "Richard Perle",
+    "Bruce Weinrod",
+    "W. Scott Thompson",
+    "Evron Kirkpatrick",
+    "Jeane Kirkpatrick",
+    "John Norton Moore",
+    "Max Kampelman",
+    "Richard Lawrence",
+    "Kenneth Adelman"
    ],
-   "summary": "A journalist who obtained the Amerika miniseries script describes its conservative portrayal of Soviet occupation and collaborating liberals."
+   "summary": "A journalist who obtained the Amerika miniseries script describes its conservative portrayal of Soviet occupation and collaborating liberals.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Invitation To Disaster?",
@@ -46,7 +59,10 @@
    ],
    "people": [
     "Caspar Weinberger",
-    "Richard Perle"
+    "Richard Perle",
+    "Ronald Reagan",
+    "Laurie Fulton",
+    "Michael Krepon"
    ],
    "summary": "New weapons dismantlement deadlines under SALT II give Pentagon officials another chance to push Reagan to abandon the treaty."
   },
@@ -61,9 +77,21 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Peter Watkins"
+    "Peter Watkins",
+    "Peter Wintonick",
+    "Scott MacDonald",
+    "Ken Nolley"
    ],
-   "summary": "Peter Watkins's new film The Journey records families and communities in a dozen countries discussing the arms race."
+   "summary": "Peter Watkins's new film The Journey records families and communities in a dozen countries discussing the arms race.",
+   "mentions": [
+    "John Gofman",
+    "William Gibson",
+    "Kevin Kline",
+    "Kevin Bacon",
+    "Paul Newman",
+    "Kris Kristofferson",
+    "Richard Perle"
+   ]
   },
   {
    "title": "Nuclear Culture",
@@ -76,8 +104,19 @@
    "topics": [
     "Film, Music, Art & Literature"
    ],
-   "people": [],
-   "summary": "A new column notes studios shelving nuclear films, the revived Amerika, and a hit computer game about superpower brinkmanship."
+   "people": [
+    "Josh Baran",
+    "Karen Novak",
+    "Chris Crawford",
+    "Torie Osborn"
+   ],
+   "summary": "A new column notes studios shelving nuclear films, the revived Amerika, and a hit computer game about superpower brinkmanship.",
+   "mentions": [
+    "Costa-Gavras",
+    "Jane Fonda",
+    "Jon Voight",
+    "Johnny Carson"
+   ]
   },
   {
    "title": "Congress Targets New Budget",
@@ -94,7 +133,24 @@
    ],
    "people": [
     "Les AuCoin",
-    "John Pike"
+    "John Pike",
+    "Robert Sherman",
+    "Christopher Paine",
+    "Raoul Rosenberg",
+    "Mikhail Gorbachev",
+    "Karen Mulhauser",
+    "Ronald Reagan",
+    "Edward Markey",
+    "Berkley Bedell",
+    "Jim Leach",
+    "Claiborne Pell",
+    "John Danforth",
+    "Pat Schroeder",
+    "James Abrahamson",
+    "Charles Mathias",
+    "Ray Kidder",
+    "Bill Green",
+    "Martin Hamburger"
    ],
    "summary": "After winning a ban on antisatellite testing, arms control advocates expect deficit pressure to help restrain Star Wars and new weapons."
   },
@@ -112,9 +168,57 @@
    ],
    "people": [
     "David Cortright",
-    "Jerry Hartz"
+    "Jerry Hartz",
+    "Nancy Donaldson",
+    "Chip Reynolds",
+    "Jerome Grossman",
+    "Randy Kehler",
+    "Nancy Hale",
+    "Jessie Cocks",
+    "Nancy Heskett",
+    "Jim Driscoll",
+    "Pat Schroeder",
+    "Ed Markey",
+    "Tim McDonald"
    ],
-   "summary": "Peace PACs plan to raise more money for 1986 while targeting fewer, more winnable races with fewer expected volunteers."
+   "summary": "Peace PACs plan to raise more money for 1986 while targeting fewer, more winnable races with fewer expected volunteers.",
+   "mentions": [
+    "John Evans",
+    "Brock Adams",
+    "Wyche Fowler",
+    "Tim Wirth",
+    "Dale Bumpers",
+    "Alan Cranston",
+    "Les AuCoin",
+    "Tom Daschle",
+    "Bob Mrazek",
+    "Peter Kostmayer",
+    "James Clark",
+    "Jesse Jackson",
+    "Tom Harkin",
+    "Barbara Mikulski",
+    "Parren Mitchell",
+    "Julian Bond",
+    "Bob Edgar",
+    "Arlen Specter",
+    "Don Bailey",
+    "Harriett Woods",
+    "Thomas Eagleton",
+    "John Danforth",
+    "Christopher Bond",
+    "Patrick Leahy",
+    "Richard Snelling",
+    "James Abdnor",
+    "George McGovern",
+    "Samantha Smith",
+    "Charles Grassley",
+    "Mel Levine",
+    "J.P. Grace",
+    "John Stallings",
+    "Cardiss Collins",
+    "Terry Bruce",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Campaign To Win The U.S. Senate: Freeze Voter Countdown '86",
@@ -144,7 +248,25 @@
    ],
    "people": [
     "Morton Halperin",
-    "Jeremy Stone"
+    "Jeremy Stone",
+    "McGeorge Bundy",
+    "Robert McNamara",
+    "Gerard Smith",
+    "George Kennan",
+    "Karl Kaiser",
+    "Georg Leber",
+    "Alois Mertes",
+    "Franz-Josef Schulze",
+    "Walter Mondale",
+    "William Kaufmann",
+    "John Steinbruner",
+    "Leon Sigal",
+    "Richard Ullman",
+    "Paul Warnke",
+    "Madalene O'Donnell",
+    "Daniel Arbess",
+    "Robert Turner",
+    "John Norton Moore"
    ],
    "summary": "Legal scholars and analysts explore renouncing first use of nuclear weapons as activist interest in the question grows."
   },
@@ -164,9 +286,13 @@
    ],
    "people": [
     "Kenny Schaffer",
-    "Jonathan Sanders"
+    "Jonathan Sanders",
+    "Gloria Duffy"
    ],
-   "summary": "Universities use satellite dishes to watch live Soviet television, opening a new window for studying the Soviet Union."
+   "summary": "Universities use satellite dishes to watch live Soviet television, opening a new window for studying the Soviet Union.",
+   "mentions": [
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Expert Meets The Press",
@@ -181,9 +307,16 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "Michael Krepon"
+    "Michael Krepon",
+    "Dennis Ryerson",
+    "Graham Dower",
+    "Randolph Ryan"
    ],
-   "summary": "Arms control expert Michael Krepon shows how briefing editorial writers can improve newspaper commentary on nuclear issues."
+   "summary": "Arms control expert Michael Krepon shows how briefing editorial writers can improve newspaper commentary on nuclear issues.",
+   "mentions": [
+    "Al Haig",
+    "Richard Perle"
+   ]
   },
   {
    "title": "Finding Common Ground",
@@ -198,9 +331,17 @@
     "Science, Medicine & Environment"
    ],
    "people": [
-    "Frank von Hippel"
+    "Frank von Hippel",
+    "Bernard Kramer",
+    "Tom Graham",
+    "David Rosenberg"
    ],
-   "summary": "A physicist argues activists and analysts need each other and suggests reviving the freeze, expanded to cover space weapons."
+   "summary": "A physicist argues activists and analysts need each other and suggests reviving the freeze, expanded to cover space weapons.",
+   "mentions": [
+    "Ronald Reagan",
+    "Richard Nixon",
+    "Jimmy Carter"
+   ]
   },
   {
    "title": "Uncovering Nuclear Illusion",
@@ -215,9 +356,23 @@
     "Science, Medicine & Environment"
    ],
    "people": [
-    "Steven Kull"
+    "Steven Kull",
+    "Desmond Ball",
+    "Oran Young",
+    "Jerry F. Hough",
+    "Peter Didisheim",
+    "Jonathan Dean",
+    "Peter Clausen",
+    "Gene Sharp"
    ],
-   "summary": "Profile of a psychologist interviewing officials and analysts about the often irrational reasoning behind the nuclear arms race."
+   "summary": "Profile of a psychologist interviewing officials and analysts about the often irrational reasoning behind the nuclear arms race.",
+   "mentions": [
+    "Russell Hardin",
+    "John J. Mearsheimer",
+    "Gerald Dworkin",
+    "Robert E. Goodin",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Star Struck",
@@ -232,9 +387,16 @@
    "people": [
     "Jerome Grossman",
     "Howard Morland",
-    "Daniel Deudney"
+    "Daniel Deudney",
+    "Jonathan Schell",
+    "Freeman Dyson",
+    "Thomas Schelling",
+    "Mikhail Gorbachev"
    ],
-   "summary": "Some arms control advocates question making Star Wars the movement's top target and propose alternatives such as peaceful space exploration."
+   "summary": "Some arms control advocates question making Star Wars the movement's top target and propose alternatives such as peaceful space exploration.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "The Search For Solutions: Transforming The Superpower Struggle",
@@ -248,8 +410,18 @@
     "Soviet Union & East-West Relations",
     "Peace Movement Strategy"
    ],
-   "people": [],
-   "summary": "Argues that lasting safety from nuclear war requires changing the Cold War rivalry itself, not merely managing it."
+   "people": [
+    "Ernest Hollings",
+    "J. Robert Oppenheimer"
+   ],
+   "summary": "Argues that lasting safety from nuclear war requires changing the Cold War rivalry itself, not merely managing it.",
+   "mentions": [
+    "George Kennan",
+    "Mikhail Gorbachev",
+    "Ronald Reagan",
+    "Nikita Khrushchev",
+    "Adolf Hitler"
+   ]
   },
   {
    "title": "Short-term Plans, Long-range Visions",
@@ -266,9 +438,34 @@
    "people": [
     "Pam Solo",
     "Gordon Adams",
-    "Stephen Van Evera"
+    "Stephen Van Evera",
+    "Marcus Raskin",
+    "David Cortright",
+    "Eric Fersht",
+    "Fen Hampson",
+    "Daniel Ford",
+    "Paul Bracken",
+    "Bruce Blair",
+    "Kurt Gottfried",
+    "Morton Halperin",
+    "Randall Forsberg",
+    "Jonathan Schell",
+    "John Gaddis",
+    "Robert Jervis",
+    "Roger Fisher",
+    "Robert Keohane",
+    "Robert Johansen",
+    "Richard Falk",
+    "Barry Posen",
+    "John Mearsheimer",
+    "Richard Barnet",
+    "George Rathjens"
    ],
-   "summary": "Surveys activist and academic efforts to define a long-range vision of security, and why both find it difficult."
+   "summary": "Surveys activist and academic efforts to define a long-range vision of security, and why both find it difficult.",
+   "mentions": [
+    "Walter Rostow",
+    "Joseph Nye"
+   ]
   },
   {
    "title": "Getting There From Here: An Academic/Activist Dialogue",
@@ -286,7 +483,11 @@
    "people": [
     "Albert Carnesale"
    ],
-   "summary": "Harvard's Albert Carnesale and Betsy Taylor discuss the technical and political obstacles to reducing reliance on nuclear weapons."
+   "summary": "Harvard's Albert Carnesale and Betsy Taylor discuss the technical and political obstacles to reducing reliance on nuclear weapons.",
+   "mentions": [
+    "Joseph Nye",
+    "Graham Allison"
+   ]
   },
   {
    "title": "Beyond The Bomb: Imagining A Non-Nuclear Defense",
@@ -302,7 +503,10 @@
     "Europe"
    ],
    "people": [
-    "Charles Osgood"
+    "Charles Osgood",
+    "Dietrich Fischer",
+    "Johan Galtung",
+    "Gene Sharp"
    ],
    "summary": "Reviews alternative defense and security proposals that could give the antinuclear movement a positive program rather than only protest."
   },
@@ -335,7 +539,11 @@
     "Desmond Tutu",
     "David Cortright"
    ],
-   "summary": "SANE's communications director describes the benefit dinner where Desmond Tutu received its Peace Award."
+   "summary": "SANE's communications director describes the benefit dinner where Desmond Tutu received its Peace Award.",
+   "mentions": [
+    "Molly Blackburn",
+    "Martin Luther King"
+   ]
   },
   {
    "title": "Peace Links' 1986 Agenda: Global Awareness And Vote Peace",
@@ -363,8 +571,14 @@
     "Nuclear Testing",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
-   "summary": "The Freeze column outlines spring and summer plans to press for a comprehensive test ban, including resolutions and Nevada actions."
+   "people": [
+    "Jesse Jackson"
+   ],
+   "summary": "The Freeze column outlines spring and summer plans to press for a comprehensive test ban, including resolutions and Nevada actions.",
+   "mentions": [
+    "Ronald Reagan",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Coalition For A New Foreign And Military Policy",
@@ -378,7 +592,13 @@
     "Central America"
    ],
    "people": [],
-   "summary": "The Coalition links the arms buildup to intervention forces and conventional spending that peace groups often leave unexamined."
+   "summary": "The Coalition links the arms buildup to intervention forces and conventional spending that peace groups often leave unexamined.",
+   "mentions": [
+    "Salvador Allende",
+    "Augusto Pinochet",
+    "Anastasio Somoza",
+    "Jonas Savimbi"
+   ]
   },
   {
    "title": "Architects, Designers And Planners For Social Responsibility",
@@ -392,7 +612,18 @@
     "Peace Movement Strategy",
     "Arms Control & Treaties"
    ],
-   "people": [],
+   "people": [
+    "Richard J. Barnet",
+    "Ivan Chermayeff",
+    "Paul Friedberg",
+    "Vladimir Kagan",
+    "Beverly Russell",
+    "Walter Thabit",
+    "Eugene Carroll Jr.",
+    "David Cohen",
+    "Shelly Kappe",
+    "Ray Kappe"
+   ],
    "summary": "ADPSR reports on chapter activities and urges continued pressure for arms control after the Geneva summit."
   },
   {
@@ -407,7 +638,9 @@
    ],
    "people": [
     "Terry Herndon",
-    "Karen Mulhauser"
+    "Karen Mulhauser",
+    "Leon Shull",
+    "Morton Halperin"
    ],
    "summary": "The coalition of national membership organizations explains how it equips members to reach mainstream Americans and lobby Congress."
   },
@@ -436,7 +669,10 @@
     "Press & Television",
     "Grassroots Activism"
    ],
-   "people": [],
+   "people": [
+    "John Govsky",
+    "Jean Ishibashi"
+   ],
    "summary": "A Santa Cruz Freeze chapter's self-supporting tabloid and a traveling Peacemobile bus offer outreach models for local groups."
   },
   {
@@ -452,9 +688,25 @@
     "Film, Music, Art & Literature"
    ],
    "people": [
-    "Diana Johnstone"
+    "Diana Johnstone",
+    "Jane Midgley",
+    "Ruth Leger Sivard",
+    "Mark C. Cogan",
+    "Eric Stubbs",
+    "Jeff Gleisner"
    ],
-   "summary": "Reviews and listings of books, guides, reports and newsletters, including works on Euromissiles and nuclear free zones."
+   "summary": "Reviews and listings of books, guides, reports and newsletters, including works on Euromissiles and nuclear free zones.",
+   "mentions": [
+    "Earl W. Foell",
+    "Richard Nenneman",
+    "Kurt Waldheim",
+    "Richard Lamm",
+    "Ann Helgeson",
+    "Ruth Barrett",
+    "Marianne Philbin",
+    "Kathe Kollwitz",
+    "Stephen Crane"
+   ]
   },
   {
    "title": "Notes From Abroad",
@@ -470,9 +722,14 @@
     "Protest & Civil Disobedience"
    ],
    "people": [
-    "Felipe Gonzalez"
+    "Felipe Gonzalez",
+    "Ratu Mara",
+    "Bob Kumar"
    ],
-   "summary": "Opposition to nuclear-armed warships in the Pacific and Canada, Spain's NATO referendum and other international movement news."
+   "summary": "Opposition to nuclear-armed warships in the Pacific and Canada, Spain's NATO referendum and other international movement news.",
+   "mentions": [
+    "Ferdinand Marcos"
+   ]
   },
   {
    "title": "Calendar",
@@ -484,8 +741,57 @@
     "Grassroots Activism",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
-   "summary": "Events for March and April, including the Great Peace March route, tax protests and exhibits."
+   "people": [
+    "Eric Chivian",
+    "Monika Eisenbud",
+    "Robert Jay Lifton",
+    "Chellis Glendinning",
+    "Gerald Yonas",
+    "Richard Garwin",
+    "Randall Forsberg",
+    "Thomas Powers",
+    "Gretchen Eick",
+    "Gordon Adams",
+    "Jane Wales",
+    "Sidney Alexander",
+    "H. Jack Geiger",
+    "Victor Sidel",
+    "Steven Kull",
+    "Joseph Nye",
+    "William Ury",
+    "Gerard Smith",
+    "Paul Warnke",
+    "John Ollinger",
+    "Jesse Jackson",
+    "Balfour Brickner",
+    "Randy Kehler",
+    "Lucretia Fishburn",
+    "John Pastore",
+    "Dmitri Venedictov",
+    "Thomas Gumbleton",
+    "Shelley Douglass",
+    "Barry M. Casper",
+    "Roberta Snow",
+    "George Keyworth"
+   ],
+   "summary": "Events for March and April, including the Great Peace March route, tax protests and exhibits.",
+   "mentions": [
+    "Sam Day",
+    "Larry Bassett",
+    "Joan Monastero",
+    "Ann Boehme",
+    "Jack Lawrence",
+    "Michael Klare",
+    "Julianne Halberstein",
+    "Glenn Bibler",
+    "Jane Sigelbaum",
+    "Gina Whitt",
+    "Robert Erlich",
+    "Richard Celeste",
+    "Leslie Hudak",
+    "Tina Clarke",
+    "Becky Dixon"
+   ]
   },
   {
    "title": "A Range Of Opinion As Narrow As Scarlett O'Hara's Waist",
@@ -500,7 +806,22 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "Mikhail Gorbachev"
+    "Mikhail Gorbachev",
+    "Ronald Reagan",
+    "Richard Lugar",
+    "Dimitri Simes",
+    "David Martin",
+    "John Warner",
+    "Chris Wallace",
+    "Leslie Gelb",
+    "Walter Pincus",
+    "William Colby",
+    "Caspar Weinberger",
+    "Marshall Shulman",
+    "David Aaron",
+    "Richard Higgins",
+    "Bernard Lown",
+    "Fred Kaplan"
    ],
    "summary": "Criticizes news coverage of Gorbachev's proposal to eliminate nuclear weapons for largely repeating the administration's dismissive view."
   },
@@ -518,9 +839,31 @@
    ],
    "people": [
     "George Shultz",
-    "Roald Sagdeyev"
+    "Roald Sagdeyev",
+    "Lawrence Eagleburger",
+    "Robert McNamara",
+    "Georgy Arbatov",
+    "Karen Sughrue",
+    "Lesley Stahl",
+    "David Brinkley",
+    "Ted Koppel",
+    "Steve Lewis",
+    "Sam Donaldson",
+    "George Will",
+    "Martin Malia",
+    "Colin Gray",
+    "Thomas Remington",
+    "Leon Wieseltier",
+    "Alexander Dallin",
+    "Robert C. Johansen",
+    "Tom Powers",
+    "Randall Forsberg",
+    "E.P. Thompson"
    ],
-   "summary": "Shows how network interview programs rotate the same officials on arms control and rarely air independent experts."
+   "summary": "Shows how network interview programs rotate the same officials on arms control and rarely air independent experts.",
+   "mentions": [
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Consider The Source: A Survey Of National Security Reporters",
@@ -536,9 +879,29 @@
    ],
    "people": [
     "Fred Kaplan",
-    "Leslie Gelb"
+    "Leslie Gelb",
+    "Ray E. Kidder",
+    "Michael Gordon",
+    "William Beecher",
+    "George Shultz",
+    "Johanna Neuman",
+    "Walter Pincus",
+    "Robert Toth",
+    "Lou Cannon",
+    "Walter Andrews",
+    "Frederick Kempe",
+    "James Gerstenzang",
+    "Bernard Weinraub"
    ],
-   "summary": "A count of how often eleven national security reporters hid their sources finds anonymity has become routine."
+   "summary": "A count of how often eleven national security reporters hid their sources finds anonymity has become routine.",
+   "mentions": [
+    "Larry Speakes",
+    "Bernard Kalb",
+    "Max Kampelman",
+    "Victor Karpov",
+    "Dwight Gooden",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "AP Carrier Pigeon",
@@ -553,9 +916,16 @@
     "Nuclear Weapons & Delivery Systems"
    ],
    "people": [
-    "Caspar Weinberger"
+    "Caspar Weinberger",
+    "James D. Watkins",
+    "Norman Black",
+    "Bill Keller",
+    "Michael K. MccGwire"
    ],
-   "summary": "Faults an Associated Press story for uncritically relaying Pentagon claims about a new Soviet aircraft carrier."
+   "summary": "Faults an Associated Press story for uncritically relaying Pentagon claims about a new Soviet aircraft carrier.",
+   "mentions": [
+    "Strobe Talbott"
+   ]
   },
   {
    "title": "The Weinberger Letter: Anatomy Of A Leak",
@@ -571,9 +941,32 @@
    ],
    "people": [
     "Robert McFarlane",
-    "Caspar Weinberger"
+    "Caspar Weinberger",
+    "Larry Speakes",
+    "Helen Thomas",
+    "Michael Putzel",
+    "James McCartney",
+    "Morton Kondracke",
+    "Charles J. Lewis",
+    "Ronald Reagan",
+    "Tom Brokaw",
+    "R.W. Apple Jr.",
+    "Chris Wallace",
+    "Jack Nelson",
+    "Carl Leubsdorf",
+    "Bernard Weinraub",
+    "Walter Pincus",
+    "Donald Regan",
+    "George Shultz",
+    "Don Kowet",
+    "Jonathan Alter"
    ],
-   "summary": "Reconstructs how reporters handled the leak of Weinberger's pre-summit letter and McFarlane's background remark calling it sabotage."
+   "summary": "Reconstructs how reporters handled the leak of Weinberger's pre-summit letter and McFarlane's background remark calling it sabotage.",
+   "mentions": [
+    "Gary Schuster",
+    "Timothy Crouse",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "NBC's Food For Thought At The Geneva Summit",
@@ -584,7 +977,9 @@
    "topics": [
     "Press & Television"
    ],
-   "people": [],
+   "people": [
+    "Jim Bitterman"
+   ],
    "summary": "A short item tallies the vast quantities of food and drink NBC's staff consumed while covering the summit."
   },
   {
@@ -600,8 +995,16 @@
     "Star Wars & Missile Defense",
     "Europe"
    ],
-   "people": [],
-   "summary": "Only the Philadelphia Inquirer headlined correctly that West Germany had not yet signed a Star Wars research agreement."
+   "people": [
+    "Volker Ruehe"
+   ],
+   "summary": "Only the Philadelphia Inquirer headlined correctly that West Germany had not yet signed a Star Wars research agreement.",
+   "mentions": [
+    "Helmut Kohl",
+    "Dan Rather",
+    "Peter Jennings",
+    "Tom Brokaw"
+   ]
   },
   {
    "title": "Suppose They Held A Summit And No Reporters Came",
@@ -615,8 +1018,16 @@
     "Press & Television",
     "Arms Control & Treaties"
    ],
-   "people": [],
-   "summary": "Asks why thousands of journalists flocked to Geneva and suggests the press should question the summit as a staged event."
+   "people": [
+    "Timothy Russert"
+   ],
+   "summary": "Asks why thousands of journalists flocked to Geneva and suggests the press should question the summit as a staged event.",
+   "mentions": [
+    "Morley Safer",
+    "Phil Donahue",
+    "Ronald Reagan",
+    "Mikhail Gorbachev"
+   ]
   }
  ],
  "masthead": [

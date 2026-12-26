@@ -13,8 +13,30 @@
     "Peace Movement Strategy",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
-   "summary": "Readers, including imprisoned activist Helen Woodson, respond on movement strategy and earlier articles."
+   "people": [
+    "Jeanne Sollen",
+    "Helen Woodson",
+    "Herman Solomon",
+    "Herbert Scoville Jr.",
+    "William Arkin",
+    "Richard Fieldhouse",
+    "Steve Hodges",
+    "David Johnson",
+    "Maxwell Dane",
+    "Barbara Donachy",
+    "Marguerite Beck-Rex",
+    "Gwynne Dyer"
+   ],
+   "summary": "Readers, including imprisoned activist Helen Woodson, respond on movement strategy and earlier articles.",
+   "mentions": [
+    "Daniel Ellsberg",
+    "Herman Kahn",
+    "Carl Kabat",
+    "Paul Kabat",
+    "Larry Cloud-Morgan",
+    "Simon Olshavsky",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Nukewatch Truck Watch",
@@ -72,7 +94,10 @@
     "Religion & Faith",
     "Race & Social Justice"
    ],
-   "people": [],
+   "people": [
+    "Gary Gamer",
+    "Emily Thomas"
+   ],
    "summary": "Thousands of congregations prepare to take up peace and justice topics in an annual national observance."
   },
   {
@@ -86,7 +111,8 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "Clifford Johnson"
+    "Clifford Johnson",
+    "John Penrose"
    ],
    "summary": "An appeals court is set to decide an unusual lawsuit about the risk of war without warning."
   },
@@ -119,7 +145,11 @@
    ],
    "people": [
     "Jack Evernden",
-    "Lynn Sykes"
+    "Lynn Sykes",
+    "Charles Archambeau",
+    "Edward Cranswick",
+    "James Hannon",
+    "George Miller"
    ],
    "summary": "Seismologists argue that verification of a comprehensive or very low-yield test ban is now nearly airtight."
   },
@@ -138,9 +168,26 @@
    ],
    "people": [
     "Roxanne Elder",
-    "Patricia Morgan"
+    "Patricia Morgan",
+    "Tara Moore",
+    "Bruce Cronin",
+    "Robin Williams",
+    "Eleanor Bedell",
+    "Deba Leach",
+    "Raoul Rosenberg",
+    "Jonna Faulkner",
+    "Melissa Manchester",
+    "Paul Newman",
+    "Janis Heine",
+    "Ed Asner",
+    "Daniel Ellsberg",
+    "Alan Gussow"
    ],
-   "summary": "Hiroshima and Nagasaki anniversary actions draw participants across the country, despite some letdowns."
+   "summary": "Hiroshima and Nagasaki anniversary actions draw participants across the country, despite some letdowns.",
+   "mentions": [
+    "Berkley Bedell",
+    "Jim Leach"
+   ]
   },
   {
    "title": "Putting Reagan to the Test",
@@ -157,9 +204,22 @@
    ],
    "people": [
     "Barbara Levin",
-    "Eugene Carroll"
+    "Eugene Carroll",
+    "David Morrison",
+    "Mary McGrory",
+    "Edward Kennedy",
+    "Gene La Rocque",
+    "Pat Harmon",
+    "Leslie Stahl",
+    "Raoul Rosenberg",
+    "Richard Healey",
+    "David Cortright",
+    "Eric Fersht"
    ],
-   "summary": "Activists react to the Soviet test moratorium and its rapid dismissal by the White House and press."
+   "summary": "Activists react to the Soviet test moratorium and its rapid dismissal by the White House and press.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Summit Tops Fall Agenda",
@@ -174,7 +234,11 @@
     "Arms Control & Treaties",
     "Peace Movement Strategy"
    ],
-   "people": [],
+   "people": [
+    "Mikhail Gorbachev",
+    "Ronald Reagan",
+    "John Isaacs"
+   ],
    "summary": "Peace groups plan how to use the Geneva summit to raise public expectations for arms control."
   },
   {
@@ -190,7 +254,11 @@
     "Press & Television",
     "Film, Music, Art & Literature"
    ],
-   "people": [],
+   "people": [
+    "Pamela Roberts",
+    "Pavel Korchagin",
+    "Vladimir Posner"
+   ],
    "summary": "A new television film follows American and Soviet participants at a conference."
   },
   {
@@ -206,9 +274,16 @@
     "Protest & Civil Disobedience"
    ],
    "people": [
-    "Jane Gruenebaum"
+    "Jane Gruenebaum",
+    "David Mixner",
+    "Lynn Greenberg"
    ],
-   "summary": "A report on peace organizing, including plans for the Pro Peace cross-country march."
+   "summary": "A report on peace organizing, including plans for the Pro Peace cross-country march.",
+   "mentions": [
+    "Paul Newman",
+    "Barbra Streisand",
+    "Kenny Loggins"
+   ]
   },
   {
    "title": "Media Cool to Message",
@@ -223,7 +298,8 @@
     "Nuclear Freeze"
    ],
    "people": [
-    "David Cortright"
+    "David Cortright",
+    "Richard Pollock"
    ],
    "summary": "Studies under way examine how the news media have treated the peace movement."
   },
@@ -241,9 +317,23 @@
    ],
    "people": [
     "Daniel Berrigan",
-    "Philip Berrigan"
+    "Philip Berrigan",
+    "Edmund Spaeth",
+    "Daniel Ellsberg",
+    "Birgit Mitchell",
+    "Ramsey Clark",
+    "Janine Hoft",
+    "Karen Sticklin",
+    "Richard Falk",
+    "Suzanne Smith",
+    "Rosemary Generoso",
+    "Ann Fagan Ginger",
+    "Felice Cohen-Joppa"
    ],
-   "summary": "Some judges and juries are accepting protesters' justification and international law defenses."
+   "summary": "Some judges and juries are accepting protesters' justification and international law defenses.",
+   "mentions": [
+    "Robert Stafford"
+   ]
   },
   {
    "title": "Midgetman Comes Up Short",
@@ -258,9 +348,22 @@
     "Congress & Lobbying"
    ],
    "people": [
-    "Les Aspin"
+    "Les Aspin",
+    "Bob Sherman",
+    "Pete Wilson",
+    "Richard Garwin",
+    "Jeff Duncan",
+    "Laurie Duker",
+    "Michael Ferber",
+    "Ed Glennon"
    ],
-   "summary": "The small mobile Midgetman missile appears riddled with flaws and political handicaps."
+   "summary": "The small mobile Midgetman missile appears riddled with flaws and political handicaps.",
+   "mentions": [
+    "Les AuCoin",
+    "Tom Downey",
+    "Bob Carr",
+    "Herblock"
+   ]
   },
   {
    "title": "Star Wars Software Skeptics",
@@ -275,9 +378,19 @@
     "Science, Medicine & Environment"
    ],
    "people": [
-    "David Parnas"
+    "David Parnas",
+    "Gary Chapman",
+    "Peter Neuman",
+    "Charles Zraket",
+    "Gerold Yonas"
    ],
-   "summary": "A computer expert resigns from a Star Wars panel, joining doubters of the program's software."
+   "summary": "A computer expert resigns from a Star Wars panel, joining doubters of the program's software.",
+   "mentions": [
+    "Hans Bethe",
+    "Richard Garwin",
+    "Herbert York",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Learning Electoral Lessons",
@@ -292,8 +405,50 @@
     "Peace Movement Strategy",
     "Nuclear Freeze"
    ],
-   "people": [],
-   "summary": "Betsy Taylor urges peace activists to examine their 1984 electoral strategy before 1986."
+   "people": [
+    "Tamera Stanton",
+    "John Ayers",
+    "Ed Markey",
+    "Melinda McLaughlin",
+    "Abram Claude",
+    "Ken Brock",
+    "John Kerry",
+    "Terry Bruce",
+    "Larry Clinton",
+    "Paul Simon",
+    "Pat Harmon",
+    "Richard Pollock",
+    "Susan Strong",
+    "Wayne Jaquith",
+    "Paul Tully",
+    "Laurie Duker",
+    "Jerome Grossman",
+    "Mary Wentworth",
+    "Silvio Conte",
+    "Jim Leach",
+    "Mark Hatfield",
+    "David Axelrod",
+    "Bob Crane",
+    "Bob Stein",
+    "Pat McCullough",
+    "Bob Edgar",
+    "William Ratchford"
+   ],
+   "summary": "Betsy Taylor urges peace activists to examine their 1984 electoral strategy before 1986.",
+   "mentions": [
+    "Lane Evans",
+    "Alan Cranston",
+    "Arlen Specter",
+    "Kevin Ready",
+    "Margie Hendriksen",
+    "Helen Caldicott",
+    "Les AuCoin",
+    "Walter Huddleston",
+    "Walter Mondale",
+    "Edward Kennedy",
+    "Charles Percy",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Consensus Takers: Seeking a Common Denominator",
@@ -308,9 +463,33 @@
     "Grassroots Activism"
    ],
    "people": [
-    "David Parr"
+    "David Parr",
+    "Nikki Parr",
+    "Anne Cahn",
+    "Gloria Duffy",
+    "Tony Wagner",
+    "Theo Brown",
+    "Gary Lapid",
+    "Craig Schindler",
+    "Ellen Swanberg",
+    "Katy Sears-Williams",
+    "Kimberly Carter",
+    "Carol Beaumont",
+    "John Marks",
+    "Lawrence Chickering",
+    "Jonathan Kwitny",
+    "Ruth Hodges",
+    "David Cortright"
    ],
-   "summary": "Beyond War and other new groups try changing how people think rather than lobbying for policies."
+   "summary": "Beyond War and other new groups try changing how people think rather than lobbying for policies.",
+   "mentions": [
+    "Carl Rogers",
+    "Ray Cline",
+    "Thomas Krebs",
+    "Ronald Reagan",
+    "Sydney Poitier",
+    "Tony Curtis"
+   ]
   },
   {
    "title": "International",
@@ -326,9 +505,18 @@
     "Nuclear Testing"
    ],
    "people": [
-    "Fernando Pereira"
+    "Fernando Pereira",
+    "Fraser Colman",
+    "Alain Jacques Turenga",
+    "Sophie Clair Frederika Turenga",
+    "Jacek Kuron",
+    "Vaclav Havel",
+    "John Wood"
    ],
-   "summary": "Greenpeace continues its Pacific campaign after the Rainbow Warrior bombing, plus other news from abroad."
+   "summary": "Greenpeace continues its Pacific campaign after the Rainbow Warrior bombing, plus other news from abroad.",
+   "mentions": [
+    "Caspar Weinberger"
+   ]
   },
   {
    "title": "Ideas That Work",
@@ -359,8 +547,33 @@
     "Film, Music, Art & Literature",
     "Nuclear War & Its Effects"
    ],
-   "people": [],
-   "summary": "Reviews of books, guides and reports, including The Ribbon and works on nuclear winter."
+   "people": [
+    "Michael Andrews",
+    "Betty Jean Lifton",
+    "Eikoh Hosoe",
+    "Rodney Barker",
+    "Norman Cousins",
+    "Michael Stephenson",
+    "John Weal",
+    "Fran Schmidt",
+    "Alice Friedman",
+    "Ruth Leger Sivard",
+    "Gordon Adams",
+    "Seymour Melman",
+    "Susan Meeker-Lowry",
+    "George W. Ball",
+    "Richard Garwin",
+    "Philip Morrison",
+    "Hans Bethe",
+    "Robert McNamara",
+    "Carl Sagan"
+   ],
+   "summary": "Reviews of books, guides and reports, including The Ribbon and works on nuclear winter.",
+   "mentions": [
+    "Ted Turner",
+    "Studs Terkel",
+    "Marianne Philbin"
+   ]
   },
   {
    "title": "Calendar",
@@ -371,8 +584,48 @@
    "topics": [
     "Grassroots Activism"
    ],
-   "people": [],
-   "summary": "Nationwide listing of fall events, from teleconferences to H-Bomb Awareness Week."
+   "people": [
+    "Betty Lall",
+    "Jeremy Stone",
+    "Stephen Cohen",
+    "Randy Forsberg",
+    "Sidney Lens",
+    "Kosta Tsipis",
+    "Sam Keen",
+    "Jim Douglass",
+    "Herb Cawthorne",
+    "Charles Schwartz",
+    "Donald Malberg",
+    "Cameron Hall",
+    "Helen Woodson"
+   ],
+   "summary": "Nationwide listing of fall events, from teleconferences to H-Bomb Awareness Week.",
+   "mentions": [
+    "Lisa Garza",
+    "Norman Stein II",
+    "Sam Day",
+    "Cassandra Dixon",
+    "Gary Gamer",
+    "Evan Jones",
+    "Kye Briesath",
+    "Walter B. Jones",
+    "Guy de Mallac",
+    "John Hannon",
+    "Ruth Barrett",
+    "Merle Nolde",
+    "Harold Egeln",
+    "Donna Seline",
+    "Judy Freiwirth",
+    "Del Greenfield",
+    "David Schilling",
+    "Ginger Ehrman",
+    "Helen Hollingsworth",
+    "Chris Adelmann",
+    "David Foecke",
+    "Amy Mickelson",
+    "Lynne Baker",
+    "Greg Smutny"
+   ]
   }
  ],
  "masthead": [

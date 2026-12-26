@@ -13,8 +13,23 @@
     "Elections & Politics",
     "Soviet Union & East-West Relations"
    ],
-   "people": [],
-   "summary": "Readers discuss American-Soviet friendship exchanges, moderate Republicans and a correction about the Jesse Jackson campaign."
+   "people": [
+    "Heidi Granholm",
+    "Linda Palter",
+    "David Adams",
+    "Raymond Mostek",
+    "Leslie Cagan"
+   ],
+   "summary": "Readers discuss American-Soviet friendship exchanges, moderate Republicans and a correction about the Jesse Jackson campaign.",
+   "mentions": [
+    "Randy Kehler",
+    "Rima Shore",
+    "John Anderson",
+    "Clifford Case",
+    "Jesse Jackson",
+    "Walter Mondale",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "The Decade After?",
@@ -27,7 +42,9 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Donald Wrye"
+    "Donald Wrye",
+    "Leonard Goldenson",
+    "Bob Wright"
    ],
    "summary": "ABC plans a film imagining the United States under Soviet occupation after The Day After controversy."
   },
@@ -59,9 +76,17 @@
    ],
    "people": [
     "Moe Foner",
-    "Hans Haacke"
+    "Hans Haacke",
+    "Robert Rauschenberg",
+    "Claes Oldenburg",
+    "Laurie Anderson",
+    "Nina Felshin",
+    "Francesc Torres"
    ],
-   "summary": "The traveling art exhibition Disarming Images enlists prominent artists to reach people not yet convinced about disarmament."
+   "summary": "The traveling art exhibition Disarming Images enlists prominent artists to reach people not yet convinced about disarmament.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Jury's Prudence",
@@ -88,8 +113,20 @@
     "Congress & Lobbying",
     "Nuclear Weapons & Delivery Systems"
    ],
-   "people": [],
-   "summary": "A tie Senate vote on the MX leaves missile opponents just short of a majority."
+   "people": [
+    "Lawton Chiles",
+    "Charles Grassley",
+    "J. Bennett Johnston Jr.",
+    "Russell Long",
+    "Charles Mathias",
+    "Larry Pressler",
+    "Jennings Randolph",
+    "Lloyd Bentsen"
+   ],
+   "summary": "A tie Senate vote on the MX leaves missile opponents just short of a majority.",
+   "mentions": [
+    "George Bush"
+   ]
   },
   {
    "title": "Write Move",
@@ -104,7 +141,10 @@
    "people": [
     "Bob Bender",
     "John Irving",
-    "Bernard Malamud"
+    "Bernard Malamud",
+    "V.S. Pritchett",
+    "Susan Cheever",
+    "V.C. Andrews"
    ],
    "summary": "Publishers and prominent novelists organize writing against the arms race for newspapers, magazines and possibly a book."
   },
@@ -117,7 +157,9 @@
    "topics": [
     "Nuclear Weapons & Delivery Systems"
    ],
-   "people": [],
+   "people": [
+    "Tom Faust"
+   ],
    "summary": "The Air Force moves ahead with designing the small single-warhead Midgetman missile and its mobile launchers."
   },
   {
@@ -139,9 +181,13 @@
     "Weapons Production & Waste"
    ],
    "people": [
-    "Dennis Marker"
+    "Dennis Marker",
+    "Ardeth Platte"
    ],
-   "summary": "Thousands of religious activists hold Pentecost vigils and protests, many along the warhead train route."
+   "summary": "Thousands of religious activists hold Pentecost vigils and protests, many along the warhead train route.",
+   "mentions": [
+    "John Heinz"
+   ]
   },
   {
    "title": "Children and the Threat of Nuclear War",
@@ -159,7 +205,11 @@
    "people": [
     "Eric Chivian"
    ],
-   "summary": "Harvard and physician researchers expand a study of children's nuclear anxiety, plus notes on fallout research and Soviet contacts."
+   "summary": "Harvard and physician researchers expand a study of children's nuclear anxiety, plus notes on fallout research and Soviet contacts.",
+   "mentions": [
+    "Frank Press",
+    "Andrei Sakharov"
+   ]
   },
   {
    "title": "Test Ban Wins Support",
@@ -177,9 +227,23 @@
    "people": [
     "David Cortright",
     "Eric Fersht",
-    "Janet Gordon"
+    "Janet Gordon",
+    "Edward Kennedy",
+    "Charles Mathias",
+    "Jim Leach",
+    "Charles Percy",
+    "Berkley Bedell",
+    "David Martinez",
+    "Barbara Boxer",
+    "Nicholas Mavroules",
+    "Bruce Jenkins",
+    "Stephen Rohl"
    ],
-   "summary": "Arms control groups press to make a comprehensive test ban a priority through Congress, courts and protests at the Nevada Test Site."
+   "summary": "Arms control groups press to make a comprehensive test ban a priority through Congress, courts and protests at the Nevada Test Site.",
+   "mentions": [
+    "John F. Kennedy",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Japan Protest Grows",
@@ -194,8 +258,13 @@
     "Missile Deployment in Europe",
     "Europe"
    ],
-   "people": [],
-   "summary": "News on Japanese human chains, Canadian activism, the Dutch missile delay, German and French talks and a non-aligned appeal."
+   "people": [
+    "Ron Keating"
+   ],
+   "summary": "News on Japanese human chains, Canadian activism, the Dutch missile delay, German and French talks and a non-aligned appeal.",
+   "mentions": [
+    "John Paul II"
+   ]
   },
   {
    "title": "Returning an Important Call",
@@ -212,7 +281,17 @@
    ],
    "people": [
     "Randy Kehler",
-    "Richard Healey"
+    "Richard Healey",
+    "Larry Langdon",
+    "Sidney Lens",
+    "Kenneth Terkelson",
+    "Dorothy Shields",
+    "Peggy Guiton",
+    "Nancy Myers",
+    "Tom Atlee",
+    "John Perkins",
+    "Will Fudeman",
+    "John Dow"
    ],
    "summary": "Greg Mitchell reviews reader responses to Randy Kehler's call for greater unity among disarmament groups."
   },
@@ -228,7 +307,11 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Patricia Schwartz"
+    "Patricia Schwartz",
+    "Richard Celeste",
+    "Dagmar Celeste",
+    "Pat Jones",
+    "Sarah Kirschenbaum"
    ],
    "summary": "Antinuclear organizers in Seattle, Ohio and elsewhere raise money and attention with dance marathons."
   },
@@ -246,9 +329,28 @@
    "people": [
     "Chip Reynolds",
     "Walter Mondale",
-    "Jane Wales"
+    "Jane Wales",
+    "Eric Fersht",
+    "David McReynolds",
+    "Nancy Donaldson",
+    "Helen Caldicott",
+    "Mike Mawby",
+    "John Isaacs",
+    "David Cohen",
+    "Patricia Schroeder",
+    "Paul Newman",
+    "Claire Greensfelder",
+    "Randall Forsberg",
+    "Mary Shepard",
+    "Don Gardner",
+    "Karen Mulhauser",
+    "Arnie Alpert",
+    "Betsy Sweet"
    ],
-   "summary": "Peace groups plan fall voter drives and campaign work, despite limited enthusiasm for Walter Mondale among some activists."
+   "summary": "Peace groups plan fall voter drives and campaign work, despite limited enthusiasm for Walter Mondale among some activists.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "A Delegate Previews GOP Convention",
@@ -264,9 +366,17 @@
     "Military Budget & Economy"
    ],
    "people": [
-    "Ronald Reagan"
+    "Ronald Reagan",
+    "John Heinz",
+    "Jim Leach",
+    "Robert Asher",
+    "Richard Thornburgh"
    ],
-   "summary": "A freeze delegate to the Republican convention argues activists should reach Republicans through economic arguments."
+   "summary": "A freeze delegate to the Republican convention argues activists should reach Republicans through economic arguments.",
+   "mentions": [
+    "Helen Caldicott",
+    "Martin Scorcese"
+   ]
   },
   {
    "title": "The Primaries' Message: Returns Are Mixed",
@@ -284,9 +394,29 @@
    "people": [
     "Lloyd Doggett",
     "Paul Simon",
-    "Mike Mawby"
+    "Mike Mawby",
+    "Bob Stein",
+    "Kent Hance",
+    "Katie Hall",
+    "Ken Spaulding",
+    "Susan Green",
+    "Peter Visclosky",
+    "Tim Valentine",
+    "D.G. Martin",
+    "Alex McMillan",
+    "Jane Wells-Schooley",
+    "Donald Ritter",
+    "Jeff Schwartz",
+    "Tony Switzer",
+    "Chip Reynolds",
+    "David Cortright",
+    "John Isaacs"
    ],
-   "summary": "Assessing how much antinuclear political action affected primaries, including Lloyd Doggett's narrow Texas runoff win."
+   "summary": "Assessing how much antinuclear political action affected primaries, including Lloyd Doggett's narrow Texas runoff win.",
+   "mentions": [
+    "Alan Cranston",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Hard Corps Support for Freeze",
@@ -301,7 +431,20 @@
     "Elections & Politics",
     "Grassroots Activism"
    ],
-   "people": [],
+   "people": [
+    "Paul Nofer",
+    "Joan Thomson",
+    "Elizabeth Man Sarcka",
+    "Peggy Mackenzie",
+    "Patricia Mahoney",
+    "Jane Wells-Schooley",
+    "Don Ritter",
+    "Bruce Penland",
+    "Joan Myers",
+    "Janet Moomaw",
+    "Frank Bellizzi",
+    "Joanne Bellizzi"
+   ],
    "summary": "The Freeze Corps places volunteers of all ages in key states to work on the elections."
   },
   {
@@ -314,7 +457,23 @@
     "Grassroots Activism"
    ],
    "people": [],
-   "summary": "Listing of summer 1984 peace events around the country."
+   "summary": "Listing of summer 1984 peace events around the country.",
+   "mentions": [
+    "Eric Chivian",
+    "Larry Gara",
+    "Randall Forsberg",
+    "Joseph Lowery",
+    "Ivan Illich",
+    "Richard Zeichik",
+    "Bill Stewart",
+    "Robert Jay Lifton",
+    "Setsuko Thurlow",
+    "Betty Klauber",
+    "Herbert Sussan",
+    "Donna Bartell",
+    "Jim Kates",
+    "Jeff Tracey"
+   ]
   },
   {
    "title": "Resources",
@@ -333,7 +492,25 @@
     "Robert Adams",
     "Ralph K. White"
    ],
-   "summary": "Reviews of books, films, slides, tapes, art and a guide on nuclear war and the arms race."
+   "summary": "Reviews of books, films, slides, tapes, art and a guide on nuclear war and the arms race.",
+   "mentions": [
+    "Joyce Thompson",
+    "John F. Kennedy",
+    "Sam Totten",
+    "Martha Wescoat Totten",
+    "Rosalie Bertell",
+    "Ernest Sternglass",
+    "Ted Taylor",
+    "Jonathan Schell",
+    "Freeman Dyson",
+    "Gary Krane",
+    "Hodding Carter",
+    "Alan A. Zox",
+    "Kiyoshi Awazu",
+    "Pablo Casals",
+    "Howard Gold",
+    "Glen Gersmehl"
+   ]
   }
  ],
  "masthead": []

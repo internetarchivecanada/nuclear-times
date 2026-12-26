@@ -13,8 +13,15 @@
     "Nuclear Freeze",
     "Arms Control & Treaties"
    ],
-   "people": [],
-   "summary": "Readers respond on opinion polls, a nuclear test ban resolution and the idea of a quick freeze."
+   "people": [
+    "Mollie Siegel",
+    "David Martinez"
+   ],
+   "summary": "Readers respond on opinion polls, a nuclear test ban resolution and the idea of a quick freeze.",
+   "mentions": [
+    "Barbara Boxer",
+    "Nicholas Mavroules"
+   ]
   },
   {
    "title": "Is a Missile Just a Missile?",
@@ -30,7 +37,10 @@
     "Helen Caldicott",
     "Ronald Reagan"
    ],
-   "summary": "Notes on Helen Caldicott's book Missile Envy, her view of male psychology in the arms race, and her meeting with Reagan."
+   "summary": "Notes on Helen Caldicott's book Missile Envy, her view of male psychology in the arms race, and her meeting with Reagan.",
+   "mentions": [
+    "Paul Warnke"
+   ]
   },
   {
    "title": "Chips Are Down",
@@ -90,9 +100,15 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Andrew Young"
+    "Andrew Young",
+    "Chip Simone"
    ],
-   "summary": "Performing Artists for Nuclear Disarmament plans paired American and Soviet concerts in Leningrad and Atlanta."
+   "summary": "Performing Artists for Nuclear Disarmament plans paired American and Soviet concerts in Leningrad and Atlanta.",
+   "mentions": [
+    "Marcel Marceau",
+    "Marilyn Horne",
+    "Dizzy Gillespie"
+   ]
   },
   {
    "title": "Ironing Out the Details",
@@ -119,7 +135,8 @@
     "Religion & Faith"
    ],
    "people": [
-    "Leroy Matthiesen"
+    "Leroy Matthiesen",
+    "Hib Sabin"
    ],
    "summary": "The Red River Peace Network plans a multi-state pilgrimage to the Pantex warhead assembly plant."
   },
@@ -142,9 +159,24 @@
     "Dennis Paulson",
     "Jackson Browne",
     "Carl Sagan",
-    "Joan Baez"
+    "Joan Baez",
+    "Gregory Peck",
+    "Hugh Downs",
+    "Arthur C. Clarke",
+    "Martin Sheen"
    ],
-   "summary": "Dennis Paulson collects letters from prominent people about the nuclear threat and whether society harbors a death wish."
+   "summary": "Dennis Paulson collects letters from prominent people about the nuclear threat and whether society harbors a death wish.",
+   "mentions": [
+    "Viktor Afanasyev",
+    "William F. Buckley Jr.",
+    "Indira Gandhi",
+    "Dudley Moore",
+    "Pope John Paul II",
+    "Edward Teller",
+    "Daniel Berrigan",
+    "Christopher Cross",
+    "Martin Luther King Jr."
+   ]
   },
   {
    "title": "Science Meetings Weigh Arms Control and New Conventional Weapons",
@@ -163,9 +195,13 @@
     "Paul Nitze",
     "Michael Klare",
     "Kosta Tsipis",
-    "Frank Press"
+    "Frank Press",
+    "Jonathan Dean"
    ],
-   "summary": "Scientists at two annual meetings discuss stalled arms talks, high-tech conventional weapons for Europe and uncertainty in strategic planning."
+   "summary": "Scientists at two annual meetings discuss stalled arms talks, high-tech conventional weapons for Europe and uncertainty in strategic planning.",
+   "mentions": [
+    "Bernard Rogers"
+   ]
   },
   {
    "title": "House Slows MX, Grounds ASATs",
@@ -182,9 +218,25 @@
    ],
    "people": [
     "Les Aspin",
-    "Charles Bennett"
+    "Charles Bennett",
+    "W.C. Daniel",
+    "George Brown",
+    "Marilyn Lloyd",
+    "Pattye Comfort",
+    "Mike Lowry",
+    "Theodore Weiss"
    ],
-   "summary": "The House defense authorization debate delivers mixed results on the MX, antisatellite weapons, cruise missiles, Pershing 2 and Trident II."
+   "summary": "The House defense authorization debate delivers mixed results on the MX, antisatellite weapons, cruise missiles, Pershing 2 and Trident II.",
+   "mentions": [
+    "Thomas O'Neill",
+    "Jim Wright",
+    "Albert Gore Jr.",
+    "Norman Dicks",
+    "Lawrence Coughlin",
+    "Thomas Downey",
+    "Les AuCoin",
+    "Ronald Dellums"
+   ]
   },
   {
    "title": "Mother's Day Goes Political",
@@ -201,9 +253,15 @@
    "people": [
     "Jan Meriwether",
     "Barbara Wiedner",
-    "Helen Caldicott"
+    "Helen Caldicott",
+    "Barbara Tsairis",
+    "Jane Alexander",
+    "Meryl Streep"
    ],
-   "summary": "Women's peace groups across the country revive Mother's Day as an occasion for antinuclear action."
+   "summary": "Women's peace groups across the country revive Mother's Day as an occasion for antinuclear action.",
+   "mentions": [
+    "Julia Ward Howe"
+   ]
   },
   {
    "title": "Peace Camps Open Summer Season",
@@ -218,7 +276,13 @@
     "Women & Peace",
     "Grassroots Activism"
    ],
-   "people": [],
+   "people": [
+    "Karl Zanzig",
+    "Andee Goldstein",
+    "Andrea Doremus",
+    "Dian Nuxoll",
+    "Polly Kellogg"
+   ],
    "summary": "A survey of peace camps at missile silos, weapons plants and depots as summer activity begins."
   },
   {
@@ -235,7 +299,12 @@
     "Central America"
    ],
    "people": [],
-   "summary": "Updates on Palau's nuclear-free constitution, Pacific protests, Dutch and Danish missile resistance and U.S. moves in Central America."
+   "summary": "Updates on Palau's nuclear-free constitution, Pacific protests, Dutch and Danish missile resistance and U.S. moves in Central America.",
+   "mentions": [
+    "Ruud Lubbers",
+    "Duncan Campbell",
+    "Marcos"
+   ]
   },
   {
    "title": "New Voters Mean New Politics?",
@@ -251,9 +320,29 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Jesse Jackson"
+    "Jesse Jackson",
+    "Donald Hazen",
+    "Richard Cloward",
+    "Beth Goldberg",
+    "Cecilia Raven",
+    "Seth Adler",
+    "Guy Costello",
+    "Beth DeGrasse",
+    "Bill Wasserman",
+    "Curtis Gans"
    ],
-   "summary": "Peace, labor, minority and women's groups mount voter registration drives that could shift presidential and congressional races."
+   "summary": "Peace, labor, minority and women's groups mount voter registration drives that could shift presidential and congressional races.",
+   "mentions": [
+    "Lynn Martin",
+    "Daniel Crane",
+    "Lane Evans",
+    "Charles Pashayan Jr.",
+    "Louis Harris",
+    "Richard Nixon",
+    "Charles Percy",
+    "Paul Simon",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Taking Initiatives for Peace",
@@ -268,8 +357,19 @@
     "Grassroots Activism",
     "Military Budget & Economy"
    ],
-   "people": [],
-   "summary": "Antinuclear ballot campaigns of 1984 turn to nuclear free zones, military spending and other state and local measures."
+   "people": [
+    "Ben Senturia",
+    "Tim Langley",
+    "Steve Gehring",
+    "Mike Kadal",
+    "Larry Frank"
+   ],
+   "summary": "Antinuclear ballot campaigns of 1984 turn to nuclear free zones, military spending and other state and local measures.",
+   "mentions": [
+    "Paul Douglass",
+    "John Somerville",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Frost-bitten Hart Nixes Quick Freeze",
@@ -288,7 +388,10 @@
     "Gary Hart",
     "Martin Frost"
    ],
-   "summary": "Gary Hart tells peace lobbyists he opposes the quick freeze and calls an ally about the MX."
+   "summary": "Gary Hart tells peace lobbyists he opposes the quick freeze and calls an ally about the MX.",
+   "mentions": [
+    "Walter Mondale"
+   ]
   },
   {
    "title": "Cranston Talks the Plank",
@@ -307,9 +410,18 @@
     "Alan Cranston",
     "Walter Mondale",
     "Gary Hart",
-    "Harris Wofford"
+    "Harris Wofford",
+    "Roger Landrum",
+    "Robert Borosage",
+    "Jesse Jackson",
+    "Midge Miller",
+    "Wendy Georges"
    ],
-   "summary": "Alan Cranston and allies push a wide-ranging peace plank for the Democratic platform."
+   "summary": "Alan Cranston and allies push a wide-ranging peace plank for the Democratic platform.",
+   "mentions": [
+    "Ronald Reagan",
+    "William Gray"
+   ]
   },
   {
    "title": "The Right Stuff",
@@ -327,7 +439,11 @@
     "Charles Percy",
     "Richard Viguerie"
    ],
-   "summary": "New Right leaders back pro-freeze Democrat Paul Simon in order to defeat Senator Charles Percy."
+   "summary": "New Right leaders back pro-freeze Democrat Paul Simon in order to defeat Senator Charles Percy.",
+   "mentions": [
+    "Howard Phillips",
+    "Terry Dolan"
+   ]
   },
   {
    "title": "The Medium and the Message",
@@ -342,8 +458,16 @@
     "Grassroots Activism",
     "Press & Television"
    ],
-   "people": [],
-   "summary": "Peace and environmental groups prepare to promote their message at the San Francisco Democratic convention."
+   "people": [
+    "Charles Beene",
+    "Amy Kelly",
+    "Patrick Diehl"
+   ],
+   "summary": "Peace and environmental groups prepare to promote their message at the San Francisco Democratic convention.",
+   "mentions": [
+    "Henry Kissinger",
+    "Caspar Weinberger"
+   ]
   },
   {
    "title": "Big Questions, Essential Steps",
@@ -361,7 +485,10 @@
    "people": [
     "Randy Kehler"
    ],
-   "summary": "Richard Healey proposes a federation of disarmament groups and a broader agenda beyond the freeze."
+   "summary": "Richard Healey proposes a federation of disarmament groups and a broader agenda beyond the freeze.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Disarmament Now",
@@ -394,7 +521,8 @@
     "Grassroots Activism"
    ],
    "people": [
-    "John Andrews"
+    "John Andrews",
+    "Gary Akovenko"
    ],
    "summary": "Maine legislator and activists pass a law creating educational clearinghouses on nuclear war and energy for schools."
   },
@@ -412,9 +540,18 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "Al Beebe"
+    "Al Beebe",
+    "Josie Stein",
+    "Severo Ornstein",
+    "Terry Winograd",
+    "Laura Gould",
+    "John Honigsfeld",
+    "Joel Yudken"
    ],
-   "summary": "Some high-tech engineers and scientists leave or question military work and seek civilian jobs through support networks."
+   "summary": "Some high-tech engineers and scientists leave or question military work and seek civilian jobs through support networks.",
+   "mentions": [
+    "Joseph Weizenbaum"
+   ]
   },
   {
    "title": "Calendar",
@@ -426,7 +563,31 @@
     "Grassroots Activism"
    ],
    "people": [],
-   "summary": "Listing of summer 1984 peace events, broadcasts and conferences by state."
+   "summary": "Listing of summer 1984 peace events, broadcasts and conferences by state.",
+   "mentions": [
+    "Molly Rush",
+    "Helen Caldicott",
+    "Felice Cohen-Joppa",
+    "Jack Cohen-Joppa",
+    "Mel King",
+    "Bernie Sanders",
+    "John Demeter",
+    "Russell Johnson",
+    "Kurt Ehrenburg",
+    "Ernest Drucker",
+    "Dave McFadden",
+    "Gordon Adams",
+    "Miriam Friedlander",
+    "Ted Weiss",
+    "Bill Green",
+    "Betty Lall",
+    "Margaret Farmer",
+    "Karen Edwards",
+    "Judy Cohen",
+    "Joseph Lowery",
+    "Randall Forsberg",
+    "Bill Stewart"
+   ]
   },
   {
    "title": "Resources",
@@ -442,9 +603,24 @@
     "Film, Music, Art & Literature"
    ],
    "people": [
-    "George Kennan"
+    "George Kennan",
+    "Fritjof Capra",
+    "Charlene Spretnak",
+    "Edward Zuckerman",
+    "James Heddle",
+    "Debra Dralle",
+    "Frank Cantor",
+    "Juan Mandelbaum",
+    "Michael Blackwood",
+    "Yorick Blumenfeld"
    ],
-   "summary": "Reviews of books, guides, films and newsletters on Green politics, civil defense, the military budget, Palau and war tax resistance."
+   "summary": "Reviews of books, guides, films and newsletters on Green politics, civil defense, the military budget, Palau and war tax resistance.",
+   "mentions": [
+    "William Sloane Coffin",
+    "Fats Waller",
+    "Tommy Dorsey",
+    "Stalin"
+   ]
   }
  ],
  "masthead": []

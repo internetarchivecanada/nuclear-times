@@ -14,9 +14,27 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "Richard Healey"
+    "Richard Healey",
+    "John Burton",
+    "Tula Jaffe",
+    "Carole Walthers",
+    "Eric Fried",
+    "Robert Aronstein",
+    "Bruce Birchard",
+    "Rob Leavitt",
+    "Jerome Grossman"
    ],
-   "summary": "Readers argue over who deserves credit for the INF Treaty, the anti-intervention movement's origins, alternative security and the 1988 election."
+   "summary": "Readers argue over who deserves credit for the INF Treaty, the anti-intervention movement's origins, alternative security and the 1988 election.",
+   "mentions": [
+    "Mikhail Gorbachev",
+    "Ronald Reagan",
+    "David McCauley",
+    "John F. Kennedy",
+    "Dwight Eisenhower",
+    "John Foster Dulles",
+    "Nikita Khrushchev",
+    "Richard Nixon"
+   ]
   },
   {
    "title": "Court Rules for Activists",
@@ -47,7 +65,10 @@
     "Youth, Students & Schools",
     "Star Wars & Missile Defense"
    ],
-   "people": [],
+   "people": [
+    "Mary Maloney",
+    "Kim Paulus"
+   ],
    "summary": "Student groups plan a national day of campus actions against Pentagon-funded space weapons research."
   },
   {
@@ -63,7 +84,10 @@
    "people": [
     "Brian Willson"
    ],
-   "summary": "Short items on a lawsuit against an injured protester, a military flight stunt, audiences booing Rambo, and teenagers' nuclear worries."
+   "summary": "Short items on a lawsuit against an injured protester, a military flight stunt, audiences booing Rambo, and teenagers' nuclear worries.",
+   "mentions": [
+    "Sylvester Stallone"
+   ]
   },
   {
    "title": "City Votes Against Star Wars",
@@ -78,8 +102,14 @@
     "Grassroots Activism",
     "Elections & Politics"
    ],
-   "people": [],
-   "summary": "Santa Barbara voters approve the country's first local initiative opposing the Strategic Defense Initiative despite local defense contracts."
+   "people": [
+    "Chris Brown",
+    "Daniel O. Graham"
+   ],
+   "summary": "Santa Barbara voters approve the country's first local initiative opposing the Strategic Defense Initiative despite local defense contracts.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "From the Freeze to the House",
@@ -115,7 +145,13 @@
     "Andrei Sakharov",
     "Armand Hammer"
    ],
-   "summary": "A new international private foundation wins legal independence to operate from Moscow, funding work on environment, security and development."
+   "summary": "A new international private foundation wins legal independence to operate from Moscow, funding work on environment, security and development.",
+   "mentions": [
+    "Susan Eisenhower",
+    "David McTaggart",
+    "Tatyana Zaslavskaya",
+    "Frederick Mayor"
+   ]
   },
   {
    "title": "Advising the Next President",
@@ -130,9 +166,30 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "Jane Wales"
+    "Jane Wales",
+    "John Isaacs",
+    "Beth Cohen DeGrasse",
+    "Mark Green"
    ],
-   "summary": "Three progressive groups are preparing arms control policy recommendations for whoever wins the 1988 presidential race."
+   "summary": "Three progressive groups are preparing arms control policy recommendations for whoever wins the 1988 presidential race.",
+   "mentions": [
+    "McGeorge Bundy",
+    "George Kennan",
+    "Robert McNamara",
+    "Gerard Smith",
+    "Jack Beatty",
+    "Paul Warnke",
+    "Richard Lugar",
+    "Brent Scowcroft",
+    "John Sears",
+    "Ralph Nader",
+    "Gordon Adams",
+    "Jack Kemp",
+    "Pat Robertson",
+    "George Bush",
+    "Michael Dukakis",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "The Hades Angle",
@@ -146,8 +203,20 @@
     "Europe",
     "Nuclear Weapons & Delivery Systems"
    ],
-   "people": [],
-   "summary": "France considers offering West Germany neutron warheads on a new missile to bind it more closely to Western Europe."
+   "people": [
+    "Francois Mitterrand",
+    "Andre Giraud",
+    "Jacques Chirac",
+    "Helmut Kohl",
+    "Horst Teltschik"
+   ],
+   "summary": "France considers offering West Germany neutron warheads on a new missile to bind it more closely to Western Europe.",
+   "mentions": [
+    "Jimmy Carter",
+    "Helmut Schmidt",
+    "Erich Honecker",
+    "Charles de Gaulle"
+   ]
   },
   {
    "title": "To Russia, With Love",
@@ -161,8 +230,25 @@
     "Soviet Union & East-West Relations",
     "Grassroots Activism"
    ],
-   "people": [],
-   "summary": "A guide to tours of the Soviet Union, from peace cruises to specialized trips, and how to meet ordinary people along the way."
+   "people": [
+    "Edward Rothberg",
+    "Michael Shuman",
+    "Lucien Weisbrod",
+    "Helen Simonson",
+    "Lou Smith",
+    "Robert Satterfield",
+    "Jean Rodes",
+    "Richard Rodes",
+    "Dene Leitsch",
+    "Guy Benjamin",
+    "Greg Levoniuk"
+   ],
+   "summary": "A guide to tours of the Soviet Union, from peace cruises to specialized trips, and how to meet ordinary people along the way.",
+   "mentions": [
+    "Billy Joel",
+    "Michael Jackson",
+    "Samantha Smith"
+   ]
   },
   {
    "title": "The Expanding Universe of John Pike",
@@ -177,9 +263,63 @@
     "Star Wars & Missile Defense"
    ],
    "people": [
-    "John Pike"
+    "John Pike",
+    "William J. Broad",
+    "John Noble Wilford",
+    "James Abrahamson",
+    "Ashton Carter",
+    "Sidney Drell",
+    "Richard Garwin",
+    "Kosta Tsipis",
+    "David C. Morrison",
+    "Daniel O. Graham",
+    "Louis C. Marquet",
+    "Edward Teller",
+    "Caspar Weinberger",
+    "Gerald Yonas",
+    "Warren Strobel",
+    "David Evans",
+    "Jude Wanniski"
    ],
-   "summary": "A profile of the Federation of American Scientists analyst who became the news media's favorite independent source on space weapons."
+   "summary": "A profile of the Federation of American Scientists analyst who became the news media's favorite independent source on space weapons.",
+   "mentions": [
+    "Yuri V. Romanenko",
+    "Michael R. Gordon",
+    "David E. Sanger",
+    "Philip M. Boffey",
+    "Charles Mohr",
+    "Stuart Diamond",
+    "Laura Mansnerus",
+    "Katherine Roberts",
+    "Richard W. Stevenson",
+    "John Tagliabue",
+    "Bryan Brumley",
+    "Deborah Mesche",
+    "William M. Welch",
+    "Avi Arditti",
+    "Norman Black",
+    "Jim Drinkard",
+    "Randolph Schmid",
+    "Lee Siegel",
+    "Marshall Ingwerson",
+    "Peter Grier",
+    "Charlotte Saikowski",
+    "Peter N. Spotts",
+    "Scott Armstrong",
+    "Howard LaFranchi",
+    "Elizabeth Pond",
+    "R. Jeffrey Smith",
+    "Fred Hiatt",
+    "Kathy Sawyer",
+    "Walter Pincus",
+    "Molly Moore",
+    "Mary Thornton",
+    "James Gerstenzang",
+    "Rudy Abramson",
+    "Thomas H. Maugh III",
+    "Robert C. Toth",
+    "Ralph Vartabedian"
+   ]
   },
   {
    "title": "An Interview with Kenneth Adelman",
@@ -195,9 +335,34 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "Kenneth Adelman"
+    "Kenneth Adelman",
+    "Strobe Talbott",
+    "Walter Pincus"
    ],
-   "summary": "The former arms control agency director discusses reporters, treaty compliance, and how Washington and Moscow fared with the media."
+   "summary": "The former arms control agency director discusses reporters, treaty compliance, and how Washington and Moscow fared with the media.",
+   "mentions": [
+    "Frederick Kempe",
+    "Nikita Khrushchev",
+    "Mikhail Gorbachev",
+    "Albert Carnesale",
+    "Paul Nitze",
+    "Bob Cullen",
+    "John Barry",
+    "Bruce van Voorst",
+    "Michael Gordon",
+    "Don Oberdorfer",
+    "Bill Beecher",
+    "R. Jeffrey Smith",
+    "Robert Toth",
+    "John McWethy",
+    "Anne Garrels",
+    "David Martin",
+    "Chris Wallace",
+    "Andrea Mitchell",
+    "Rick Inderfurth",
+    "Peter Jennings",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Campaign Coverage That Hits the Target",
@@ -211,9 +376,25 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "Jack Kemp"
+    "Jack Kemp",
+    "Strobe Talbott",
+    "Robert C. Toth",
+    "David J. Lynch",
+    "John Buckley",
+    "Jim Stewart",
+    "Fred Kaplan",
+    "Jim Hampton",
+    "Miranda Spencer",
+    "Shelley A. Sandow"
    ],
-   "summary": "Praise for the few reporters producing strong analyses of presidential candidates' arms control positions."
+   "summary": "Praise for the few reporters producing strong analyses of presidential candidates' arms control positions.",
+   "mentions": [
+    "Bruce Babbitt",
+    "Jesse Jackson",
+    "Michael Dukakis",
+    "Albert Gore",
+    "Robert Karl Manoff"
+   ]
   },
   {
    "title": "War Play",
@@ -227,8 +408,22 @@
     "Film, Music, Art & Literature",
     "Nuclear War & Its Effects"
    ],
-   "people": [],
-   "summary": "Kohn joins weekend combat games in the Virginia woods and asks what their popularity says about American culture and war."
+   "people": [
+    "Doug Evans",
+    "Philip Zimbardo",
+    "Jim Albert",
+    "Rob Peters",
+    "Tim Halliday",
+    "William Broyles",
+    "D. Keith Mano",
+    "Christopher Buckley",
+    "Charles Gaines"
+   ],
+   "summary": "Kohn joins weekend combat games in the Virginia woods and asks what their popularity says about American culture and war.",
+   "mentions": [
+    "Robert Duvall",
+    "Clint Eastwood"
+   ]
   },
   {
    "title": "Natural Security",
@@ -259,9 +454,16 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "Randall Forsberg"
+    "Randall Forsberg",
+    "Anders Boserup",
+    "Jonathan Dean",
+    "Tom Etzold",
+    "Mary Kaldor"
    ],
-   "summary": "A look at European thinking on non-offensive defense, which has been debated there far longer than in the United States."
+   "summary": "A look at European thinking on non-offensive defense, which has been debated there far longer than in the United States.",
+   "mentions": [
+    "Carl Sagan"
+   ]
   },
   {
    "title": "Reagan and START",
@@ -278,9 +480,18 @@
    ],
    "people": [
     "Ronald Reagan",
-    "Mikhail Gorbachev"
+    "Mikhail Gorbachev",
+    "George Kennan"
    ],
-   "summary": "A history of six stop-and-go years of strategic arms reduction talks and the obstacles to a deal before Reagan leaves office."
+   "summary": "A history of six stop-and-go years of strategic arms reduction talks and the obstacles to a deal before Reagan leaves office.",
+   "mentions": [
+    "Harry Truman",
+    "Jimmy Carter",
+    "Edward Kennedy",
+    "Mark Hatfield",
+    "Wil Broomfield",
+    "Walter Mondale"
+   ]
   },
   {
    "title": "Asian Arms Race",
@@ -297,7 +508,11 @@
    "people": [
     "Leonard Spector"
    ],
-   "summary": "A Carnegie Endowment task force urges India, Pakistan and outside powers to halt a nuclear arms race before it takes hold."
+   "summary": "A Carnegie Endowment task force urges India, Pakistan and outside powers to halt a nuclear arms race before it takes hold.",
+   "mentions": [
+    "Rajiv Gandhi",
+    "Mohammed Zia ul-Huq"
+   ]
   },
   {
    "title": "Gorbachev and Economic Reform in the Age of High Technology",
@@ -347,7 +562,10 @@
    "people": [
     "Robert Levgold"
    ],
-   "summary": "A brief recommendation of a new newsletter and its article on Soviet approaches to conventional arms control."
+   "summary": "A brief recommendation of a new newsletter and its article on Soviet approaches to conventional arms control.",
+   "mentions": [
+    "Robert Ley"
+   ]
   },
   {
    "title": "Between Co-optation and Cop-Out",
@@ -365,7 +583,10 @@
    "people": [
     "Randall Forsberg"
    ],
-   "summary": "SANE/FREEZE answers a Progressive editorial, defending support for the INF Treaty and pointing to alternative defense as a middle path."
+   "summary": "SANE/FREEZE answers a Progressive editorial, defending support for the INF Treaty and pointing to alternative defense as a middle path.",
+   "mentions": [
+    "Jim Brown"
+   ]
   },
   {
    "title": "Philly Chapter Turns Five",
@@ -392,7 +613,9 @@
     "Europe",
     "Arms Control & Treaties"
    ],
-   "people": [],
+   "people": [
+    "Bruce Birchard"
+   ],
    "summary": "The American Friends Service Committee reports on a Brussels seminar about NATO's future and openings for disarmament after the INF Treaty."
   },
   {
@@ -440,7 +663,10 @@
     "Nancy Donaldson",
     "Suzy Kerr"
    ],
-   "summary": "WAND moves into a new phase, focusing on the elections, the INF Treaty, legislation and alternative defense ideas."
+   "summary": "WAND moves into a new phase, focusing on the elections, the INF Treaty, legislation and alternative defense ideas.",
+   "mentions": [
+    "Randall Forsberg"
+   ]
   },
   {
    "title": "Spreading the Word: Soviets Want Peace, Too",
@@ -484,8 +710,18 @@
     "Grassroots Activism",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
-   "summary": "Listings of actions, lectures, conferences, exhibits and hotlines for March through May 1988."
+   "people": [
+    "Paul Warnke",
+    "Kenneth Adelman"
+   ],
+   "summary": "Listings of actions, lectures, conferences, exhibits and hotlines for March through May 1988.",
+   "mentions": [
+    "Jayne Murdock",
+    "William Sloane Coffin",
+    "George F. Kennan",
+    "Ed Kyser",
+    "Helen Caldicott"
+   ]
   }
  ],
  "masthead": [

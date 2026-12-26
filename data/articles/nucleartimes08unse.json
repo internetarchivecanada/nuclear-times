@@ -15,7 +15,10 @@
     "Human Rights"
    ],
    "people": [],
-   "summary": "The editors explain the quarterly redesign, the new home at the Winston Foundation and a broadened focus on global security."
+   "summary": "The editors explain the quarterly redesign, the new home at the Winston Foundation and a broadened focus on global security.",
+   "mentions": [
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Outrage Over El Salvador's War",
@@ -32,9 +35,25 @@
    ],
    "people": [
     "Edgar Palacios",
-    "Hugh Byrne"
+    "Hugh Byrne",
+    "Rubén Zamora",
+    "Humberto Centeno",
+    "Francisco Elena Fuentes",
+    "Alfredo Cristiani",
+    "Jenifer Casalo",
+    "Bernard Aronson",
+    "Luis Olivares",
+    "Blase Bonpane",
+    "Jim Flynn",
+    "John Kerry",
+    "Ron Dellums",
+    "George Bush"
    ],
-   "summary": "A guerrilla offensive and the killing of six Jesuit priests spark a wave of US protests against aid to El Salvador."
+   "summary": "A guerrilla offensive and the killing of six Jesuit priests spark a wave of US protests against aid to El Salvador.",
+   "mentions": [
+    "Ronald Reagan",
+    "Oscar Romero"
+   ]
   },
   {
    "title": "Thoughts on Panama",
@@ -48,7 +67,8 @@
    ],
    "people": [
     "Noam Chomsky",
-    "William Sloane Coffin"
+    "William Sloane Coffin",
+    "Manuel Noriega"
    ],
    "summary": "Two nonintervention veterans assess the US invasion of Panama and what it signals about force after the Cold War."
   },
@@ -65,7 +85,12 @@
    ],
    "people": [
     "Eric Johnson",
-    "John Nelson"
+    "John Nelson",
+    "William Cohen",
+    "Joseph Brennan",
+    "George Mitchell",
+    "John McKernan Jr.",
+    "Lawrence Garrett"
    ],
    "summary": "Maine voters oppose Navy cruise missile test flights over their state, and organizers press to turn the vote into policy."
   },
@@ -81,9 +106,16 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Carolyn Cottom"
+    "Carolyn Cottom",
+    "Robert Bady",
+    "Patricia Morse",
+    "Randy Kehler",
+    "Betsy Corner"
    ],
-   "summary": "Test ban advocates prepare campaigns around a conference to amend the Partial Test Ban Treaty."
+   "summary": "Test ban advocates prepare campaigns around a conference to amend the Partial Test Ban Treaty.",
+   "mentions": [
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Common Security Advances",
@@ -100,7 +132,16 @@
     "Randall Forsberg",
     "George Rathjens"
    ],
-   "summary": "A new committee calls for deep Pentagon cuts, and a defense researcher briefs President Bush before the Malta summit."
+   "summary": "A new committee calls for deep Pentagon cuts, and a defense researcher briefs President Bush before the Malta summit.",
+   "mentions": [
+    "James MacGregor Burns",
+    "John Kenneth Galbraith",
+    "Ronnie Dugger",
+    "Everett Mendelsohn",
+    "Paul Walker",
+    "George Bush",
+    "James Baker"
+   ]
   },
   {
    "title": "Greenhouse Thermidor",
@@ -113,9 +154,17 @@
     "Elections & Politics"
    ],
    "people": [
-    "Howard Ris"
+    "Howard Ris",
+    "Richard Lindzen",
+    "Jerome Namias",
+    "Leslie Roberts",
+    "Robert Jastrow",
+    "George Bush"
    ],
-   "summary": "A backlash from global warming skeptics finds a welcome in the White House despite broad concern among atmospheric scientists."
+   "summary": "A backlash from global warming skeptics finds a welcome in the White House despite broad concern among atmospheric scientists.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "The Year in Congress",
@@ -128,8 +177,21 @@
     "Military Budget & Economy",
     "Central America"
    ],
-   "people": [],
-   "summary": "A rundown of the 1989 session on Central America, Star Wars, missiles, bombers, foreign aid and clean air finds little courage."
+   "people": [
+    "George Bush",
+    "David Obey",
+    "Charles Bennett",
+    "Philip Sharp"
+   ],
+   "summary": "A rundown of the 1989 session on Central America, Star Wars, missiles, bombers, foreign aid and clean air finds little courage.",
+   "mentions": [
+    "Jim Wright",
+    "Lech Walesa",
+    "Ronald Reagan",
+    "John Tower",
+    "Manuel Lujan",
+    "Victor Stello"
+   ]
   },
   {
    "title": "The Civilization Crisis: Activists Voice Their Hopes for a New Era",
@@ -149,9 +211,22 @@
     "Nick Carter",
     "Bruce Birchard",
     "Virginia Baron",
-    "Mary Butters"
+    "Mary Butters",
+    "Roz Spier",
+    "Jeffrey Richardson",
+    "Damon Moglen"
    ],
-   "summary": "Nine activists discuss where the peace movement stands and how to pursue disarmament and justice after the upheavals of 1989."
+   "summary": "Nine activists discuss where the peace movement stands and how to pursue disarmament and justice after the upheavals of 1989.",
+   "mentions": [
+    "Ronald Reagan",
+    "Alexander Haig",
+    "Randy Kehler",
+    "Mikhail Gorbachev",
+    "George Bush",
+    "Frances Crowe",
+    "Mohandas Gandhi",
+    "Francis Fukuyama"
+   ]
   },
   {
    "title": "Last Days of the Cold War?",
@@ -167,9 +242,14 @@
     "Military Budget & Economy"
    ],
    "people": [
-    "Mikhail Gorbachev"
+    "Mikhail Gorbachev",
+    "Daniel Yankelovich"
    ],
-   "summary": "Opinion surveys show Americans' views of the Soviet Union, nuclear weapons and national security shifting quickly."
+   "summary": "Opinion surveys show Americans' views of the Soviet Union, nuclear weapons and national security shifting quickly.",
+   "mentions": [
+    "Joseph Stalin",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Peace in the Wake of the Upheavals",
@@ -186,9 +266,21 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "Vaclav Havel"
+    "Vaclav Havel",
+    "Jaroslav Sabata",
+    "E.P. Thompson",
+    "Mary Kaldor"
    ],
-   "summary": "Two Yugoslav activists assess the challenges facing East European peace movements after the revolutions of 1989."
+   "summary": "Two Yugoslav activists assess the challenges facing East European peace movements after the revolutions of 1989.",
+   "mentions": [
+    "Istvan Bibo",
+    "Lech Walesa",
+    "Tadeusz Mazowiecki",
+    "Helmut Kohl",
+    "Todor Zhivkov",
+    "Nicolae Ceaucescu",
+    "Birgit Euwe-Koch"
+   ]
   },
   {
    "title": "Americans Abroad Fighting for Disarmament and Democracy",
@@ -205,7 +297,14 @@
     "Joanne Landy",
     "Gail Daneker"
    ],
-   "summary": "US activists linking disarmament with human rights describe how ties to East European dissidents changed movement attitudes."
+   "summary": "US activists linking disarmament with human rights describe how ties to East European dissidents changed movement attitudes.",
+   "mentions": [
+    "Jeane Kirkpatrick",
+    "E.P. Thompson",
+    "Mohandas Gandhi",
+    "Martin Luther King",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Bruce Gagnon",
@@ -221,9 +320,15 @@
     "Protest & Civil Disobedience"
    ],
    "people": [
-    "Bruce Gagnon"
+    "Bruce Gagnon",
+    "Meg Beresford",
+    "Michio Kaku"
    ],
-   "summary": "A Florida organizer takes on the launch of the plutonium-powered Galileo probe and the militarization of space."
+   "summary": "A Florida organizer takes on the launch of the plutonium-powered Galileo probe and the militarization of space.",
+   "mentions": [
+    "Strom Thurmond",
+    "Jeremy Rifkin"
+   ]
   },
   {
    "title": "The Nicaraguan Election Is Not for Sale",
@@ -238,8 +343,27 @@
     "Elections & Politics",
     "Grassroots Activism"
    ],
-   "people": [],
-   "summary": "North American activists work to ensure Nicaragua's 1990 vote is demonstrably fair despite US intervention."
+   "people": [
+    "Mary Purcell",
+    "Meredith Sommers",
+    "Gail Phares",
+    "Dennis Marker",
+    "Daniel Ortega",
+    "Violetta Chamorro",
+    "Virgilio Godoy",
+    "Pam Costain",
+    "Robert Warren",
+    "Arturo Cruz"
+   ],
+   "summary": "North American activists work to ensure Nicaragua's 1990 vote is demonstrably fair despite US intervention.",
+   "mentions": [
+    "David Linder",
+    "Elisabeth Linder",
+    "Mary Hartman",
+    "Ronald Reagan",
+    "Jimmy Carter",
+    "Walter Mondale"
+   ]
   },
   {
    "title": "Stalking the Elusive Peace Dividend",
@@ -254,7 +378,11 @@
     "Labor & Business"
    ],
    "people": [],
-   "summary": "Cutting military spending and converting defense industry will be a hard political struggle even with the Cold War over."
+   "summary": "Cutting military spending and converting defense industry will be a hard political struggle even with the Cold War over.",
+   "mentions": [
+    "Barney Frank",
+    "Jesse Jackson"
+   ]
   },
   {
    "title": "The 1990 Military Budget, Abridged and Annotated",
@@ -269,7 +397,11 @@
     "Weapons Production & Waste"
    ],
    "people": [],
-   "summary": "An annotated table of fiscal 1990 defense and Energy Department military spending, with pointed comparisons to social needs."
+   "summary": "An annotated table of fiscal 1990 defense and Energy Department military spending, with pointed comparisons to social needs.",
+   "mentions": [
+    "Manuel Noriega",
+    "George Bush"
+   ]
   },
   {
    "title": "Ecology Wars?",
@@ -285,7 +417,8 @@
     "Military Intervention & War"
    ],
    "people": [
-    "Tom Blessinger"
+    "Tom Blessinger",
+    "Daniel Deudney"
    ],
    "summary": "The growing alliance between peace and environmental activists may be more ideal than real, as Western land fights illustrate."
   },
@@ -302,8 +435,22 @@
     "Weapons Production & Waste",
     "Military Budget & Economy"
    ],
-   "people": [],
-   "summary": "The Pentagon is the largest source of hazardous waste, and communities and officials are pushing it to clean up."
+   "people": [
+    "Tom Blessinger"
+   ],
+   "summary": "The Pentagon is the largest source of hazardous waste, and communities and officials are pushing it to clean up.",
+   "mentions": [
+    "Kenneth Boulding",
+    "Wendell Berry",
+    "Denis Hayes",
+    "William Jacobi",
+    "Barry Commoner",
+    "Martin Luther King Jr.",
+    "William Ruckelshaus",
+    "Ronald Reagan",
+    "Pat Ford",
+    "Jyl Hoyt"
+   ]
   },
   {
    "title": "International Group Forges a Strategy for Survival",
@@ -321,9 +468,21 @@
    "people": [
     "Evgeni Velikhov",
     "Mikhail Gorbachev",
-    "Frank von Hippel"
+    "Frank von Hippel",
+    "Rolf Bjornerstedt",
+    "Roald Sagdeev",
+    "William Miller",
+    "Jerome Wiesner"
    ],
-   "summary": "The International Foundation for the Survival and Development of Humanity takes on arms reductions and other global problems."
+   "summary": "The International Foundation for the Survival and Development of Humanity takes on arms reductions and other global problems.",
+   "mentions": [
+    "John Kennedy",
+    "Lyndon Johnson",
+    "Andrei Sakharov",
+    "Sam Nunn",
+    "George Bush",
+    "Charles Mathias"
+   ]
   },
   {
    "title": "Uncovering the Berlin Wall",
@@ -337,8 +496,22 @@
     "Press & Television",
     "Europe"
    ],
-   "people": [],
-   "summary": "Television's coverage of the Berlin Wall's opening drew modest audiences and fell short on context."
+   "people": [
+    "Inez Hartmann",
+    "Anthony Mason",
+    "Shanto Iyengar",
+    "Donald R. Kinder",
+    "Susan Spencer",
+    "Barrie Dunsmore",
+    "Jerry King",
+    "Mike Boettcher",
+    "Peter Kent",
+    "Conor Cruise O'Brian"
+   ],
+   "summary": "Television's coverage of the Berlin Wall's opening drew modest audiences and fell short on context.",
+   "mentions": [
+    "Adolf Hitler"
+   ]
   },
   {
    "title": "Resources",

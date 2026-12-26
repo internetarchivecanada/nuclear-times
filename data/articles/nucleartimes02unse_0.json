@@ -14,7 +14,11 @@
     "Arms Control & Treaties",
     "Peace Movement Strategy"
    ],
-   "people": [],
+   "people": [
+    "Ron Blackmore",
+    "Stanley A. Weiss",
+    "Saul Schindler"
+   ],
    "summary": "Readers discuss the Eastern Bloc, business leaders' role and the need to press the Soviets to return to arms talks."
   },
   {
@@ -28,7 +32,12 @@
     "Nuclear Weapons & Delivery Systems",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
+   "people": [
+    "Jerome Frank",
+    "Edward Cochran",
+    "Don Blumberg",
+    "Steven Muller"
+   ],
    "summary": "Faculty and activists challenge Johns Hopkins over heavy military research at its Applied Physics Laboratory."
   },
   {
@@ -41,7 +50,9 @@
     "Arms Control & Treaties",
     "Nuclear War & Its Effects"
    ],
-   "people": [],
+   "people": [
+    "Ruth Adams"
+   ],
    "summary": "The Bulletin of the Atomic Scientists moves its Doomsday Clock closer to midnight."
   },
   {
@@ -54,7 +65,9 @@
     "Elections & Politics",
     "Grassroots Activism"
    ],
-   "people": [],
+   "people": [
+    "Lenore Chester"
+   ],
    "summary": "The League of Women Voters takes a new interest in the arms race, though it still endorses no candidates."
   },
   {
@@ -66,7 +79,11 @@
    "topics": [
     "Nuclear Weapons & Delivery Systems"
    ],
-   "people": [],
+   "people": [
+    "Thomas Cochran",
+    "Milton Hoenig",
+    "William Arkin"
+   ],
    "summary": "A detailed new study accounts for the shape and size of the entire U.S. nuclear arsenal."
   },
   {
@@ -79,7 +96,16 @@
     "Congress & Lobbying",
     "Arms Control & Treaties"
    ],
-   "people": [],
+   "people": [
+    "Spark Matsunaga",
+    "Paul Sarbanes",
+    "Paul Tsongas",
+    "Carl Levin",
+    "Donald Riegle",
+    "Claiborne Pell",
+    "William Proxmire",
+    "Edward Kennedy"
+   ],
    "summary": "A Council for a Livable World voting index shows far more senators scoring zero than perfect."
   },
   {
@@ -93,7 +119,9 @@
     "Grassroots Activism",
     "Military Budget & Economy"
    ],
-   "people": [],
+   "people": [
+    "Neta Crawford"
+   ],
    "summary": "Plans would send thousands of students door to door this summer to argue against the arms race and military spending."
   },
   {
@@ -113,9 +141,29 @@
     "Alan Cranston",
     "Gary Hart",
     "Walter Mondale",
-    "George McGovern"
+    "George McGovern",
+    "Jesse Jackson",
+    "Jerome Grossman",
+    "Harris Wofford",
+    "Jerome Wiesner",
+    "Gary Akovenko",
+    "Jim McGovern",
+    "Mark Kaminsky",
+    "Tim Button",
+    "Tom Wall",
+    "John Glenn",
+    "Mike Mawby",
+    "John Isaacs",
+    "Bill Curry",
+    "Ronald Reagan"
    ],
-   "summary": "Democratic contenders court the peace movement, while Freeze Voter '84 and others weigh whether and whom to endorse."
+   "summary": "Democratic contenders court the peace movement, while Freeze Voter '84 and others weigh whether and whom to endorse.",
+   "mentions": [
+    "Theodore Mondale",
+    "Ernest Hollings",
+    "Reubin Askew",
+    "Randall Forsberg"
+   ]
   },
   {
    "title": "Weapons Issues: Where The Democrats Stand",
@@ -130,9 +178,20 @@
    ],
    "people": [
     "Jesse Jackson",
-    "George McGovern"
+    "George McGovern",
+    "Reubin Askew",
+    "Alan Cranston",
+    "John Glenn",
+    "Gary Hart",
+    "Ernest Hollings",
+    "Walter Mondale",
+    "Ronald Reagan"
    ],
-   "summary": "A comparison of the Democratic candidates on the freeze, military budget, no first use, Euromissiles and weapons systems."
+   "summary": "A comparison of the Democratic candidates on the freeze, military budget, no first use, Euromissiles and weapons systems.",
+   "mentions": [
+    "Jimmy Carter",
+    "Edward Koch"
+   ]
   },
   {
    "title": "The Heavens Can Wait: Star Wars Fight Coming Soon",
@@ -149,9 +208,22 @@
    ],
    "people": [
     "Paul Tsongas",
-    "Larry Pressler"
+    "Larry Pressler",
+    "Ronald Reagan",
+    "Alice Tepper Marlin",
+    "Richard Garwin",
+    "Carl Sagan",
+    "Charles Monforth",
+    "John Pike",
+    "Joe Moakley",
+    "Ken Kramer",
+    "William Armstrong"
    ],
-   "summary": "Opponents of space weapons see a chance to curb Reagan's Star Wars funding in this year's Congress."
+   "summary": "Opponents of space weapons see a chance to curb Reagan's Star Wars funding in this year's Congress.",
+   "mentions": [
+    "George Rathjens",
+    "Kosta Tsipis"
+   ]
   },
   {
    "title": "Intervention: Missing Link?",
@@ -167,9 +239,15 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "Chap Morrison"
+    "Chap Morrison",
+    "Joseph Gerson",
+    "Abram Claude"
    ],
-   "summary": "The war in Lebanon sharpens debate over whether antinuclear groups should oppose U.S. military intervention."
+   "summary": "The war in Lebanon sharpens debate over whether antinuclear groups should oppose U.S. military intervention.",
+   "mentions": [
+    "Randall Forsberg",
+    "Theo Brown"
+   ]
   },
   {
    "title": "Defuse The Nuclear Triggers",
@@ -184,8 +262,22 @@
     "Military Intervention & War",
     "Peace Movement Strategy"
    ],
-   "people": [],
-   "summary": "Gerson argues that the disarmament movement must confront intervention, especially in the Middle East, to succeed."
+   "people": [
+    "Randall Forsberg",
+    "Michael Klare",
+    "Daniel Ellsberg"
+   ],
+   "summary": "Gerson argues that the disarmament movement must confront intervention, especially in the Middle East, to succeed.",
+   "mentions": [
+    "Ariel Sharon",
+    "Ronald Reagan",
+    "Gerald Ford",
+    "Dwight Eisenhower",
+    "Harry Truman",
+    "Lyndon Johnson",
+    "Richard Nixon",
+    "Jimmy Carter"
+   ]
   },
   {
    "title": "Don't Confuse The Issue",
@@ -202,7 +294,11 @@
    "people": [
     "Theo Brown"
    ],
-   "summary": "Brown argues against tying the effort to prevent nuclear war to movements opposing U.S. intervention."
+   "summary": "Brown argues against tying the effort to prevent nuclear war to movements opposing U.S. intervention.",
+   "mentions": [
+    "Albert Einstein",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "K.T. Facing Nuclear Future?",
@@ -218,9 +314,18 @@
    ],
    "people": [
     "Edward Kennedy",
-    "Sam Nunn"
+    "Sam Nunn",
+    "Thomas Cochran",
+    "William Arkin",
+    "Milton Hoenig"
    ],
-   "summary": "Kaplan examines the Pentagon's push for a futuristic battlefield technology program and its implications for nuclear strategy."
+   "summary": "Kaplan examines the Pentagon's push for a futuristic battlefield technology program and its implications for nuclear strategy.",
+   "mentions": [
+    "Jimmy Carter",
+    "Ronald Reagan",
+    "Caspar Weinberger",
+    "Fred Hiatt"
+   ]
   },
   {
    "title": "Bishops Bridge Issues: Antibomb Equals Antichoice?",
@@ -234,8 +339,17 @@
     "Religion & Faith",
     "Peace Movement Strategy"
    ],
-   "people": [],
-   "summary": "Some Catholic bishops link opposition to nuclear war with opposition to abortion, unsettling potential allies."
+   "people": [
+    "Joseph Bernardin",
+    "Juli Loesch",
+    "Raymond Hunthausen"
+   ],
+   "summary": "Some Catholic bishops link opposition to nuclear war with opposition to abortion, unsettling potential allies.",
+   "mentions": [
+    "Robert Aldridge",
+    "James Forest",
+    "Daniel Berrigan"
+   ]
   },
   {
    "title": "On Wisconsin: Governor Urges Civil Disobedience",
@@ -252,7 +366,11 @@
    "people": [
     "Anthony Earl"
    ],
-   "summary": "Wisconsin's governor surprises a university class by calling on peace activists to take to the streets."
+   "summary": "Wisconsin's governor surprises a university class by calling on peace activists to take to the streets.",
+   "mentions": [
+    "Martin Luther King Jr.",
+    "Mahatma Gandhi"
+   ]
   },
   {
    "title": "Plowshares Trial: Taking Weapons To Court",
@@ -270,9 +388,37 @@
    "people": [
     "Mary Lyons",
     "John Schuchardt",
-    "Jean Holladay"
+    "Jean Holladay",
+    "Frank Panopoulos",
+    "Agnes Bauerlein",
+    "John Pendleton",
+    "Macy Morse",
+    "Daniel Berrigan",
+    "Edward Viola",
+    "Robert Hernandez",
+    "Michael Shupe",
+    "Edward Ropacki",
+    "Howard Zinn",
+    "Richard Falk",
+    "Paul Walker",
+    "Daniel Ellsberg",
+    "Gene LaRocque",
+    "Setsuko Thurlow",
+    "Yokina Joyce",
+    "Charles Bauerlein",
+    "Andrew Traylor",
+    "Rodney Morse",
+    "Martin Holladay"
    ],
-   "summary": "Seven Plowshares activists who damaged weapons equipment at an AVCO plant in Massachusetts argue their case and are convicted."
+   "summary": "Seven Plowshares activists who damaged weapons equipment at an AVCO plant in Massachusetts argue their case and are convicted.",
+   "mentions": [
+    "Philip Berrigan",
+    "Elizabeth McAlister",
+    "Peter DeMott",
+    "George Veasey",
+    "John Grady",
+    "Elmer Maas"
+   ]
   },
   {
    "title": "Sagan Plays \"TTAPS\" For Policymakers",
@@ -286,9 +432,15 @@
    ],
    "people": [
     "Carl Sagan",
-    "Richard Turco"
+    "Richard Turco",
+    "Owen Toon",
+    "Thomas Ackerman",
+    "James Pollack"
    ],
-   "summary": "Carl Sagan works to carry the nuclear winter findings from public attention into policymaking circles."
+   "summary": "Carl Sagan works to carry the nuclear winter findings from public attention into policymaking circles.",
+   "mentions": [
+    "George Kennan"
+   ]
   },
   {
    "title": "Against Nuclear Dollars",
@@ -304,9 +456,13 @@
     "Nuclear Weapons & Delivery Systems"
    ],
    "people": [
-    "Albert Donnay"
+    "Albert Donnay",
+    "Susan Levene"
    ],
-   "summary": "Takoma Park's nuclear free zone adds a pledge not to do business with nuclear weapons makers."
+   "summary": "Takoma Park's nuclear free zone adds a pledge not to do business with nuclear weapons makers.",
+   "mentions": [
+    "Jay Rockefeller"
+   ]
   },
   {
    "title": "Taxation With Representation",
@@ -320,8 +476,15 @@
     "Military Budget & Economy",
     "Grassroots Activism"
    ],
-   "people": [],
-   "summary": "Baltimore voters require their city council to report each year what residents pay in taxes for the military."
+   "people": [
+    "Katherine Corr",
+    "Bruce Parry",
+    "Seth Adler"
+   ],
+   "summary": "Baltimore voters require their city council to report each year what residents pay in taxes for the military.",
+   "mentions": [
+    "Brenda Meyerson"
+   ]
   },
   {
    "title": "West German Movement: Post-Missile Maneuvers",
@@ -336,8 +499,17 @@
     "Missile Deployment in Europe",
     "Peace Movement Strategy"
    ],
-   "people": [],
-   "summary": "With missiles now in place, West German activists debate their next strategy."
+   "people": [
+    "Josef Leinen",
+    "Petra Kelly",
+    "Roland Vogt",
+    "Rainer Trampert",
+    "Jürgen Reents"
+   ],
+   "summary": "With missiles now in place, West German activists debate their next strategy.",
+   "mentions": [
+    "Helmut Kohl"
+   ]
   },
   {
    "title": "Notes From Abroad",
@@ -352,7 +524,13 @@
     "Missile Deployment in Europe",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
+   "people": [
+    "Barbel Bohley",
+    "Ulrike Poppe",
+    "Jiri Wolf",
+    "Mary Kaldor",
+    "Sandro Bertini"
+   ],
    "summary": "A roundup of how European peace movements, from Britain onward, plan to change policy after the first missiles arrived."
   },
   {
@@ -367,7 +545,60 @@
     "Press & Television"
    ],
    "people": [],
-   "summary": "Listings for February and March, including Central America Week, tax resistance, trainings and a televised town meeting."
+   "summary": "Listings for February and March, including Central America Week, tax resistance, trainings and a televised town meeting.",
+   "mentions": [
+    "Phil Rosenthal",
+    "Kathy Levine",
+    "Sanford Gottlieb",
+    "Anne Cahn",
+    "Ted Weiss",
+    "James Bush",
+    "Miriam Friedlander",
+    "Ellie Stone",
+    "Paul Lembesis",
+    "Mary Kaufman",
+    "Katherine Kennedy",
+    "John Morey",
+    "Karl Smith",
+    "Joel Yudken",
+    "Leslie Barr",
+    "Robert Scheer",
+    "Lynn Greiner",
+    "John Midgley",
+    "James Dixon",
+    "James Hillman",
+    "Karen Litfin",
+    "Rosemary Radford Ruether",
+    "Jeff Tracy",
+    "Robert Buchheim",
+    "Makini McLain",
+    "Tom Clements",
+    "Willard Jacobson",
+    "Betty Reardon",
+    "Andrew Sankowski",
+    "Ruth Adams",
+    "Helen Caldicott",
+    "Jack Geiger",
+    "Larry Agram",
+    "Norman Cousins",
+    "Sheila Tobias",
+    "Eileen Blanton",
+    "Eugene Carroll",
+    "David Valtierra",
+    "Pat Blaney Bright",
+    "Noam Chomsky",
+    "Mel King",
+    "Marvin Ellison",
+    "Nicholas Meyer",
+    "Marcus Lynch",
+    "Roxanne Elder",
+    "Bruce Gatnon",
+    "Marcia Slackman",
+    "Anne Markowitch",
+    "Gordon Adams",
+    "Alun Francis",
+    "Ed Markey"
+   ]
   },
   {
    "title": "Resources",
@@ -381,8 +612,35 @@
     "Film, Music, Art & Literature",
     "Peace Movement Strategy"
    ],
-   "people": [],
-   "summary": "Films, new books and music about the arms race for activists."
+   "people": [
+    "Heinrich Boll",
+    "Alexander Kluge",
+    "Volker Schlondorff",
+    "Stefan Aust",
+    "Sam Cohen",
+    "Barbara Zheutlin",
+    "Sky Fabin",
+    "Gregg Herken",
+    "Mark Alan Stamaty",
+    "Len Munnik",
+    "John Trever",
+    "Kosta Tsipis",
+    "Harold Willens",
+    "Marianne Philbin",
+    "Pete Seeger"
+   ],
+   "summary": "Films, new books and music about the arms race for activists.",
+   "mentions": [
+    "Linda Duchin",
+    "J. Robert Oppenheimer",
+    "I.I. Rabi",
+    "Edward Teller",
+    "Gene Copeland",
+    "R. Buckminster Fuller",
+    "Yoko Ono",
+    "John Lennon",
+    "R. Serge Denisoff"
+   ]
   }
  ],
  "masthead": [

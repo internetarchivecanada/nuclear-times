@@ -13,7 +13,12 @@
     "Peace Movement Strategy",
     "Arms Control & Treaties"
    ],
-   "people": [],
+   "people": [
+    "Corinne Carey",
+    "Nyna Brael Polumbaum",
+    "Edward Danton",
+    "T.J. Latimer"
+   ],
    "summary": "Readers want more Great Peace March coverage, correct details about an art book and a video, and fault the magazine's arms control tilt."
   },
   {
@@ -31,9 +36,14 @@
    "people": [
     "Richard Healey",
     "Greg Mitchell",
-    "Elliott Negin"
+    "Elliott Negin",
+    "Renata Rizzo-Harvi",
+    "Susan Subak"
    ],
-   "summary": "The executive director announces the editorial move to Washington, thanks departing editors and introduces new editor Elliott Negin."
+   "summary": "The executive director announces the editorial move to Washington, thanks departing editors and introduces new editor Elliott Negin.",
+   "mentions": [
+    "Ralph Nader"
+   ]
   },
   {
    "title": "Train Load",
@@ -96,7 +106,11 @@
     "Evan Koslow",
     "Carl Sagan"
    ],
-   "summary": "A glossy new trade magazine backed by Bob Guccione serves the industry selling protection against nuclear, chemical and biological war."
+   "summary": "A glossy new trade magazine backed by Bob Guccione serves the industry selling protection against nuclear, chemical and biological war.",
+   "mentions": [
+    "Bob Guccione",
+    "Ruth Sivard"
+   ]
   },
   {
    "title": "\"Amerika,\" Without Tears",
@@ -114,7 +128,10 @@
    "people": [
     "Jeff Cohen",
     "Bruce Birchard",
-    "Bob Musil"
+    "Bob Musil",
+    "Alfred Schneider",
+    "Jane Schirmer",
+    "Jonathan Halperin"
    ],
    "summary": "Activists prepare teach-ins, protests and viewing events to counter ABC's Amerika miniseries, though the network is unmoved."
   },
@@ -131,8 +148,26 @@
     "Arms Control & Treaties",
     "Nuclear Testing"
    ],
-   "people": [],
-   "summary": "The 100th Congress, with new arms control supporters and tight budgets, is poised to act quickly on SALT II and testing."
+   "people": [
+    "David Lewis",
+    "Barbara Mikulski",
+    "Michael Mawby",
+    "David Stoner",
+    "Claudine Schneider",
+    "Peter Fenn",
+    "Jerry Hartz",
+    "Daniel Moynihan"
+   ],
+   "summary": "The 100th Congress, with new arms control supporters and tight budgets, is poised to act quickly on SALT II and testing.",
+   "mentions": [
+    "Robert Byrd",
+    "Harry Reid",
+    "Albert Gore",
+    "Tim Wirth",
+    "Paul Simon",
+    "Terry Sanford",
+    "Brock Adams"
+   ]
   },
   {
    "title": "A New Lobbying Strategy",
@@ -165,9 +200,23 @@
    "people": [
     "Chip Reynolds",
     "Patrick Leahy",
-    "Ronald Reagan"
+    "Ronald Reagan",
+    "David Cortright",
+    "Peter Fenn",
+    "Jesse Jackson"
    ],
-   "summary": "Peace PACs matured in the 1986 races, and activists now look toward the presidential primaries."
+   "summary": "Peace PACs matured in the 1986 races, and activists now look toward the presidential primaries.",
+   "mentions": [
+    "Gary Hart",
+    "Joseph Biden",
+    "Michael Dukakis",
+    "Harold Washington",
+    "Ken Kramer",
+    "Tim Wirth",
+    "Richard Snelling",
+    "Arlen Specter",
+    "Bob Edgar"
+   ]
   },
   {
    "title": "Beyond the Cold War",
@@ -186,9 +235,61 @@
     "Bernard Lown",
     "Pam Solo",
     "Susan Alexander",
-    "Michael MccGwire"
+    "Michael MccGwire",
+    "Anne Cahn",
+    "Suzanne Gordon",
+    "Marshall Goldman",
+    "Raymond Garthoff",
+    "Jerry Hough",
+    "Bruce Birchard",
+    "Dennis McAuliffe",
+    "Michael Janeway",
+    "Michael Krepon",
+    "John Lewis Gaddis",
+    "Edward Barrett",
+    "Dean Acheson",
+    "Richard Pipes",
+    "Seymour Hersh",
+    "John Mack",
+    "Bob Beschel",
+    "Tony Wagner",
+    "Daniel Yankelovich",
+    "John Doble",
+    "Sayre Sheldon",
+    "John Marttila",
+    "Tom Graham",
+    "John Isaacs"
    ],
-   "summary": "A long examination of anti-Sovietism in American politics, media and scholarship, and whether the peace movement can confront it."
+   "summary": "A long examination of anti-Sovietism in American politics, media and scholarship, and whether the peace movement can confront it.",
+   "mentions": [
+    "Helmut Schmidt",
+    "Mikhail Gorbachev",
+    "Ronald Reagan",
+    "Jerome Frank",
+    "Steven Kull",
+    "Zbigniew Brzezinski",
+    "Adam Ulam",
+    "Seweryn Bialer",
+    "Edward Teller",
+    "Edward Warner",
+    "Alexander Dallin",
+    "Matthew Evangelista",
+    "Paul Nitze",
+    "Goering",
+    "Margaret Thatcher",
+    "Les Aspin",
+    "John Barron",
+    "Ernst Lubitsch",
+    "Greta Garbo",
+    "Terence Young",
+    "Lotte Lenya",
+    "Robert Shaw",
+    "Don Siegel",
+    "John Milius",
+    "Stanley Kubrick",
+    "Warren Beatty",
+    "John Reed"
+   ]
   },
   {
    "title": "The Arms Race-Intervention Link",
@@ -206,7 +307,10 @@
    "people": [
     "David Cortright"
    ],
-   "summary": "SANE's director argues that nuclear disarmament and nonintervention must be pursued together, challenging Cold War assumptions behind both."
+   "summary": "SANE's director argues that nuclear disarmament and nonintervention must be pursued together, challenging Cold War assumptions behind both.",
+   "mentions": [
+    "Anatoly Dobrynin"
+   ]
   },
   {
    "title": "Who's Cheating Now?",
@@ -222,9 +326,20 @@
    ],
    "people": [
     "Richard Perle",
-    "David Sullivan"
+    "David Sullivan",
+    "Ronald Reagan",
+    "Fred Charles Iklé",
+    "Greg Dalton",
+    "Sidney Graybeal",
+    "Michael Krepon"
    ],
-   "summary": "As the United States breaches SALT II, two studies weigh whether the compliance crisis is politically driven."
+   "summary": "As the United States breaches SALT II, two studies weigh whether the compliance crisis is politically driven.",
+   "mentions": [
+    "Caspar Weinberger",
+    "Gloria Duffy",
+    "Allan Krass",
+    "Jeanette Voas"
+   ]
   },
   {
    "title": "Pulling Back in Europe",
@@ -254,7 +369,14 @@
     "Arms Control & Treaties",
     "Science, Medicine & Environment"
    ],
-   "people": [],
+   "people": [
+    "Matthew Evangelista",
+    "Theodore B. Taylor",
+    "John Prados",
+    "Paul B. Stares",
+    "Don Carlson",
+    "Craig Comstock"
+   ],
    "summary": "Brief listings of recent articles and research materials on security policy."
   },
   {
@@ -270,9 +392,14 @@
     "Science, Medicine & Environment"
    ],
    "people": [
-    "Nancy Myers"
+    "Nancy Myers",
+    "Victoria Sanders",
+    "Barbara Levin"
    ],
-   "summary": "Women remain scarce in security studies and foreign policy positions, prompting new programs to raise their visibility."
+   "summary": "Women remain scarce in security studies and foreign policy positions, prompting new programs to raise their visibility.",
+   "mentions": [
+    "Anne Armstrong"
+   ]
   },
   {
    "title": "Grass Roots Opt for Unity",
@@ -289,9 +416,18 @@
    ],
    "people": [
     "David Cortright",
-    "Chip Reynolds"
+    "Chip Reynolds",
+    "Esther Hill",
+    "Richard Diesing",
+    "Randy Kehler",
+    "Carolyn Cottom",
+    "Harriet Sobol"
    ],
-   "summary": "Freeze delegates vote heavily to merge with SANE despite worries about grassroots control and relations with Freeze Voter."
+   "summary": "Freeze delegates vote heavily to merge with SANE despite worries about grassroots control and relations with Freeze Voter.",
+   "mentions": [
+    "Tom Stephenson",
+    "Bob Edgar"
+   ]
   },
   {
    "title": "Anatomy of a Merger",
@@ -306,9 +442,20 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "David Cortright"
+    "David Cortright",
+    "Andrea Ayvazian",
+    "Ross Williams",
+    "Gene Carroll",
+    "Pam Solo",
+    "Bernice Bild",
+    "Mark Chaffee",
+    "Chris Brown"
    ],
-   "summary": "Background on how the SANE-Freeze proposal was developed and debated, especially activists' fears of over-centralization."
+   "summary": "Background on how the SANE-Freeze proposal was developed and debated, especially activists' fears of over-centralization.",
+   "mentions": [
+    "David Adams",
+    "Jesse Jackson"
+   ]
   },
   {
    "title": "Resources",
@@ -322,8 +469,30 @@
     "Peace Movement Strategy",
     "Star Wars & Missile Defense"
    ],
-   "people": [],
-   "summary": "A guide to new films, audio series, books and reports on war tax resistance, nuclear war and Star Wars."
+   "people": [
+    "Joel Schatz",
+    "Diane Schatz",
+    "Penney Kome",
+    "Patrick Crean",
+    "Jerzy Kolacz",
+    "Ian Thierman",
+    "Ed Begley, Jr.",
+    "H. Jack Geiger",
+    "John Tirman",
+    "Robert Leavitt",
+    "Don Carlson",
+    "Craig Comstock"
+   ],
+   "summary": "A guide to new films, audio series, books and reports on war tax resistance, nuclear war and Star Wars.",
+   "mentions": [
+    "Bernard Lown",
+    "Evgueni Chazov",
+    "Colleen Dewhurst",
+    "Kurt Vonnegut",
+    "Jane Alexander",
+    "Carl Sagan",
+    "Robert Jay Lifton"
+   ]
   },
   {
    "title": "Interactions: Group News and Comment",
@@ -337,9 +506,34 @@
     "Science, Medicine & Environment"
    ],
    "people": [
-    "Bob Musil"
+    "Bob Musil",
+    "Valentina Mitina",
+    "Gregory Dmitriyev",
+    "Susan Alexander",
+    "David Reed",
+    "Carolyn Cottom",
+    "Kosta Tsipis",
+    "Howard Hiatt",
+    "Ron Dellums",
+    "Pat Schroeder",
+    "Sayre Sheldon",
+    "Karen Mulhauser"
    ],
-   "summary": "Peace organizations report on Soviet educators' visits, design professionals' pledge, national security spending, doctors' house calls and more."
+   "summary": "Peace organizations report on Soviet educators' visits, design professionals' pledge, national security spending, doctors' house calls and more.",
+   "mentions": [
+    "Ronald Reagan",
+    "Mikhail Gorbachev",
+    "James Abrahamson",
+    "William Sloane Coffin",
+    "Helen Caldicott",
+    "Carl Sagan",
+    "Sam Nunn",
+    "Barbara Boxer",
+    "Jane Alexander",
+    "Joanne Woodward",
+    "Coretta Scott King",
+    "Margaret Papandreou"
+   ]
   },
   {
    "title": "Public Knowledge/Private Ignorance",
@@ -355,9 +549,13 @@
     "Nuclear Weapons & Delivery Systems"
    ],
    "people": [
-    "Ronald Reagan"
+    "Ronald Reagan",
+    "Thomas W. Graham"
    ],
-   "summary": "Polls suggest Americans recognize nuclear and Soviet topics in the news but know little about them, making opinion reports misleading."
+   "summary": "Polls suggest Americans recognize nuclear and Soviet topics in the news but know little about them, making opinion reports misleading.",
+   "mentions": [
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "The U.S. Press and Neil Kinnock's Non-Nuclear Britain",
@@ -372,9 +570,26 @@
     "Europe"
    ],
    "people": [
-    "Neil Kinnock"
+    "Neil Kinnock",
+    "Joseph Lelyveld",
+    "Adrian Peracchio",
+    "James M. Perry",
+    "Karen DeYoung",
+    "Bernard Rogers",
+    "Jim Lehrer",
+    "Charlayne Hunter-Gault",
+    "Karen Elliott House",
+    "Peter Grier",
+    "Stephen S. Rosenfeld",
+    "William Safire"
    ],
-   "summary": "A review of how American media treated the British Labour leader's case for removing nuclear weapons from Britain."
+   "summary": "A review of how American media treated the British Labour leader's case for removing nuclear weapons from Britain.",
+   "mentions": [
+    "Margaret Thatcher",
+    "John Brademas",
+    "Sam Nunn",
+    "Gary Hart"
+   ]
   },
   {
    "title": "Thinking About the Unthinkable: A World Without Nuclear Weapons",
@@ -387,7 +602,13 @@
     "Arms Control & Treaties"
    ],
    "people": [],
-   "summary": "Deadline offers reporters story ideas on the process, military effects and social consequences of nuclear disarmament."
+   "summary": "Deadline offers reporters story ideas on the process, military effects and social consequences of nuclear disarmament.",
+   "mentions": [
+    "Herman Kahn",
+    "Ronald Reagan",
+    "Mikhail Gorbachev",
+    "Paul Newman"
+   ]
   },
   {
    "title": "ANZUS: Anti-Nuclear, Not Anti-American",
@@ -403,9 +624,15 @@
     "Nuclear Weapons & Delivery Systems"
    ],
    "people": [
-    "David Lange"
+    "David Lange",
+    "Jeane Kirkpatrick",
+    "Clyde Haberman",
+    "William Crowe"
    ],
-   "summary": "American reporting on New Zealand's ban on nuclear-armed ships too often casts the dispute in East-West terms."
+   "summary": "American reporting on New Zealand's ban on nuclear-armed ships too often casts the dispute in East-West terms.",
+   "mentions": [
+    "Shultz"
+   ]
   },
   {
    "title": "A Thanksgiving Story",
@@ -420,7 +647,22 @@
     "Arms Control & Treaties"
    ],
    "people": [],
-   "summary": "A survey compares how major news outlets covered the holiday-weekend announcement that the United States had exceeded SALT II limits."
+   "summary": "A survey compares how major news outlets covered the holiday-weekend announcement that the United States had exceeded SALT II limits.",
+   "mentions": [
+    "Tom Jarriel",
+    "Rick Inderfurth",
+    "Walter Rodgers",
+    "Charles Kuralt",
+    "Bill McLaughlin",
+    "Connie Chung",
+    "Thom Shanker",
+    "Rone Tempest",
+    "Norman Kempster",
+    "Steve Goldstein",
+    "Mark Thompson",
+    "Richard M. Weintraub",
+    "Robert J. Shapiro"
+   ]
   },
   {
    "title": "Deadline Letters: Correspondent Daniloff",
@@ -436,9 +678,21 @@
     "Lars-Erik Nelson",
     "Nicholas Daniloff",
     "Marshall Goldman",
-    "Dusko Doder"
+    "Dusko Doder",
+    "Tony Kaye",
+    "Robert Karl Manoff",
+    "Sharon Maeda"
    ],
-   "summary": "Former Moscow correspondents and others dispute Deadline's criticism of Nicholas Daniloff's reporting."
+   "summary": "Former Moscow correspondents and others dispute Deadline's criticism of Nicholas Daniloff's reporting.",
+   "mentions": [
+    "Don Oberdorfer",
+    "Shultz",
+    "Gromyko",
+    "William J. Eaton",
+    "Serge Schmemann",
+    "Martin Walker",
+    "Sammy Rachlin"
+   ]
   },
   {
    "title": "Calendar",
@@ -455,7 +709,26 @@
     "Peace Movement Strategy"
    ],
    "people": [],
-   "summary": "Listings cover Amerika protests and resources, conferences and upcoming peace events."
+   "summary": "Listings cover Amerika protests and resources, conferences and upcoming peace events.",
+   "mentions": [
+    "Jane Brelis Schirmer",
+    "Jeff Cohen",
+    "Kelly Cannard",
+    "Bruce Birchard",
+    "Betty Silverstein",
+    "Desmond Tutu",
+    "Perez de Cuellar",
+    "Ronald Reagan",
+    "Mikhail Gorbachev",
+    "Tom Hastings",
+    "David Schilling",
+    "Oliver Tambo",
+    "Anders Ferm",
+    "Matthew Goodman",
+    "Lisa Garza",
+    "Patty Bates",
+    "Catherine Glass"
+   ]
   }
  ],
  "masthead": [

@@ -16,7 +16,20 @@
    "people": [
     "Jeremy Stone"
    ],
-   "summary": "A reader challenges a no-first-use proposal and Jeremy Stone replies; also a note that Nuclear Times won an Olive Branch Award."
+   "summary": "A reader challenges a no-first-use proposal and Jeremy Stone replies; also a note that Nuclear Times won an Olive Branch Award.",
+   "mentions": [
+    "Robert Del Tredici",
+    "Tom Toles",
+    "Greg Mitchell",
+    "Sam Waterston",
+    "E.L. Doctorow",
+    "Lee Grant",
+    "Judy Collins",
+    "Gwynne Dyer",
+    "William J. Broad",
+    "Whitley Strieber",
+    "Milton Meltzer"
+   ]
   },
   {
    "title": "PBS Drops Film",
@@ -30,7 +43,10 @@
    ],
    "people": [
     "Judy Irving",
-    "Chris Beaver"
+    "Chris Beaver",
+    "Barry Chase",
+    "Patricia Schroeder",
+    "Larry Daressa"
    ],
    "summary": "PBS withdraws its offer to broadcast Dark Circle, a documentary about people harmed by the nuclear weapons industry."
   },
@@ -46,7 +62,8 @@
    ],
    "people": [
     "Cora Weiss",
-    "Jane Gruenebaum"
+    "Jane Gruenebaum",
+    "Nick Carter"
    ],
    "summary": "SANE and the Freeze Campaign form a commission on unity, leaving open whether the two groups should merge or federate."
   },
@@ -61,7 +78,13 @@
     "Press & Television"
    ],
    "people": [
-    "Mike Wallace"
+    "Mike Wallace",
+    "Ken Rippetoe",
+    "Paul Fine",
+    "Larry Morlan",
+    "Jean Gump",
+    "Darla Bradley",
+    "John Volpe"
    ],
    "summary": "Plowshares activists hammering on Missouri missile silos find a 60 Minutes crew paying unusual attention to their protest."
   },
@@ -104,9 +127,20 @@
     "Congress & Lobbying"
    ],
    "people": [
-    "Les Aspin"
+    "Les Aspin",
+    "Nancy Donaldson",
+    "John Isaacs"
    ],
-   "summary": "Lobbyists, analysts and congressional staff cooperated in an effort to save the SALT II treaty."
+   "summary": "Lobbyists, analysts and congressional staff cooperated in an effort to save the SALT II treaty.",
+   "mentions": [
+    "Julian Bond",
+    "John Lewis",
+    "Joe Kennedy",
+    "Barbara Mikulski",
+    "Michael Barnes",
+    "Fred Grandy",
+    "Berkley Bedell"
+   ]
   },
   {
    "title": "Nuclear Culture",
@@ -121,9 +155,15 @@
    ],
    "people": [
     "Sting",
-    "Gunter Grass"
+    "Gunter Grass",
+    "Yevgeny Yevtushenko",
+    "Kenny Schaffer",
+    "Keith Haring"
    ],
-   "summary": "A column on Sting's Soviet enthusiasm, Gunter Grass's apocalyptic novel and other nuclear themes in popular culture."
+   "summary": "A column on Sting's Soviet enthusiasm, Gunter Grass's apocalyptic novel and other nuclear themes in popular culture.",
+   "mentions": [
+    "John Denver"
+   ]
   },
   {
    "title": "Test Ban Issue Comes To Life",
@@ -139,9 +179,27 @@
    ],
    "people": [
     "Pat Schroeder",
-    "Edward Markey"
+    "Edward Markey",
+    "John Isaacs",
+    "Les Aspin",
+    "Berkley Bedell",
+    "Dante Fascell",
+    "Tom Downey",
+    "Thomas Longstreth",
+    "Edward Kennedy",
+    "Charles Mathias"
    ],
-   "summary": "New House and Senate measures revive the fight to halt nuclear testing as Reagan's post-summit support fades."
+   "summary": "New House and Senate measures revive the fight to halt nuclear testing as Reagan's post-summit support fades.",
+   "mentions": [
+    "Paula Hawkins",
+    "Robert Kasten",
+    "Arlen Specter",
+    "James Abdnor",
+    "Slade Gorton",
+    "Claiborne Pell",
+    "John Danforth",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "SDI Budget Gymnastics Take Center Stage",
@@ -157,9 +215,23 @@
    ],
    "people": [
     "John Pike",
-    "Richard Perle"
+    "Richard Perle",
+    "Jane Gruenebaum",
+    "Alan Cranston",
+    "Mark Hatfield",
+    "Kathleen Hancock",
+    "Steve Daggett",
+    "James Abrahamson",
+    "Gerard Smith",
+    "Ronald Reagan"
    ],
-   "summary": "The 1987 Star Wars request sets up a budget fight, alongside a dispute over reinterpreting the ABM Treaty."
+   "summary": "The 1987 Star Wars request sets up a budget fight, alongside a dispute over reinterpreting the ABM Treaty.",
+   "mentions": [
+    "William Proxmire",
+    "J. Bennett Johnston",
+    "Lawton Chiles",
+    "Caspar Weinberger"
+   ]
   },
   {
    "title": "Across The Great Divide: The Fall And Rise Of The Great Peace March",
@@ -174,9 +246,26 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "David Mixner"
+    "David Mixner",
+    "Jane Gruenebaum",
+    "Tim Carpenter",
+    "Richard Hamel",
+    "Dan Chavez",
+    "Jani Wanner",
+    "Torie Osborn",
+    "Barbara Zheutlin",
+    "Roger Voelker",
+    "Andrea Ayvazian",
+    "Paul Boyer",
+    "Michael Kazin"
    ],
-   "summary": "PRO-Peace collapses in the California desert, and hundreds of marchers reorganize on their own to continue toward Washington."
+   "summary": "PRO-Peace collapses in the California desert, and hundreds of marchers reorganize on their own to continue toward Washington.",
+   "mentions": [
+    "Paul Newman",
+    "Robert Blake",
+    "Burt Reynolds",
+    "Jesse Jackson"
+   ]
   },
   {
    "title": "Ted Turner Has A Better Idea",
@@ -191,9 +280,18 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "Ted Turner"
+    "Ted Turner",
+    "Stephen Coleman",
+    "Bill Bradley"
    ],
-   "summary": "Cable owner Ted Turner's Better World Society aims to use television to confront the arms race and other global problems."
+   "summary": "Cable owner Ted Turner's Better World Society aims to use television to confront the arms race and other global problems.",
+   "mentions": [
+    "John Wayne",
+    "Paul Newman",
+    "Samantha Smith",
+    "Lyndon LaRouche",
+    "Harry Reid"
+   ]
   },
   {
    "title": "Rambo vs. The Preacher",
@@ -209,9 +307,20 @@
    ],
    "people": [
     "Bob Edgar",
-    "Don Bailey"
+    "Don Bailey",
+    "Chip Reynolds",
+    "Chris Magoc",
+    "Anita Dunn",
+    "Helen Caldicott",
+    "Mike Stout",
+    "Martin Hamburger"
    ],
-   "summary": "Pennsylvania's Democratic Senate primary between Bob Edgar and Don Bailey is viewed as a test of peace movement strength."
+   "summary": "Pennsylvania's Democratic Senate primary between Bob Edgar and Don Bailey is viewed as a test of peace movement strength.",
+   "mentions": [
+    "Arlen Specter",
+    "Ronald Reagan",
+    "Bruce Springsteen"
+   ]
   },
   {
    "title": "Star Struck",
@@ -225,8 +334,17 @@
     "Star Wars & Missile Defense",
     "Military Budget & Economy"
    ],
-   "people": [],
-   "summary": "Reports that Star Wars research has produced no breakthroughs and that missile defense technology would double as antisatellite weaponry."
+   "people": [
+    "Kathleen Hancock",
+    "Howard Ris",
+    "David Rigby",
+    "George Brown Jr.",
+    "Kent Stansberry"
+   ],
+   "summary": "Reports that Star Wars research has produced no breakthroughs and that missile defense technology would double as antisatellite weaponry.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Strategists Evade Nuclear Winter",
@@ -242,7 +360,24 @@
    ],
    "people": [
     "William Proxmire",
-    "Richard Perle"
+    "Richard Perle",
+    "Richard Davis",
+    "Carl Sagan",
+    "Terry Hawkins",
+    "Michael MacCracken",
+    "Mark Harwell",
+    "Alan Robock",
+    "Frank von Hippel",
+    "Barbara Levi",
+    "William Daugherty",
+    "Fred Iklé",
+    "George Rathjens",
+    "Leon Gaure",
+    "Theodore Postol",
+    "Jacob Scherr",
+    "Alan Hecht",
+    "Bruce Russett",
+    "Paul Huth"
    ],
    "summary": "The Pentagon calls nuclear winter science too undeveloped to change policy, and few analysts have studied its strategic implications."
   },
@@ -259,9 +394,14 @@
     "Nuclear War & Its Effects"
    ],
    "people": [
-    "Bruce Blair"
+    "Bruce Blair",
+    "Joshua Epstein",
+    "Joan Kroc"
    ],
-   "summary": "Profile of Bruce Blair, whose studies warn that vulnerable nuclear command systems push the United States toward launch-on-warning."
+   "summary": "Profile of Bruce Blair, whose studies warn that vulnerable nuclear command systems push the United States toward launch-on-warning.",
+   "mentions": [
+    "Ray Kroc"
+   ]
   },
   {
    "title": "The CIA Goes To College",
@@ -278,9 +418,32 @@
    ],
    "people": [
     "Samuel Huntington",
-    "Richard Betts"
+    "Richard Betts",
+    "William Hyland",
+    "Stephen Van Evera",
+    "Alan Tonelson",
+    "Nadav Safran",
+    "Robert Beschel",
+    "John R. Horton",
+    "William J. Casey",
+    "Robert Gates",
+    "Michael Lucas",
+    "William H. Kincade",
+    "William Potter",
+    "Gerard Smith",
+    "Johan Jorgen Holst",
+    "Joseph S. Nye Jr.",
+    "Thomas Davies",
+    "Bernard O'Keefe",
+    "Robert Norris",
+    "Thomas Cochran",
+    "William Arkin",
+    "Jeffrey Sands"
    ],
-   "summary": "A Harvard controversy exposes CIA funding and review of academic research as the agency seeks more scholarly input."
+   "summary": "A Harvard controversy exposes CIA funding and review of academic research as the agency seeks more scholarly input.",
+   "mentions": [
+    "Stefanick"
+   ]
   },
   {
    "title": "Real Security: What Is It?",
@@ -296,9 +459,28 @@
    ],
    "people": [
     "Les Aspin",
-    "Lester Brown"
+    "Lester Brown",
+    "Amory Lovins",
+    "Kenneth Boulding",
+    "James Reston",
+    "Edward Markey",
+    "Richard Barnet",
+    "Erica Foldy",
+    "Diane Aronson",
+    "Marcus Raskin",
+    "Arthur Kanegis",
+    "Howard Morland",
+    "Jerry Hartz",
+    "Ronald Reagan"
    ],
-   "summary": "Surveys the many groups and thinkers trying to redefine national security to include economic and social strength."
+   "summary": "Surveys the many groups and thinkers trying to redefine national security to include economic and social strength.",
+   "mentions": [
+    "Paul Newman",
+    "Jane Alexander",
+    "Martin Sheen",
+    "Arthur C. Clarke",
+    "Philip Laurence"
+   ]
   },
   {
    "title": "Redefining National Security: America Will Sink Or Swim With Its Economy, Not Its Military",
@@ -313,7 +495,11 @@
     "Science, Medicine & Environment"
    ],
    "people": [],
-   "summary": "The Worldwatch founder argues that debt and environmental decline now threaten security more than military weakness does."
+   "summary": "The Worldwatch founder argues that debt and environmental decline now threaten security more than military weakness does.",
+   "mentions": [
+    "Raul Alfonsin",
+    "Alan Garcia"
+   ]
   },
   {
    "title": "Beyond Budget Bashing: Experts And Activists Press New Priorities",
@@ -329,9 +515,28 @@
    ],
    "people": [
     "Patricia Schroeder",
-    "Ronald Dellums"
+    "Ronald Dellums",
+    "Mike Mawby",
+    "William Kaufman",
+    "Jo Husbands",
+    "Gordon Adams",
+    "Jeff Colman",
+    "David Dreyer",
+    "Gary Hart",
+    "Edward Markey",
+    "Howard Morland",
+    "Bill Kaplan",
+    "Raoul Rosenberg",
+    "Gene Carroll",
+    "Sally Timmel"
    ],
-   "summary": "Groups move past attacking the Pentagon budget to propose alternative spending plans and foreign policy priorities."
+   "summary": "Groups move past attacking the Pentagon budget to propose alternative spending plans and foreign policy priorities.",
+   "mentions": [
+    "Seymour Melman",
+    "Gar Alperovitz",
+    "Robert Lekachman",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Intervention vs. Isolation: The Central Dilemma Must Be Settled First",
@@ -345,8 +550,16 @@
     "Europe",
     "Soviet Union & East-West Relations"
    ],
-   "people": [],
-   "summary": "Argues that real progress on nuclear arms depends on resolving the political confrontation that divides Europe."
+   "people": [
+    "Winston Churchill",
+    "Sam Cohen"
+   ],
+   "summary": "Argues that real progress on nuclear arms depends on resolving the political confrontation that divides Europe.",
+   "mentions": [
+    "W.H. Auden",
+    "Arthur Harris",
+    "Dwight Eisenhower"
+   ]
   },
   {
    "title": "Why Not Take 'Yes' For An Answer?",
@@ -362,7 +575,13 @@
     "Paul Warnke",
     "Mikhail Gorbachev"
    ],
-   "summary": "PSR's column reports from its 25th anniversary meeting, where Paul Warnke questioned dismissals of Gorbachev's arms proposals."
+   "summary": "PSR's column reports from its 25th anniversary meeting, where Paul Warnke questioned dismissals of Gorbachev's arms proposals.",
+   "mentions": [
+    "Jimmy Carter",
+    "Lyndon Johnson",
+    "Richard Nixon",
+    "Dwight Eisenhower"
+   ]
   },
   {
    "title": "Peace Links: A Campaign For The Children",
@@ -374,8 +593,15 @@
     "Women & Peace",
     "Youth, Students & Schools"
    ],
-   "people": [],
-   "summary": "Peace Links considers why women may be a natural constituency for confronting nuclear fears on behalf of children."
+   "people": [
+    "Kim Hayes",
+    "Brenda Hardt",
+    "Marion Selbin"
+   ],
+   "summary": "Peace Links considers why women may be a natural constituency for confronting nuclear fears on behalf of children.",
+   "mentions": [
+    "Donald Regan"
+   ]
   },
   {
    "title": "Nevada Actions",
@@ -389,7 +615,12 @@
     "Nuclear Freeze"
    ],
    "people": [],
-   "summary": "The Freeze column announces a May 31 convergence at the Nevada Test Site after Reagan rejected a joint test moratorium."
+   "summary": "The Freeze column announces a May 31 convergence at the Nevada Test Site after Reagan rejected a joint test moratorium.",
+   "mentions": [
+    "Ronald Reagan",
+    "Alan Gregory",
+    "Jessie Cocks"
+   ]
   },
   {
    "title": "We Are Winning",
@@ -403,8 +634,23 @@
     "Peace Movement Strategy",
     "Race & Social Justice"
    ],
-   "people": [],
-   "summary": "SANE's column reports an upbeat mood of peace and justice activism at its national conference."
+   "people": [
+    "Bert Corona",
+    "Marcus Raskin",
+    "Jesse Jackson",
+    "Dave Cortright",
+    "Bill Wachob",
+    "Balfour Brickner",
+    "Ray Hooker"
+   ],
+   "summary": "SANE's column reports an upbeat mood of peace and justice activism at its national conference.",
+   "mentions": [
+    "John F. Kennedy",
+    "Ronald Reagan",
+    "Mikhail Gorbachev",
+    "Jean-Claude Duvalier",
+    "Ferdinand Marcos"
+   ]
   },
   {
    "title": "Indiscreet Funding",
@@ -420,9 +666,13 @@
     "Military Budget & Economy"
    ],
    "people": [
-    "Ronald Reagan"
+    "Ronald Reagan",
+    "Jonas Savimbi"
    ],
-   "summary": "The Coalition attacks the Reagan Doctrine's funding of insurgencies from Nicaragua to Afghanistan and its budgetary costs."
+   "summary": "The Coalition attacks the Reagan Doctrine's funding of insurgencies from Nicaragua to Afghanistan and its budgetary costs.",
+   "mentions": [
+    "Franklin Roosevelt"
+   ]
   },
   {
    "title": "Educators For Social Responsibility: 1986 National Programs",
@@ -450,7 +700,12 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "Tician Papachristou"
+    "Tician Papachristou",
+    "Anatoli Polianski",
+    "Sidney Gilbert",
+    "Sydney Brisker",
+    "Estelle Brisker",
+    "Robert M. Bowman"
    ],
    "summary": "Soviet architects invite ADPSR leaders to Moscow and propose an international Architects for Peace association."
   },
@@ -466,7 +721,9 @@
     "Military Budget & Economy",
     "Women & Peace"
    ],
-   "people": [],
+   "people": [
+    "Ronald Reagan"
+   ],
    "summary": "WAND's first column urges readers to oppose first-strike weapons spending that drains money from human needs."
   },
   {
@@ -481,7 +738,15 @@
     "Science, Medicine & Environment",
     "Nuclear Freeze"
    ],
-   "people": [],
+   "people": [
+    "Paul Warnke",
+    "Howard H. Hiatt",
+    "Richard Gilbert",
+    "Gail Gordon",
+    "Karen Mulhauser",
+    "Jack Geiger",
+    "Henry Nicholas"
+   ],
    "summary": "A Citizens Against Nuclear War column describes the American Public Health Association's role against the arms race."
   },
   {
@@ -497,9 +762,17 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Michael Immerso"
+    "Michael Immerso",
+    "Gene Carroll",
+    "Janet Miller",
+    "Fred Sanchez",
+    "Pat Kenoyer",
+    "Anne Gallivan"
    ],
-   "summary": "Freeze activists revive 1982 tactics, winning local and state resolutions for a comprehensive test ban despite scant national coverage."
+   "summary": "Freeze activists revive 1982 tactics, winning local and state resolutions for a comprehensive test ban despite scant national coverage.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Activism After Hours: Burnout (Part II), Romance And The Movement",
@@ -514,7 +787,16 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Wendy Forman"
+    "Wendy Forman",
+    "Raoul Rosenberg",
+    "Patricia Murfin",
+    "Don Gardner",
+    "Rose Marie Reed",
+    "Jennie Tichenor",
+    "Helen Mehr",
+    "Glen Bibler",
+    "Ann Krumboltz",
+    "Kenneth Porter"
    ],
    "summary": "Activists and a family therapist discuss how long hours and intense commitment strain romantic relationships in the movement."
   },
@@ -530,7 +812,15 @@
     "Grassroots Activism",
     "Elections & Politics"
    ],
-   "people": [],
+   "people": [
+    "Brad Karkkainen",
+    "James Thompson",
+    "Terry Wall",
+    "Dick Simpson",
+    "Bernard Hansen",
+    "David Orr",
+    "Mike Quigley"
+   ],
    "summary": "Chicago becomes the largest U.S. nuclear free zone, with a binding ordinance, as other states and cities consider similar measures."
   },
   {
@@ -546,9 +836,20 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Helen Seidman"
+    "Helen Seidman",
+    "Pat Schroeder",
+    "Bruce Morrison",
+    "Edward Feighan",
+    "Monica Green",
+    "Daniel Clark",
+    "Ros Will",
+    "Lou Seidman",
+    "Steven Post"
    ],
-   "summary": "Local groups win media coverage by enlisting members of Congress and issuing timely statements on breaking news."
+   "summary": "Local groups win media coverage by enlisting members of Congress and issuing timely statements on breaking news.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Resources",
@@ -563,9 +864,17 @@
     "Military Budget & Economy"
    ],
    "people": [
-    "E.P. Thompson"
+    "E.P. Thompson",
+    "Mark Sommer",
+    "Noam Chomsky",
+    "Neil Wollman",
+    "Jerome Grossman"
    ],
-   "summary": "Listings of slide shows, filmstrips, budget briefing materials, books on Star Wars and summer peace education programs."
+   "summary": "Listings of slide shows, filmstrips, budget briefing materials, books on Star Wars and summer peace education programs.",
+   "mentions": [
+    "Kenneth E. Boulding",
+    "Ed Koren"
+   ]
   },
   {
    "title": "What We Know About Arms Race Is More Than A Matter Of Opinion",
@@ -579,8 +888,13 @@
     "Press & Television",
     "Nuclear War & Its Effects"
    ],
-   "people": [],
-   "summary": "A poll shows large gaps in public knowledge of nuclear basics, and argues news organizations should test knowledge, not just opinion."
+   "people": [
+    "David Shipler"
+   ],
+   "summary": "A poll shows large gaps in public knowledge of nuclear basics, and argues news organizations should test knowledge, not just opinion.",
+   "mentions": [
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Why Not Declare The N.Y. Times A Nuclear Proliferation Zone?",
@@ -596,9 +910,24 @@
    ],
    "people": [
     "Bernard Lown",
-    "Mikhail Gorbachev"
+    "Mikhail Gorbachev",
+    "David Shipler",
+    "Fox Butterfield",
+    "Conn Nugent",
+    "Max Frankel",
+    "Gerard C. Smith",
+    "Elaine Sciolino",
+    "Flora Lewis",
+    "Michael Gordon",
+    "David Sanger",
+    "William Broad",
+    "Tom Wicker"
    ],
-   "summary": "Accuses The New York Times of resisting a test ban and sidelining Nobel laureate Bernard Lown."
+   "summary": "Accuses The New York Times of resisting a test ban and sidelining Nobel laureate Bernard Lown.",
+   "mentions": [
+    "Andrei Sakharov",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Unlikely Leads",
@@ -621,7 +950,11 @@
     "Ronald Reagan",
     "Caspar Weinberger"
    ],
-   "summary": "Six writers invent implausibly candid news leads about Reagan, the Pentagon and the arms race."
+   "summary": "Six writers invent implausibly candid news leads about Reagan, the Pentagon and the arms race.",
+   "mentions": [
+    "John Ford",
+    "Walt Kelly"
+   ]
   },
   {
    "title": "Gorbachev As Corporate CEO: The Making And Trashing Of An Image",
@@ -636,9 +969,30 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Mikhail Gorbachev"
+    "Mikhail Gorbachev",
+    "Yuri Andropov",
+    "Constantin Chernenko",
+    "Hedrick Smith",
+    "Walter Rodgers",
+    "Dan Rather",
+    "Jim Bitterman",
+    "Andrea Mitchell",
+    "Sam Donaldson",
+    "George Will",
+    "Philip Taubman",
+    "Gary Lee",
+    "Samuel Pisar",
+    "Judy Shelton",
+    "Dusko Doder",
+    "Ronald Reagan"
    ],
-   "summary": "Traces how the press first cast Gorbachev as a modern executive, then portrayed him as an ignorant adversary."
+   "summary": "Traces how the press first cast Gorbachev as a modern executive, then portrayed him as an ignorant adversary.",
+   "mentions": [
+    "Nikita Khrushchev",
+    "Helmut Schmidt",
+    "Walter Lippmann",
+    "Charles Merz"
+   ]
   },
   {
    "title": "Canada's Cruise Missile Test Crashes",
@@ -653,7 +1007,13 @@
     "Nuclear Weapons & Delivery Systems"
    ],
    "people": [
-    "Joe Clark"
+    "Joe Clark",
+    "Ross Hicks",
+    "Harvie Andre",
+    "Jim Berg",
+    "Thomas Niles",
+    "Luigi Rossetto",
+    "Fred Harrop"
    ],
    "summary": "Canadian newspapers covered failed cruise missile tests closely while U.S. dailies showed little interest."
   },
@@ -669,8 +1029,22 @@
     "Press & Television",
     "Soviet Union & East-West Relations"
    ],
-   "people": [],
-   "summary": "Argues that peripheral stories and popular culture shape how audiences read arms control news, and calls for unconventional questions."
+   "people": [
+    "Dan Rather",
+    "Philip Taubman",
+    "William J. Eaton",
+    "Nikolai Ryzhkov",
+    "Betsy Aaron",
+    "Maria Vasilyevna"
+   ],
+   "summary": "Argues that peripheral stories and popular culture shape how audiences read arms control news, and calls for unconventional questions.",
+   "mentions": [
+    "Jimmy Carter",
+    "Walter Lippmann",
+    "Mikhail Gorbachev",
+    "Ronald Reagan",
+    "Leonid Brezhnev"
+   ]
   },
   {
    "title": "The 27th Soviet Party Congress As Seen On U.S. Television",
@@ -685,9 +1059,23 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Shellie Karabell"
+    "Shellie Karabell",
+    "Peter Jennings",
+    "George Strait",
+    "Nikolai Popovich",
+    "Nikolai Trapeznikov",
+    "John McWethy",
+    "Richard Threlkeld",
+    "Walter Rodgers",
+    "Dan Rather",
+    "Tom Fenton",
+    "Bernard Goldberg",
+    "Geidar A. Aliyev"
    ],
-   "summary": "Finds Entertainment Tonight's segments from the Soviet Union more revealing than ABC's and CBS's ambitious news series."
+   "summary": "Finds Entertainment Tonight's segments from the Soviet Union more revealing than ABC's and CBS's ambitious news series.",
+   "mentions": [
+    "Vladimir Lenin"
+   ]
   },
   {
    "title": "Thank You, Mr. President",
@@ -702,9 +1090,15 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "Ronald Reagan"
+    "Ronald Reagan",
+    "Punch Sulzberger",
+    "David Corcoran"
    ],
-   "summary": "Newspaper editors meeting with Reagan failed to ask anything about arms control, nuclear testing or Star Wars."
+   "summary": "Newspaper editors meeting with Reagan failed to ask anything about arms control, nuclear testing or Star Wars.",
+   "mentions": [
+    "Ferdinand Marcos",
+    "Thomas Jefferson"
+   ]
   },
   {
    "title": "Calendar",
@@ -717,7 +1111,37 @@
     "Protest & Civil Disobedience"
    ],
    "people": [],
-   "summary": "Events for May and June, including test site actions, essay contest awards and peace walks."
+   "summary": "Events for May and June, including test site actions, essay contest awards and peace walks.",
+   "mentions": [
+    "Helen Caldicott",
+    "Betty Bumpers",
+    "Ted Turner",
+    "James Taylor",
+    "Paul Warnke",
+    "Marion Barry",
+    "Paul Nitze",
+    "Ralph Earl",
+    "A.G. Arbatov",
+    "Robert Jay Lifton",
+    "Jackie Jackson",
+    "Larry Long",
+    "Cari Gerendasy",
+    "Peter Domenici",
+    "Jeff Bingaman",
+    "Rachel Carson",
+    "Bill Kaplan",
+    "Alan Gregory",
+    "Jessie Cocks",
+    "Jay Robinson",
+    "Ken Luongo",
+    "Cece Lobin",
+    "Sue Goodwin",
+    "Kathy Levine",
+    "Hubert Van Tol",
+    "Janet Rifkin",
+    "Darryl Rogers",
+    "Bruce Berlin"
+   ]
   }
  ],
  "masthead": [

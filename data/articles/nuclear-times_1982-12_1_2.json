@@ -13,8 +13,18 @@
     "Nuclear Freeze",
     "Peace Movement Strategy"
    ],
-   "people": [],
-   "summary": "Readers respond to the first issue, debating the freeze's scope and offering praise, criticism and corrections."
+   "people": [
+    "Ralph Nesson",
+    "Lorna Salzman",
+    "Louis Stokes",
+    "H.P. Johnston Jr.",
+    "W.H. Ferry",
+    "Arthur Schlesinger, Jr."
+   ],
+   "summary": "Readers respond to the first issue, debating the freeze's scope and offering praise, criticism and corrections.",
+   "mentions": [
+    "Rudolf Bahro"
+   ]
   },
   {
    "title": "Early Warnings",
@@ -28,9 +38,29 @@
    ],
    "people": [
     "Randy Kehler",
-    "Gene LaRocque"
+    "Gene LaRocque",
+    "Sandy Scarlett",
+    "James Crossingham",
+    "Yorick Blumenfeld",
+    "John Hahn",
+    "James R. Anderson",
+    "Chad Dobson",
+    "John Janosik",
+    "Cora Weiss",
+    "Bruce Kent",
+    "Karen Mulhauser",
+    "Harold DeVries",
+    "Steven Heller"
    ],
-   "summary": "Short items include Kehler leaving the freeze coordinator post, a questionable peace fund, lobby day planning and other movement news."
+   "summary": "Short items include Kehler leaving the freeze coordinator post, a questionable peace fund, lobby day planning and other movement news.",
+   "mentions": [
+    "Diana Sperrazza",
+    "M.G. Lord",
+    "Jules Feiffer",
+    "Gary Trudeau",
+    "Pat Oliphant",
+    "Edward Koren"
+   ]
   },
   {
    "title": "Bishops' Next Move: Nuclear Ban?",
@@ -45,9 +75,19 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "Leroy Matthiesen"
+    "Leroy Matthiesen",
+    "Joseph Bernardin",
+    "Caspar Weinberger",
+    "William Clark",
+    "William F. Buckley, Jr.",
+    "Michael Novak",
+    "Raymond Hunthausen"
    ],
-   "summary": "A second draft of the Catholic bishops' pastoral letter delivers the hierarchy's strongest condemnation yet of the nuclear arms race."
+   "summary": "A second draft of the Catholic bishops' pastoral letter delivers the hierarchy's strongest condemnation yet of the nuclear arms race.",
+   "mentions": [
+    "Thomas Gumbleton",
+    "John O'Connor"
+   ]
   },
   {
    "title": "Elections Won, Key Votes Ahead",
@@ -65,9 +105,27 @@
    "people": [
     "John Isaacs",
     "David Cortright",
-    "Gene Carroll"
+    "Gene Carroll",
+    "Philip Stern",
+    "Al Jackson",
+    "Stephen Wheeler",
+    "James Coyne",
+    "Ben Senturia",
+    "Randy Kehler"
    ],
-   "summary": "Freeze supporters tally November referendum and congressional victories and turn their attention to votes on Capitol Hill."
+   "summary": "Freeze supporters tally November referendum and congressional victories and turn their attention to votes on Capitol Hill.",
+   "mentions": [
+    "Mervin Field",
+    "Orrin Hatch",
+    "Lowell Weicker",
+    "Malcolm Wallop",
+    "John LeBoutillier",
+    "Peter Kostmayer",
+    "Bob Carr",
+    "Jim Dunn",
+    "Caspar Weinberger",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "A Mandate to Keep Up Pressure",
@@ -84,9 +142,21 @@
     "Grassroots Activism"
    ],
    "people": [
-    "David Cortright"
+    "David Cortright",
+    "Andrea Jepson",
+    "Doug Bosco",
+    "Margot Kidder",
+    "Nick Seidita",
+    "Jo Seidita",
+    "Charlton Heston",
+    "Richard Zeichick"
    ],
-   "summary": "Organizers weigh what the freeze vote showed and plan the national campaign's lobbying and grassroots agenda for the coming year."
+   "summary": "Organizers weigh what the freeze vote showed and plan the national campaign's lobbying and grassroots agenda for the coming year.",
+   "mentions": [
+    "Don Clausen",
+    "John Rousselot",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Freeze Vote Chills Dunn",
@@ -103,7 +173,8 @@
    ],
    "people": [
     "Bob Carr",
-    "Jim Dunn"
+    "Jim Dunn",
+    "Ginnie Terzano"
    ],
    "summary": "In Michigan, freeze supporters help Bob Carr win back a congressional seat from incumbent Jim Dunn."
   },
@@ -120,7 +191,11 @@
     "Nuclear War & Its Effects"
    ],
    "people": [
-    "Marilyn Braun"
+    "Marilyn Braun",
+    "Ed Deaton",
+    "Thomas Osborne",
+    "Jim Holton",
+    "John Witherspoon"
    ],
    "summary": "A Greensboro emergency coordinator refuses to plan for nuclear war, putting federal civil defense funds at risk."
   },
@@ -138,9 +213,20 @@
    ],
    "people": [
     "Ann Montgomery",
-    "James Cunningham"
+    "James Cunningham",
+    "George Veasey",
+    "Vincent Kaye",
+    "Tim Quinn",
+    "Seymour Hendel",
+    "Fernand Boisvert",
+    "Harold Nash"
    ],
-   "summary": "Nine activists who entered Electric Boat and damaged a Trident submarine receive fines and jail terms."
+   "summary": "Nine activists who entered Electric Boat and damaged a Trident submarine receive fines and jail terms.",
+   "mentions": [
+    "Daniel Berrigan",
+    "Ramsey Clark",
+    "Howard Morland"
+   ]
   },
   {
    "title": "Round-Up: Grassroots Notes",
@@ -154,9 +240,25 @@
     "Youth, Students & Schools"
    ],
    "people": [
-    "Molly Lawrence"
+    "Molly Lawrence",
+    "Jack Morris",
+    "Charlene Collora",
+    "George Zabelka",
+    "Paul MacLardy",
+    "Jim Rice",
+    "Russell Peterson",
+    "David Brower",
+    "Henry Kendall",
+    "Lois Traub"
    ],
-   "summary": "Brief items include Ernest Lawrence's widow breaking with Livermore lab, campus teach-ins and other local actions."
+   "summary": "Brief items include Ernest Lawrence's widow breaking with Livermore lab, campus teach-ins and other local actions.",
+   "mentions": [
+    "Ernest Lawrence",
+    "Ira Michael Heyman",
+    "George Wald",
+    "Linus Pauling",
+    "Ron Dellums"
+   ]
   },
   {
    "title": "Military Observers: Atomic Vets",
@@ -171,9 +273,17 @@
     "Science, Medicine & Environment"
    ],
    "people": [
-    "E. Cooper Brown"
+    "E. Cooper Brown",
+    "John Smitherman",
+    "Alan Simpson",
+    "Wanda Kelly",
+    "Orville Kelly",
+    "William Howard Taft IV"
    ],
-   "summary": "Veterans exposed in atmospheric nuclear tests organize to press the government to recognize their illnesses."
+   "summary": "Veterans exposed in atmospheric nuclear tests organize to press the government to recognize their illnesses.",
+   "mentions": [
+    "G.V. Montgomery"
+   ]
   },
   {
    "title": "Billions at Stake in Fallout Trial",
@@ -189,9 +299,26 @@
    ],
    "people": [
     "JoAnn Workman",
-    "Richard Schweiker"
+    "Richard Schweiker",
+    "Arthur Bruhn",
+    "A. Sherman Christensen",
+    "Stewart L. Udall",
+    "Vonda McKinney",
+    "Dale Haralson",
+    "Bruce S. Jenkins",
+    "Arthur Tamplin",
+    "Joseph L. Lyon",
+    "William Johnson",
+    "Carl J. Johnson",
+    "Harold Beck",
+    "Harold Knapp",
+    "Isaac Nelson"
    ],
-   "summary": "A federal trial in Salt Lake City weighs whether fallout from Nevada bomb tests caused cancers among downwind residents."
+   "summary": "A federal trial in Salt Lake City weighs whether fallout from Nevada bomb tests caused cancers among downwind residents.",
+   "mentions": [
+    "Harry S. Truman",
+    "Orrin G. Hatch"
+   ]
   },
   {
    "title": "Mystery at Rocky Flats",
@@ -206,7 +333,12 @@
     "Science, Medicine & Environment",
     "Labor & Business"
    ],
-   "people": [],
+   "people": [
+    "Kae Gabel",
+    "H. Conway Gandy",
+    "Bruce DeBoskey",
+    "James Elliot, Jr."
+   ],
    "summary": "A lawsuit over a Rocky Flats worker's fatal brain tumor raises charges that evidence of radiation exposure was destroyed or withheld."
   },
   {
@@ -243,7 +375,11 @@
    "people": [
     "Ronald Reagan"
    ],
-   "summary": "Kaplan argues that Reagan's costly anti-ballistic missile plans are unlikely to work and threaten an important arms control treaty."
+   "summary": "Kaplan argues that Reagan's costly anti-ballistic missile plans are unlikely to work and threaten an important arms control treaty.",
+   "mentions": [
+    "Richard Nixon",
+    "Leonid Brezhnev"
+   ]
   },
   {
    "title": "England Swings to Unilateralism?",
@@ -260,7 +396,10 @@
    ],
    "people": [
     "Margaret Thatcher",
-    "Michael Foot"
+    "Michael Foot",
+    "Winston Churchill",
+    "John Baker",
+    "Joan Lestor"
    ],
    "summary": "Britain's Labor Party and a Church of England working group move toward supporting unilateral nuclear disarmament."
   },
@@ -276,7 +415,11 @@
     "Protest & Civil Disobedience",
     "Nuclear Weapons & Delivery Systems"
    ],
-   "people": [],
+   "people": [
+    "Charles Pittman",
+    "James Scott",
+    "Alan Clark"
+   ],
    "summary": "After a bombing at a Toronto cruise missile guidance factory, peace activists respond to suspicions about their movement."
   },
   {
@@ -290,7 +433,11 @@
     "Protest & Civil Disobedience",
     "Women & Peace"
    ],
-   "people": [],
+   "people": [
+    "Bernard Rogers",
+    "Walter Lini",
+    "William Bodde, Jr."
+   ],
    "summary": "Brief items cover a West German citizens' initiative and women at Greenham Common vowing to stay despite evictions."
   },
   {
@@ -309,9 +456,19 @@
    "people": [
     "John Rees",
     "John Barron",
-    "Ronald Reagan"
+    "Ronald Reagan",
+    "Michael Myerson",
+    "Terry Provance",
+    "Betty Bumpers",
+    "Larry McDonald",
+    "Stephen Rosenfeld",
+    "Jeremiah Denton"
    ],
-   "summary": "Friedman traces claims of Soviet manipulation of the freeze movement through Reader's Digest to the President."
+   "summary": "Friedman traces claims of Soviet manipulation of the freeze movement through Reader's Digest to the President.",
+   "mentions": [
+    "Joseph McCarthy",
+    "Dale Bumpers"
+   ]
   },
   {
    "title": "Atomic Music",
@@ -327,9 +484,29 @@
     "Nuclear War & Its Effects"
    ],
    "people": [
-    "Fred Kirby"
+    "Fred Kirby",
+    "Vern Partlow",
+    "Hawkshaw Hawkins",
+    "Lee V. McCullum",
+    "Barney Kessel",
+    "Pete Johnson",
+    "Maylon Clark",
+    "Brunon Kryger",
+    "Slim Galliard",
+    "Jackie Doll",
+    "Roy Acuff",
+    "Bill Haley",
+    "Bobby Bradford",
+    "Sonny Russell",
+    "Skip Stanley",
+    "Bob Dylan",
+    "Judy Collins"
    ],
-   "summary": "Wolfe recalls the country, gospel and pop songs of the late 1940s and 1950s that responded to the atomic bomb."
+   "summary": "Wolfe recalls the country, gospel and pop songs of the late 1940s and 1950s that responded to the atomic bomb.",
+   "mentions": [
+    "Harry S. Truman",
+    "Alben W. Barkley"
+   ]
   },
   {
    "title": "Forcing the MAD \"Show\" Off the Road",
@@ -364,9 +541,13 @@
    ],
    "people": [
     "Judy Irving",
-    "Ruth Landy"
+    "Ruth Landy",
+    "Chris Beaver"
    ],
-   "summary": "Review of a documentary showing how nuclear weapons production has already harmed the citizens it was meant to protect."
+   "summary": "Review of a documentary showing how nuclear weapons production has already harmed the citizens it was meant to protect.",
+   "mentions": [
+    "Patricia Schroeder"
+   ]
   },
   {
    "title": "Resources",
@@ -381,7 +562,26 @@
     "Science, Medicine & Environment"
    ],
    "people": [
-    "Alva Myrdal"
+    "Alva Myrdal",
+    "Robert Scheer",
+    "Jim Wallis",
+    "Harvey Wasserman",
+    "Norman Solomon",
+    "Robert Alvarez",
+    "Eleanor Waters",
+    "Daniel Ford",
+    "Henry Kendall",
+    "Steven Nadis",
+    "Sheila Tobias",
+    "Peter Goudinoff",
+    "Stefan Leader",
+    "Shelah Leader",
+    "Robert Jay Lifton",
+    "Thomas H. Saffer",
+    "Orville E. Kelly",
+    "Michael Uhl",
+    "Tod Ensign",
+    "Tony Hendra"
    ],
    "summary": "Notes on new books about disarmament and atomic veterans, plus an excerpt from a parody booklet."
   },
@@ -397,7 +597,73 @@
     "Grassroots Activism"
    ],
    "people": [],
-   "summary": "Late November and December events and continuing programs, listed by state."
+   "summary": "Late November and December events and continuing programs, listed by state.",
+   "mentions": [
+    "Julian Bond",
+    "Helen Caldicott",
+    "Colleen Dewhurst",
+    "John Kenneth Galbraith",
+    "Edward Kennedy",
+    "Paul Warnke",
+    "Gene LaRocque",
+    "Raymond Hunthausen",
+    "David Cortright",
+    "Dorothy Douglas",
+    "Tony Randall",
+    "Jill Clayburgh",
+    "Charlie Kraybill",
+    "Jim Vetter",
+    "Thomas Kean",
+    "Jean Wood",
+    "Diana Roose",
+    "Thomas Merton",
+    "Bob Fulton",
+    "Mike Jendrzejezyk",
+    "Pam Solo",
+    "Justin Schwartz",
+    "Lewis Thomas",
+    "Leslie Hudak",
+    "Dick Gregory",
+    "Georg Solti",
+    "Ronald Nelson",
+    "Alan Wolfe",
+    "Carl McCall",
+    "Daniel Mou",
+    "Malham Wakin",
+    "Mary Hey",
+    "Leslie Lawson",
+    "John Petry",
+    "Ira Shorr",
+    "Randall Forsberg",
+    "Jonathan Bingham",
+    "Abbie Hoffman",
+    "Michio Kaku",
+    "Keith Runnoe",
+    "David Brower",
+    "Noam Chomsky",
+    "Daniel Ellsberg",
+    "Nora Hallet",
+    "Roger Molander",
+    "Bill Wickersham",
+    "Charlie Murphy",
+    "Jamie Sieber",
+    "Judith Dambowic",
+    "Ursula LeGuinn",
+    "William Stafford",
+    "Gene Hoffman",
+    "Joe Doss",
+    "Jim Beatman",
+    "Theodore Sawyer",
+    "Edward Markey",
+    "John Wilson",
+    "Seymour Melman",
+    "Robin Madrid",
+    "Bob Brister",
+    "Dick Clark",
+    "Doug Collins",
+    "David Gold",
+    "Judy Rittenhouse"
+   ]
   }
  ],
  "masthead": [

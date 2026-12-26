@@ -17,7 +17,12 @@
     "Nuclear Freeze"
    ],
    "people": [],
-   "summary": "Publisher and editor recall the magazine's 1982 origins in the freeze surge and assess the movement's limited gains since."
+   "summary": "Publisher and editor recall the magazine's 1982 origins in the freeze surge and assess the movement's limited gains since.",
+   "mentions": [
+    "Ted Kennedy",
+    "Ed Markey",
+    "Katherine Magraw"
+   ]
   },
   {
    "title": "Letters",
@@ -31,9 +36,15 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Michael Shuman"
+    "Michael Shuman",
+    "Max M. Wolfe",
+    "Robert Dubroff",
+    "J. Erik Christensen"
    ],
-   "summary": "Readers correct a New Zealand error, object to labels on Amerika critics and dispute presidential authority over foreign policy."
+   "summary": "Readers correct a New Zealand error, object to labels on Amerika critics and dispute presidential authority over foreign policy.",
+   "mentions": [
+    "David Lange"
+   ]
   },
   {
    "title": "Coffin to Head SANE/FREEZE",
@@ -65,7 +76,10 @@
     "Europe",
     "Peace Movement Strategy"
    ],
-   "people": [],
+   "people": [
+    "E.P. Thompson",
+    "Robert Borosage"
+   ],
    "summary": "European disarmament activists meet in Coventry with cautious optimism to debate Euromissile talks and Soviet new thinking."
   },
   {
@@ -84,7 +98,8 @@
    "people": [
     "Sam Nunn",
     "Les Aspin",
-    "David Riley"
+    "David Riley",
+    "Carl Levin"
    ],
    "summary": "Congress fights the Reagan administration's attempt to reinterpret or abandon the ABM Treaty for Star Wars."
   },
@@ -100,7 +115,11 @@
     "Soviet Union & East-West Relations",
     "Grassroots Activism"
    ],
-   "people": [],
+   "people": [
+    "Allan Affeldt",
+    "Igor Filin",
+    "Allan Mukhamedov"
+   ],
    "summary": "Hundreds of Americans and Soviets walk together from Leningrad to Moscow to promote nuclear disarmament."
   },
   {
@@ -115,8 +134,27 @@
     "Congress & Lobbying",
     "Peace Movement Strategy"
    ],
-   "people": [],
-   "summary": "Anti-nuclear lobbyists have gained ground in the House, helping shift the political climate, but the Senate remains closed."
+   "people": [
+    "Doug Waller",
+    "Caspar Weinberger",
+    "Charles Montfort",
+    "Jerry Hartz",
+    "Marty Russo"
+   ],
+   "summary": "Anti-nuclear lobbyists have gained ground in the House, helping shift the political climate, but the Senate remains closed.",
+   "mentions": [
+    "Ronald Reagan",
+    "George McGovern",
+    "John Culver",
+    "Frank Church",
+    "Jimmy Carter",
+    "Sam Nunn",
+    "John Stennis",
+    "Robert Byrd",
+    "Les Aspin",
+    "Jim Wright",
+    "David Bonior"
+   ]
   },
   {
    "title": "Strategic Realignment",
@@ -131,8 +169,21 @@
     "Missile Deployment in Europe",
     "Arms Control & Treaties"
    ],
-   "people": [],
-   "summary": "Eliminating intermediate-range missiles would push NATO to shift forces and partners and reshape European military politics."
+   "people": [
+    "Mikhail Gorbachev",
+    "Helmut Kohl",
+    "André Giraud",
+    "Charles Hernu",
+    "Manfred Worner",
+    "Robin Cook",
+    "Alfred Mechtersheimer",
+    "Erhard Eppler"
+   ],
+   "summary": "Eliminating intermediate-range missiles would push NATO to shift forces and partners and reshape European military politics.",
+   "mentions": [
+    "Bernard Rogers",
+    "Mathias Rust"
+   ]
   },
   {
    "title": "Pumping for Peace",
@@ -149,9 +200,20 @@
    ],
    "people": [
     "Marilyn Wilson",
-    "Jerry Wilson"
+    "Jerry Wilson",
+    "Linda Moss"
    ],
-   "summary": "The makers of Soloflex exercise equipment team with the Oregon Peace Institute to launch a satellite peace television channel."
+   "summary": "The makers of Soloflex exercise equipment team with the Oregon Peace Institute to launch a satellite peace television channel.",
+   "mentions": [
+    "Ted Turner",
+    "Kathy Schneider",
+    "Ian Thiermann",
+    "Vivienne Verdon-Roe",
+    "Jimmy Swaggart",
+    "Jackie Gerling",
+    "Ho Chi Minh",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "The 5 Percent Solution",
@@ -166,8 +228,29 @@
     "Missile Deployment in Europe",
     "Peace Movement Strategy"
    ],
-   "people": [],
-   "summary": "An explanation of the proposed INF treaty and the peace movement's options for responding to it."
+   "people": [
+    "Matthew Bunn",
+    "Eugene Rostow",
+    "Mark Harrison",
+    "Mikhail Gorbachev",
+    "Dan Quayle",
+    "Jane Wales",
+    "Max Green",
+    "Margaret Graham",
+    "Fay Kelle",
+    "Elizabeth Fairchild",
+    "John Isaacs",
+    "Doug Waller",
+    "Len Ackland",
+    "Pam Solo",
+    "Paul Boyer"
+   ],
+   "summary": "An explanation of the proposed INF treaty and the peace movement's options for responding to it.",
+   "mentions": [
+    "Ronald Reagan",
+    "David Lewis",
+    "William Proxmire"
+   ]
   },
   {
    "title": "Forging Peace",
@@ -181,8 +264,21 @@
     "Central America",
     "Military Intervention & War"
    ],
-   "people": [],
-   "summary": "PACCA applies alternative security ideas to offer a diplomatic alternative to militarism in Central America and the Caribbean."
+   "people": [
+    "Robert Stark",
+    "Richard Fagen",
+    "Ronald Reagan"
+   ],
+   "summary": "PACCA applies alternative security ideas to offer a diplomatic alternative to militarism in Central America and the Caribbean.",
+   "mentions": [
+    "Jerry Sanders",
+    "Oscar Arias",
+    "Jesse Jackson",
+    "Michael Dukakis",
+    "Bruce Babbitt",
+    "Paul Simon",
+    "Henry Kissinger"
+   ]
   },
   {
    "title": "Alternative Futures: Is There Public Support for a Change in U.S.-Soviet Relations?",
@@ -196,8 +292,18 @@
     "Soviet Union & East-West Relations",
     "Elections & Politics"
    ],
-   "people": [],
-   "summary": "Two organizations plan to test whether ordinary Americans will back a fundamentally different relationship with the Soviet Union."
+   "people": [
+    "Tony Wagner",
+    "Richard Smoke",
+    "Robert Kingston",
+    "Jan Kalicki",
+    "Thomas Graham"
+   ],
+   "summary": "Two organizations plan to test whether ordinary Americans will back a fundamentally different relationship with the Soviet Union.",
+   "mentions": [
+    "V.O. Key",
+    "Daniel Yankelovich"
+   ]
   },
   {
    "title": "Congress and the Freeze",
@@ -214,7 +320,12 @@
    "people": [
     "Douglas Waller"
    ],
-   "summary": "A review of a congressional aide's insider account of the freeze campaign on Capitol Hill."
+   "summary": "A review of a congressional aide's insider account of the freeze campaign on Capitol Hill.",
+   "mentions": [
+    "Charlie Sheen",
+    "Edward Markey",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Short Book Reviews",
@@ -232,9 +343,18 @@
    ],
    "people": [
     "Terry Hermsen",
-    "Olof Palme"
+    "Olof Palme",
+    "Young Il Choi",
+    "John Sullivan",
+    "Roberta Foss",
+    "Cora Weiss"
    ],
-   "summary": "Brief notices cover peace teaching guides, works on Korea and a memorial lecture on disarmament and development."
+   "summary": "Brief notices cover peace teaching guides, works on Korea and a memorial lecture on disarmament and development.",
+   "mentions": [
+    "Oliver Tambo",
+    "William Sloane Coffin",
+    "Allan Boesak"
+   ]
   },
   {
    "title": "Network: Organization News and Comment",
@@ -248,9 +368,45 @@
    ],
    "people": [
     "Sara Murphy",
-    "Anne Edgerton"
+    "Anne Edgerton",
+    "Robert Arneson",
+    "Mark Mack",
+    "Cathy Simon",
+    "Barbara Stauffacher Solomon",
+    "Allan Temko",
+    "Bill Hickey",
+    "Mike Lee",
+    "Jack Busby",
+    "Jon Cosner",
+    "Jill Lawrence",
+    "Michael Reardon",
+    "Walt Chamber",
+    "Philip Hodgin",
+    "Timothy Hickman",
+    "Paul Mankins",
+    "Christos Saccopoulos",
+    "Ellen Spears",
+    "Mary Ward",
+    "Arlene Victor",
+    "Tim Turner",
+    "Roberta Snow"
    ],
-   "summary": "Peace groups report on a satirical bomb shelter contest, a test ban caravan, lobbying visits and local activists."
+   "summary": "Peace groups report on a satirical bomb shelter contest, a test ban caravan, lobbying visits and local activists.",
+   "mentions": [
+    "Wyche Fowler",
+    "Sam Nunn",
+    "Pat Swindall",
+    "Ed Jenkins",
+    "Bill Bradley",
+    "Frank Lautenberg",
+    "Donald Riegle",
+    "Carl Levin",
+    "Betty Bumpers",
+    "Dale Bumpers",
+    "Oliver North",
+    "Ronald Reagan",
+    "Randy Forsberg"
+   ]
   },
   {
    "title": "Calendar",
@@ -262,8 +418,28 @@
     "Grassroots Activism",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
-   "summary": "Events around the country from September to early November."
+   "people": [
+    "Roger Wilkins"
+   ],
+   "summary": "Events around the country from September to early November.",
+   "mentions": [
+    "Ben Linder",
+    "Kevin Bean",
+    "Jim Olson",
+    "Jim Muldoon",
+    "Ted Turner",
+    "Phil Donahue",
+    "Vladimir Posner",
+    "Fred Sai",
+    "Chico Mendes",
+    "Alexander Cockburn",
+    "Joshua Cohen",
+    "Millie Thayer",
+    "William Sloane Coffin",
+    "Cora Weiss",
+    "Judy Freiworth",
+    "Ruth Bairett"
+   ]
   },
   {
    "title": "Summit III: Six Leading Versions",
@@ -279,9 +455,24 @@
    ],
    "people": [
     "Ronald Reagan",
-    "Mikhail Gorbachev"
+    "Mikhail Gorbachev",
+    "James McCartney",
+    "Martin Schram",
+    "Hedrick Smith",
+    "Jack Nelson"
    ],
-   "summary": "Hypothetical front-page leads for an INF signing show how journalists' framing shapes the meaning of summit news."
+   "summary": "Hypothetical front-page leads for an INF signing show how journalists' framing shapes the meaning of summit news.",
+   "mentions": [
+    "Jimmy Carter",
+    "Leonid Brezhnev",
+    "Jesse Helms",
+    "Dan Rather",
+    "Joshua L. Abrams",
+    "Ronnie Dugger",
+    "Lee Feinstein",
+    "David M. Rubin",
+    "Jacqueline Simon"
+   ]
   },
   {
    "title": "Summit 1985: Washington Set the Tone",
@@ -296,9 +487,31 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Peter Jennings"
+    "Peter Jennings",
+    "Ronald Reagan",
+    "Mikhail Gorbachev",
+    "Bill Moyers",
+    "David Brinkley",
+    "Dan Rather",
+    "Walter Rodgers",
+    "Caspar Weinberger",
+    "Marvin Kalb",
+    "Patrick Buchanan"
    ],
-   "summary": "An analysis of television coverage of the Geneva summit, including how American networks portrayed Soviet journalists."
+   "summary": "An analysis of television coverage of the Geneva summit, including how American networks portrayed Soviet journalists.",
+   "mentions": [
+    "Richard Nixon",
+    "Gerald Ford",
+    "Jimmy Carter",
+    "Harry Truman",
+    "Joseph Stalin",
+    "Nikita Khrushchev",
+    "John F. Kennedy",
+    "Leonid Brezhnev",
+    "Henry Kissinger",
+    "Jesse Jackson",
+    "Vladimir Posner"
+   ]
   },
   {
    "title": "The Soviet Rubber Fleet Sails the Pacific",
@@ -313,8 +526,17 @@
     "Asia & Pacific",
     "Soviet Union & East-West Relations"
    ],
-   "people": [],
-   "summary": "News reports on the size of the Soviet Pacific Fleet vary widely and often go unverified."
+   "people": [
+    "Barbara Crossette",
+    "John Cushman",
+    "Clyde Haberman",
+    "Bernard Trainor"
+   ],
+   "summary": "News reports on the size of the Soviet Pacific Fleet vary widely and often go unverified.",
+   "mentions": [
+    "Chiang Kai-shek",
+    "A.J. Liebling"
+   ]
   },
   {
    "title": "London Letter: Covering Labor's Campaign: Defense Issues Bomb",
@@ -330,9 +552,17 @@
     "Elections & Politics"
    ],
    "people": [
-    "Neil Kinnock"
+    "Neil Kinnock",
+    "Margaret Thatcher",
+    "David Frost",
+    "Peter Hitchens",
+    "David Owen",
+    "Norman Tebbit"
    ],
-   "summary": "British newspaper and television coverage undercut Labour's non-nuclear defense platform in the 1987 election."
+   "summary": "British newspaper and television coverage undercut Labour's non-nuclear defense platform in the 1987 election.",
+   "mentions": [
+    "Rupert Murdoch"
+   ]
   },
   {
    "title": "People Returns From Russia Unscathed",
@@ -346,8 +576,21 @@
     "Press & Television",
     "Soviet Union & East-West Relations"
    ],
-   "people": [],
-   "summary": "People Weekly's all-Soviet special issue stirred some controversy and drew average sales."
+   "people": [
+    "Stas Namin",
+    "Ludmila Senchina",
+    "Galina Fedyanina",
+    "Hedrick Smith",
+    "Jim Donoghue",
+    "Montgomery Brower"
+   ],
+   "summary": "People Weekly's all-Soviet special issue stirred some controversy and drew average sales.",
+   "mentions": [
+    "Mark David Chapman",
+    "John Lennon",
+    "Tom Brokaw",
+    "Harry Hamlin"
+   ]
   },
   {
    "title": "Deadline Letters",
@@ -361,9 +604,17 @@
    ],
    "people": [
     "Gar Alperovitz",
-    "Samuel Rachlin"
+    "Samuel Rachlin",
+    "Ronnie Dugger",
+    "Marshall I. Goldman",
+    "Ann Marie Cunningham"
    ],
-   "summary": "Readers discuss the history of the atomic bombings and Danish correspondent Samuel Rachlin's visa refusals."
+   "summary": "Readers discuss the history of the atomic bombings and Danish correspondent Samuel Rachlin's visa refusals.",
+   "mentions": [
+    "Greg Mitchell",
+    "Harry Truman",
+    "Joseph Stalin"
+   ]
   }
  ],
  "masthead": [

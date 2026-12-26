@@ -15,9 +15,20 @@
    ],
    "people": [
     "Ed Glennon",
-    "David Cortright"
+    "David Cortright",
+    "Gordon C. Bennett",
+    "Geoffrey Shaskow",
+    "Richard Foy",
+    "Mollie Siegel",
+    "Sebia Hawkins"
    ],
-   "summary": "Readers discuss arms control versus disarmament language, movement focus, candid coverage of peace leaders and Soviet compliance."
+   "summary": "Readers discuss arms control versus disarmament language, movement focus, candid coverage of peace leaders and Soviet compliance.",
+   "mentions": [
+    "Meg Gage",
+    "Catherine Girrier",
+    "George Perkovich",
+    "William A. Gamson"
+   ]
   },
   {
    "title": "Shooting in the Dark",
@@ -33,9 +44,17 @@
    ],
    "people": [
     "Robert Sims",
-    "John Kerry"
+    "John Kerry",
+    "Douglas Waller",
+    "James T. Bruce",
+    "James Abrahamson",
+    "David Rigby"
    ],
-   "summary": "An American Physical Society panel casts serious doubt on the feasibility of Star Wars laser and particle beam weapons."
+   "summary": "An American Physical Society panel casts serious doubt on the feasibility of Star Wars laser and particle beam weapons.",
+   "mentions": [
+    "William Proxmire",
+    "J. Bennett Johnston"
+   ]
   },
   {
    "title": "Nuclear Classroom",
@@ -52,7 +71,8 @@
    "people": [
     "Celina Samuels",
     "Eric Chivian",
-    "Roberta Snow"
+    "Roberta Snow",
+    "Rheua Stakely"
    ],
    "summary": "A high school student organizes a New England conference where teenagers discuss growing up with the nuclear threat."
   },
@@ -68,9 +88,14 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "Kenneth Adelman"
+    "Kenneth Adelman",
+    "Paul VanDeCarr"
    ],
-   "summary": "The arms control agency director tells students the United States rejects a Soviet proposal because of who would get credit."
+   "summary": "The arms control agency director tells students the United States rejects a Soviet proposal because of who would get credit.",
+   "mentions": [
+    "George Shultz",
+    "Nancy Reagan"
+   ]
   },
   {
    "title": "Strategy for 1988 Elections",
@@ -99,7 +124,9 @@
     "Labor & Business",
     "Star Wars & Missile Defense"
    ],
-   "people": [],
+   "people": [
+    "Sharon Denny"
+   ],
    "summary": "Prospects for arms reductions depress defense stocks, though contractor profits remain high and California dominates Star Wars research money."
   },
   {
@@ -134,9 +161,19 @@
     "Missile Deployment in Europe"
    ],
    "people": [
-    "Ronald Reagan"
+    "Ronald Reagan",
+    "Les Aspin",
+    "Mark Harrison",
+    "John Isaacs",
+    "David Cohen",
+    "Fay Kelle"
    ],
-   "summary": "Ratifying a treaty on medium-range missiles may require Reagan to rely on support from peace and arms control advocates."
+   "summary": "Ratifying a treaty on medium-range missiles may require Reagan to rely on support from peace and arms control advocates.",
+   "mentions": [
+    "Jesse Helms",
+    "Jack Kemp",
+    "Robert Dole"
+   ]
   },
   {
    "title": "The Ultimate Threat to the Environment?",
@@ -151,9 +188,23 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "David Brower"
+    "David Brower",
+    "David Lewis",
+    "Jan Beyea",
+    "Chad Dobson",
+    "Shira Flax",
+    "Anne H. Ehrlich",
+    "Robert Alvarez",
+    "Larry Shook",
+    "Frances Hart",
+    "Steve Rauh"
    ],
-   "summary": "As Sierra Club members vote on funding antinuclear work, environmentalists debate how far to join disarmament campaigns."
+   "summary": "As Sierra Club members vote on funding antinuclear work, environmentalists debate how far to join disarmament campaigns.",
+   "mentions": [
+    "Jimmy Carter",
+    "Scott Matheson",
+    "Robert Packwood"
+   ]
   },
   {
    "title": "A Passion for Facts",
@@ -168,9 +219,22 @@
     "Women & Peace"
    ],
    "people": [
-    "Vivienne Verdon-Roe"
+    "Vivienne Verdon-Roe",
+    "Eric Thiermann",
+    "Ian Thiermann",
+    "Jan Thiermann",
+    "John Mack",
+    "Gregory Peck"
    ],
-   "summary": "Vivienne Verdon-Roe went from Freeze volunteer with no film experience to Academy Award-winning documentary maker in five years."
+   "summary": "Vivienne Verdon-Roe went from Freeze volunteer with no film experience to Academy Award-winning documentary maker in five years.",
+   "mentions": [
+    "Steven Spielberg",
+    "Mike Wallace",
+    "Barbara Walters",
+    "Studs Terkel",
+    "Helen Bonham Carter",
+    "Bette Davis"
+   ]
   },
   {
    "title": "Women's Work",
@@ -187,9 +251,42 @@
    "people": [
     "Patricia Schroeder",
     "Nina Solarz",
-    "Leslie Cagan"
+    "Leslie Cagan",
+    "Pam Solo",
+    "Anne Cahn",
+    "Mim Kelber",
+    "Susan Carroll",
+    "Roberta Garner",
+    "Celinda Lake",
+    "Barbara Bardes",
+    "Polly Mann",
+    "Diane Aronson",
+    "Linda Smith",
+    "Ethel Taylor",
+    "Ynestra King",
+    "Chris Wing",
+    "Melanie McAlister",
+    "Cynthia Enloe",
+    "Jane Midgley",
+    "Karen Mulhauser"
    ],
-   "summary": "Women's peace organizations challenge their exclusion from military and foreign policy decisions and debate their distinct role."
+   "summary": "Women's peace organizations challenge their exclusion from military and foreign policy decisions and debate their distinct role.",
+   "mentions": [
+    "Golda Meir",
+    "Donald Regan",
+    "Paul Laxalt",
+    "Nancy Reagan",
+    "Ronald Reagan",
+    "Jeane Kirkpatrick",
+    "Bella Abzug",
+    "Brock Adams",
+    "Timothy Wirth",
+    "Wyche Fowler",
+    "Helen Caldicott",
+    "Betty Bumpers",
+    "Dale Bumpers",
+    "Joan Kroc"
+   ]
   },
   {
    "title": "Designing for Peace",
@@ -204,7 +301,14 @@
     "Nuclear War & Its Effects"
    ],
    "people": [
-    "Yusaku Kamekura"
+    "Yusaku Kamekura",
+    "Charles Michael Helmken",
+    "Akira Yokoyama",
+    "McRay Magleby",
+    "Seymour Chwast",
+    "Fujio Mizutani",
+    "Tom Geismar",
+    "James Thorpe"
    ],
    "summary": "Japan's leading graphic designer discusses what makes a peace poster work and the Hiroshima Appeals campaign."
   },
@@ -221,8 +325,25 @@
     "Press & Television",
     "Star Wars & Missile Defense"
    ],
-   "people": [],
-   "summary": "A sociologist argues the movement must contest official language and frames, warning against surrendering terms like Star Wars."
+   "people": [
+    "Paul Chilton",
+    "Paul Boyer",
+    "William S. Parsons",
+    "David Bradley",
+    "Andrew Cockburn",
+    "David Halberstam",
+    "Gaye Tuchman",
+    "James Wertsch",
+    "Mark Sommer",
+    "Sandy Gottlieb"
+   ],
+   "summary": "A sociologist argues the movement must contest official language and frames, warning against surrendering terms like Star Wars.",
+   "mentions": [
+    "Ronald Reagan",
+    "Walter Mondale",
+    "Walter Cronkite",
+    "Rene Dubos"
+   ]
   },
   {
    "title": "Going Nuclear",
@@ -238,7 +359,10 @@
    "people": [
     "Leonard Spector"
    ],
-   "summary": "A review of Leonard Spector's survey of countries seeking nuclear weapons and the weakness of superpower curbs."
+   "summary": "A review of Leonard Spector's survey of countries seeking nuclear weapons and the weakness of superpower curbs.",
+   "mentions": [
+    "A.Q. Khan"
+   ]
   },
   {
    "title": "Short Book Reviews",
@@ -255,9 +379,13 @@
    ],
    "people": [
     "Ronald Powaski",
-    "Morton Halperin"
+    "Morton Halperin",
+    "Peter Bollen"
    ],
-   "summary": "Brief reviews cover March to Armageddon, Nuclear Fallacy and Nuclear Voices."
+   "summary": "Brief reviews cover March to Armageddon, Nuclear Fallacy and Nuclear Voices.",
+   "mentions": [
+    "Omar Bradley"
+   ]
   },
   {
    "title": "Network: Organization News and Comment",
@@ -272,9 +400,33 @@
    ],
    "people": [
     "Eleanor Milroy",
-    "Dee Rowland"
+    "Dee Rowland",
+    "Jackie Goldberg",
+    "Diane Watson",
+    "Frances Nuyen",
+    "Ed Begley Jr.",
+    "Steven Koblik",
+    "Pat Allen",
+    "Ira Shorr",
+    "Bob Brammer",
+    "Kevin O'Connell",
+    "Patricia Bass",
+    "Kim Urbain",
+    "Abby Herget",
+    "Lorraine Granado"
    ],
-   "summary": "Peace groups report on contra aid lobbying, 1988 election work, nurses, a Utah Peace Links activist and more."
+   "summary": "Peace groups report on contra aid lobbying, 1988 election work, nurses, a Utah Peace Links activist and more.",
+   "mentions": [
+    "Ed Muskie",
+    "Jimmy Carter",
+    "Gary Hart",
+    "Erwin Bender",
+    "Olof Palme",
+    "Betty Bumpers",
+    "Ronald Reagan",
+    "Orrin Hatch",
+    "Jake Garn"
+   ]
   },
   {
    "title": "Calendar",
@@ -285,8 +437,20 @@
    "topics": [
     "Grassroots Activism"
    ],
-   "people": [],
-   "summary": "Selected actions, lectures and workshops for July, August and early September."
+   "people": [
+    "Milton Karr",
+    "Gary Dewalt",
+    "Raymond G. Hunthausen",
+    "Judith Craig",
+    "Molly Rush",
+    "Chet Meyers"
+   ],
+   "summary": "Selected actions, lectures and workshops for July, August and early September.",
+   "mentions": [
+    "Peter Dougherty",
+    "Mandy Carter",
+    "Martin Luther King Jr."
+   ]
   },
   {
    "title": "ABC's Walter Rodgers: Maverick in Moscow",
@@ -301,9 +465,25 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Walter Rodgers"
+    "Walter Rodgers",
+    "George Shultz",
+    "Wyatt Andrews",
+    "Sandy Gilmour",
+    "Charles Redman",
+    "Josef Begun",
+    "Vladimir Feltsman",
+    "Tom Fenton",
+    "Frank Bourgholtzer"
    ],
-   "summary": "ABC's Moscow correspondent stands apart from network rivals with sharper, more skeptical and feature-rich reporting."
+   "summary": "ABC's Moscow correspondent stands apart from network rivals with sharper, more skeptical and feature-rich reporting.",
+   "mentions": [
+    "Boris Pasternak",
+    "Jim Wright",
+    "Sam Donaldson",
+    "Mikhail Gorbachev",
+    "Peter Jennings",
+    "Franz Kafka"
+   ]
   },
   {
    "title": "Medium-Range Missiles and the Media: Roundup on Press Coverage of INF",
@@ -318,9 +498,20 @@
    ],
    "people": [
     "John Steinbruner",
-    "Frederick Kroesen"
+    "Frederick Kroesen",
+    "Edward Luttwak",
+    "Patricia Schroeder",
+    "Paul Warnke",
+    "Randall Forsberg",
+    "Chalmers Hardenbergh"
    ],
-   "summary": "Military, academic and political figures assess what the press misses in covering the Euromissile negotiations."
+   "summary": "Military, academic and political figures assess what the press misses in covering the Euromissile negotiations.",
+   "mentions": [
+    "Henry Kissinger",
+    "Richard Nixon",
+    "Brent Scowcroft",
+    "Kenneth Adelman"
+   ]
   },
   {
    "title": "Samuel Rachlin's Russia: Reporting from the Bottom Up",
@@ -335,9 +526,22 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Samuel Rachlin"
+    "Samuel Rachlin",
+    "Garrick Utley",
+    "Joe DeCola",
+    "Jonathan Sanders",
+    "Marvin Kalb",
+    "Peter Jennings",
+    "Richard Threlkeld",
+    "John Boyer",
+    "Geoff Stephens"
    ],
-   "summary": "A Danish correspondent's intimate portraits of ordinary Soviet life draw interest from American networks."
+   "summary": "A Danish correspondent's intimate portraits of ordinary Soviet life draw interest from American networks.",
+   "mentions": [
+    "Mike Wallace",
+    "Vladimir Vysotsky",
+    "Leonid Brezhnev"
+   ]
   },
   {
    "title": "Is Defense Reporting a Martial Art?",
@@ -352,7 +556,16 @@
    ],
    "people": [
     "Bernard Trainor",
-    "Max Frankel"
+    "Max Frankel",
+    "Nicholas Horrock",
+    "David Evans",
+    "Harry G. Summers",
+    "Henry Mohr",
+    "Glenn Martin",
+    "Craig Whitney",
+    "Dan Balz",
+    "Benjamin F. Schemmer",
+    "Michael Gordon"
    ],
    "summary": "The New York Times and Chicago Tribune have hired retired military officers as reporters, raising questions of independence."
   },
@@ -369,9 +582,35 @@
     "Nuclear War & Its Effects"
    ],
    "people": [
-    "Harry Truman"
+    "Harry Truman",
+    "Gar Alperovitz",
+    "Barton J. Bernstein",
+    "Robert L. Messer",
+    "Bernard E. Trainor",
+    "George Perkovich",
+    "John Sanbonmatsu",
+    "Bob Bender",
+    "Robert S. McNamara"
    ],
-   "summary": "Journalists rarely question the claim that atomic bombing saved huge numbers of American lives, despite contrary documentary evidence."
+   "summary": "Journalists rarely question the claim that atomic bombing saved huge numbers of American lives, despite contrary documentary evidence.",
+   "mentions": [
+    "Arjun Makhijani",
+    "John Kelly",
+    "Rufus E. Miles Jr.",
+    "George Will",
+    "Ted Koppel",
+    "Douglas MacArthur",
+    "Dwight D. Eisenhower",
+    "Chester Nimitz",
+    "Curtis LeMay",
+    "Hap Arnold",
+    "William Leahy",
+    "Omar Bradley",
+    "George Marshall",
+    "Henry Stimson",
+    "Joseph Stalin",
+    "Walter Rodgers"
+   ]
   }
  ],
  "masthead": [

@@ -14,8 +14,32 @@
     "Soviet Union & East-West Relations",
     "Peace Movement Strategy"
    ],
-   "people": [],
-   "summary": "SANE/FREEZE leaders and other readers argue over George Perkovich's article on human rights and the Soviet Peace Committee."
+   "people": [
+    "William Sloane Coffin",
+    "Elizabeth Campbell-Ellioti",
+    "David Cortright",
+    "Timothy Kehi",
+    "Deanna McCook",
+    "Brigid Shea",
+    "Jessica Tidman",
+    "Randy Wilson Coffin",
+    "Timothy Wapato",
+    "Cora Weiss",
+    "Jerome S. Rauch",
+    "Dan Galpern",
+    "Bob McGlynn",
+    "Karen Sherman",
+    "Paul F. Milner",
+    "David Keppel",
+    "George Perkovich",
+    "Bernard Lown"
+   ],
+   "summary": "SANE/FREEZE leaders and other readers argue over George Perkovich's article on human rights and the Soviet Peace Committee.",
+   "mentions": [
+    "Mikhail Gorbachev",
+    "Ronald Reagan",
+    "Ben Linder"
+   ]
   },
   {
    "title": "War-Tax Resisters",
@@ -31,9 +55,18 @@
     "Religion & Faith"
    ],
    "people": [
-    "Carolyn Stevens"
+    "Carolyn Stevens",
+    "Web Chamberlain",
+    "Frank Keith",
+    "Steve Tracy"
    ],
-   "summary": "Thousands of Americans withhold income or telephone taxes to protest military spending, while a peace tax fund bill languishes."
+   "summary": "Thousands of Americans withhold income or telephone taxes to protest military spending, while a peace tax fund bill languishes.",
+   "mentions": [
+    "Henry David Thoreau",
+    "Lowell Weicker",
+    "Mark Hatfield",
+    "Paul Simon"
+   ]
   },
   {
    "title": "Blips",
@@ -46,8 +79,15 @@
     "Nuclear Testing",
     "Grassroots Activism"
    ],
-   "people": [],
-   "summary": "Brief items on test site protests, tax day actions, a European peace movement meeting, SANE/FREEZE's new director and a military-free phone service."
+   "people": [
+    "Michael Brown",
+    "George Nick Carter Jr."
+   ],
+   "summary": "Brief items on test site protests, tax day actions, a European peace movement meeting, SANE/FREEZE's new director and a military-free phone service.",
+   "mentions": [
+    "Wim Bartels",
+    "Mary Kaldor"
+   ]
   },
   {
    "title": "Protest in India",
@@ -62,8 +102,14 @@
     "Proliferation",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
-   "summary": "Villagers in Orissa have blocked a proposed missile testing range for three years, facing blockades and arrests."
+   "people": [
+    "Sasadhai Pradhan",
+    "V.S. Arunachalam"
+   ],
+   "summary": "Villagers in Orissa have blocked a proposed missile testing range for three years, facing blockades and arrests.",
+   "mentions": [
+    "Rajiv Gandhi"
+   ]
   },
   {
    "title": "Four Key Bushmen",
@@ -80,9 +126,20 @@
    ],
    "people": [
     "James Baker",
-    "George Bush"
+    "George Bush",
+    "Max Kampelman",
+    "George Shultz",
+    "Brent Scowcroft",
+    "John Tower",
+    "James A. Watkins"
    ],
-   "summary": "A look at four Cabinet officials whose views will shape the new administration's nuclear weapons and arms control policy."
+   "summary": "A look at four Cabinet officials whose views will shape the new administration's nuclear weapons and arms control policy.",
+   "mentions": [
+    "Caspar Weinberger",
+    "Robert McNamara",
+    "Ronald Reagan",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Fear of Frying",
@@ -98,9 +155,31 @@
     "Science, Medicine & Environment"
    ],
    "people": [
-    "Richard Gabriel"
+    "Richard Gabriel",
+    "Edward C. Meyer",
+    "John Woodmansee",
+    "Carl Bernard",
+    "Eugene Lynch",
+    "S.L.A. Marshall",
+    "H.P. Rant",
+    "David Marlowe",
+    "Reuven Gal",
+    "John Pickett",
+    "Robert Young"
    ],
-   "summary": "Army planners study how to keep frightened or irradiated soldiers fighting on a future nuclear battlefield."
+   "summary": "Army planners study how to keep frightened or irradiated soldiers fighting on a future nuclear battlefield.",
+   "mentions": [
+    "Matthew Ridgeway",
+    "Curtis LeMay",
+    "Hyman Rickover",
+    "John Foster Dulles",
+    "Anwar Sadat",
+    "Ulysses S. Grant",
+    "John Wayne",
+    "Plutarch",
+    "Ronald Reagan",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Time for Deep Cuts",
@@ -116,7 +195,11 @@
     "Peace Movement Strategy"
    ],
    "people": [],
-   "summary": "Council for a Livable World outlines arms reduction goals it will pursue with Congress and the new administration."
+   "summary": "Council for a Livable World outlines arms reduction goals it will pursue with Congress and the new administration.",
+   "mentions": [
+    "Ronald Reagan",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "You Can't Eat Bombs",
@@ -132,7 +215,10 @@
     "Military Budget & Economy"
    ],
    "people": [],
-   "summary": "Physicians for Social Responsibility plans a domestic speakers program linking national security to weapons-plant hazards and neglected social needs."
+   "summary": "Physicians for Social Responsibility plans a domestic speakers program linking national security to weapons-plant hazards and neglected social needs.",
+   "mentions": [
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "She Who Defines, Wins",
@@ -147,7 +233,13 @@
     "Peace Movement Strategy"
    ],
    "people": [],
-   "summary": "Women's Action for Nuclear Disarmament plans to redefine national security, including through a new simulation game."
+   "summary": "Women's Action for Nuclear Disarmament plans to redefine national security, including through a new simulation game.",
+   "mentions": [
+    "Mikhail Gorbachev",
+    "George Bush",
+    "Richard D. Duke",
+    "Susan Clark"
+   ]
   },
   {
    "title": "To Finish START",
@@ -180,7 +272,11 @@
     "Grassroots Activism"
    ],
    "people": [],
-   "summary": "American Peace Test plans April direct action in Nevada and continued nonviolent resistance to weapons testing."
+   "summary": "American Peace Test plans April direct action in Nevada and continued nonviolent resistance to weapons testing.",
+   "mentions": [
+    "Mikhail Gorbachev",
+    "E.P. Thompson"
+   ]
   },
   {
    "title": "Grassroots Mandate",
@@ -212,7 +308,10 @@
     "Military Intervention & War"
    ],
    "people": [],
-   "summary": "The War Resisters League plans campaigns on war toys, tax resistance, Third World wars, draft counter-recruitment and nonviolence training."
+   "summary": "The War Resisters League plans campaigns on war toys, tax resistance, Third World wars, draft counter-recruitment and nonviolence training.",
+   "mentions": [
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Building a Movement",
@@ -246,7 +345,12 @@
     "Arms Control & Treaties"
    ],
    "people": [],
-   "summary": "Greenpeace will push for a comprehensive test ban and continue its campaign against nuclear weapons at sea."
+   "summary": "Greenpeace will push for a comprehensive test ban and continue its campaign against nuclear weapons at sea.",
+   "mentions": [
+    "Ronald Reagan",
+    "Mikhail Gorbachev",
+    "George Bush"
+   ]
   },
   {
    "title": "New Nukes Is Bad Nukes",
@@ -263,7 +367,9 @@
    ],
    "people": [
     "Mikhail Gorbachev",
-    "Margaret Thatcher"
+    "Margaret Thatcher",
+    "Eduard Shevardnadze",
+    "Luc Deliens"
    ],
    "summary": "Gorbachev's arms initiatives strengthen Western European opposition to NATO's planned modernization of short-range nuclear weapons."
   },
@@ -296,7 +402,10 @@
     "Science, Medicine & Environment"
    ],
    "people": [],
-   "summary": "The Natural Resources Defense Council targets weapons production hazards and continues joint verification work with Soviet scientists."
+   "summary": "The Natural Resources Defense Council targets weapons production hazards and continues joint verification work with Soviet scientists.",
+   "mentions": [
+    "John Herrington"
+   ]
   },
   {
    "title": "The Chemical Weapons Crisis: A Debate Denied",
@@ -312,9 +421,44 @@
     "Military Intervention & War"
    ],
    "people": [
-    "Ronald Reagan"
+    "Ronald Reagan",
+    "Rush Limbaugh",
+    "Muammar al-Qaddafi",
+    "David Brinkley",
+    "David B. Ottaway",
+    "George P. Shultz",
+    "Jeane J. Kirkpatrick",
+    "Frank Carlucci",
+    "Christopher Hanson",
+    "Michael Bunn",
+    "Gordon Burck",
+    "Robert Cooke",
+    "Tom Brokaw",
+    "Julie Johnson",
+    "Gary Thatcher",
+    "Timothy Aeppel",
+    "Peter Grier",
+    "George D. Moffett III",
+    "Gene Randall",
+    "R. Jeffrey Smith",
+    "Robin Wright",
+    "Gene LaRocque",
+    "R. W. Apple Jr.",
+    "Russell Baker",
+    "Jonathan C. Randall",
+    "James M. Markham",
+    "W. Seth Carus"
    ],
-   "summary": "Coverage of the Libya chemical weapons confrontation largely missed Washington's own record and yielded only half a debate."
+   "summary": "Coverage of the Libya chemical weapons confrontation largely missed Washington's own record and yielded only half a debate.",
+   "mentions": [
+    "Morton Downey Jr.",
+    "George Bush",
+    "Andrew Tyndall",
+    "Constance Cummings",
+    "Chris Dorman",
+    "Perez de Cuellar",
+    "John F. Kennedy"
+   ]
   },
   {
    "title": "Guide to the U.S. Moscow Press Corps",
@@ -326,8 +470,56 @@
     "Press & Television",
     "Soviet Union & East-West Relations"
    ],
-   "people": [],
-   "summary": "A who's who of American news correspondents in Moscow, with their assignments, training and career histories."
+   "people": [
+    "Rick Inderfurth",
+    "Jim Laurie",
+    "John-Thor Dahlburg",
+    "Andrew Katell",
+    "Ann Imse",
+    "Mark Porubcansky",
+    "Mike Putzel",
+    "Scott Shane",
+    "Peter Galuszka",
+    "Barry Petersen",
+    "Jan Chorlton",
+    "Vincent Schodolski",
+    "Paul Quinn-Judge",
+    "Sophia Quinn-Judge",
+    "Steven Hurst",
+    "Elaine Carey",
+    "Michael Parks",
+    "Martin Sixsmith",
+    "Ann Cooper",
+    "Bob Abernathy",
+    "Albert Axebank",
+    "Francis X. Clines",
+    "Esther Fein",
+    "Bill Keller",
+    "Alison Mitchell",
+    "Carroll Bogert",
+    "Fred Coleman",
+    "Steve Goldstein",
+    "Ann Blackman",
+    "Paul Hofheinz",
+    "John Kohan",
+    "John Iams",
+    "Charles Mitchell",
+    "Gerald Nadler",
+    "Roman Rollnick",
+    "Jeff Trimble",
+    "Andre de Nesnera",
+    "Peter Gumbel",
+    "Michael Dobbs",
+    "David Remnick"
+   ],
+   "summary": "A who's who of American news correspondents in Moscow, with their assignments, training and career histories.",
+   "mentions": [
+    "Walter Rodgers",
+    "Rose Brady",
+    "Sandy Gilmour",
+    "Philip Taubman",
+    "Felicity Barringer"
+   ]
   },
   {
    "title": "The Bipartisanship Boomlet",
@@ -342,9 +534,32 @@
     "Elections & Politics"
    ],
    "people": [
-    "Ted Koppel"
+    "Ted Koppel",
+    "Walter Lippmann",
+    "Dean Acheson",
+    "George Will",
+    "Theodore Roosevelt",
+    "George Bush",
+    "George P. Shultz",
+    "Robert MacNeil",
+    "Jim Lehrer",
+    "Andrew Kopkind",
+    "Jonathan Alter",
+    "Henry Kissinger",
+    "William Buckley",
+    "Robert McNamara",
+    "Carl Sagan",
+    "Brent Scowcroft",
+    "Elie Wiesel"
    ],
-   "summary": "Journalists covering government too often succumb to the urge to run it, embracing bipartisanship in foreign policy."
+   "summary": "Journalists covering government too often succumb to the urge to run it, embracing bipartisanship in foreign policy.",
+   "mentions": [
+    "Arthur Vandenberg",
+    "Arthur Kroc",
+    "James Reston",
+    "Charles Dickens",
+    "Harry Truman"
+   ]
   },
   {
    "title": "Games Peaceniks Play",
@@ -359,9 +574,17 @@
     "Film, Music, Art & Literature"
    ],
    "people": [
-    "Michelle Alexander"
+    "Michelle Alexander",
+    "Buckminster Fuller",
+    "Ralph Anspach"
    ],
-   "summary": "New cooperative board and computer games teach children and adults negotiation and peacemaking skills."
+   "summary": "New cooperative board and computer games teach children and adults negotiation and peacemaking skills.",
+   "mentions": [
+    "Andrei Gromyko",
+    "Rajiv Gandhi",
+    "Ronald Reagan",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "How \"They\" See \"Us\"",
@@ -377,7 +600,20 @@
     "Grassroots Activism",
     "Soviet Union & East-West Relations"
    ],
-   "people": [],
+   "people": [
+    "Brian Willson",
+    "B. Bruce-Briggs",
+    "Dale Smith",
+    "James H. Toner",
+    "John R. Galvin",
+    "Patrick Buchanan",
+    "David Linn",
+    "John W. Vessey Jr.",
+    "David C. Jones",
+    "Michael C. McMullin",
+    "Milton H. Mater",
+    "Jean Mater"
+   ],
    "summary": "Military writings often portray peace activists as crusaders, criminals, crazies or instruments of Moscow."
   },
   {
@@ -389,7 +625,11 @@
    "topics": [
     "Press & Television"
    ],
-   "people": [],
+   "people": [
+    "Robert Schaeffer",
+    "Seymour Chwast",
+    "Bryan Leister"
+   ],
    "summary": "The magazine bids farewell to senior editor Robert Schaeffer and reports three design awards for its covers."
   },
   {
@@ -408,9 +648,22 @@
     "Film, Music, Art & Literature"
    ],
    "people": [
-    "Melissa Everett"
+    "Melissa Everett",
+    "Philip M. Boffey",
+    "William J. Broad",
+    "Leslie H. Gelb",
+    "Charles Mohr",
+    "Holcomb B. Noble",
+    "Rosalyn Will",
+    "Paul Kennedy",
+    "Max Kampelman",
+    "Suzanne Massie",
+    "Charles Nesson"
    ],
-   "summary": "Reviews of works on military spending and cities, Star Wars, defense-industry defectors, ethical shopping and a public opinion video."
+   "summary": "Reviews of works on military spending and cities, Star Wars, defense-industry defectors, ethical shopping and a public opinion video.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Calendar",
@@ -424,7 +677,21 @@
     "Grassroots Activism"
    ],
    "people": [],
-   "summary": "Selected actions, lectures and workshops for March and April."
+   "summary": "Selected actions, lectures and workshops for March and April.",
+   "mentions": [
+    "Lawrence Korb",
+    "Joseph Rotblat",
+    "Theodore Taylor",
+    "Lucy Edmondson",
+    "Bruce Cockburn",
+    "Benjamin Spock",
+    "Karen Harris",
+    "John Kenneth Galbraith",
+    "LeeAnn Schray",
+    "Sanford Gottleib",
+    "Patrick Esmonde-White",
+    "Christopher Toussaint"
+   ]
   }
  ],
  "masthead": [

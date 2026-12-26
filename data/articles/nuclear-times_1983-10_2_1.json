@@ -15,9 +15,25 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "Pete Seeger"
+    "Pete Seeger",
+    "Rachael Perkins",
+    "Louis Kanter",
+    "Walter B. Smalley",
+    "David Eldredge",
+    "H. Edward Price, Jr.",
+    "Howard J. Friedman",
+    "John Rees"
    ],
-   "summary": "Readers discuss Soviet peace activity, Jerry Falwell, government secrecy, peace songs and whether civil disobedience or electoral work matters more."
+   "summary": "Readers discuss Soviet peace activity, Jerry Falwell, government secrecy, peace songs and whether civil disobedience or electoral work matters more.",
+   "mentions": [
+    "Robert Friedman",
+    "Jerry Falwell",
+    "Anthony Ramirez",
+    "Norman Solomon",
+    "Ada Sanchez",
+    "Randy Kehler",
+    "John Barron"
+   ]
   },
   {
    "title": "Inside The Looking Glass",
@@ -29,7 +45,11 @@
     "Nuclear Weapons & Delivery Systems",
     "Nuclear War & Its Effects"
    ],
-   "people": [],
+   "people": [
+    "Jane Fonda",
+    "Bill Prochnau",
+    "Susan Lyne"
+   ],
    "summary": "The Strategic Air Command's airborne command post, meant to direct a nuclear war, provides a starting point for a new project."
   },
   {
@@ -58,8 +78,17 @@
     "Nuclear Weapons & Delivery Systems",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
-   "summary": "Activists in Seattle plan a citywide boycott of General Electric consumer products over its weapons work."
+   "people": [
+    "Jack Straw",
+    "Mario Cuomo",
+    "Richard Wagner",
+    "Betsy Weiss",
+    "Carl Lundborg"
+   ],
+   "summary": "Activists in Seattle plan a citywide boycott of General Electric consumer products over its weapons work.",
+   "mentions": [
+    "Anatoly Karpov"
+   ]
   },
   {
    "title": "Is There A Woman In The House?",
@@ -73,9 +102,24 @@
     "Science, Medicine & Environment"
    ],
    "people": [
-    "Helen Caldicott"
+    "Helen Caldicott",
+    "Gary Lapid",
+    "Robert Del Tredici",
+    "Al Hamburg",
+    "Robert Swan",
+    "Steve McKinney",
+    "David Longhurst"
    ],
-   "summary": "Bay Area activists object that a physicians' antinuclear conference lists only one woman among its many speakers."
+   "summary": "Bay Area activists object that a physicians' antinuclear conference lists only one woman among its many speakers.",
+   "mentions": [
+    "Alva Myrdal",
+    "Barbara Tuchman",
+    "Shirley Chisholm",
+    "Jim Ryun",
+    "JoJo White",
+    "Rick Sanford",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "The FBI Story",
@@ -89,7 +133,9 @@
    ],
    "people": [
     "Greg Mitchell",
-    "Victor Navasky"
+    "Victor Navasky",
+    "Ron Rollins",
+    "Paul M. Gulielmetti"
    ],
    "summary": "An FBI agent's unusual request to meet the magazine's editor raises questions."
   },
@@ -122,9 +168,20 @@
     "Congress & Lobbying"
    ],
    "people": [
-    "Jane Midgley"
+    "Jane Midgley",
+    "Mike Jendrzejczyk",
+    "Ronald Dellums",
+    "April Moore",
+    "Leslie Cagan",
+    "E.P. Thompson",
+    "Lynne Jones",
+    "Pam Solo"
    ],
-   "summary": "Activists plan nationwide protests and lobbying for delay as cruise and Pershing 2 deployment nears."
+   "summary": "Activists plan nationwide protests and lobbying for delay as cruise and Pershing 2 deployment nears.",
+   "mentions": [
+    "Ronald Reagan",
+    "Karl Carstens"
+   ]
   },
   {
    "title": "\"Swinging\" Southern California: Alliance Makes House Calls",
@@ -140,9 +197,21 @@
     "Missile Deployment in Europe"
    ],
    "people": [
-    "Mel Levine"
+    "Mel Levine",
+    "Fred Ross",
+    "Ellie Cohen",
+    "Glenn Anderson",
+    "Steve Gibson",
+    "Julia Doughty",
+    "Mary Sullivan",
+    "Don Tait"
    ],
-   "summary": "Grass-roots house meetings and constituent lobbying by the Alliance for Survival help move a freshman congressman on Euromissiles."
+   "summary": "Grass-roots house meetings and constituent lobbying by the Alliance for Survival help move a freshman congressman on Euromissiles.",
+   "mentions": [
+    "Cesar Chavez",
+    "Saul Alinsky",
+    "Diane Feinstein"
+   ]
   },
   {
    "title": "Movement Politics: Central America Spurs Debate",
@@ -157,7 +226,18 @@
     "Peace Movement Strategy",
     "Military Intervention & War"
    ],
-   "people": [],
+   "people": [
+    "Sidney Lens",
+    "Charlie Kraybill",
+    "Karin Fierke",
+    "Theo Brown",
+    "Duane Shank",
+    "Richard Healey",
+    "George Sommaripa",
+    "Gretchen Eick",
+    "John Isaacs",
+    "Ronald Reagan"
+   ],
    "summary": "Activists disagree over whether antinuclear groups should also take on U.S. intervention in Nicaragua and Central America."
   },
   {
@@ -173,7 +253,9 @@
    ],
    "people": [
     "Eugene Carroll",
-    "Alfonse D'Amato"
+    "Alfonse D'Amato",
+    "Joseph Addabbo",
+    "Paul Murphy"
    ],
    "summary": "Plans to base a nuclear-capable Navy fleet on Staten Island draw political cheers for jobs and local opposition."
   },
@@ -190,8 +272,14 @@
     "Peace Movement Strategy",
     "Congress & Lobbying"
    ],
-   "people": [],
-   "summary": "After the large August 27 march, its new coalition weighs how to stay together and turn momentum toward Congress."
+   "people": [
+    "Donna Brazile"
+   ],
+   "summary": "After the large August 27 march, its new coalition weighs how to stay together and turn momentum toward Congress.",
+   "mentions": [
+    "Martin Luther King Jr.",
+    "Ronald Dellums"
+   ]
   },
   {
    "title": "Scandinavian Women Get Peace Moving",
@@ -206,8 +294,15 @@
     "Europe",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
-   "summary": "Women in Scandinavia organize protest activities for peace that reach American supporters."
+   "people": [
+    "Torill Eide",
+    "Eva Nordland",
+    "Satu Hassi"
+   ],
+   "summary": "Women in Scandinavia organize protest activities for peace that reach American supporters.",
+   "mentions": [
+    "Mercedes Gregory"
+   ]
   },
   {
    "title": "Bring Back The Moratorium",
@@ -225,7 +320,15 @@
    "people": [
     "Daniel Ellsberg"
    ],
-   "summary": "Ellsberg urges holding the October demonstrations on a workday, modeled on the 1969 Vietnam Moratorium."
+   "summary": "Ellsberg urges holding the October demonstrations on a workday, modeled on the 1969 Vietnam Moratorium.",
+   "mentions": [
+    "Richard Nixon",
+    "H.R. Haldeman",
+    "Seymour Hersh",
+    "Henry Kissinger",
+    "Roger Morris",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Missing In Action",
@@ -239,8 +342,13 @@
     "Nuclear Weapons & Delivery Systems",
     "Missile Deployment in Europe"
    ],
-   "people": [],
-   "summary": "The Pershing 2 and cruise missiles have serious technical problems, including guidance systems that may not work as advertised."
+   "people": [
+    "Caspar Weinberger"
+   ],
+   "summary": "The Pershing 2 and cruise missiles have serious technical problems, including guidance systems that may not work as advertised.",
+   "mentions": [
+    "Merrill Skolnik"
+   ]
   },
   {
    "title": "Like Caldicott In A Can",
@@ -256,9 +364,15 @@
     "Nuclear War & Its Effects"
    ],
    "people": [
-    "Barry M. Casper"
+    "Barry M. Casper",
+    "John Dowling",
+    "Karen Sayer"
    ],
-   "summary": "A new column of organizing advice describes a recording of BBs that vividly conveys the size of nuclear arsenals."
+   "summary": "A new column of organizing advice describes a recording of BBs that vividly conveys the size of nuclear arsenals.",
+   "mentions": [
+    "Ron Santoni",
+    "Helen Caldicott"
+   ]
   },
   {
    "title": "The Rise In Fall: Europe's Autumn Of Dissent",
@@ -292,7 +406,10 @@
    "people": [
     "Eva Quistorp"
    ],
-   "summary": "A West German organizer discusses this fall's demonstrations, police pressure, East German activists and links with the American freeze."
+   "summary": "A West German organizer discusses this fall's demonstrations, police pressure, East German activists and links with the American freeze.",
+   "mentions": [
+    "Paul Warnke"
+   ]
   },
   {
    "title": "Teaching The Unthinkable",
@@ -309,9 +426,16 @@
    "people": [
     "Ronnie Sydney",
     "Ronald Reagan",
-    "Albert Shanker"
+    "Albert Shanker",
+    "Bruce Feiderstein",
+    "Roberta Snow",
+    "Shelley Berman"
    ],
-   "summary": "A look inside a classroom using a disputed nuclear war curriculum shows students questioning and engaging rather than being indoctrinated."
+   "summary": "A look inside a classroom using a disputed nuclear war curriculum shows students questioning and engaging rather than being indoctrinated.",
+   "mentions": [
+    "Lewis Todd",
+    "Merle Curtis"
+   ]
   },
   {
    "title": "High School Activists: STOP Fighting In Schools",
@@ -327,9 +451,26 @@
    ],
    "people": [
     "Jim Antal",
-    "John Bonifaz"
+    "John Bonifaz",
+    "Rebecca Plaut",
+    "Cindy Shannon",
+    "Michael Stanek",
+    "Christopher Austill",
+    "Wally Burnstein",
+    "Vali Rajah",
+    "Dominique David",
+    "Warren Goldstein",
+    "Steve Hegarty",
+    "Dick Mayo-Smith",
+    "Carrie Sauter",
+    "Jon Klavens",
+    "Andrea Ayvazian"
    ],
-   "summary": "A student-and-adult organization helps teenagers organize against nuclear war while debating how cautious to be."
+   "summary": "A student-and-adult organization helps teenagers organize against nuclear war while debating how cautious to be.",
+   "mentions": [
+    "Dean Hammer",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Teachers Tested: Colleges On The Right Course?",
@@ -344,7 +485,19 @@
     "Nuclear War & Its Effects"
    ],
    "people": [
-    "Natalie Goldring"
+    "Natalie Goldring",
+    "Daniel Ellsberg",
+    "Seymour Melman",
+    "Randall Forsberg",
+    "Coit Blacker",
+    "Stephen Klineberg",
+    "Robert Elias",
+    "Jeff Leifer",
+    "George Perkovich",
+    "Aron Bernstein",
+    "Peter Stein",
+    "William Durch",
+    "Sanford Gottlieb"
    ],
    "summary": "Colleges rapidly add nuclear war courses, raising questions about balance, team teaching and who gets to study the subject."
   },
@@ -361,8 +514,19 @@
     "Youth, Students & Schools",
     "Nuclear War & Its Effects"
    ],
-   "people": [],
-   "summary": "Three new films record children's reactions to the nuclear threat in very different ways."
+   "people": [
+    "Vivienne Verdon-Roe",
+    "Ian Thiermann",
+    "Eric Thiermann",
+    "Robert Jay Lifton",
+    "John E. Mack",
+    "Elizabeth Swados",
+    "John Canemaker"
+   ],
+   "summary": "Three new films record children's reactions to the nuclear threat in very different ways.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "SAVE Our Future",
@@ -379,9 +543,14 @@
    ],
    "people": [
     "Ariela Gross",
-    "Martin Hamburger"
+    "Martin Hamburger",
+    "Steve Baldwin",
+    "Rod Hastie"
    ],
-   "summary": "Students launch a voter registration drive for 1984, while conservative groups organize to counter the freeze on campus."
+   "summary": "Students launch a voter registration drive for 1984, while conservative groups organize to counter the freeze on campus.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Instituting Peace Studies",
@@ -413,7 +582,58 @@
     "Missile Deployment in Europe"
    ],
    "people": [],
-   "summary": "Listings of freeze walks, Euromissile demonstrations, education week events and conferences across the country for October."
+   "summary": "Listings of freeze walks, Euromissile demonstrations, education week events and conferences across the country for October.",
+   "mentions": [
+    "Erik Erikson",
+    "Helen Caldicott",
+    "McGeorge Bundy",
+    "Seymour Hersh",
+    "Pat Hinds",
+    "Joseph Lowery",
+    "Joan Chittister",
+    "Sargent Shriver",
+    "Louis Stokes",
+    "Beverly Quist",
+    "Robert Cleland",
+    "Daniel Berrigan",
+    "Roddy O'Neill Cleary",
+    "David Dellinger",
+    "Joseph Nechvatal",
+    "Kathleen Gilroy",
+    "William Sloane Coffin",
+    "Irma Kochenthal",
+    "Leslie B. Forrest",
+    "W. Averell Harriman",
+    "Noam Chomsky",
+    "Jules Feiffer",
+    "James Foster",
+    "Timothy McDonald",
+    "Michael Klare",
+    "Jerry Starr",
+    "John Kenneth Galbraith",
+    "Jerome Frank",
+    "Jessye Norman",
+    "George F. Kennan",
+    "Paul Newman",
+    "Zubin Mehta",
+    "Daniel Barenboim",
+    "Itzhak Perlman",
+    "Colleen Dewhurst",
+    "Robert Schauss",
+    "Peter Wells",
+    "Roger Coffey",
+    "Philip Berrigan",
+    "Janet Gordon",
+    "Ted Weiss",
+    "Linus Pauling",
+    "Judy Freiwirth",
+    "Jack Geiger",
+    "Carl Sagan",
+    "Paul Ehrlich",
+    "Chaplin B. Barnes",
+    "Zbigniew Brzezinski",
+    "Charles Percy"
+   ]
   },
   {
    "title": "Resources",
@@ -429,7 +649,15 @@
     "Youth, Students & Schools"
    ],
    "people": [],
-   "summary": "Packets, organizations and books on Euromissiles, despair work and materials by, for and about children."
+   "summary": "Packets, organizations and books on Euromissiles, despair work and materials by, for and about children.",
+   "mentions": [
+    "Alva Myrdal",
+    "Joanna Rogers Macy",
+    "John W. Gofman",
+    "Gayle Peterson",
+    "Ying Kelley",
+    "Marc Ian Barasch"
+   ]
   }
  ],
  "masthead": [

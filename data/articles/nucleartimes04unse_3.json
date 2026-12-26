@@ -14,8 +14,26 @@
     "Star Wars & Missile Defense",
     "Grassroots Activism"
    ],
-   "people": [],
-   "summary": "Readers write on the Nuclear Train, Chicago's nuclear free zone, budget work, a Massachusetts primary and priorities against Star Wars."
+   "people": [
+    "Jack Cohen-Joppa",
+    "Ron Freund",
+    "Gene Carroll",
+    "John P. Demeter",
+    "Mel King",
+    "Carla Johnston",
+    "Joe Kennedy",
+    "Rosy Nimroody",
+    "Richard Mark",
+    "Dai Circe",
+    "W. Gorka"
+   ],
+   "summary": "Readers write on the Nuclear Train, Chicago's nuclear free zone, budget work, a Massachusetts primary and priorities against Star Wars.",
+   "mentions": [
+    "Tom Gallagher",
+    "Jerome Grossman",
+    "Thomas Powers",
+    "Robert Del Tredici"
+   ]
   },
   {
    "title": "Give Them Shelter",
@@ -28,7 +46,8 @@
     "Nuclear War & Its Effects"
    ],
    "people": [
-    "Russell Clanahan"
+    "Russell Clanahan",
+    "Donald DeVito"
    ],
    "summary": "A FEMA civil defense proposal would build radiation-proof emergency centers to protect state and local officials, not the public."
   },
@@ -45,7 +64,8 @@
    ],
    "people": [
     "Adrian DeWind",
-    "Evgeny Velikhov"
+    "Evgeny Velikhov",
+    "Eugene Golovko"
    ],
    "summary": "The Natural Resources Defense Council and Soviet scientists agree to set up test-monitoring seismic stations in both countries."
   },
@@ -63,7 +83,15 @@
     "Howard Morland",
     "Marshall Brickman"
    ],
-   "summary": "Howard Morland discusses the film The Manhattan Project, whose homemade bomb was patterned on his model, with its director."
+   "summary": "Howard Morland discusses the film The Manhattan Project, whose homemade bomb was patterned on his model, with its director.",
+   "mentions": [
+    "John Lithgow",
+    "Kris Kristofferson",
+    "Mariel Hemingway",
+    "Brandon Stoddard",
+    "Ben Stein",
+    "Steven Symms"
+   ]
   },
   {
    "title": "Methodist Bishops Take A Stand On Nuclear Policy",
@@ -121,8 +149,22 @@
     "Film, Music, Art & Literature",
     "Nuclear War & Its Effects"
    ],
-   "people": [],
-   "summary": "David Corn weighs how hard fiction writers find the nuclear threat, reviewing recent novels including Hiroshima Joe."
+   "people": [
+    "Jonathan Schell",
+    "Robert Scheer",
+    "Tim O'Brien",
+    "Vikram Seth",
+    "A.G. Mojtabai",
+    "Martin Cruz Smith",
+    "Mary Lee Grisanti",
+    "Martin Booth",
+    "Russell Hoban"
+   ],
+   "summary": "David Corn weighs how hard fiction writers find the nuclear threat, reviewing recent novels including Hiroshima Joe.",
+   "mentions": [
+    "J. Robert Oppenheimer",
+    "Andrei Sakharov"
+   ]
   },
   {
    "title": "Administration Spills SALT",
@@ -138,9 +180,24 @@
    ],
    "people": [
     "Paul Warnke",
-    "Richard Perle"
+    "Richard Perle",
+    "Gerard Smith",
+    "Robert McNamara",
+    "Richard Lugar",
+    "Joseph Biden",
+    "William Cohen",
+    "Norm Dicks",
+    "Martin Hamburger",
+    "Ronald Reagan"
    ],
-   "summary": "Congress moves to force continued observance of SALT II limits after Reagan declares the United States no longer bound."
+   "summary": "Congress moves to force continued observance of SALT II limits after Reagan declares the United States no longer bound.",
+   "mentions": [
+    "Patrick Buchanan",
+    "Dale Bumpers",
+    "Patrick Leahy",
+    "John Chafee",
+    "John Heinz"
+   ]
   },
   {
    "title": "SANE/Freeze Unity Talks",
@@ -155,9 +212,13 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "Nick Carter"
+    "Nick Carter",
+    "David Cortright"
    ],
-   "summary": "A commission of SANE and Freeze Campaign leaders studies how the two organizations might unite."
+   "summary": "A commission of SANE and Freeze Campaign leaders studies how the two organizations might unite.",
+   "mentions": [
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Non-PAC Election Work: Is Taking Issues Enough?",
@@ -173,9 +234,21 @@
    ],
    "people": [
     "Joe Sternlieb",
-    "Chip Reynolds"
+    "Chip Reynolds",
+    "Norris Frederick",
+    "Jerry Hartz",
+    "Karen Mulhauser",
+    "Frank Clemente",
+    "Mary Jo Kaplan",
+    "Ann Krumboltz",
+    "Ed Markey",
+    "Bob Edgar"
    ],
-   "summary": "Peace groups pair electoral PACs with nonpartisan voter registration, training and issue work to build a base officeholders must heed."
+   "summary": "Peace groups pair electoral PACs with nonpartisan voter registration, training and issue work to build a base officeholders must heed.",
+   "mentions": [
+    "Pat Schroeder",
+    "Tom Downey"
+   ]
   },
   {
    "title": "Legacy Of Chernobyl: Inside Nuclear America",
@@ -189,8 +262,16 @@
     "Nuclear Power",
     "Nuclear Weapons & Delivery Systems"
    ],
-   "people": [],
-   "summary": "Introduces the cover package by tracing antinuclear concern from the Lucky Dragon fishermen to Chernobyl."
+   "people": [
+    "Aikichi Kuboyama",
+    "Ralph Lapp",
+    "Adlai Stevenson"
+   ],
+   "summary": "Introduces the cover package by tracing antinuclear concern from the Lucky Dragon fishermen to Chernobyl.",
+   "mentions": [
+    "Edward Teller",
+    "Dwight Eisenhower"
+   ]
   },
   {
    "title": "Linking The Unthinkable?",
@@ -207,9 +288,16 @@
    "people": [
     "Diane Aronson",
     "Michael Ferber",
-    "Howard Ris"
+    "Howard Ris",
+    "Jerry Hartz",
+    "Raoul Rosenberg",
+    "David Albright",
+    "Joshua Gordon"
    ],
-   "summary": "Chernobyl prompts new talk of joining the anti-weapons and anti-power movements, but most activists doubt close cooperation."
+   "summary": "Chernobyl prompts new talk of joining the anti-weapons and anti-power movements, but most activists doubt close cooperation.",
+   "mentions": [
+    "Helen Caldicott"
+   ]
   },
   {
    "title": "DOE Reactors",
@@ -223,8 +311,17 @@
     "Weapons Production & Waste",
     "Nuclear Power"
    ],
-   "people": [],
-   "summary": "Aging Energy Department plutonium reactors in Washington and South Carolina lack reinforced containment and escape outside regulation."
+   "people": [
+    "Frances Hart",
+    "Peter Bergel",
+    "Thomas Cochran",
+    "Fred Christensen"
+   ],
+   "summary": "Aging Energy Department plutonium reactors in Washington and South Carolina lack reinforced containment and escape outside regulation.",
+   "mentions": [
+    "Thomas Hartnett",
+    "Ernest Hollings"
+   ]
   },
   {
    "title": "Sudden Burst Of Energy",
@@ -239,7 +336,14 @@
     "Congress & Lobbying"
    ],
    "people": [
-    "Lando Zech"
+    "Lando Zech",
+    "Victor Gilinsky",
+    "James Asselstine",
+    "Joseph Hendrie",
+    "David Albright",
+    "Gerard C. Smith",
+    "Edward Markey",
+    "Richard Wagner"
    ],
    "summary": "The nuclear industry plans a comeback through licensing changes and liability limits, which the safe energy movement is fighting."
   },
@@ -256,7 +360,14 @@
     "Science, Medicine & Environment"
    ],
    "people": [
-    "Tom Bailie"
+    "Tom Bailie",
+    "William Hoover",
+    "Arjun Makhijani",
+    "Fred Christensen",
+    "Ron Wyden",
+    "A.T. Peaslee",
+    "Marilyn Lloyd",
+    "Janet Gordon"
    ],
    "summary": "Secrecy, contamination and safety failures plague the Energy Department's weapons plants, angering neighbors such as Hanford downwinders."
   },
@@ -287,8 +398,26 @@
     "Star Wars & Missile Defense",
     "Congress & Lobbying"
    ],
-   "people": [],
-   "summary": "Opposition to Star Wars gains from a senators' letter and a committee vote to cut funding, though a full fight remains."
+   "people": [
+    "Robert Herman",
+    "Kathleen Hancock",
+    "Thomas Moore"
+   ],
+   "summary": "Opposition to Star Wars gains from a senators' letter and a committee vote to cut funding, though a full fight remains.",
+   "mentions": [
+    "Douglas Waller",
+    "James Bruce",
+    "Douglas Cook",
+    "William Proxmire",
+    "J. Bennett Johnston, Jr.",
+    "Lawton Chiles",
+    "John Chafee",
+    "Dale Bumpers",
+    "Lloyd Bentsen",
+    "Daniel J. Evans",
+    "Russell B. Long",
+    "Orrin Hatch"
+   ]
   },
   {
    "title": "The Psychology Of Threats",
@@ -305,9 +434,19 @@
    ],
    "people": [
     "William Kincade",
-    "Morton Halperin"
+    "Morton Halperin",
+    "Susan Subak"
    ],
-   "summary": "Two analysts debate whether psychology can explain how deterrence and nuclear threats actually work between nations."
+   "summary": "Two analysts debate whether psychology can explain how deterrence and nuclear threats actually work between nations.",
+   "mentions": [
+    "Stephen M. Sonnenberg",
+    "Richard Perle",
+    "John Foster Dulles",
+    "Paul Nitze",
+    "Nikita Khrushchev",
+    "John F. Kennedy",
+    "Caspar Weinberger"
+   ]
   },
   {
    "title": "Breaking The Ice",
@@ -320,7 +459,12 @@
     "Congress & Lobbying"
    ],
    "people": [
-    "Timothy Wirth"
+    "Timothy Wirth",
+    "Robert Jay Lifton",
+    "Jack Geiger",
+    "Charles Strozier",
+    "Hayward Alker",
+    "Herbert Lin"
    ],
    "summary": "Frustrated by thin Pentagon reports, Representative Wirth proposes more nuclear winter research and a presidential commission."
   },
@@ -338,9 +482,40 @@
    ],
    "people": [
     "W.H. Ferry",
-    "Robert Borosage"
+    "Robert Borosage",
+    "George Rathjens",
+    "Mark Sommer",
+    "Gar Alperovitz",
+    "Noam Chomsky",
+    "Eleanor LeCain",
+    "Charles Derber",
+    "Pam Solo",
+    "Daniel Deudney",
+    "Michael Intriligator",
+    "Roman Kolkowicz",
+    "Albert Carnesale"
    ],
-   "summary": "ExPro gathers academics and activists to design a comprehensive peace system as an alternative to current security policy."
+   "summary": "ExPro gathers academics and activists to design a comprehensive peace system as an alternative to current security policy.",
+   "mentions": [
+    "David Hunter",
+    "Diettich Fischer",
+    "Robert Johansen",
+    "Robert Irwin",
+    "Johan Galtung",
+    "Marcus Raskin",
+    "Elise Boulding",
+    "Kirkpatrick Sale",
+    "Robert Tucker",
+    "Randy Kehler",
+    "Paul Warnke",
+    "Anne Cahn",
+    "Robert McNamara",
+    "Gerard Smith",
+    "Spurgeon Keeny",
+    "Lynn Sykes",
+    "Richard Garwin",
+    "Paul Newman"
+   ]
   },
   {
    "title": "The Other Side",
@@ -353,8 +528,42 @@
    "topics": [
     "Soviet Union & East-West Relations"
    ],
-   "people": [],
-   "summary": "Thomas Powers opens a column on the Soviet Union, arguing Americans must understand the other side to end the Cold War."
+   "people": [
+    "Yuri Vladimirovich Andropov",
+    "Mikhail Sergeyevich Gorbachev",
+    "Zhores Medvedev",
+    "Seweryn Bialer",
+    "Peter D. Zimmerman",
+    "Barry M. Blechman",
+    "Michael Krepon",
+    "Lester Grinspoon",
+    "John Turner",
+    "Franklin A. Long",
+    "Donald Hafner",
+    "Jeffrey Boutwell",
+    "Leon Sloss",
+    "M. Scott Davis",
+    "P. Edward Haley",
+    "David M. Keithly",
+    "Jack Merritt",
+    "John Borawski"
+   ],
+   "summary": "Thomas Powers opens a column on the Soviet Union, arguing Americans must understand the other side to end the Cold War.",
+   "mentions": [
+    "Ronald Reagan",
+    "Jane Wyman",
+    "Erik Erikson",
+    "Stephen Jay Gould",
+    "Bryan Hehir",
+    "John E. Mack",
+    "Carl Sagan",
+    "Hans Bethe",
+    "Ashton Carter",
+    "Abram Chayes",
+    "George Rathjens",
+    "Colin S. Gray",
+    "Randall Forsberg"
+   ]
   },
   {
    "title": "ESR In The Classroom",
@@ -379,9 +588,19 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Olive Wilson"
+    "Olive Wilson",
+    "David Shipler",
+    "Priscilla Roosevelt",
+    "Leo Hecht",
+    "John Burton",
+    "Ralph K. White",
+    "Pete Seeger",
+    "Terry Branstad"
    ],
-   "summary": "The Peace Links column connects its Soviet outreach with an Iowa peace quilt."
+   "summary": "The Peace Links column connects its Soviet outreach with an Iowa peace quilt.",
+   "mentions": [
+    "Harry Truman"
+   ]
   },
   {
    "title": "Stop U.S.-Sponsored Terrorism",
@@ -396,7 +615,16 @@
    "people": [
     "Ronald Reagan"
    ],
-   "summary": "The Coalition for a New Foreign and Military Policy condemns the April bombing of Libya as terrorism."
+   "summary": "The Coalition for a New Foreign and Military Policy condemns the April bombing of Libya as terrorism.",
+   "mentions": [
+    "Margaret Thatcher",
+    "Ted Kennedy",
+    "Tip O'Neill",
+    "Lowell Weicker",
+    "Mark Hatfield",
+    "Muammar Kaddafi",
+    "P.W. Botha"
+   ]
   },
   {
    "title": "Rx: Stop Nuclear Testing",
@@ -409,7 +637,10 @@
     "Science, Medicine & Environment"
    ],
    "people": [],
-   "summary": "PSR presents the test ban as a risk-free step for national security ahead of Hiroshima Day."
+   "summary": "PSR presents the test ban as a risk-free step for national security ahead of Hiroshima Day.",
+   "mentions": [
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "USA/USSR Architects And Planners Meet",
@@ -421,7 +652,11 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Tician Papachristou"
+    "Tician Papachristou",
+    "Sidney Gilbert",
+    "Chester Hartman",
+    "Mauri Tamarin",
+    "Anatoli Poliansky"
    ],
    "summary": "ADPSR leaders visit Moscow and, with Soviet architects, discuss a new international professional organization for peace."
   },
@@ -453,7 +688,8 @@
    "people": [
     "Gordon Adams",
     "Paul Warnke",
-    "Jane Gruenebaum"
+    "Jane Gruenebaum",
+    "Seymour Melman"
    ],
    "summary": "The Freeze Campaign reports on its Common Sense Defense Budget conference linking real security to domestic needs."
   },
@@ -470,9 +706,30 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Darryl Rogers"
+    "Darryl Rogers",
+    "Peggy Brown",
+    "LaDonna Harris",
+    "Wade Henderson",
+    "Jennifer Henderson",
+    "Carlottia Scott",
+    "Rita Gerona-Adkins",
+    "Kathy Lee",
+    "Ethiopa Alfred",
+    "Katy Shaw",
+    "Allan Gregory",
+    "Leimomi Apolonia Brown",
+    "Jo Uehara",
+    "Shafiah M'Balia",
+    "Ada Sanchez",
+    "Khalil Abdullah",
+    "Cecilia McCall",
+    "Charles Williams"
    ],
-   "summary": "Citizens Against Nuclear War describes a conference on the arms race planned entirely by people of color."
+   "summary": "Citizens Against Nuclear War describes a conference on the arms race planned entirely by people of color.",
+   "mentions": [
+    "Ron Dellums",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Peace For Mother's Day",
@@ -488,7 +745,10 @@
     "Marlo Thomas",
     "Alice Walker"
    ],
-   "summary": "WAND honors Marlo Thomas and Alice Walker as Helen Caldicott announces her retirement from active speaking."
+   "summary": "WAND honors Marlo Thomas and Alice Walker as Helen Caldicott announces her retirement from active speaking.",
+   "mentions": [
+    "Phil Donahue"
+   ]
   },
   {
    "title": "Putting It On The Line In Nevada",
@@ -503,9 +763,27 @@
     "Nuclear Testing"
    ],
    "people": [
-    "John Mack"
+    "John Mack",
+    "Sally Mack",
+    "Lester Thurow",
+    "Russell Storll",
+    "Annie Druyan",
+    "Carl Sagan",
+    "Lester Grinspoon",
+    "Jessie Cocks",
+    "Daniel Ellsberg",
+    "Margaret Brenman-Gibson",
+    "Lawrence Scott",
+    "Jane Gruenebaum",
+    "Jim Weaver",
+    "Mae Gautier",
+    "Helga Moore",
+    "Ed McClain"
    ],
-   "summary": "A record number of activists, including the family of psychiatrist John Mack, are arrested at the Nevada Test Site."
+   "summary": "A record number of activists, including the family of psychiatrist John Mack, are arrested at the Nevada Test Site.",
+   "mentions": [
+    "William Sullivan"
+   ]
   },
   {
    "title": "Profile: Camilla Taylor, Petitioner",
@@ -520,9 +798,15 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Camilla Taylor"
+    "Camilla Taylor",
+    "Noel Celeste"
    ],
-   "summary": "A young Ohio petitioner gathers tens of thousands of signatures worldwide to deliver to Reagan and Gorbachev."
+   "summary": "A young Ohio petitioner gathers tens of thousands of signatures worldwide to deliver to Reagan and Gorbachev.",
+   "mentions": [
+    "Richard Celeste",
+    "Mikhail Gorbachev",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Towering Resistance",
@@ -537,7 +821,8 @@
     "Nuclear War & Its Effects"
    ],
    "people": [
-    "Lois Barber"
+    "Lois Barber",
+    "Richard McCluskey"
    ],
    "summary": "Local opposition stalls construction of GWEN radio towers, part of a communications system built for protracted nuclear war."
   },
@@ -554,7 +839,10 @@
     "Grassroots Activism"
    ],
    "people": [],
-   "summary": "Municipal and state test ban resolutions multiply, serving as media hooks and lobbying tools for a funding cutoff amendment."
+   "summary": "Municipal and state test ban resolutions multiply, serving as media hooks and lobbying tools for a funding cutoff amendment.",
+   "mentions": [
+    "Pat Schroeder"
+   ]
   },
   {
    "title": "Ideas That Work",
@@ -570,9 +858,15 @@
    ],
    "people": [
     "James Baumgaertner",
-    "Peggy Baumgaertner"
+    "Peggy Baumgaertner",
+    "William Proxmire"
    ],
-   "summary": "A La Crosse, Wisconsin, floating lantern ceremony for Hiroshima grows into an international lantern exchange project."
+   "summary": "A La Crosse, Wisconsin, floating lantern ceremony for Hiroshima grows into an international lantern exchange project.",
+   "mentions": [
+    "Bernard Lown",
+    "Jake Garn",
+    "Jesse Helms"
+   ]
   },
   {
    "title": "Resources",
@@ -586,8 +880,27 @@
     "Film, Music, Art & Literature",
     "Star Wars & Missile Defense"
    ],
-   "people": [],
-   "summary": "Reviews and listings of films on disarmament and Star Wars and books on corporate conscience and fallout."
+   "people": [
+    "Michael Moran",
+    "Robert Bergquist",
+    "Paul Warnke",
+    "Graham Chedd",
+    "Andrew Liebman",
+    "Bill Kurtis",
+    "Steven D. Lydenberg",
+    "Alice Tepper Marlin",
+    "Sean Strub",
+    "Howard Ball",
+    "Paul Loeb",
+    "Marguerite Green",
+    "Michael Shuman",
+    "Jayne Williams"
+   ],
+   "summary": "Reviews and listings of films on disarmament and Star Wars and books on corporate conscience and fallout.",
+   "mentions": [
+    "John F. Kennedy",
+    "Susan Graseck"
+   ]
   },
   {
    "title": "Notes From Abroad",
@@ -617,8 +930,46 @@
     "Press & Television",
     "Nuclear Power"
    ],
-   "people": [],
-   "summary": "Argues U.S. media faulted Soviet secrecy over Chernobyl while overlooking America's own record of nuclear accidents and concealment."
+   "people": [
+    "Johanna Neuman",
+    "William Beecher",
+    "David M. Rubin",
+    "Birgitta Dahl",
+    "Ted Koppel",
+    "Daniel Patrick Moynihan",
+    "Malcolm W. Browne",
+    "Serge Schmemann",
+    "Ronald Reagan",
+    "Harold M. Schmeck, Jr.",
+    "Flora Lewis",
+    "William Safire",
+    "Walter Sullivan",
+    "Joseph Hendrie",
+    "Seo Takeshi",
+    "Margaret Reilly",
+    "James McKenzie",
+    "Boyce Rensberger",
+    "Zhores Medvedyev",
+    "Harold Denton",
+    "Stephen Engelberg",
+    "Phillip M. Boffey",
+    "William J. Crowe",
+    "Stansfield Turner",
+    "Eugene Gantzhorn",
+    "Jacob Fabrikant",
+    "Robert Bernero",
+    "Stuart Diamond",
+    "Edward J. Markey",
+    "R.W. Apple, Jr."
+   ],
+   "summary": "Argues U.S. media faulted Soviet secrecy over Chernobyl while overlooking America's own record of nuclear accidents and concealment.",
+   "mentions": [
+    "Larry Speakes",
+    "Caspar Weinberger",
+    "George Shultz",
+    "Dick Thornburgh",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Meanwhile, At The Hanford Nuclear Reactor",
@@ -632,7 +983,13 @@
     "Press & Television",
     "Weapons Production & Waste"
    ],
-   "people": [],
+   "people": [
+    "Michael Lawrence",
+    "Dave Hoover",
+    "Jack Briggs",
+    "Linda Monroe",
+    "Spencer Heinz"
+   ],
    "summary": "How the Tri-City Herald reported safety doubts and past radioactive releases at Hanford after Chernobyl."
   },
   {
@@ -649,9 +1006,29 @@
    ],
    "people": [
     "Stephen F. Cohen",
-    "Fred Kaplan"
+    "Fred Kaplan",
+    "Gerd Ruge",
+    "Edwin Diamond",
+    "Andre S. Spoor",
+    "Alexander Bovin",
+    "Vladimir Lomeiko",
+    "Leonid Kravchenko",
+    "Lawrence K. Grossman",
+    "Wilbur Forest"
    ],
-   "summary": "Excerpts from an East-West journalists' conference held days after Chernobyl show sharp differences over openness and reporting."
+   "summary": "Excerpts from an East-West journalists' conference held days after Chernobyl show sharp differences over openness and reporting.",
+   "mentions": [
+    "Sam Donaldson",
+    "Chris Wallace",
+    "George Shultz",
+    "Caspar Weinberger",
+    "Ronald Reagan",
+    "Richard Perle",
+    "Richard Burt",
+    "Paul Warnke",
+    "Kosta Tsipis",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Just What Did Reagan Mean When He Talked About SALT?",
@@ -668,9 +1045,43 @@
    ],
    "people": [
     "Ronald Reagan",
-    "Caspar Weinberger"
+    "Caspar Weinberger",
+    "Larry Speakes",
+    "Michael R. Gordon",
+    "Lou Cannon",
+    "Walter Pincus",
+    "Johanna Neuman",
+    "James McCartney",
+    "Owen Ullmann",
+    "Chris Wallace",
+    "Peter Jennings",
+    "Sheilah Kast",
+    "Bill Plante",
+    "Walter V. Robinson",
+    "Robert W. Merry",
+    "Eleanor Clift",
+    "Norman C. Miller",
+    "Don Oberdorfer",
+    "Bernard Gwertzman",
+    "Dan Rather",
+    "Tom Brokaw",
+    "Marvin Kalb",
+    "James Klurfeld",
+    "Lesley Stahl",
+    "R.W. Apple, Jr.",
+    "Sam Donaldson",
+    "Paul Taylor",
+    "Richard N. Perle",
+    "Bernard Weinraub",
+    "Ellen Hume",
+    "Leslie H. Gelb",
+    "Ira Shorr",
+    "Kenneth Adelman"
    ],
-   "summary": "Shows how confusing White House statements led news organizations to report SALT II as both abandoned and saved."
+   "summary": "Shows how confusing White House statements led news organizations to report SALT II as both abandoned and saved.",
+   "mentions": [
+    "George Shultz"
+   ]
   },
   {
    "title": "Not Enough Questions About The Titan's 'Secret Payload'",
@@ -687,9 +1098,24 @@
    "people": [
     "William Broad",
     "Walter Pincus",
-    "John Pike"
+    "John Pike",
+    "Paul B. Stares",
+    "Stephen Daggett",
+    "James Bamford",
+    "Fred Kaplan",
+    "James Gerstenzang",
+    "Ralph Vartabedian",
+    "Kathy Sawyer",
+    "Mike Leary",
+    "Robert C. Toth",
+    "Walter Andrews"
    ],
-   "summary": "Compares reporting on what satellite was lost when a Titan rocket exploded and weighs national security leaks."
+   "summary": "Compares reporting on what satellite was lost when a Titan rocket exploded and weighs national security leaks.",
+   "mentions": [
+    "William Casey",
+    "Eduard Shevardnadze",
+    "Richard Burt"
+   ]
   },
   {
    "title": "Calendar",
@@ -702,7 +1128,44 @@
     "Protest & Civil Disobedience"
    ],
    "people": [],
-   "summary": "Summer events including the Great Peace March, Freeze Corps volunteering, training institutes and silo campaigns."
+   "summary": "Summer events including the Great Peace March, Freeze Corps volunteering, training institutes and silo campaigns.",
+   "mentions": [
+    "Kenneth Jones",
+    "Dale C. White",
+    "Gus Newport",
+    "Cecil Williams",
+    "Janice Mirikatani",
+    "Daniel Ellsberg",
+    "Alan Cranston",
+    "David Bradley",
+    "Dorothy Legarreta",
+    "Andrew Young",
+    "Ann Smith",
+    "Wendell Berry",
+    "Dorothy Cotton",
+    "Rosemarie Harding",
+    "Vincent Harding",
+    "Myles Horton",
+    "Fran Levin",
+    "Jules Lobel",
+    "Arnie Alpert",
+    "Christoph Smauch",
+    "Kathryn Smauch",
+    "Richard Rohr",
+    "Thomas Gumbleton",
+    "Mary Evelyn Jegen",
+    "Charlie King",
+    "Patty Bates",
+    "Peg Bean",
+    "Joe Blackburn",
+    "George Zabelka",
+    "Luke Hill",
+    "Larry Gara",
+    "Bob Smith",
+    "Hubert Van Tol",
+    "Mary Clark-Kaiser",
+    "Bob Fisher"
+   ]
   }
  ],
  "masthead": [

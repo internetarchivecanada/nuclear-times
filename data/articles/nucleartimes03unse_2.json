@@ -13,8 +13,18 @@
     "Protest & Civil Disobedience",
     "Peace Movement Strategy"
    ],
-   "people": [],
-   "summary": "Readers respond to coverage of the Freeze convention's direct action debate and other strategy questions."
+   "people": [
+    "Jack Cohen-Joppa",
+    "John Burton",
+    "Jeff Smith",
+    "Ruth Belisle",
+    "Hedwin Kliche"
+   ],
+   "summary": "Readers respond to coverage of the Freeze convention's direct action debate and other strategy questions.",
+   "mentions": [
+    "Randall Forsberg",
+    "J. Robert Oppenheimer"
+   ]
   },
   {
    "title": "Weather or Not",
@@ -45,9 +55,18 @@
     "Isaac Asimov",
     "Arthur C. Clarke",
     "Jerry Pournelle",
-    "Robert A. Heinlein"
+    "Robert A. Heinlein",
+    "Daniel Graham",
+    "Ben Bova",
+    "Philip Chapman",
+    "Frederick Pohl",
+    "Bruce Franklin"
    ],
-   "summary": "Science fiction writers split sharply over the Strategic Defense Initiative."
+   "summary": "Science fiction writers split sharply over the Strategic Defense Initiative.",
+   "mentions": [
+    "H.G. Wells",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Quilters",
@@ -62,7 +81,12 @@
    ],
    "people": [
     "Spark Matsunaga",
-    "Diane Jones"
+    "Diane Jones",
+    "Gary Hart",
+    "Richard Lugar",
+    "Jim McClure",
+    "Arlen Specter",
+    "Pete Wilson"
    ],
    "summary": "Senators take turns sleeping under a National Peace Quilt and recording their commitments to peace."
   },
@@ -77,7 +101,10 @@
     "Grassroots Activism"
    ],
    "people": [
-    "William Cohen"
+    "William Cohen",
+    "John Loretz",
+    "Mary Beth Carozza",
+    "Dick Cheney"
    ],
    "summary": "Activists defend New Zealand's ban on nuclear-armed ships as Congress weighs penalties."
   },
@@ -93,7 +120,10 @@
    ],
    "people": [
     "Bob Fraser",
-    "Rob Danes"
+    "Rob Danes",
+    "Robert Guillaume",
+    "Ellen Franklin",
+    "Alan Wurtzel"
    ],
    "summary": "The writers of the sitcom Benson win a long fight to air an episode about nuclear war."
   },
@@ -111,7 +141,11 @@
     "Robert Gates",
     "William Proxmire"
    ],
-   "summary": "CIA testimony shows Soviet military spending growth has slowed markedly, contrary to administration claims."
+   "summary": "CIA testimony shows Soviet military spending growth has slowed markedly, contrary to administration claims.",
+   "mentions": [
+    "Ronald Reagan",
+    "Caspar Weinberger"
+   ]
   },
   {
    "title": "Food for Thought",
@@ -156,7 +190,10 @@
     "Film, Music, Art & Literature"
    ],
    "people": [],
-   "summary": "Atomic imagery returns to pop music with recent hits by the Pointer Sisters and The Firm."
+   "summary": "Atomic imagery returns to pop music with recent hits by the Pointer Sisters and The Firm.",
+   "mentions": [
+    "Count Basie"
+   ]
   },
   {
    "title": "Cold War Cure",
@@ -176,7 +213,8 @@
    ],
    "people": [
     "Evgueni Chazov",
-    "Bernard Lown"
+    "Bernard Lown",
+    "Sidney Alexander"
    ],
    "summary": "Soviet and American doctors tour five cities to alert the public to nuclear dangers."
   },
@@ -195,9 +233,18 @@
    ],
    "people": [
     "Barbara Levi",
-    "Frank von Hippel"
+    "Frank von Hippel",
+    "David Albright",
+    "Harold Feiveson",
+    "Andrei Gromyko",
+    "Bernard Feld"
    ],
-   "summary": "Princeton researchers propose a verifiable cutoff in producing weapons-grade uranium and plutonium."
+   "summary": "Princeton researchers propose a verifiable cutoff in producing weapons-grade uranium and plutonium.",
+   "mentions": [
+    "Lyndon Johnson",
+    "Sam Nunn",
+    "Barry Goldwater"
+   ]
   },
   {
    "title": "Test Ban Wagon",
@@ -215,9 +262,22 @@
    "people": [
     "Mary Lord",
     "Eric Fersht",
-    "David Cortright"
+    "David Cortright",
+    "Raoul Rosenberg",
+    "Jim Rice",
+    "Tom Bradley",
+    "Raul Alfonsin",
+    "Sadruddin Aga Khan",
+    "Jim Leach",
+    "Berkley Bedell",
+    "Barbara Boxer"
    ],
-   "summary": "Test ban campaigners take their lobbying global ahead of Hiroshima Day and the Non-Proliferation Treaty review."
+   "summary": "Test ban campaigners take their lobbying global ahead of Hiroshima Day and the Non-Proliferation Treaty review.",
+   "mentions": [
+    "Carol Burnett",
+    "Richard Dreyfuss",
+    "Aga Khan IV"
+   ]
   },
   {
    "title": "Come From Behind Rally?",
@@ -234,9 +294,16 @@
    ],
    "people": [
     "Damu Smith",
-    "David Cortright"
+    "David Cortright",
+    "Gene Podulka",
+    "Bruce Gagnon",
+    "Nora Hallett",
+    "Gwen McKinney"
    ],
-   "summary": "The April mobilization in Washington struggles with money and outreach but rallies as the date nears."
+   "summary": "The April mobilization in Washington struggles with money and outreach but rallies as the date nears.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Freeze Seeks New Sponsors",
@@ -269,9 +336,14 @@
    "people": [
     "Margaret Hurley",
     "Bill Houff",
-    "Carl Johnson"
+    "Carl Johnson",
+    "Ted Taylor",
+    "Dean Sutherland"
    ],
-   "summary": "Northwest citizens challenge secrecy, releases and missing plutonium at Hanford's PUREX plant."
+   "summary": "Northwest citizens challenge secrecy, releases and missing plutonium at Hanford's PUREX plant.",
+   "mentions": [
+    "Jimmy Carter"
+   ]
   },
   {
    "title": "Wrap-Up",
@@ -337,7 +409,12 @@
    "people": [
     "Sanford Gottlieb"
    ],
-   "summary": "Sanford Gottlieb urges the peace movement to stop avoiding criticism of Soviet behavior."
+   "summary": "Sanford Gottlieb urges the peace movement to stop avoiding criticism of Soviet behavior.",
+   "mentions": [
+    "Jerry Falwell",
+    "George Will",
+    "Richard Pipes"
+   ]
   },
   {
    "title": "Notes From Abroad",
@@ -370,7 +447,10 @@
    "people": [
     "Michael Chanowitz"
    ],
-   "summary": "Berkeley physicists sell a joke pocket fallout shelter that also educates and raises money."
+   "summary": "Berkeley physicists sell a joke pocket fallout shelter that also educates and raises money.",
+   "mentions": [
+    "T.K. Jones"
+   ]
   },
   {
    "title": "The Gainesville-Novorossiisk Sister City Program",
@@ -386,7 +466,8 @@
    ],
    "people": [
     "Steven Kalishman",
-    "Nancy Goodman"
+    "Nancy Goodman",
+    "Natasha Kalishman"
    ],
    "summary": "A Florida community builds a thriving citizen diplomacy exchange with a Soviet city."
   },
@@ -404,9 +485,22 @@
     "Nuclear War & Its Effects"
    ],
    "people": [
-    "Jim Terr"
+    "Jim Terr",
+    "Jonathan Schell",
+    "Helen Caldicott",
+    "William Ury",
+    "Adele Simmons",
+    "Milton Meltzer",
+    "Gerald Saldo",
+    "Joan Engel",
+    "Agnes Engel"
    ],
-   "summary": "Reviews of audio programs, books, slides, films and fact sheets on nuclear issues."
+   "summary": "Reviews of audio programs, books, slides, films and fact sheets on nuclear issues.",
+   "mentions": [
+    "Carl Sagan",
+    "Harold Willens",
+    "Lew Ayres"
+   ]
   },
   {
    "title": "Calendar",
@@ -418,7 +512,52 @@
     "Grassroots Activism"
    ],
    "people": [],
-   "summary": "Listing of peace events in April 1985."
+   "summary": "Listing of peace events in April 1985.",
+   "mentions": [
+    "Jonathan Schell",
+    "Richard Garwin",
+    "Daniel Arbess",
+    "Bob Smith",
+    "Dorothy Gartland",
+    "Scott Saxby",
+    "Fred Miller",
+    "Tony Crayton",
+    "Sam Day",
+    "Phil Antweiler",
+    "Carl Sagan",
+    "Debbie Murton",
+    "Jerry Rubin",
+    "Stephanie Tang",
+    "William Gibson",
+    "Robert Teague",
+    "Pete Seeger",
+    "Guy Davis",
+    "Robert Bowman",
+    "David Snyder",
+    "Daniel Berrigan",
+    "Marianne Griebler",
+    "Willy Hug",
+    "David Schilling",
+    "Marv Davidov",
+    "Eileen Fujimoto",
+    "Paul Warnke",
+    "Lawrence Korb",
+    "William Colby",
+    "Alison Grabell",
+    "Robert Lifton",
+    "John Mack",
+    "Benjamin Spock",
+    "Justin Frank",
+    "Studs Terkel",
+    "Susan Leighton",
+    "Gordon Adams",
+    "Adele Lawrence",
+    "William Sloane Coffin",
+    "Sidney Gilbert",
+    "Pat Schroeder",
+    "Herbert Scoville",
+    "Vicki Metcalf"
+   ]
   },
   {
    "title": "August 6/August 9",
@@ -434,7 +573,8 @@
     "Film, Music, Art & Literature"
    ],
    "people": [
-    "Yoshito Matsushige"
+    "Yoshito Matsushige",
+    "Mitsuko Kochi"
    ],
    "summary": "Greg Mitchell profiles Yoshito Matsushige, who photographed Hiroshima on the day of the bombing."
   }

@@ -14,7 +14,11 @@
     "Elections & Politics",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
+   "people": [
+    "Patrick Esmonde-White",
+    "Irene Brown",
+    "Paul Tribble"
+   ],
    "summary": "Readers suggest new media tools for grassroots campaigns and react to the AVCO Plowshares trial."
   },
   {
@@ -27,7 +31,11 @@
     "Elections & Politics"
    ],
    "people": [],
-   "summary": "The magazine announces a redesigned cover, a Blueprints column and a monthly Campaign Report '84, while dropping the Kaplan and Friedman columns."
+   "summary": "The magazine announces a redesigned cover, a Blueprints column and a monthly Campaign Report '84, while dropping the Kaplan and Friedman columns.",
+   "mentions": [
+    "Fred Kaplan",
+    "Robert Friedman"
+   ]
   },
   {
    "title": "Postwar Fiction",
@@ -41,7 +49,8 @@
    ],
    "people": [
     "Whitley Strieber",
-    "James Kunetka"
+    "James Kunetka",
+    "David Fenton"
    ],
    "summary": "Advance copies of Warday, a novel traveling through post-nuclear America, go out to antinuclear activists."
   },
@@ -56,9 +65,16 @@
     "Religion & Faith"
    ],
    "people": [
-    "Tony Schwartz"
+    "Tony Schwartz",
+    "Brian McCullough",
+    "John Paul II"
    ],
-   "summary": "The creator of the 1964 Daisy-style campaign commercial produces a new antinuclear radio spot."
+   "summary": "The creator of the 1964 Daisy-style campaign commercial produces a new antinuclear radio spot.",
+   "mentions": [
+    "Joseph Bernardin",
+    "Lyndon Johnson",
+    "Barry Goldwater"
+   ]
   },
   {
    "title": "Theater Nuclear Weapon",
@@ -71,9 +87,16 @@
     "Nuclear War & Its Effects"
    ],
    "people": [
-    "Arthur Kopit"
+    "Arthur Kopit",
+    "Hal Prince",
+    "John Shea",
+    "Barnard Hughes",
+    "Linda Hunt"
    ],
-   "summary": "Playwright Arthur Kopit's commissioned play about nuclear war heads to the Kennedy Center and Broadway."
+   "summary": "Playwright Arthur Kopit's commissioned play about nuclear war heads to the Kennedy Center and Broadway.",
+   "mentions": [
+    "Leonard Davis"
+   ]
   },
   {
    "title": "Engineer Quits Weapons Work",
@@ -87,9 +110,16 @@
     "Nuclear Weapons & Delivery Systems"
    ],
    "people": [
-    "Mark Paquette"
+    "Mark Paquette",
+    "Mary Lord",
+    "Helen Caldicott",
+    "Richard Perle",
+    "Ann Lewis"
    ],
-   "summary": "A Honeywell engineer leaves his job over work on Pershing 2 guidance and turns to civil disobedience."
+   "summary": "A Honeywell engineer leaves his job over work on Pershing 2 guidance and turns to civil disobedience.",
+   "mentions": [
+    "Lily Tomlin"
+   ]
   },
   {
    "title": "A \"History\" Lesson",
@@ -103,7 +133,8 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Thomas Ambrogini"
+    "Thomas Ambrogini",
+    "Haney Armstrong"
    ],
    "summary": "Organizers build outreach and fundraising around showings of the film Stopping History."
   },
@@ -117,7 +148,10 @@
     "Nuclear Testing",
     "Grassroots Activism"
    ],
-   "people": [],
+   "people": [
+    "Anthony Guarisco",
+    "Eric Fersht"
+   ],
    "summary": "Atomic veterans exposed to 1950s testing are being drawn into the push for a comprehensive test ban."
   },
   {
@@ -131,7 +165,8 @@
     "Nuclear War & Its Effects"
    ],
    "people": [
-    "Thomas Nervine"
+    "Thomas Nervine",
+    "Jeff Fleishman"
    ],
    "summary": "A mistaken attack warning leads an Allentown civil defense official to sound the city's sirens."
   },
@@ -149,7 +184,10 @@
    ],
    "people": [
     "Jerry Sanders",
-    "Frank von Hippel"
+    "Frank von Hippel",
+    "Hal Feiveson",
+    "Paul Ferrari",
+    "Charles Derber"
    ],
    "summary": "A new column surveys research projects designing alternatives to current nuclear policy, including minimal deterrence."
   },
@@ -166,7 +204,9 @@
     "Congress & Lobbying"
    ],
    "people": [
-    "Les Aspin"
+    "Les Aspin",
+    "Jay Hedlund",
+    "Bob Kerry"
    ],
    "summary": "MX opponents prepare to block new production money and rescind last year's funds as Congress takes up the missile again."
   },
@@ -185,7 +225,10 @@
    ],
    "people": [
     "Randall Forsberg",
-    "Barbara Roche"
+    "Barbara Roche",
+    "Edward Markey",
+    "Edward Kennedy",
+    "Mark Hatfield"
    ],
    "summary": "The freeze campaign plans monthly outreach days and a new legislative push for an immediate testing and deployment halt."
   },
@@ -205,7 +248,10 @@
    "people": [
     "Stephen Daggett",
     "William Roth",
-    "Gordon Adams"
+    "Gordon Adams",
+    "Laurie Duker",
+    "Mark Andrews",
+    "Charles Grassley"
    ],
    "summary": "Republican military reformers and arms control lobbyists find common ground against Pentagon waste and a soaring budget."
   },
@@ -224,9 +270,14 @@
    ],
    "people": [
     "Pierre Trudeau",
-    "Olga Medvedkova"
+    "Olga Medvedkova",
+    "Gert Bastian",
+    "Lawrence Eagleburger"
    ],
-   "summary": "News from the Netherlands, Britain, Canada, Greece and the Soviet Union on missiles, peace campaigns and repressed activists."
+   "summary": "News from the Netherlands, Britain, Canada, Greece and the Soviet Union on missiles, peace campaigns and repressed activists.",
+   "mentions": [
+    "Oleg Radzinsky"
+   ]
   },
   {
    "title": "The New PAC On The Block",
@@ -242,9 +293,18 @@
     "Grassroots Activism"
    ],
    "people": [
-    "William Curry"
+    "William Curry",
+    "Betsy Taylor",
+    "Brooke Lipsitt",
+    "Tom Stephenson",
+    "Ann Hancock"
    ],
-   "summary": "Freeze Voter '84 builds a volunteer political action operation to endorse candidates and reach over a million voters."
+   "summary": "Freeze Voter '84 builds a volunteer political action operation to endorse candidates and reach over a million voters.",
+   "mentions": [
+    "Richard Viguerie",
+    "Charles Percy",
+    "Paul Simon"
+   ]
   },
   {
    "title": "Will Arms Issues Matter?",
@@ -259,7 +319,11 @@
     "Soviet Union & East-West Relations",
     "Nuclear Freeze"
    ],
-   "people": [],
+   "people": [
+    "Louis Harris",
+    "Lawrence Kaagan",
+    "Mark Mellman"
+   ],
    "summary": "Opinion polls reveal contradictions about the freeze, Soviet trust and the gender gap, leaving many swing voters up for grabs."
   },
   {
@@ -273,7 +337,8 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "Walter Mondale"
+    "Walter Mondale",
+    "Arnie Alpert"
    ],
    "summary": "Walter Mondale is the first candidate to meet a roundtable of national freeze and arms control groups."
   },
@@ -305,9 +370,24 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "Randall Forsberg"
+    "Randall Forsberg",
+    "Arnie Alpert",
+    "Walter Mondale",
+    "Steve Buttry",
+    "Fred Martin",
+    "Kurt Ehrenberg",
+    "Tim Zimmermann",
+    "Bob Brammer",
+    "Michael Birkner",
+    "Scott Kirby",
+    "Tim Button"
    ],
-   "summary": "Early caucuses and primaries offer peace groups lessons on raising nuclear issues with candidates."
+   "summary": "Early caucuses and primaries offer peace groups lessons on raising nuclear issues with candidates.",
+   "mentions": [
+    "Ernest Hollings",
+    "Reubin Askew",
+    "Jesse Jackson"
+   ]
   },
   {
    "title": "California Dems Build Peace Platform",
@@ -323,9 +403,16 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "Patrick O'Heffernan"
+    "Patrick O'Heffernan",
+    "Amy Kelly"
    ],
-   "summary": "California Democrats adopt a strongly antinuclear state platform expected to shape the national convention debate."
+   "summary": "California Democrats adopt a strongly antinuclear state platform expected to shape the national convention debate.",
+   "mentions": [
+    "Randall Forsberg",
+    "Bella Abzug",
+    "Ralph Nader",
+    "Jesse Jackson"
+   ]
   },
   {
    "title": "Activists Target Delegates",
@@ -337,7 +424,10 @@
     "Elections & Politics",
     "Grassroots Activism"
    ],
-   "people": [],
+   "people": [
+    "Ben Senturia",
+    "Karen Mulhauser"
+   ],
    "summary": "Freeze organizers plan to identify delegates who will push arms control at both party conventions."
   },
   {
@@ -351,8 +441,15 @@
     "Race & Social Justice",
     "Grassroots Activism"
    ],
-   "people": [],
-   "summary": "Peace groups join voter registration efforts such as Project Vote."
+   "people": [
+    "Cindy Williams",
+    "Al Rabe",
+    "Beth DeGrasse"
+   ],
+   "summary": "Peace groups join voter registration efforts such as Project Vote.",
+   "mentions": [
+    "Dan Crane"
+   ]
   },
   {
    "title": "Pentagon Christmas Tree",
@@ -367,9 +464,16 @@
     "Congress & Lobbying"
    ],
    "people": [
-    "William Roth"
+    "William Roth",
+    "Victor Sidel",
+    "Karen Weinberg",
+    "Dianne Feinstein"
    ],
-   "summary": "Senator William Roth decorates a tree with overpriced spare parts to dramatize Pentagon waste."
+   "summary": "Senator William Roth decorates a tree with overpriced spare parts to dramatize Pentagon waste.",
+   "mentions": [
+    "Leila Mustachi",
+    "Mark M. Sharron"
+   ]
   },
   {
    "title": "Inside View On The Arms Race: Herbert Scoville",
@@ -387,7 +491,13 @@
    "people": [
     "Herbert Scoville"
    ],
-   "summary": "The former CIA and arms control official discusses the MX, test bans, nuclear winter and pressure for arms control."
+   "summary": "The former CIA and arms control official discusses the MX, test bans, nuclear winter and pressure for arms control.",
+   "mentions": [
+    "Harold Brown",
+    "Paul Warnke",
+    "Gerard Smith",
+    "Carl Sagan"
+   ]
   },
   {
    "title": "Calendar",
@@ -402,8 +512,47 @@
     "Protest & Civil Disobedience",
     "Central America"
    ],
-   "people": [],
-   "summary": "Listings for Central America Week, tax resistance, the white train speaking tour and other spring actions."
+   "people": [
+    "Helen Caldicott",
+    "Randall Forsberg",
+    "Carl Sagan",
+    "Richard Garwin",
+    "Henry Kendall",
+    "Noel Gaylor",
+    "Nora Hallett",
+    "Shelley Douglass",
+    "Tim McDonald",
+    "Frank Morrison",
+    "Paul Zaloom",
+    "Richard Eichenberg",
+    "Maurice Eisenstein",
+    "Denise Levertov",
+    "Alan Geyer",
+    "Catherine Meeks",
+    "Dave McFadden",
+    "Pete Seeger",
+    "George Jackson",
+    "Nikita Smidovich",
+    "John Kenneth Galbraith",
+    "Charles Marthinsen",
+    "Theresa Kane",
+    "Daniel Berrigan",
+    "Jim Douglass",
+    "Raymond Hunthausen"
+   ],
+   "summary": "Listings for Central America Week, tax resistance, the white train speaking tour and other spring actions.",
+   "mentions": [
+    "Kathleen Farhi",
+    "Kathy Levine",
+    "Brian Coyne",
+    "Tom Walton",
+    "Karen Litfin",
+    "Charlene Richards",
+    "Herbie Walters",
+    "Steve Sprecher",
+    "Lillian Genser",
+    "Ann Marchand"
+   ]
   },
   {
    "title": "Resources",
@@ -418,8 +567,29 @@
     "Peace Movement Strategy",
     "Youth, Students & Schools"
    ],
-   "people": [],
-   "summary": "Handbooks and guides on the defense budget, military research, Reagan policy assumptions and Soviet children."
+   "people": [
+    "Mark Rovner",
+    "William M. Arkin",
+    "Patrick O'Heffernan",
+    "Walter LaFeber",
+    "Franklin Holzman",
+    "Gordon Adams",
+    "Alan B. Sherr",
+    "Eric Chivian",
+    "Roberta Snow",
+    "Paul Bracken",
+    "Bill Jersey"
+   ],
+   "summary": "Handbooks and guides on the defense budget, military research, Reagan policy assumptions and Soviet children.",
+   "mentions": [
+    "Ronald Dellums",
+    "Eugene Rostow",
+    "Paul Warnke",
+    "Herman Kahn",
+    "Philip Glass",
+    "T. K. Jones",
+    "Daniel Graham"
+   ]
   }
  ],
  "masthead": []

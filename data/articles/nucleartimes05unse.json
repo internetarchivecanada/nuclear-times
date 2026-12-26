@@ -14,8 +14,19 @@
     "Nuclear Weapons & Delivery Systems",
     "Peace Movement Strategy"
    ],
-   "people": [],
-   "summary": "Readers respond on nuclear threat psychology, facility maps, women in alternative security work and letter writing as a movement tactic."
+   "people": [
+    "Jessie Deer in the Water",
+    "Carolyn M. Stephenson",
+    "Robert A. Irwin",
+    "Dan Solomon"
+   ],
+   "summary": "Readers respond on nuclear threat psychology, facility maps, women in alternative security work and letter writing as a movement tactic.",
+   "mentions": [
+    "Patricia M. Mische",
+    "Eleanor LeCain",
+    "Elise Boulding",
+    "Pam Solo"
+   ]
   },
   {
    "title": "Editors' Note",
@@ -55,7 +66,10 @@
     "Nuclear Testing",
     "Arms Control & Treaties"
    ],
-   "people": [],
+   "people": [
+    "Aaron Tovish",
+    "Michael Krepon"
+   ],
    "summary": "Fall test ban developments include a congressional funding cutoff, research group appeals and Soviet-American verification work."
   },
   {
@@ -72,7 +86,13 @@
     "Karen Mulhauser",
     "Margaret Papandreou"
    ],
-   "summary": "The women's network builds international ties and a postcard campaign to raise expectations for another superpower summit."
+   "summary": "The women's network builds international ties and a postcard campaign to raise expectations for another superpower summit.",
+   "mentions": [
+    "Andreas Papandreou",
+    "Charles Thomas",
+    "Ronald Reagan",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Watch This Space",
@@ -85,9 +105,21 @@
     "Press & Television"
    ],
    "people": [
-    "Sheila Tobias"
+    "Sheila Tobias",
+    "Peter Goudinoff"
    ],
-   "summary": "A court settlement lets educator Sheila Tobias reuse pro-SDI High Frontier videotapes in her own rebuttals."
+   "summary": "A court settlement lets educator Sheila Tobias reuse pro-SDI High Frontier videotapes in her own rebuttals.",
+   "mentions": [
+    "Sylvester Stallone",
+    "Charles Haid",
+    "Barbara Bosson",
+    "Robert Foxworth",
+    "David Lander",
+    "Renee Auberjonois",
+    "Barbra Streisand",
+    "Robin Williams",
+    "Carl Sagan"
+   ]
   },
   {
    "title": "FEMA Pushes Its Shelter Plan",
@@ -130,7 +162,11 @@
     "Grassroots Activism",
     "Labor & Business"
    ],
-   "people": [],
+   "people": [
+    "John W. Bissell",
+    "Vincent Cino",
+    "Albert Donnay"
+   ],
    "summary": "A New Jersey food irradiation company wins a case striking down the Union County ordinance that declared a nuclear free zone."
   },
   {
@@ -146,8 +182,14 @@
     "Soviet Union & East-West Relations",
     "Nuclear War & Its Effects"
    ],
-   "people": [],
-   "summary": "Lifton considers apocalyptic readings of Chernobyl, whose Ukrainian name evokes biblical wormwood, and urges cultivating hope instead."
+   "people": [
+    "A.G. Mojtabai",
+    "Steven Kull"
+   ],
+   "summary": "Lifton considers apocalyptic readings of Chernobyl, whose Ukrainian name evokes biblical wormwood, and urges cultivating hope instead.",
+   "mentions": [
+    "Serge Schmemann"
+   ]
   },
   {
    "title": "Arms Control Takes The Hill",
@@ -163,9 +205,27 @@
    ],
    "people": [
     "Edith Wilkie",
-    "Nancy Donaldson"
+    "Nancy Donaldson",
+    "Robert Dornan",
+    "Pat Schroeder",
+    "Nick Mavroules",
+    "Charles Bennett",
+    "Vic Fazio",
+    "Tom Downey",
+    "Norm Dicks",
+    "John Kerry",
+    "Slade Gorton",
+    "Dick Mark",
+    "Faye Kelle",
+    "Jerry Hartz",
+    "John Isaacs",
+    "Les Aspin"
    ],
-   "summary": "The House hands Reagan a rebuke with strong votes on testing, SALT II, Star Wars and other arms control measures."
+   "summary": "The House hands Reagan a rebuke with strong votes on testing, SALT II, Star Wars and other arms control measures.",
+   "mentions": [
+    "Ronald Reagan",
+    "George Bush"
+   ]
   },
   {
    "title": "Two-Power Alliance: Freeze/SANE Merger Goes To The Grass Roots",
@@ -182,9 +242,15 @@
    "people": [
     "Cora Weiss",
     "Nick Carter",
-    "Meg Gage"
+    "Meg Gage",
+    "Bernard Lown",
+    "David McReynolds"
    ],
-   "summary": "Draft merger proposals for SANE and the Freeze Campaign raise questions about membership, scope and grassroots consultation."
+   "summary": "Draft merger proposals for SANE and the Freeze Campaign raise questions about membership, scope and grassroots consultation.",
+   "mentions": [
+    "Carl Sagan",
+    "Jesse Jackson"
+   ]
   },
   {
    "title": "An Amerikan Tragedy",
@@ -201,9 +267,24 @@
    ],
    "people": [
     "Barbara Wien",
-    "Jerold Starr"
+    "Jerold Starr",
+    "Max Allen",
+    "Laura Sky",
+    "Jane Brelis Schirmer",
+    "Donald Wyre",
+    "Brandon Stoddard",
+    "Ben Stein",
+    "Mary Anne Dolan",
+    "Bob Wright",
+    "Jeff Cohen",
+    "Bruce Birchard"
    ],
-   "summary": "Peace and media groups prepare study guides, petitions and alternative programming to counter ABC's Amerika miniseries."
+   "summary": "Peace and media groups prepare study guides, petitions and alternative programming to counter ABC's Amerika miniseries.",
+   "mentions": [
+    "Kris Kristofferson",
+    "Mariel Hemingway",
+    "Robert Urich"
+   ]
   },
   {
    "title": "INFACT Targets GE",
@@ -218,8 +299,19 @@
     "Grassroots Activism",
     "Nuclear Weapons & Delivery Systems"
    ],
-   "people": [],
-   "summary": "INFACT seeks 100,000 pledges for a boycott of General Electric consumer products over its nuclear weapons work."
+   "people": [
+    "Larry Frank",
+    "Gene LaRocque",
+    "Patricia Birnie",
+    "Nancy Cole",
+    "Russell Leavitt",
+    "Amy Domini"
+   ],
+   "summary": "INFACT seeks 100,000 pledges for a boycott of General Electric consumer products over its nuclear weapons work.",
+   "mentions": [
+    "John Welch, Jr.",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Peaceware",
@@ -231,8 +323,16 @@
     "Peace Movement Strategy",
     "Science, Medicine & Environment"
    ],
-   "people": [],
-   "summary": "The new PeaceNet computer network has hundreds of activist users and expects thousands within months."
+   "people": [
+    "Ed Markey",
+    "Jacob Scherr",
+    "Thomas Cochran"
+   ],
+   "summary": "The new PeaceNet computer network has hundreds of activist users and expects thousands within months.",
+   "mentions": [
+    "Richard Perle",
+    "Kenneth Adelman"
+   ]
   },
   {
    "title": "Countdown To The Elections: A Before And After Story",
@@ -247,7 +347,11 @@
     "Arms Control & Treaties"
    ],
    "people": [],
-   "summary": "A foreign policy scholar argues public concern has shifted politicians and candidates should offer realistic arms control choices."
+   "summary": "A foreign policy scholar argues public concern has shifted politicians and candidates should offer realistic arms control choices.",
+   "mentions": [
+    "Daniel Yankelovich",
+    "Edward Kennedy"
+   ]
   },
   {
    "title": "You've Got A Friend: What It Means To Have Allies In Congress",
@@ -264,9 +368,32 @@
    "people": [
     "Les AuCoin",
     "Chip Reynolds",
-    "Martin Hamburger"
+    "Martin Hamburger",
+    "Mike Kelly",
+    "Richard Durbin",
+    "Lane Evans",
+    "Paul Simon",
+    "Terry Bruce",
+    "Rick Kubetz",
+    "Dennis King",
+    "Bob Sherman",
+    "John Kerry",
+    "George Brown",
+    "John Isaacs",
+    "Jonathan Winer",
+    "Carl Levin",
+    "Jerry Hartz",
+    "Sara Mattes",
+    "Gordon Kerr",
+    "Ed Long",
+    "Dennis DeConcini",
+    "Jeff Bingaman"
    ],
-   "summary": "Examines whether movement-backed members of Congress give activists access and influence, and how groups keep pressure on them."
+   "summary": "Examines whether movement-backed members of Congress give activists access and influence, and how groups keep pressure on them.",
+   "mentions": [
+    "Tom Downey",
+    "Robert Mrazek"
+   ]
   },
   {
    "title": "A Matter Of Opinion",
@@ -280,7 +407,13 @@
     "Elections & Politics",
     "Nuclear Testing"
    ],
-   "people": [],
+   "people": [
+    "Tom Graham",
+    "Richard West",
+    "Frank Blechman",
+    "Russell Hemenway",
+    "Ethel Kline"
+   ],
    "summary": "A review of recent polls shows how public support for halting nuclear tests varies with the question asked."
   },
   {
@@ -297,9 +430,91 @@
    ],
    "people": [
     "Alan Cranston",
-    "Tim Wirth"
+    "Tim Wirth",
+    "Ed Zschau",
+    "Gary Hart",
+    "Ken Kramer",
+    "John Evans",
+    "Steven Symms",
+    "Christopher Bond",
+    "Harriett Woods",
+    "Arlen Specter",
+    "Bob Edgar",
+    "Tom Daschle",
+    "James Abdnor",
+    "Slade Gorton",
+    "Brock Adams",
+    "Ed Garvey",
+    "Matthew Flynn",
+    "Robert Kasten",
+    "Pat Leahy",
+    "Richard Snelling",
+    "Kent Conrad",
+    "Mark Andrews",
+    "Barbara Mikulski",
+    "Michael Barnes",
+    "Linda Chavez",
+    "Wyche Fowler",
+    "Hamilton Jordan",
+    "Mack Mattingly",
+    "Richard Stallings",
+    "Mel Richardson",
+    "Francis McCloskey",
+    "Richard McIntyre",
+    "John Gizzi",
+    "Jim Butcher",
+    "Jim Jontz",
+    "Martin Hamburger",
+    "Dave Nagle",
+    "John McIntee",
+    "Tom Harkin",
+    "Scott Hughes",
+    "Jim Lightfoot",
+    "Clayton Hodgson",
+    "Fred Grandy",
+    "Helen Bentley",
+    "Kathleen Kennedy Townsend",
+    "Jackie McGregor",
+    "Grace Wiegers",
+    "Howard Wolpe",
+    "Mike Espey",
+    "Webb Franklin",
+    "David Price",
+    "William Cobey",
+    "D.G. Martin",
+    "J. Alex McMillan, II",
+    "Les AuCoin",
+    "Tony Meeker",
+    "Peter Kostmayer",
+    "David Christian",
+    "Paul Kanjorski",
+    "Marc Holtzman",
+    "Jerry Hartz",
+    "Joseph Hoeffel",
+    "Lawrence Coughlin",
+    "Bill Wachob",
+    "Bill Clinger",
+    "Rosemary Pooler",
+    "George Wortley",
+    "Louise Slaughter",
+    "Fred Eckert",
+    "Claudine Schneider",
+    "Bill Carney",
+    "George Hochbrueckner",
+    "Gregory Blass",
+    "Jamie Clarke",
+    "William Hendon"
    ],
-   "summary": "A state-by-state guide to the 1986 Senate and House contests that peace and conservative PACs are watching."
+   "summary": "A state-by-state guide to the 1986 Senate and House contests that peace and conservative PACs are watching.",
+   "mentions": [
+    "George Deukmejian",
+    "Rose Bird",
+    "Ronald Reagan",
+    "Robert Kennedy",
+    "Cooper Evans",
+    "Berkley Bedell",
+    "James Martin"
+   ]
   },
   {
    "title": "Electing Locally: Groups Work Themselves Into A State",
@@ -314,9 +529,17 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Nanette Westerman"
+    "Nanette Westerman",
+    "Art Sprenkle",
+    "Dan Jerrems",
+    "Kye Briesath",
+    "Jonathan Winer",
+    "Michelle Robinson"
    ],
-   "summary": "Peace groups such as Puget Sound SANE extend election work to state legislative races to build future allies."
+   "summary": "Peace groups such as Puget Sound SANE extend election work to state legislative races to build future allies.",
+   "mentions": [
+    "John Kerry"
+   ]
   },
   {
    "title": "No-First-Use",
@@ -331,7 +554,17 @@
     "Nuclear Weapons & Delivery Systems"
    ],
    "people": [
-    "George Tomlin"
+    "George Tomlin",
+    "Norm Dicks",
+    "John Lee",
+    "Paul Warnke",
+    "Robert McNamara",
+    "McGeorge Bundy",
+    "Gerard Smith",
+    "George Kennan",
+    "Terry Freese",
+    "Slade Gorton",
+    "Dan Evans"
    ],
    "summary": "Activists in Tacoma place a no-first-use initiative on the November ballot and expect it to pass."
   },
@@ -349,7 +582,8 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "David Schmidt"
+    "David Schmidt",
+    "Deborah Kulkkula"
    ],
    "summary": "Massachusetts ballot questions propose halting nuclear testing and beginning deep, mutual cuts in nuclear arsenals."
   },
@@ -365,8 +599,20 @@
     "Elections & Politics",
     "Military Budget & Economy"
    ],
-   "people": [],
-   "summary": "Los Angeles voters will weigh a Jobs with Peace measure aimed at the Reagan military buildup."
+   "people": [
+    "Larry Frank",
+    "Robert Farrell",
+    "Mike Woo",
+    "Maxine Waters",
+    "Jackie Goldberg",
+    "Rose Bird",
+    "Tom Bradley",
+    "George Deukmejian"
+   ],
+   "summary": "Los Angeles voters will weigh a Jobs with Peace measure aimed at the Reagan military buildup.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Accidents Will Happen: Scholars Study Ways To Reduce Risk Of Nuclear War",
@@ -383,9 +629,39 @@
    ],
    "people": [
     "Bruce Blair",
-    "Martin Hellman"
+    "Martin Hellman",
+    "Kurt Gottfried",
+    "David Singer",
+    "Daniel Frei",
+    "Mikhail Milstein",
+    "Barbara Leonard",
+    "Bill Rosenberg",
+    "Henry Thompson",
+    "Severo Ornstein",
+    "David Horwood",
+    "Michel Haag",
+    "Lloyd Dumas",
+    "Bernard Bereanu",
+    "Elise Boulding",
+    "Richard Pipes",
+    "Alan Newcombe",
+    "Keith Otterbein",
+    "Brian Crissey"
    ],
-   "summary": "Surveys research and superpower steps aimed at preventing accidental nuclear war through false alarms and miscommunication."
+   "summary": "Surveys research and superpower steps aimed at preventing accidental nuclear war through false alarms and miscommunication.",
+   "mentions": [
+    "Sam Nunn",
+    "John Warner",
+    "Michael Wallace",
+    "Ellen Meyer",
+    "William Ury",
+    "Herbert Abrams",
+    "Dean Babst",
+    "Robert Aldridge",
+    "Norman Fleishman",
+    "Pete Domenici",
+    "Toney Anaya"
+   ]
   },
   {
    "title": "The Empire's New Clothes: Profile, Tom Gervasi",
@@ -400,9 +676,16 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Tom Gervasi"
+    "Tom Gervasi",
+    "William Arkin",
+    "Gerard Smith",
+    "Bernard Feld"
    ],
-   "summary": "Profile of a self-taught military analyst whose book challenges claims of Soviet military superiority."
+   "summary": "Profile of a self-taught military analyst whose book challenges claims of Soviet military superiority.",
+   "mentions": [
+    "Seymour Melman",
+    "Ruth Leger Sivard"
+   ]
   },
   {
    "title": "Hot Inheritance",
@@ -431,7 +714,10 @@
     "Youth, Students & Schools"
    ],
    "people": [
-    "Michael Klare"
+    "Michael Klare",
+    "Barbara Wien",
+    "Eqbal Ahmad",
+    "Anthony Lake"
    ],
    "summary": "The Five College program in western Massachusetts weaves peace and world security themes into courses across many disciplines."
   },
@@ -447,9 +733,34 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Mark Garrison"
+    "Mark Garrison",
+    "George Kennan",
+    "John Lewis Gaddis",
+    "Adam Ulam",
+    "Alexander Dallin",
+    "Seymour Melman",
+    "Andrew Mack",
+    "Starley L. Thompson",
+    "Stephen H. Schneider"
    ],
-   "summary": "Thomas Powers reviews a small book of lectures on Soviet-American rivalry and recommends it as an introduction."
+   "summary": "Thomas Powers reviews a small book of lectures on Soviet-American rivalry and recommends it as an introduction.",
+   "mentions": [
+    "Maxim Litvinov",
+    "William Bullitt",
+    "Stanislaw Ulam",
+    "Desmond Ball",
+    "Jeffrey Richelson",
+    "David Rosenberg",
+    "George Quester",
+    "Colin Gray",
+    "Len Ackland",
+    "Steven Maguire",
+    "Ralph K. White",
+    "Richard Ned Lebow",
+    "Eric Fromm",
+    "Roberta Snow",
+    "William Ury"
+   ]
   },
   {
    "title": "Effective Advocacy For Peace And Justice",
@@ -461,7 +772,9 @@
     "Congress & Lobbying",
     "Religion & Faith"
    ],
-   "people": [],
+   "people": [
+    "Tina Clarke"
+   ],
    "summary": "The Coalition describes interfaith training workshops that help activists cooperate on lobbying."
   },
   {
@@ -489,8 +802,16 @@
     "Women & Peace",
     "Grassroots Activism"
    ],
-   "people": [],
-   "summary": "WAND reports renewed energy among affiliates heading into the elections and another summit."
+   "people": [
+    "Nancy McManus",
+    "Harold Greene",
+    "Sheila Tobias",
+    "Peter Goudinoff"
+   ],
+   "summary": "WAND reports renewed energy among affiliates heading into the elections and another summit.",
+   "mentions": [
+    "Mary McGrory"
+   ]
   },
   {
    "title": "Preparing For 'Amerika'",
@@ -531,9 +852,15 @@
    ],
    "people": [
     "Tom Henkel",
-    "David Rubin"
+    "David Rubin",
+    "Tician Papachristou",
+    "Anatoli Polianski"
    ],
-   "summary": "ADPSR's New York chapter joins other professional groups in committees educating teams working on congressional races."
+   "summary": "ADPSR's New York chapter joins other professional groups in committees educating teams working on congressional races.",
+   "mentions": [
+    "Alan Cranston",
+    "Ed Zschau"
+   ]
   },
   {
    "title": "YWCA Goal: Peace And Justice",
@@ -563,7 +890,10 @@
     "Protest & Civil Disobedience"
    ],
    "people": [
-    "Benjamin Spock"
+    "Benjamin Spock",
+    "Pat Schroeder",
+    "Ed Markey",
+    "Janet Gordon"
    ],
    "summary": "SANE's column follows Benjamin Spock as he speaks at Chernobyl, USA hearings on weapons production hazards."
   },
@@ -577,7 +907,9 @@
     "Women & Peace",
     "Elections & Politics"
    ],
-   "people": [],
+   "people": [
+    "Tim Barner"
+   ],
    "summary": "Peace Links members register women voters and hold candidate forums for the 1986 elections."
   },
   {
@@ -606,7 +938,19 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Don Skinner"
+    "Don Skinner",
+    "William Colby",
+    "Liz Moore",
+    "Larry Zink",
+    "Marylyn Felion",
+    "Marilyn McNabb",
+    "Helen Seidman",
+    "Damon Moglen",
+    "Butch Turk",
+    "Kye Briesath",
+    "Chris Pelly",
+    "David Cortright",
+    "Michael Immerso"
    ],
    "summary": "Local antinuclear, environmental and peace groups form coalitions and mergers, raising questions about broadening their focus."
   },
@@ -622,8 +966,18 @@
     "Film, Music, Art & Literature",
     "Peace Movement Strategy"
    ],
-   "people": [],
-   "summary": "Reviews and listings of new materials from publishers and organizations."
+   "people": [
+    "Roger Franklin",
+    "Grace Halsell",
+    "A.G. Mojtabai",
+    "Sam Keen",
+    "Andrea Ayvazian"
+   ],
+   "summary": "Reviews and listings of new materials from publishers and organizations.",
+   "mentions": [
+    "Pat Robertson",
+    "Jerry Falwell"
+   ]
   },
   {
    "title": "The Final Stretch: The Great Peace March Heads For D.C.",
@@ -638,9 +992,21 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Harold Washington"
+    "Harold Washington",
+    "Jackson Browne",
+    "Jeremy Kaplan",
+    "Helen Henry",
+    "Patty Bates",
+    "Anne Radford",
+    "Jani Wanner",
+    "Dan Chavez",
+    "Lee Bush"
    ],
-   "summary": "Several hundred marchers reach Chicago and press on toward a November arrival in Washington despite thin national coverage."
+   "summary": "Several hundred marchers reach Chicago and press on toward a November arrival in Washington despite thin national coverage.",
+   "mentions": [
+    "Tom Harkin",
+    "Yoko Ono"
+   ]
   },
   {
    "title": "Ideas That Work",
@@ -655,7 +1021,8 @@
    ],
    "people": [
     "Kye Briesath",
-    "Albert Donnay"
+    "Albert Donnay",
+    "Kitty Boniske"
    ],
    "summary": "Maryland's Freeze campaign buys its own building, renting space to allied groups that build equity."
   },
@@ -671,8 +1038,39 @@
     "Press & Television",
     "Human Rights"
    ],
-   "people": [],
-   "summary": "Amid administration attacks on reporters, asks whether journalists owe first loyalty to their nation or to humanity."
+   "people": [
+    "Patrick Buchanan",
+    "Vladimir Posner",
+    "Richard C. Wald",
+    "Van Gordon Sauter",
+    "Lawrence K. Grossman",
+    "Benjamin Bradlee",
+    "Julius Duscha",
+    "Robert Oakley",
+    "Philip Geyelin",
+    "Charles Redman",
+    "William Casey",
+    "Bob Woodward",
+    "Daniel Schorr",
+    "William E. Odom",
+    "James Bamford",
+    "Ted Stevens",
+    "Robert L. Bernstein",
+    "Scot Powe",
+    "Richard Perle"
+   ],
+   "summary": "Amid administration attacks on reporters, asks whether journalists owe first loyalty to their nation or to humanity.",
+   "mentions": [
+    "Ronald Reagan",
+    "Donald T. Regan",
+    "Roone Arledge",
+    "Abul Abbas",
+    "Samuel Loring Morison",
+    "Ronald W. Pelton",
+    "Mikhail Gorbachev",
+    "George Shultz",
+    "Caspar Weinberger"
+   ]
   },
   {
    "title": "We Keep America On Top Of The World",
@@ -689,7 +1087,14 @@
    "people": [
     "Dan Rather"
    ],
-   "summary": "A satirical CBS stylebook shows how evening news wording tilts Soviet-American and arms control coverage."
+   "summary": "A satirical CBS stylebook shows how evening news wording tilts Soviet-American and arms control coverage.",
+   "mentions": [
+    "George Shultz",
+    "Ronald Reagan",
+    "Mikhail Gorbachev",
+    "Lesley Stahl",
+    "Wyatt Andrews"
+   ]
   },
   {
    "title": "What 'Crisis' In Intelligence Gathering?",
@@ -704,7 +1109,8 @@
     "Nuclear Weapons & Delivery Systems"
    ],
    "people": [
-    "William Broad"
+    "William Broad",
+    "James Bamford"
    ],
    "summary": "Questions alarmed reporting on a lost spy satellite after later coverage suggested the payload was an older model."
   },
@@ -721,9 +1127,24 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Ted Turner"
+    "Ted Turner",
+    "Frank Dolson",
+    "George Vecsey",
+    "Howard Cosell",
+    "Randy Harvey",
+    "Skip Myslenski",
+    "Mike Lupica",
+    "Lester Maddox",
+    "Tom Weir"
    ],
-   "summary": "Argues the press mocked Ted Turner's Goodwill Games because his peacemaking fell outside its accepted frames."
+   "summary": "Argues the press mocked Ted Turner's Goodwill Games because his peacemaking fell outside its accepted frames.",
+   "mentions": [
+    "Sergei Bubka",
+    "George Shultz",
+    "Samantha Smith",
+    "Yuri Andropov",
+    "Phil Donahue"
+   ]
   },
   {
    "title": "The Deep, Dark Stealth Project",
@@ -738,8 +1159,25 @@
     "Nuclear Weapons & Delivery Systems",
     "Military Budget & Economy"
    ],
-   "people": [],
-   "summary": "Surveys how newspapers have pieced together information about the secret Stealth bomber and fighter programs."
+   "people": [
+    "Nicholas D. Kristof",
+    "Russell Rourke",
+    "Jack Anderson",
+    "Dale Van Atta",
+    "Fred Kaplan",
+    "Hugh Vickery",
+    "Albert Piccirillo",
+    "John Pike",
+    "Bill Sweetman",
+    "John Dewey",
+    "John Bryant",
+    "Donald A. Hicks"
+   ],
+   "summary": "Surveys how newspapers have pieced together information about the secret Stealth bomber and fighter programs.",
+   "mentions": [
+    "Ronald Reagan",
+    "Caspar Weinberger"
+   ]
   },
   {
    "title": "Local Coverage Of Peace Issues Outshines The National Press",
@@ -755,9 +1193,30 @@
    ],
    "people": [
     "David Cortright",
-    "Karen Mulhauser"
+    "Karen Mulhauser",
+    "Monica Green",
+    "Ethel Taylor",
+    "Marjorie Drysdale",
+    "Terry Fitzpatrick",
+    "Raymond Lane",
+    "Richard Pollock",
+    "Thomas McAnally",
+    "Steven Marshall",
+    "Arden Cummings",
+    "Mary McGrory"
    ],
-   "summary": "Peace groups often get better coverage from local news outlets than from national organizations and are working to improve both."
+   "summary": "Peace groups often get better coverage from local news outlets than from national organizations and are working to improve both.",
+   "mentions": [
+    "McGeorge Bundy",
+    "Paul Warnke",
+    "William Colby",
+    "Mikhail Gorbachev",
+    "Joanne Woodward",
+    "Patricia Schroeder",
+    "Claudine Schneider",
+    "Barbara Boxer",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Rickover's Obituaries",
@@ -772,9 +1231,13 @@
     "Nuclear Power"
    ],
    "people": [
-    "Hyman Rickover"
+    "Hyman Rickover",
+    "John W. Finney"
    ],
-   "summary": "Obituaries for Admiral Rickover largely omitted his late-life doubts about nuclear technology."
+   "summary": "Obituaries for Admiral Rickover largely omitted his late-life doubts about nuclear technology.",
+   "mentions": [
+    "Robert Rickover"
+   ]
   },
   {
    "title": "Calendar",
@@ -787,7 +1250,45 @@
     "Protest & Civil Disobedience"
    ],
    "people": [],
-   "summary": "Fall events including Peace With Justice Week, Peace Child touring, media outreach and a Star Wars cartoon contest."
+   "summary": "Fall events including Peace With Justice Week, Peace Child touring, media outreach and a Star Wars cartoon contest.",
+   "mentions": [
+    "Gary Gamer",
+    "Lucia Effros",
+    "Larry Dieringer",
+    "Bruce Cronin",
+    "Elie Wiesel",
+    "Carl Sagan",
+    "Todd Kaplan",
+    "Susan Saunders",
+    "Judith Waldman",
+    "Julie Secrest",
+    "Cesar Chavez",
+    "Lynn Mims",
+    "John Stoesz",
+    "Martin Agronsky",
+    "Jane Schuster",
+    "Mark Anderlik",
+    "Mildred Scott Olmsted",
+    "Eleanor Smeal",
+    "Cynthia Sharpe",
+    "Jack Geiger",
+    "Jonathan Schell",
+    "Denise Cloutier",
+    "Elizabeth McAlister",
+    "Richard Seymour",
+    "Sam Day",
+    "Jay Robinson",
+    "Helen Hollingsworth",
+    "Bill McGlashan",
+    "Jeremy Brigham",
+    "David Christiano",
+    "Charles William Maynes",
+    "Dorthea Franzel",
+    "Ginger Ehrman",
+    "Lisbet Palme",
+    "David Schilling",
+    "Clint Fink"
+   ]
   }
  ],
  "masthead": [

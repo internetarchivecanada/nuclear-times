@@ -13,8 +13,17 @@
     "Peace Movement Strategy",
     "Press & Television"
    ],
-   "people": [],
-   "summary": "Readers debate Randy Kehler's case for patriotism and last issue's feature on the movement's use of free and paid media."
+   "people": [
+    "John Sanbonmatsu",
+    "Joel Taunton",
+    "Patrick Esmonde-White"
+   ],
+   "summary": "Readers debate Randy Kehler's case for patriotism and last issue's feature on the movement's use of free and paid media.",
+   "mentions": [
+    "Randy Kehler",
+    "Gil Friend",
+    "Richard Healey"
+   ]
   },
   {
    "title": "Star Wars: No Sequel",
@@ -28,9 +37,14 @@
    ],
    "people": [
     "George Lucas",
-    "Richard Pollock"
+    "Richard Pollock",
+    "Roberta Carney",
+    "Gerhard Gesell"
    ],
-   "summary": "A federal judge rejects Lucasfilm's bid to stop commercials using the Star Wars name for Reagan's missile defense program."
+   "summary": "A federal judge rejects Lucasfilm's bid to stop commercials using the Star Wars name for Reagan's missile defense program.",
+   "mentions": [
+    "Jonathan Swift"
+   ]
   },
   {
    "title": "Planet Waves",
@@ -72,7 +86,9 @@
     "Press & Television",
     "Arms Control & Treaties"
    ],
-   "people": [],
+   "people": [
+    "John Kidd"
+   ],
    "summary": "A live five-continent satellite broadcast presents the Beyond War Award to a disarmament initiative led by six heads of state."
   },
   {
@@ -103,7 +119,10 @@
     "Film, Music, Art & Literature"
    ],
    "people": [
-    "Barbara Herbich"
+    "Barbara Herbich",
+    "Diane Jones",
+    "Nigel Noble",
+    "Cyril Christo"
    ],
    "summary": "Idaho quilters work with Soviet women on a quilt of American and Soviet children, intended for the Geneva arms talks site."
   },
@@ -117,8 +136,16 @@
     "Nuclear Testing",
     "Press & Television"
    ],
-   "people": [],
-   "summary": "An old LIFE editorial dismissing a Soviet test moratorium as propaganda is quoted to show how little official arguments have changed."
+   "people": [
+    "Dale Clark",
+    "Peter Hagerty"
+   ],
+   "summary": "An old LIFE editorial dismissing a Soviet test moratorium as propaganda is quoted to show how little official arguments have changed.",
+   "mentions": [
+    "Andrei Gromyko",
+    "John Foster Dulles",
+    "Garrison Keillor"
+   ]
   },
   {
    "title": "The Bottom Line",
@@ -130,8 +157,13 @@
     "Military Budget & Economy",
     "Grassroots Activism"
    ],
-   "people": [],
-   "summary": "Jobs with Peace organizes local hearings on how the federal budget affects cities, preparing the issue for 1986 elections and referendums."
+   "people": [
+    "Jill Nelson"
+   ],
+   "summary": "Jobs with Peace organizes local hearings on how the federal budget affects cities, preparing the issue for 1986 elections and referendums.",
+   "mentions": [
+    "Ron Dellums"
+   ]
   },
   {
    "title": "New Research On The Soviet Military",
@@ -149,7 +181,11 @@
     "Randall Forsberg",
     "Michael MccGwire",
     "William Arkin",
-    "David Holloway"
+    "David Holloway",
+    "Thomas Cochran",
+    "Jeffrey Sands",
+    "Stephen Goose",
+    "David Johnson"
    ],
    "summary": "Independent researchers are preparing major studies of Soviet forces and doctrine, offering alternatives to U.S. government publications."
   },
@@ -169,7 +205,10 @@
    "people": [
     "Leonard Spector"
    ],
-   "summary": "Leonard Spector's annual proliferation report finds several countries advancing toward weapons and describes a nuclear black market."
+   "summary": "Leonard Spector's annual proliferation report finds several countries advancing toward weapons and describes a nuclear black market.",
+   "mentions": [
+    "Rajiv Gandhi"
+   ]
   },
   {
    "title": "After The Summit: What Lies Ahead For The Movement",
@@ -187,7 +226,13 @@
    ],
    "people": [
     "Howard Ris",
-    "Jane Gruenebaum"
+    "Jane Gruenebaum",
+    "Jill Nelson",
+    "Raoul Rosenberg",
+    "David Cortright",
+    "John Isaacs",
+    "David Riley",
+    "Mike Mawby"
    ],
    "summary": "Nearly two dozen movement leaders weigh public complacency, summit timing and Congress in the year ahead, most voicing cautious optimism."
   },
@@ -223,9 +268,17 @@
    ],
    "people": [
     "Bernard Lown",
-    "Raoul Rosenberg"
+    "Raoul Rosenberg",
+    "Conn Nugent",
+    "Yevgeny Chazov",
+    "Hugh Straley",
+    "Diane Chavez"
    ],
-   "summary": "The physicians' Nobel Peace Prize brings members, attention and new respect, despite editorial attacks on their Soviet partners."
+   "summary": "The physicians' Nobel Peace Prize brings members, attention and new respect, despite editorial attacks on their Soviet partners.",
+   "mentions": [
+    "Egil Aarvik",
+    "Andrei Sakharov"
+   ]
   },
   {
    "title": "PRO-Peace Marches Ahead, But Recruitment Lags",
@@ -242,9 +295,26 @@
    "people": [
     "David Mixner",
     "Leslie Cagan",
-    "Madonna"
+    "Madonna",
+    "Ida Unger",
+    "Howard Cushnir",
+    "Paul Newman",
+    "Sally Field",
+    "Barbara Zheutlin",
+    "Jim Driscoll",
+    "Melody Moore",
+    "Monica Green",
+    "Tom Stephenson",
+    "Rosemary Mancini"
    ],
-   "summary": "Organizers of the cross-country Great Peace March have celebrity backing and Freeze endorsement but far fewer marchers than planned."
+   "summary": "Organizers of the cross-country Great Peace March have celebrity backing and Freeze endorsement but far fewer marchers than planned.",
+   "mentions": [
+    "Martin Sheen",
+    "Rosanna Arquette",
+    "Ally Sheedy",
+    "Rob Lowe",
+    "Melissa Gilbert"
+   ]
   },
   {
    "title": "The Freeze Carries On",
@@ -262,9 +332,22 @@
    "people": [
     "Nancy Heskett",
     "Jane Gruenebaum",
-    "Joe Sternlieb"
+    "Joe Sternlieb",
+    "Randy Kehler",
+    "Randall Forsberg",
+    "Les AuCoin",
+    "Sara Kirschenbaum",
+    "Andrea Ayvazian",
+    "Allan Cohen",
+    "Fred Miller",
+    "Kathleen Gomez"
    ],
-   "summary": "The Freeze Campaign's Chicago conference sets 1986 goals while divisions over focus, structure and civil disobedience persist."
+   "summary": "The Freeze Campaign's Chicago conference sets 1986 goals while divisions over focus, structure and civil disobedience persist.",
+   "mentions": [
+    "Jesse Jackson",
+    "Pat Schroeder",
+    "Ed Markey"
+   ]
   },
   {
    "title": "The Russians Are Coming",
@@ -281,9 +364,29 @@
    "people": [
     "Donald Wrye",
     "Betty Olson",
-    "Robert Jervis"
+    "Robert Jervis",
+    "Peter Zheutlin",
+    "Boris Malakhovy",
+    "Bob Wright",
+    "Reed Irvine",
+    "Bernard Yoh",
+    "Richard Deats",
+    "Kelly Cannard",
+    "David Shipler",
+    "David Klein",
+    "Josh Baran",
+    "Robert English"
    ],
-   "summary": "Peace groups and others object to Amerika, ABC's planned miniseries depicting the United States under Soviet occupation."
+   "summary": "Peace groups and others object to Amerika, ABC's planned miniseries depicting the United States under Soviet occupation.",
+   "mentions": [
+    "Ingo Swann",
+    "Pauline Winslow",
+    "Tom Selleck",
+    "Linda Blair",
+    "Chuck Norris",
+    "John Milius",
+    "Michael Cimino"
+   ]
   },
   {
    "title": "INFACT Puts Heat On G.E.",
@@ -299,9 +402,20 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Nancy Cole"
+    "Nancy Cole",
+    "Jack Batty"
    ],
-   "summary": "INFACT, fresh from the Nestle boycott, targets General Electric to push it out of the nuclear weapons business."
+   "summary": "INFACT, fresh from the Nestle boycott, targets General Electric to push it out of the nuclear weapons business.",
+   "mentions": [
+    "Jack Welch",
+    "John LeBoutillier",
+    "Tom Daschle",
+    "Harriett Woods",
+    "Don Siegelman",
+    "Jeremiah Denton",
+    "John Evans",
+    "Helen Woodson"
+   ]
   },
   {
    "title": "2-4-1: Summit Up",
@@ -317,9 +431,14 @@
    ],
    "people": [
     "Jim Punkre",
-    "Keith Haring"
+    "Keith Haring",
+    "Jim Scott",
+    "Kay Bechtel"
    ],
-   "summary": "Pennsylvania activists quickly produce a professional pop song and video urging Reagan and Gorbachev to negotiate seriously."
+   "summary": "Pennsylvania activists quickly produce a professional pop song and video urging Reagan and Gorbachev to negotiate seriously.",
+   "mentions": [
+    "Don Ritter"
+   ]
   },
   {
    "title": "Shedding Light On Burn-out",
@@ -336,7 +455,20 @@
    "people": [
     "Randy Kehler",
     "Joe Sternlieb",
-    "Carolyn Cottom"
+    "Carolyn Cottom",
+    "Andrea Ayvazian",
+    "Judith Ann Scheckel",
+    "Joan Crowe",
+    "Susan Bryer",
+    "Sarah Brooks",
+    "Betsy Taylor",
+    "Gene Carroll",
+    "Margaret Brenman-Gibson",
+    "Tom Roderick",
+    "Linda Stout",
+    "Kevin McVeigh",
+    "Jeff Patterson",
+    "Debbie Crisp"
    ],
    "summary": "First of two parts on activist exhaustion: its symptoms and causes, and how organizers are learning to recover and pace themselves."
   },
@@ -352,8 +484,19 @@
     "Star Wars & Missile Defense",
     "Nuclear Testing"
    ],
-   "people": [],
-   "summary": "A highly touted nuclear-pumped X-ray laser test is now being called a failure, setting off a scandal and funding cuts."
+   "people": [
+    "R. Jeffrey Smith",
+    "George Miller",
+    "Roy Woodruff",
+    "Tom Weaver",
+    "Mike Ross"
+   ],
+   "summary": "A highly touted nuclear-pumped X-ray laser test is now being called a failure, setting off a scandal and funding cuts.",
+   "mentions": [
+    "Robert Scheer",
+    "Lowell Wood",
+    "Edward Teller"
+   ]
   },
   {
    "title": "1986: Capture The Senate",
@@ -370,7 +513,11 @@
    "people": [
     "Jesse Helms"
    ],
-   "summary": "Freeze Voter's director argues the movement must make defeating the Senate class of 1980 its top electoral priority."
+   "summary": "Freeze Voter's director argues the movement must make defeating the Senate class of 1980 its top electoral priority.",
+   "mentions": [
+    "Paul Simon",
+    "Tom Harkin"
+   ]
   },
   {
    "title": "1988: Sweep The Country",
@@ -403,9 +550,13 @@
    ],
    "people": [
     "E.P. Thompson",
-    "Gene LaRocque"
+    "Gene LaRocque",
+    "Mient-Jan Faber"
    ],
-   "summary": "European peace movements confront Star Wars, Dutch and Belgian missile decisions, renewed demonstrations and nuclear-armed port calls."
+   "summary": "European peace movements confront Star Wars, Dutch and Belgian missile decisions, renewed demonstrations and nuclear-armed port calls.",
+   "mentions": [
+    "Wilfried Martens"
+   ]
   },
   {
    "title": "Resources",
@@ -419,8 +570,49 @@
     "Grassroots Activism",
     "Film, Music, Art & Literature"
    ],
-   "people": [],
-   "summary": "Reviews and listings of new books and materials, including an antinuclear literary anthology and a peace resource book."
+   "people": [
+    "Paul B. Stares",
+    "Paul Boyer",
+    "Jim Schley",
+    "Gary DeWalt",
+    "Gar Alperovitz",
+    "Dan Kurzman",
+    "John W. Dower",
+    "John Junkerman",
+    "Iri Maruki",
+    "Toshi Maruki",
+    "Gary Krane",
+    "Richard Scribner",
+    "William Metz",
+    "Theodore Ralston",
+    "Roger Molander",
+    "Robbie Nichols"
+   ],
+   "summary": "Reviews and listings of new books and materials, including an antinuclear literary anthology and a peace resource book.",
+   "mentions": [
+    "Bruce Russett",
+    "Fred Chernoff",
+    "Herbert York",
+    "Sidney Drell",
+    "Matthew Meselson",
+    "Roger Fisher",
+    "George Rathjens",
+    "Herbert Scoville, Jr.",
+    "W. H. Auden",
+    "Grace Paley",
+    "Denise Levertov",
+    "Galway Kinnell",
+    "Robert Penn Warren",
+    "Randall Forsberg",
+    "Connie Goldman",
+    "Klaus Fuchs",
+    "Paul Newman",
+    "Gene LaRocque",
+    "Richard Garwin",
+    "Pat Schroeder",
+    "Jim Leach",
+    "Ted Turner"
+   ]
   },
   {
    "title": "Calendar",
@@ -431,8 +623,44 @@
    "topics": [
     "Grassroots Activism"
    ],
-   "people": [],
-   "summary": "National and state events for January and February, including exhibits, contests, conferences and actions."
+   "people": [
+    "Robert Borosage",
+    "William Arkin",
+    "John Pike",
+    "Benjamin Spock",
+    "Joan Bokaer",
+    "Tom Watson",
+    "Robert Bowman",
+    "Ruth Adams",
+    "Gene Sharp",
+    "Elise Boulding",
+    "Richard Falk",
+    "Michael Klare",
+    "Gerald Yonas",
+    "McGeorge Bundy",
+    "Sandy Chapin"
+   ],
+   "summary": "National and state events for January and February, including exhibits, contests, conferences and actions.",
+   "mentions": [
+    "Mary Frances Jaster",
+    "Ruth Barrett",
+    "Tom Moore",
+    "Donald Lathrop",
+    "Betsy Reid",
+    "James Rubin",
+    "Jean Rodes",
+    "Dick Rodes",
+    "Miles Lord",
+    "Polly Mann",
+    "Liz Kenner",
+    "William Osibin",
+    "Lisa Rudy",
+    "John Krumberger",
+    "Douglas Lackey",
+    "Ralph McKay",
+    "John Lennon",
+    "John Lundquist"
+   ]
   }
  ],
  "masthead": [

@@ -18,7 +18,11 @@
    "people": [
     "William Sloane Coffin"
    ],
-   "summary": "The magazine's executive director reports from the first SANE/FREEZE congress and weighs the organizational and political challenges facing the merged group."
+   "summary": "The magazine's executive director reports from the first SANE/FREEZE congress and weighs the organizational and political challenges facing the merged group.",
+   "mentions": [
+    "Ronald Reagan",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Letters",
@@ -30,8 +34,22 @@
     "Soviet Union & East-West Relations",
     "Arms Control & Treaties"
    ],
-   "people": [],
-   "summary": "Readers debate Soviet military spending figures, alternative television projects, and the previous issue's coverage of naval nuclear disarmament."
+   "people": [
+    "Gray Anderson",
+    "John Sanbonmatsu",
+    "Randy Kehler",
+    "Lyuba Zarsky",
+    "Steven S. Lapham",
+    "Ingrid Swenson"
+   ],
+   "summary": "Readers debate Soviet military spending figures, alternative television projects, and the previous issue's coverage of naval nuclear disarmament.",
+   "mentions": [
+    "Robert Schaeffer",
+    "Emma Rothschild",
+    "Robert Alvarez",
+    "Mikhail Gorbachev",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "War on War Toys Heats Up",
@@ -47,9 +65,18 @@
    ],
    "people": [
     "Jerry Rubin",
-    "Michelle Phillips"
+    "Michelle Phillips",
+    "Leonard Falcon",
+    "David Horowitz",
+    "Joanne Sheehan",
+    "Bob Staake",
+    "Pat MacDonald",
+    "Barbara MacDonald"
    ],
-   "summary": "Campaigns against toy weapons gain ground as California cities vote to restrict replica guns and protests spread around the holiday shopping season."
+   "summary": "Campaigns against toy weapons gain ground as California cities vote to restrict replica guns and protests spread around the holiday shopping season.",
+   "mentions": [
+    "Sylvester Stallone"
+   ]
   },
   {
    "title": "Palau Ends Atom-Arms Ban",
@@ -65,9 +92,15 @@
     "Human Rights"
    ],
    "people": [
-    "Lazarus Salii"
+    "Lazarus Salii",
+    "James Orak",
+    "Robert Hefner",
+    "Ron Dellums"
    ],
-   "summary": "Palauan voters drop their constitution's anti-nuclear clause to clear a military compact with the United States, amid legal challenges and violence."
+   "summary": "Palauan voters drop their constitution's anti-nuclear clause to clear a military compact with the United States, amid legal challenges and violence.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Selling Russkies",
@@ -82,7 +115,13 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Josh Baran"
+    "Josh Baran",
+    "Steve Rubin",
+    "Tim Carpenter",
+    "Nora Bawe",
+    "Edith Lennarberg",
+    "Larry Evans",
+    "Mickey Cottrell"
    ],
    "summary": "A film distributor courts peace groups to promote a movie about friendship between American boys and a stranded Soviet sailor."
   },
@@ -100,9 +139,16 @@
     "Nuclear Weapons & Delivery Systems"
    ],
    "people": [
-    "Qian Qichen"
+    "Qian Qichen",
+    "Nina Solarz",
+    "Charles Hyder"
    ],
-   "summary": "An assessment of how China's nuclear policy and military modernization might respond to the superpowers removing intermediate-range missiles."
+   "summary": "An assessment of how China's nuclear policy and military modernization might respond to the superpowers removing intermediate-range missiles.",
+   "mentions": [
+    "Paul Warnke",
+    "William Colby",
+    "James F. Tierney"
+   ]
   },
   {
    "title": "Fast Talk",
@@ -116,7 +162,10 @@
     "Grassroots Activism",
     "Science, Medicine & Environment"
    ],
-   "people": [],
+   "people": [
+    "Mark Graham",
+    "Len Newman"
+   ],
    "summary": "PeaceNet links with Britain's GreenNet, giving disarmament activists in many countries a quick way to share information by computer."
   },
   {
@@ -134,9 +183,23 @@
    ],
    "people": [
     "John Glenn",
-    "Stephen Solarz"
+    "Stephen Solarz",
+    "Arshad Pervez",
+    "Alan Cranston",
+    "Leonard Spector",
+    "Richard Murphy",
+    "Michael Armacost",
+    "Bill Bradley",
+    "Gordon Humphrey",
+    "Zia ul-Huq",
+    "John Kerry",
+    "Christopher Dodd"
    ],
-   "summary": "Despite evidence that Pakistan is building a bomb, Congress hesitates to cut aid because of the country's role in supporting Afghan guerrillas."
+   "summary": "Despite evidence that Pakistan is building a bomb, Congress hesitates to cut aid because of the country's role in supporting Afghan guerrillas.",
+   "mentions": [
+    "Yacoub Khan",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "The Tell-Tale Heart",
@@ -154,7 +217,13 @@
    "people": [
     "Stanley Greenberg"
    ],
-   "summary": "Pollster Stanley Greenberg uses focus groups to learn how voters feel about the Soviet Union, military spending and Star Wars."
+   "summary": "Pollster Stanley Greenberg uses focus groups to learn how voters feel about the Soviet Union, military spending and Star Wars.",
+   "mentions": [
+    "Mikhail Gorbachev",
+    "Ronald Reagan",
+    "George Bush",
+    "Robert Dole"
+   ]
   },
   {
    "title": "A Peace Candidate?",
@@ -172,9 +241,28 @@
    "people": [
     "Jesse Jackson",
     "Albert Gore",
-    "Richard Gephardt"
+    "Richard Gephardt",
+    "Chip Reynolds",
+    "Nancy Donaldson",
+    "Dan Houston",
+    "Karen Mulhauser",
+    "Robert Borosage",
+    "Linda Stout",
+    "Bob Brammer",
+    "Randy Kehler",
+    "Stanley Greenberg",
+    "Ann Edgerton",
+    "David Cortright"
    ],
-   "summary": "Peace groups choose between backing a candidate and building influence across campaigns as the 1988 presidential race takes shape."
+   "summary": "Peace groups choose between backing a candidate and building influence across campaigns as the 1988 presidential race takes shape.",
+   "mentions": [
+    "Joe Biden",
+    "Gary Hart",
+    "Ronald Reagan",
+    "Paul Simon",
+    "Michael Dukakis",
+    "Bruce Babbitt"
+   ]
   },
   {
    "title": "12 on Defense",
@@ -191,9 +279,21 @@
     "George Bush",
     "Michael Dukakis",
     "Jesse Jackson",
-    "Robert Dole"
+    "Robert Dole",
+    "Bruce Babbitt",
+    "Richard Gephardt",
+    "Albert Gore",
+    "Paul Simon",
+    "Pete du Pont",
+    "Alexander Haig",
+    "Jack Kemp",
+    "Pat Robertson"
    ],
-   "summary": "A rundown of where the twelve Democratic and Republican presidential hopefuls stand on defense and arms control."
+   "summary": "A rundown of where the twelve Democratic and Republican presidential hopefuls stand on defense and arms control.",
+   "mentions": [
+    "Ronald Reagan",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "The Long & Winding Road to Atlanta",
@@ -207,7 +307,10 @@
     "Elections & Politics",
     "Grassroots Activism"
    ],
-   "people": [],
+   "people": [
+    "Chip Reynolds",
+    "Liz Rogon"
+   ],
    "summary": "A guide to becoming a national convention delegate and the training that peace groups offer activists who want to try."
   },
   {
@@ -224,9 +327,31 @@
     "Nuclear Testing"
    ],
    "people": [
-    "Brian Willson"
+    "Brian Willson",
+    "Holley Rauen",
+    "Shelley Douglass",
+    "Karen Mulhauser",
+    "Jack Cohen-Joppa",
+    "Steven Ladd",
+    "Ronald Dworkin",
+    "Charles DiSalvo",
+    "Ann Fagan Ginger",
+    "Jessie Cocks",
+    "Monica Green",
+    "Philip Dunleavy",
+    "Richard Seymour",
+    "Edson Spencer",
+    "Anne Montgomery",
+    "Elmer Maas",
+    "Gregory Boertje",
+    "Daniel Berrigan"
    ],
-   "summary": "A survey of civil disobedience campaigns in several states asks whether acts rooted in conviction are also effective political strategy."
+   "summary": "A survey of civil disobedience campaigns in several states asks whether acts rooted in conviction are also effective political strategy.",
+   "mentions": [
+    "Philip Berrigan",
+    "Soren Kierkegaard",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Reporting the Other by Denying the Self",
@@ -240,8 +365,23 @@
     "Press & Television",
     "Soviet Union & East-West Relations"
    ],
-   "people": [],
-   "summary": "A close reading of news photos and stories shows how American coverage casts Soviet life as alien and leaves assumptions about ourselves unexamined."
+   "people": [
+    "Scotty Sclocchini",
+    "Richard Threlkeld",
+    "Philip Taubman",
+    "William J. Eaton",
+    "Maria Vasilevna",
+    "Betsy Aaron",
+    "Nikolai Ryzhkov"
+   ],
+   "summary": "A close reading of news photos and stories shows how American coverage casts Soviet life as alien and leaves assumptions about ourselves unexamined.",
+   "mentions": [
+    "Lida Maevskaya",
+    "Mikhail Bakhtin",
+    "Mikhail S. Gorbachev",
+    "Geidar A. Aliyev",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Arms Control Questions for the Campaign Trail",
@@ -256,9 +396,25 @@
    ],
    "people": [
     "Strobe Talbott",
-    "Walter Pincus"
+    "Walter Pincus",
+    "Michele Flournoy",
+    "David Lynch",
+    "Nicholas Wade",
+    "James McCartney",
+    "Warren Strobel",
+    "Barry Schweid"
    ],
-   "summary": "National security reporters propose the questions they would put to presidential candidates, drawn from interviews by Michele Flournoy."
+   "summary": "National security reporters propose the questions they would put to presidential candidates, drawn from interviews by Michele Flournoy.",
+   "mentions": [
+    "Ronald Reagan",
+    "Albert Gore",
+    "Michael Dukakis",
+    "Alexander Haig",
+    "Jack Kemp",
+    "Robert Dole",
+    "Richard Perle",
+    "Pete du Pont"
+   ]
   },
   {
    "title": "Human Rights Reporting: Letting Nations Off the Hook",
@@ -272,8 +428,19 @@
     "Press & Television",
     "Human Rights"
    ],
-   "people": [],
-   "summary": "Many news outlets ignored or slanted Amnesty International's annual report, often turning a global survey into a story about one country."
+   "people": [
+    "Alexander Amerisov",
+    "Andrei Sakharov",
+    "Leonard Peltier",
+    "Ronald L. Soble",
+    "Robert Glass"
+   ],
+   "summary": "Many news outlets ignored or slanted Amnesty International's annual report, often turning a global survey into a story about one country.",
+   "mentions": [
+    "Mikhail S. Gorbachev",
+    "Fidel Castro",
+    "Nelson Mandela"
+   ]
   },
   {
    "title": "Reporters' Views on SDI and Nuclear War",
@@ -301,9 +468,15 @@
    ],
    "people": [
     "Ronald Reagan",
-    "Mikhail Gorbachev"
+    "Mikhail Gorbachev",
+    "Renee Appelbaum"
    ],
-   "summary": "A chart compares how forty news organizations framed the first day of the Washington summit and the signing of the INF Treaty."
+   "summary": "A chart compares how forty news organizations framed the first day of the Washington summit and the signing of the INF Treaty.",
+   "mentions": [
+    "Edwin Diamond",
+    "Jennifer Bersch",
+    "Estelle Lander"
+   ]
   },
   {
    "title": "Deadline Letters",
@@ -316,9 +489,19 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "David Rubin"
+    "David Rubin",
+    "Rome J. Hartman",
+    "H. H. Loving",
+    "David Walter",
+    "Robert J. Waller"
    ],
-   "summary": "A CBS response disputes an earlier critique of the network's coverage of the September 1987 agreement on an INF deal."
+   "summary": "A CBS response disputes an earlier critique of the network's coverage of the September 1987 agreement on an INF deal.",
+   "mentions": [
+    "Bill Plante",
+    "John Glenn",
+    "Betsy Treitler",
+    "Edwin Diamond"
+   ]
   },
   {
    "title": "Does Deterrence Work?",
@@ -337,7 +520,9 @@
     "Richard Lebow",
     "Robert Jervis",
     "Janice Stein",
-    "Richard Betts"
+    "Richard Betts",
+    "John Orme",
+    "George Quester"
    ],
    "summary": "Scholars argue that psychological pressures on leaders undermine deterrence theory, while defenders say it still works and has no substitute."
   },
@@ -355,7 +540,12 @@
     "Nuclear Weapons & Delivery Systems"
    ],
    "people": [],
-   "summary": "Fischer argues that a purely defensive military posture would improve security for all nations and offers the peace movement a positive alternative."
+   "summary": "Fischer argues that a purely defensive military posture would improve security for all nations and offers the peace movement a positive alternative.",
+   "mentions": [
+    "Karl Menger",
+    "Caspar Weinberger",
+    "Kenneth Boulding"
+   ]
   },
   {
    "title": "Pedal Politics",
@@ -371,9 +561,16 @@
    ],
    "people": [
     "Dominic Kulik",
-    "David Yaskulka"
+    "David Yaskulka",
+    "Kathleen Weigert"
    ],
-   "summary": "Two Williams College graduates tour campuses by bicycle, promoting common security, nonviolent defense and student-run courses."
+   "summary": "Two Williams College graduates tour campuses by bicycle, promoting common security, nonviolent defense and student-run courses.",
+   "mentions": [
+    "Robert Gaudino",
+    "Hal Harvey",
+    "Gene Sharp",
+    "Randall Forsberg"
+   ]
   },
   {
    "title": "A Critique of Common Security",
@@ -386,8 +583,14 @@
    "topics": [
     "Peace Movement Strategy"
    ],
-   "people": [],
-   "summary": "Wing contends that the common security idea is too broad and politically ungrounded to guide the disarmament movement."
+   "people": [
+    "Thomas Ferguson",
+    "Joel Rogers"
+   ],
+   "summary": "Wing contends that the common security idea is too broad and politically ungrounded to guide the disarmament movement.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Corn Flakes and Pershings",
@@ -471,7 +674,15 @@
     "David Cortright",
     "Cora Weiss",
     "Carolyn Cottom",
-    "Bob Musil"
+    "Bob Musil",
+    "Thomas Siegel",
+    "Erica Gimpel",
+    "Judd Nelson",
+    "Helen Hunt",
+    "Kecia Lewis Evans",
+    "Esai Morales",
+    "Craig Sheffer",
+    "Tim Ransome"
    ],
    "summary": "Leaders of the merged group travel to Europe and the Soviet Union to build a stronger international focus."
   },
@@ -486,9 +697,17 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Yuri Platonov"
+    "Yuri Platonov",
+    "Alexandre Koudryavtsev",
+    "Sergey Kisselyev",
+    "Jim Torosyan"
    ],
-   "summary": "Architects/Designers/Planners for Social Responsibility hosts a Soviet delegation, ending with an exchange agreement between the two groups."
+   "summary": "Architects/Designers/Planners for Social Responsibility hosts a Soviet delegation, ending with an exchange agreement between the two groups.",
+   "mentions": [
+    "Mikhail Gorbachev",
+    "Robert Toricelli",
+    "Tom Bradley"
+   ]
   },
   {
    "title": "News from Western Europe",
@@ -546,9 +765,16 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Alan Shapiro"
+    "Alan Shapiro",
+    "Susan Alexander"
    ],
-   "summary": "Educators for Social Responsibility signs a cooperation pact with the Soviet education ministry on materials, exchanges and summer camps."
+   "summary": "Educators for Social Responsibility signs a cooperation pact with the Soviet education ministry on materials, exchanges and summer camps.",
+   "mentions": [
+    "John Freie",
+    "Susan Jones",
+    "Paula Paul",
+    "Elise Turner"
+   ]
   },
   {
    "title": "Peace Links with Soviet Women",
@@ -561,9 +787,19 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Betty Bumpers"
+    "Betty Bumpers",
+    "Dee Rowland",
+    "Beth Wilson",
+    "Elinor Bedell",
+    "Barbara Levin",
+    "Carol Williams"
    ],
-   "summary": "A Peace Links delegation, including wives of members of Congress, visits the Soviet Union and agrees to further cooperation with Soviet women."
+   "summary": "A Peace Links delegation, including wives of members of Congress, visits the Soviet Union and agrees to further cooperation with Soviet women.",
+   "mentions": [
+    "Berkley Bedell",
+    "Carl Levin",
+    "Pat Williams"
+   ]
   },
   {
    "title": "Women, Democracy and Disarmament",
@@ -578,9 +814,18 @@
    ],
    "people": [
     "Calien Lewis",
-    "Helen Caldicott"
+    "Helen Caldicott",
+    "Jane Alexander",
+    "Sheila Tobias",
+    "Bill Caldicott",
+    "Margarita Papandreou"
    ],
-   "summary": "WAND previews its Los Angeles membership conference, meant to prepare activists for the 1988 elections."
+   "summary": "WAND previews its Los Angeles membership conference, meant to prepare activists for the 1988 elections.",
+   "mentions": [
+    "Randall Forsberg",
+    "Robert Bowman",
+    "Seymour Melman"
+   ]
   },
   {
    "title": "Calendar",
@@ -592,7 +837,27 @@
     "Grassroots Activism"
    ],
    "people": [],
-   "summary": "Listings of peace-related talks, conferences and broadcasts around the country for early 1988."
+   "summary": "Listings of peace-related talks, conferences and broadcasts around the country for early 1988.",
+   "mentions": [
+    "Helen Caldicott",
+    "Bill Caldicott",
+    "Margarita Papandreou",
+    "Doug Foster",
+    "Chellis Glendinning",
+    "Herbert Chao Gunther",
+    "Michael Simmons",
+    "Chuck Ritchie",
+    "Stephen Levine",
+    "Daniel Ellsberg",
+    "Baba Ram Dass",
+    "Corinne Ewald",
+    "George F. Kennan",
+    "Nicholas Hayes",
+    "David Brower",
+    "Ernest Callenbach",
+    "Charlene Spretnak",
+    "Ed Kyser"
+   ]
   }
  ],
  "masthead": [

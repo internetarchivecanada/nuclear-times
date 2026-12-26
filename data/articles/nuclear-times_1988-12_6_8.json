@@ -14,8 +14,17 @@
     "Soviet Union & East-West Relations",
     "Elections & Politics"
    ],
-   "people": [],
-   "summary": "Readers dispute the American Friends Service Committee's Middle East position and object to peace leaders who did not back Jesse Jackson."
+   "people": [
+    "Bernard Brodsky",
+    "Joe Volk",
+    "Steve Schum"
+   ],
+   "summary": "Readers dispute the American Friends Service Committee's Middle East position and object to peace leaders who did not back Jesse Jackson.",
+   "mentions": [
+    "Howard M. Sachar",
+    "Michael Dukakis",
+    "Jesse Jackson"
+   ]
   },
   {
    "title": "MX Needs EIS",
@@ -30,7 +39,10 @@
     "Science, Medicine & Environment"
    ],
    "people": [],
-   "summary": "An appeals court upholds review of MX silo hazards under environmental law, a precedent activists may use against rail basing."
+   "summary": "An appeals court upholds review of MX silo hazards under environmental law, a precedent activists may use against rail basing.",
+   "mentions": [
+    "Rosemary Frazel"
+   ]
   },
   {
    "title": "U.S.-Soviet ABM Treaty Review Ends in Dispute",
@@ -46,7 +58,9 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Spurgeon Keeny"
+    "Spurgeon Keeny",
+    "William F. Burns",
+    "Victor P. Karpov"
    ],
    "summary": "The five-year ABM Treaty review splits over the Krasnoyarsk radar, with each side accusing the other of violations."
   },
@@ -83,9 +97,14 @@
    ],
    "people": [
     "David Cortright",
-    "William Sloane Coffin"
+    "William Sloane Coffin",
+    "Carolyn Cottom",
+    "Bob Musil"
    ],
-   "summary": "A large budget deficit forces the merged peace group into layoffs and pay cuts as other organizations also struggle."
+   "summary": "A large budget deficit forces the merged peace group into layoffs and pay cuts as other organizations also struggle.",
+   "mentions": [
+    "Bob Edgar"
+   ]
   },
   {
    "title": "Cracking Up at the Test Site",
@@ -102,7 +121,11 @@
    "people": [
     "Preston Truman",
     "Jack Evernden",
-    "Carl Johnson"
+    "Carl Johnson",
+    "Mike Lowry",
+    "Wayne Owens",
+    "Frank Moss",
+    "James Boyer"
    ],
    "summary": "Critics warn that years of underground blasts have fractured Rainier Mesa in Nevada, while federal officials deny a safety problem."
   },
@@ -118,7 +141,12 @@
     "Asia & Pacific"
    ],
    "people": [],
-   "summary": "Brief items on war-toy protests, the Honeywell Project's twentieth anniversary and Palau's fight over its nuclear-free constitution."
+   "summary": "Brief items on war-toy protests, the Honeywell Project's twentieth anniversary and Palau's fight over its nuclear-free constitution.",
+   "mentions": [
+    "Grace Paley",
+    "Dave Dellinger",
+    "Lazarus Salii"
+   ]
   },
   {
    "title": "Harboring Doubts",
@@ -133,8 +161,37 @@
     "Grassroots Activism",
     "Science, Medicine & Environment"
    ],
-   "people": [],
-   "summary": "The Navy's plan to disperse nuclear-capable ships to new home ports meets local resistance, particularly in Stapleton, Staten Island."
+   "people": [
+    "Patricia O'Neill",
+    "Ed Burke",
+    "Guy Molinari",
+    "John Miller",
+    "Eugene Carroll",
+    "Kathy Waters",
+    "Ed Koch",
+    "Ralph Lamberti",
+    "Robert McGrath",
+    "Toby Lenahan",
+    "Simeon Sahaydachne",
+    "Andrew Lichterman",
+    "Ted Weiss",
+    "Tom De Luca",
+    "Jim Lane",
+    "Tina Freeman",
+    "Diana Yates",
+    "Victor Sidel",
+    "Michio Kaku"
+   ],
+   "summary": "The Navy's plan to disperse nuclear-capable ships to new home ports meets local resistance, particularly in Stapleton, Staten Island.",
+   "mentions": [
+    "John Lehman",
+    "Errol Flynn",
+    "Dennis Hertel",
+    "Harrison Goldin",
+    "David Dinkins",
+    "Andrew Stein",
+    "Howard Golden"
+   ]
   },
   {
    "title": "Peace and Freedom",
@@ -151,9 +208,27 @@
    ],
    "people": [
     "Joanne Landy",
-    "David Cortright"
+    "David Cortright",
+    "Michael Dobbs",
+    "William Sloane Coffin",
+    "Chip Reynolds",
+    "Richard Healey",
+    "Genrikh Borovik",
+    "Pam Solo",
+    "Doug Hofstetter",
+    "Rob Leavitt",
+    "Bernard Lown"
    ],
-   "summary": "Activists debate whether peace work must include defending human rights in the Soviet Union and Eastern Europe."
+   "summary": "Activists debate whether peace work must include defending human rights in the Soviet Union and Eastern Europe.",
+   "mentions": [
+    "Mikhail Gorbachev",
+    "Ronald Reagan",
+    "Jimmy Carter",
+    "Stalin",
+    "Lev Timofeyev",
+    "Sergei Grigoryants",
+    "Sakharov"
+   ]
   },
   {
    "title": "Coverage of the Pentagon Scandal: Letting the Justice Department Off the Hook... Again",
@@ -167,8 +242,29 @@
     "Press & Television",
     "Military Budget & Economy"
    ],
-   "people": [],
-   "summary": "Reporters chasing the Ill Wind procurement scandal missed the Justice Department's weak and slow handling of the investigation."
+   "people": [
+    "Robert Segal",
+    "David C. Morrison",
+    "Richard Halloran",
+    "William S. Sessions",
+    "Henry E. Hudson",
+    "Philip Shenon",
+    "Alicia Mundy",
+    "Brian Sullam",
+    "Stephen M. Hagey",
+    "Caryle Murphy",
+    "Ruth Marcus",
+    "Ronald J. Ostrow",
+    "John M. Broder",
+    "John H. Cushman"
+   ],
+   "summary": "Reporters chasing the Ill Wind procurement scandal missed the Justice Department's weak and slow handling of the investigation.",
+   "mentions": [
+    "Christopher Drew",
+    "William Gaines",
+    "John Lehman",
+    "Melvin Paisley"
+   ]
   },
   {
    "title": "Is Anybody Listening?",
@@ -183,9 +279,17 @@
     "Nuclear Weapons & Delivery Systems"
    ],
    "people": [
-    "Robert Dahl"
+    "Robert Dahl",
+    "Garry Wills",
+    "Paul Boyer"
    ],
-   "summary": "Secrecy and press habits have kept nuclear weapons policy outside real public debate despite extensive reporting."
+   "summary": "Secrecy and press habits have kept nuclear weapons policy outside real public debate despite extensive reporting.",
+   "mentions": [
+    "Ronald Reagan",
+    "Bruce Babbitt",
+    "Walter Mondale",
+    "Wilfred Burchett"
+   ]
   },
   {
    "title": "CBS's Wyatt Andrews: Using Glasnost for All It's Worth",
@@ -199,9 +303,33 @@
    ],
    "people": [
     "Wyatt Andrews",
-    "Mikhail Gorbachev"
+    "Mikhail Gorbachev",
+    "Lee Feinstein"
    ],
-   "summary": "A CBS correspondent reflects on two years reporting from Moscow and how glasnost changed what journalists could cover."
+   "summary": "A CBS correspondent reflects on two years reporting from Moscow and how glasnost changed what journalists could cover.",
+   "mentions": [
+    "Walter Rodgers",
+    "Steve Hurst",
+    "Sandy Gilmore",
+    "Peter Arnett",
+    "Jonathan Sanders",
+    "Barry Petersen",
+    "Yelena Bonner",
+    "Jerry Hough",
+    "Dmitri Simes",
+    "Robert Legvold",
+    "Stephen Cohen",
+    "Nicholas Daniloff",
+    "Boris Yeltsin",
+    "Mathias Rust",
+    "Hartman",
+    "George Shultz",
+    "Jennifer Weeks",
+    "Brezhnev",
+    "Alexander Yakovlev",
+    "Vitaly Korotich",
+    "Yegor Yakovlev"
+   ]
   },
   {
    "title": "Deadline Letters",
@@ -212,8 +340,20 @@
    "topics": [
     "Press & Television"
    ],
-   "people": [],
-   "summary": "Correspondents dispute a critique of Philadelphia Inquirer reporting and describe limits on public access to missile destruction."
+   "people": [
+    "Tim Weiner",
+    "Daniel Charles",
+    "Lee Feinstein",
+    "Bernice R. Bild"
+   ],
+   "summary": "Correspondents dispute a critique of Philadelphia Inquirer reporting and describe limits on public access to missile destruction.",
+   "mentions": [
+    "David Morrison",
+    "George C. Wilson",
+    "Fred Hiatt",
+    "Germain",
+    "George Bush"
+   ]
   },
   {
    "title": "Post-Election Plans",
@@ -229,7 +369,11 @@
     "Grassroots Activism"
    ],
    "people": [],
-   "summary": "A veteran activist charts a political strategy for the peace movement's next decade, built around a broad idea of common security."
+   "summary": "A veteran activist charts a political strategy for the peace movement's next decade, built around a broad idea of common security.",
+   "mentions": [
+    "George Bush",
+    "Michael Dukakis"
+   ]
   },
   {
    "title": "All but a Gun",
@@ -245,9 +389,17 @@
     "Human Rights"
    ],
    "people": [
-    "Mubarak Awad"
+    "Mubarak Awad",
+    "Souad Dajani",
+    "Deena Hurwitz",
+    "Gene Sharp",
+    "Jerome Segal"
    ],
-   "summary": "Mubarak Awad argues that nonviolent civil disobedience is the strongest tool Palestinians have during the intifada."
+   "summary": "Mubarak Awad argues that nonviolent civil disobedience is the strongest tool Palestinians have during the intifada.",
+   "mentions": [
+    "King Hussein",
+    "Mohandas K. Gandhi"
+   ]
   },
   {
    "title": "Melted Freeze",
@@ -283,7 +435,15 @@
     "Science, Medicine & Environment",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
+   "people": [
+    "Francis A. Boyle",
+    "Bhupendra Jasani",
+    "Toshibomi Sakata",
+    "Lester R. Brown",
+    "Susan Meeker-Lowry",
+    "Bert Dodson",
+    "Robert Del Tredici"
+   ],
    "summary": "Short reviews cover civil resistance law, verification satellites, environmental economics, atomic humor and work in the bomb's shadow."
   },
   {
@@ -314,7 +474,12 @@
     "Youth, Students & Schools",
     "Soviet Union & East-West Relations"
    ],
-   "people": [],
+   "people": [
+    "Roberta Snow",
+    "Valentina Bolshakova",
+    "Alexei Shubenkov",
+    "Robert Brown"
+   ],
    "summary": "Educators for Social Responsibility brings American and Soviet teachers together to rethink how each country teaches about the other."
   },
   {
@@ -328,7 +493,8 @@
     "Military Budget & Economy"
    ],
    "people": [
-    "Howard Hiatt"
+    "Howard Hiatt",
+    "John Marttila"
    ],
    "summary": "Physicians for Social Responsibility pushes to make health and social well-being part of how national security is defined."
   },
@@ -342,8 +508,20 @@
     "Science, Medicine & Environment",
     "Grassroots Activism"
    ],
-   "people": [],
-   "summary": "Architects and designers working for social responsibility report on outreach in the United States and overseas."
+   "people": [
+    "Charles Gwathmey",
+    "Carl Sagan",
+    "Inga Thorsson",
+    "Tician Papachristou",
+    "Yuri Platonov"
+   ],
+   "summary": "Architects and designers working for social responsibility report on outreach in the United States and overseas.",
+   "mentions": [
+    "Rose Marie Rabin",
+    "Sidney P. Gilbert",
+    "Estelle Brisker",
+    "Eric DeVaris"
+   ]
   },
   {
    "title": "Witnessing the Destruction of Soviet Missiles",
@@ -358,7 +536,11 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [],
-   "summary": "An Illinois SANE/FREEZE leader describes watching the first Soviet missiles destroyed under the INF agreement."
+   "summary": "An Illinois SANE/FREEZE leader describes watching the first Soviet missiles destroyed under the INF agreement.",
+   "mentions": [
+    "James Bush",
+    "Peter Bower"
+   ]
   },
   {
    "title": "WAND Grassroots Action",
@@ -371,8 +553,15 @@
     "Grassroots Activism",
     "Weapons Production & Waste"
    ],
-   "people": [],
-   "summary": "Members of Women's Action for Nuclear Disarmament take on local weapons projects, from missile fuel transport to emergency network towers."
+   "people": [
+    "Kathleen Lee",
+    "Cynthia Schweitzer"
+   ],
+   "summary": "Members of Women's Action for Nuclear Disarmament take on local weapons projects, from missile fuel transport to emergency network towers.",
+   "mentions": [
+    "Tom Hayden",
+    "Edward Teller"
+   ]
   },
   {
    "title": "Calendar",
@@ -384,7 +573,29 @@
     "Grassroots Activism"
    ],
    "people": [],
-   "summary": "Selected actions, lectures and workshops scheduled for November and December."
+   "summary": "Selected actions, lectures and workshops scheduled for November and December.",
+   "mentions": [
+    "David Krieger",
+    "Seymour Melman",
+    "Lloyd J. Dumas",
+    "Victor Sidel",
+    "Rosalind Singer",
+    "Demeter",
+    "Wim Bartels",
+    "Thomas V. Miller, Jr.",
+    "Joy Marshall",
+    "Janine Chagoya",
+    "Grace Paley",
+    "Irving Howe",
+    "Alfred Kazin",
+    "Josh Henkin",
+    "Betty Travis",
+    "Amy Rosenberg",
+    "Mark McGinnis",
+    "LeeAnn Schray",
+    "Sanford Gottlieb",
+    "Christopher Toussaint"
+   ]
   }
  ],
  "masthead": [

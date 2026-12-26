@@ -14,8 +14,17 @@
     "Peace Movement Strategy",
     "Nuclear Freeze"
    ],
-   "people": [],
-   "summary": "Readers discuss nuclear winter research, election lessons, movement unity and a common symbol."
+   "people": [
+    "Gordon McClure",
+    "Jerry Nowak",
+    "Gordon Bennett",
+    "Jeanne Moucka",
+    "Martha Mitchell Prall"
+   ],
+   "summary": "Readers discuss nuclear winter research, election lessons, movement unity and a common symbol.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Editor's Note",
@@ -29,7 +38,10 @@
     "Peace Movement Strategy"
    ],
    "people": [],
-   "summary": "Greg Mitchell passes on subscribers' advice that the financially struggling magazine ask readers for help."
+   "summary": "Greg Mitchell passes on subscribers' advice that the financially struggling magazine ask readers for help.",
+   "mentions": [
+    "Renata Rizzo"
+   ]
   },
   {
    "title": "A Select Group",
@@ -79,9 +91,14 @@
    ],
    "people": [
     "Irving Petlin",
-    "Ronald Reagan"
+    "Ronald Reagan",
+    "Jon Hendricks"
    ],
-   "summary": "New York artists' poster mocking Reagan's bombing joke spreads widely and provokes strong reactions."
+   "summary": "New York artists' poster mocking Reagan's bombing joke spreads widely and provokes strong reactions.",
+   "mentions": [
+    "Paul Simon",
+    "Gabe Petlin"
+   ]
   },
   {
    "title": "Sex in the Silos",
@@ -93,7 +110,9 @@
     "Women & Peace",
     "Nuclear Weapons & Delivery Systems"
    ],
-   "people": [],
+   "people": [
+    "James Berg"
+   ],
    "summary": "The Air Force studies whether women should serve alongside men on Minuteman missile crews."
   },
   {
@@ -122,9 +141,16 @@
     "Congress & Lobbying"
    ],
    "people": [
-    "Harris Fawell"
+    "Harris Fawell",
+    "James Morrison"
    ],
-   "summary": "Harris Fawell, a member of Business Executives for National Security, wins an Illinois House seat."
+   "summary": "Harris Fawell, a member of Business Executives for National Security, wins an Illinois House seat.",
+   "mentions": [
+    "Tom Harkin",
+    "John Erlenborn",
+    "Max Kampelman",
+    "Jeane Kirkpatrick"
+   ]
   },
   {
    "title": "Cruise Out of Control",
@@ -139,7 +165,10 @@
    "people": [
     "David Morrison"
    ],
-   "summary": "Critics note that the Star Wars plan does nothing to stop cruise missiles or bombers."
+   "summary": "Critics note that the Star Wars plan does nothing to stop cruise missiles or bombers.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Grape Expectations",
@@ -150,8 +179,14 @@
    "topics": [
     "Nuclear Weapons & Delivery Systems"
    ],
-   "people": [],
-   "summary": "A New York wine merchant proposes trading one MX missile for vineyards in American cities."
+   "people": [
+    "William Sokolin"
+   ],
+   "summary": "A New York wine merchant proposes trading one MX missile for vineyards in American cities.",
+   "mentions": [
+    "Donald Trump",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Managing East-West Conflict",
@@ -169,9 +204,26 @@
    "people": [
     "Martin McCusker",
     "Cyrus Vance",
-    "Robert McNamara"
+    "Robert McNamara",
+    "Shirley Williams"
    ],
-   "summary": "An Aspen Institute panel of former leaders urges statesmanship and specific steps to curb the arms race."
+   "summary": "An Aspen Institute panel of former leaders urges statesmanship and specific steps to curb the arms race.",
+   "mentions": [
+    "Robert Anderson",
+    "Joseph Slater",
+    "James Callaghan",
+    "Edward Heath",
+    "Helmut Schmidt",
+    "Pierre Trudeau",
+    "Bruno Kreisky",
+    "Elliot Richardson",
+    "George Kennan",
+    "Paul Doty",
+    "Marshall Shulman",
+    "Alan Bullock",
+    "McGeorge Bundy",
+    "Gerard Smith"
+   ]
   },
   {
    "title": "Conventional Wisdom: The New Face of the Freeze",
@@ -189,7 +241,10 @@
    "people": [
     "Randy Kehler",
     "Randall Forsberg",
-    "Daniel Ellsberg"
+    "Daniel Ellsberg",
+    "Mary Dent Crisp",
+    "Bruce Morrison",
+    "Bill Curry"
    ],
    "summary": "A day-by-day account of the national Freeze convention in St. Louis and its surprising decisions."
   },
@@ -210,9 +265,27 @@
     "Randy Kehler",
     "Jim Rice",
     "Nancy Hale",
-    "Randall Forsberg"
+    "Randall Forsberg",
+    "Karin Fierke",
+    "Erin Salva",
+    "Kate Conway",
+    "Shelley Douglass",
+    "Angie O'Gorman",
+    "Jim Wallis",
+    "Steve Hodges",
+    "Mike Kelly",
+    "Raoul Rosenberg",
+    "Jane Gruenebaum",
+    "Joe Sternlieb",
+    "Sarah McCoy",
+    "Harold Nash"
    ],
-   "summary": "The Freeze convention grapples with whether to endorse civil disobedience and lands on a compromise."
+   "summary": "The Freeze convention grapples with whether to endorse civil disobedience and lands on a compromise.",
+   "mentions": [
+    "Tim McDonald",
+    "George Kennan",
+    "Martin Luther King"
+   ]
   },
   {
    "title": "Start Making Sense: Heads Talk, Movement Listens",
@@ -229,9 +302,18 @@
    ],
    "people": [
     "Christopher Paine",
-    "John Pike"
+    "John Pike",
+    "Richard Healey",
+    "Mike Mawby",
+    "John Warner",
+    "Edward Kennedy"
    ],
-   "summary": "How renewed Geneva arms talks could change congressional fights over the MX, antisatellite weapons and Star Wars."
+   "summary": "How renewed Geneva arms talks could change congressional fights over the MX, antisatellite weapons and Star Wars.",
+   "mentions": [
+    "Ronald Reagan",
+    "Paul Nitze",
+    "Barry Goldwater"
+   ]
   },
   {
    "title": "Will New Bills Go Over on Hill?",
@@ -265,7 +347,13 @@
     "Labor & Business"
    ],
    "people": [
-    "Doug Rand"
+    "Doug Rand",
+    "Robert Bosso",
+    "Seott Kennedy",
+    "Chuck Barr",
+    "E. Wayne Moore",
+    "Vern Smith",
+    "Thomas Downey"
    ],
    "summary": "Santa Cruz County planners deny Lockheed a permit for a plant making Trident II parts."
   },
@@ -279,7 +367,10 @@
     "Congress & Lobbying",
     "Nuclear Weapons & Delivery Systems"
    ],
-   "people": [],
+   "people": [
+    "Norman Solomon",
+    "Spurgeon Keeny, Jr."
+   ],
    "summary": "Brief items including congressional freeze vote estimates, a Midgetman motor test and waste transport rules."
   },
   {
@@ -297,9 +388,16 @@
    ],
    "people": [
     "Ted Turner",
-    "Carl Sagan"
+    "Carl Sagan",
+    "Eric McLamb",
+    "Josh Baran",
+    "Timothy Wirth"
    ],
-   "summary": "Ted Turner brings the BBC nuclear war drama Threads to American cable television."
+   "summary": "Ted Turner brings the BBC nuclear war drama Threads to American cable television.",
+   "mentions": [
+    "Barry Hines",
+    "Richard Pollack"
+   ]
   },
   {
    "title": "Groups Set to 86 Opponents",
@@ -312,7 +410,30 @@
     "Congress & Lobbying"
    ],
    "people": [],
-   "summary": "A list of pro-MX senators up for reelection in 1986 and their previous winning margins."
+   "summary": "A list of pro-MX senators up for reelection in 1986 and their previous winning margins.",
+   "mentions": [
+    "Warren Rudman",
+    "Al D'Amato",
+    "Dan Quayle",
+    "Robert Dole",
+    "Mark Andrews",
+    "James Abnor",
+    "Robert Kasten",
+    "Frank Murkowski",
+    "Barry Goldwater",
+    "Steven Symms",
+    "Paul Laxalt",
+    "Jake Garn",
+    "Slade Gorton",
+    "Jeremiah Denton",
+    "Paula Hawkins",
+    "Mack Mattingly",
+    "James East",
+    "Don Nickles",
+    "Patrick Leahy",
+    "Gary Hart",
+    "Thomas Eagleton"
+   ]
   },
   {
    "title": "Insurance Policy Pays Off",
@@ -328,7 +449,10 @@
     "Human Rights"
    ],
    "people": [
-    "Frank Novak"
+    "Frank Novak",
+    "Hal Daub",
+    "Dennis Thomte",
+    "Albert Schatz"
    ],
    "summary": "An Omaha artist's Mutant of Omaha parody of an insurer's logo lands him in court."
   },
@@ -347,9 +471,13 @@
    ],
    "people": [
     "Barbara Boxer",
-    "David Pryor"
+    "David Pryor",
+    "Bernie Ward"
    ],
-   "summary": "Barbara Boxer plans to reintroduce a bill limiting defense contractors' hiring of Pentagon procurement officials."
+   "summary": "Barbara Boxer plans to reintroduce a bill limiting defense contractors' hiring of Pentagon procurement officials.",
+   "mentions": [
+    "James Nelson"
+   ]
   },
   {
    "title": "Chips Off the Blocs",
@@ -364,7 +492,11 @@
     "Missile Deployment in Europe",
     "Arms Control & Treaties"
    ],
-   "people": [],
+   "people": [
+    "David Lange",
+    "Bob Hawke",
+    "Peter Garrett"
+   ],
    "summary": "European proposals for non-nuclear defense and other news from the peace movement abroad."
   },
   {
@@ -380,9 +512,14 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Jerry Elmer"
+    "Jerry Elmer",
+    "Claudine Schneider",
+    "John Chaffee"
    ],
-   "summary": "Rhode Island groups send weekly representatives to lobby their congressional delegation as a coordinated mission."
+   "summary": "Rhode Island groups send weekly representatives to lobby their congressional delegation as a coordinated mission.",
+   "mentions": [
+    "Fernand St. Germain"
+   ]
   },
   {
    "title": "Painting for Peace in Atlanta",
@@ -397,7 +534,8 @@
     "Grassroots Activism"
    ],
    "people": [
-    "David Fichter"
+    "David Fichter",
+    "Bill Fleming"
    ],
    "summary": "Artist David Fichter and neighbors paint an Atlanta mural on the history of opposition to the arms race."
   },
@@ -432,8 +570,37 @@
     "Youth, Students & Schools",
     "Film, Music, Art & Literature"
    ],
-   "people": [],
-   "summary": "Reviews of booklets, books, records and other materials for peace education and organizing."
+   "people": [
+    "Mary S. White",
+    "Dorothy Van Soest",
+    "Giff Johnson",
+    "Averell Harriman",
+    "Randy Schutt",
+    "Alfred W. Bauer",
+    "Holly Near",
+    "Pete Seeger",
+    "Cris Williamson",
+    "Jesse Colin Young",
+    "Lydia Dean Pilcher",
+    "Harriet Hirshorn",
+    "Grace Paley",
+    "Molly Rush",
+    "Eric Thiermann",
+    "Thomas Gumbleton",
+    "David Brower",
+    "Lester Frazin",
+    "Barbara Deming",
+    "Jane Langton",
+    "Gerard H. Clarfield",
+    "William M. Wiecek"
+   ],
+   "summary": "Reviews of booklets, books, records and other materials for peace education and organizing.",
+   "mentions": [
+    "Elisabeth Kubler-Ross",
+    "Ronald Reagan",
+    "Kathe Kollwitz",
+    "Allard K. Lowenstein"
+   ]
   },
   {
    "title": "Calendar",
@@ -445,7 +612,32 @@
     "Grassroots Activism"
    ],
    "people": [],
-   "summary": "Listing of peace events in January and February 1985."
+   "summary": "Listing of peace events in January and February 1985.",
+   "mentions": [
+    "James Perkins",
+    "Kirk Kisinger",
+    "Vivienne Verdon-Roe",
+    "Jeannie Ross",
+    "Susan Savell",
+    "Studs Terkel",
+    "Paul Warnke",
+    "Bob Schwartz",
+    "Barbara George",
+    "Richard Gordon Hatcher",
+    "Jesse Jackson",
+    "Thomas Merton",
+    "Daniel Berrigan",
+    "Henri Nouwen",
+    "Noel Gaylor",
+    "Norman Lear",
+    "Carl Sagan",
+    "Marshall Shulman",
+    "Kosta Tsipis",
+    "Jim Wallis",
+    "Ralph Nader",
+    "Arnie Alpert",
+    "Martin Luther King"
+   ]
   },
   {
    "title": "The Memorial Mound",
@@ -459,7 +651,9 @@
     "Nuclear War & Its Effects",
     "Asia & Pacific"
    ],
-   "people": [],
+   "people": [
+    "Masami Ohara"
+   ],
    "summary": "Greg Mitchell describes visiting the mound holding the ashes of unidentified Hiroshima victims."
   }
  ],

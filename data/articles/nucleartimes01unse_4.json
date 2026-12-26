@@ -17,9 +17,18 @@
    "people": [
     "Robert Roth",
     "Renee Tajima",
-    "Rustum Roy"
+    "Rustum Roy",
+    "Gordon L. Anderson",
+    "David E. Mitchell",
+    "Bruce Shapiro"
    ],
-   "summary": "Readers raise Mondale's first-use stance, neglect of Japanese and Third World atomic victims, economics and other points."
+   "summary": "Readers raise Mondale's first-use stance, neglect of Japanese and Third World atomic victims, economics and other points.",
+   "mentions": [
+    "Walter Mondale",
+    "Douglas Fraser",
+    "Gene Carroll",
+    "Herbert Sussan"
+   ]
   },
   {
    "title": "Early Warnings",
@@ -35,9 +44,45 @@
    "people": [
     "Derek Bok",
     "Kanji Kuramoto",
-    "Berkley Bedell"
+    "Berkley Bedell",
+    "Samuel P. Huntington",
+    "Liz Bernstein",
+    "Robert Richter",
+    "Stan Warnow",
+    "James Taylor",
+    "Randall Forsberg",
+    "Helen Caldicott",
+    "Holly Near",
+    "Rita Marley",
+    "Pete Seeger",
+    "Ed Markey",
+    "Roy Scheider",
+    "Bruce Springsteen",
+    "Jackson Browne",
+    "Linda Ronstadt",
+    "Lindsay Wrede",
+    "Phil Simon",
+    "Albert Shanker",
+    "Natalie Goldring",
+    "Linda Rosenblatt",
+    "Carl Sagan",
+    "Scott Meredith",
+    "Padraig O'Malley",
+    "Jerry Kurtz",
+    "Pat Gilliam",
+    "Jerome D. Frank",
+    "Parren J. Mitchell",
+    "Carrol McLaughlin",
+    "Jean Ishibashi",
+    "Stevie Wonder",
+    "John Korty",
+    "Alice Walker",
+    "Sidney Lens"
    ],
-   "summary": "Short items on a Harvard nuclear book and curricula, missile countdown posters, American hibakusha and an Iowa peace group."
+   "summary": "Short items on a Harvard nuclear book and curricula, missile countdown posters, American hibakusha and an Iowa peace group.",
+   "mentions": [
+    "William Lloyd Garrison"
+   ]
   },
   {
    "title": "Direct Action Has Its Day",
@@ -52,7 +97,12 @@
     "Weapons Production & Waste",
     "Peace Movement Strategy"
    ],
-   "people": [],
+   "people": [
+    "Tamara Thompson",
+    "Jo Seidita",
+    "Ron Dellums",
+    "Michael Kazin"
+   ],
    "summary": "The Livermore Action Group prepares a mass blockade of the weapons laboratory amid debate over civil disobedience and next steps."
   },
   {
@@ -69,9 +119,15 @@
     "Weapons Production & Waste"
    ],
    "people": [
-    "Shelley Douglass"
+    "Shelley Douglass",
+    "Jim Douglass",
+    "Karol Schulkin",
+    "Raymond Hunthausen"
    ],
-   "summary": "Ground Zero activists near the Bangor submarine base resist warhead trains and the Trident system with patient nonviolent action."
+   "summary": "Ground Zero activists near the Bangor submarine base resist warhead trains and the Trident system with patient nonviolent action.",
+   "mentions": [
+    "Mohandas Gandhi"
+   ]
   },
   {
    "title": "Behind the Honeywell Blockade",
@@ -86,9 +142,19 @@
     "Labor & Business"
    ],
    "people": [
-    "Marv Davidov"
+    "Marv Davidov",
+    "Erica Bouza",
+    "Anthony Bouza",
+    "Meridel LeSueur",
+    "Jennifer Boesing",
+    "Martha Boesing",
+    "Sasha Isaacs-Andrusko",
+    "Edson Spencer"
    ],
-   "summary": "Day follows the planning and execution of the Honeywell Project's blockade of the Minneapolis military contractor."
+   "summary": "Day follows the planning and execution of the Honeywell Project's blockade of the Minneapolis military contractor.",
+   "mentions": [
+    "Walter Mondale"
+   ]
   },
   {
    "title": "A Network of Nuclear Resisters",
@@ -102,7 +168,20 @@
    ],
    "people": [
     "Jack Cohen-Joppa",
-    "Felice Cohen-Joppa"
+    "Felice Cohen-Joppa",
+    "Helen Dery Woodson",
+    "Frank Cordaro",
+    "John Hutchens",
+    "Bill Douglas",
+    "Liz Sully",
+    "Pam Mitchell",
+    "Jackie Kelly",
+    "Catherine Morris",
+    "Leroy T. Matthiesen",
+    "Mark Anderlik",
+    "Karl Zanzig",
+    "John Worcester",
+    "John Shiel"
    ],
    "summary": "Profiles people and projects practicing sustained nonviolent resistance, including a Tucson-area archive of nuclear resisters."
   },
@@ -119,7 +198,11 @@
     "Peace Movement Strategy"
    ],
    "people": [],
-   "summary": "Peacock argues, drawing on Gandhi and King, that civil disobedience should not be treated merely as a last resort."
+   "summary": "Peacock argues, drawing on Gandhi and King, that civil disobedience should not be treated merely as a last resort.",
+   "mentions": [
+    "M.K. Gandhi",
+    "Martin Luther King"
+   ]
   },
   {
    "title": "Bishops' Letter",
@@ -134,7 +217,11 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "Joseph Fahey"
+    "Joseph Fahey",
+    "Raymond Hunthausen",
+    "Michael Kenny",
+    "Maurice Dingman",
+    "Philip M. Hannan"
    ],
    "summary": "U.S. Catholic bishops debate amendments and overwhelmingly approve The Challenge of Peace pastoral letter."
   },
@@ -151,9 +238,18 @@
     "Congress & Lobbying"
    ],
    "people": [
-    "Thomas O'Neill"
+    "Thomas O'Neill",
+    "Ed Markey",
+    "Elliott Levitas",
+    "Reuben McCornack",
+    "Jay Hedlund",
+    "Barbara La Court"
    ],
-   "summary": "The House passes the freeze resolution, but amendments leave observers disputing who actually won."
+   "summary": "The House passes the freeze resolution, but amendments leave observers disputing who actually won.",
+   "mentions": [
+    "Jack Kemp",
+    "Robert Michel"
+   ]
   },
   {
    "title": "Boston Fleet Proposal Draws Fire",
@@ -168,9 +264,15 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Michael Dukakis"
+    "Michael Dukakis",
+    "Joe Gerson",
+    "Edward Markey",
+    "Doug Waller"
    ],
-   "summary": "Boston activists oppose a proposed naval fleet basing plan, calling it an affront to voters' peace referendums."
+   "summary": "Boston activists oppose a proposed naval fleet basing plan, calling it an affront to voters' peace referendums.",
+   "mentions": [
+    "Ted Kennedy"
+   ]
   },
   {
    "title": "Trust-Busting Soviet Style",
@@ -186,9 +288,15 @@
    ],
    "people": [
     "Alexander Shatravka",
-    "Vladimir Mishenko"
+    "Vladimir Mishenko",
+    "Sergei Batrovin",
+    "Oleg Radzinsky",
+    "Anya Gordinenko"
    ],
-   "summary": "A former Moscow interpreter describes the arrest of an independent Soviet peace activist and his wife's campaign."
+   "summary": "A former Moscow interpreter describes the arrest of an independent Soviet peace activist and his wife's campaign.",
+   "mentions": [
+    "Yuri Andropov"
+   ]
   },
   {
    "title": "Interview: E.P. Thompson",
@@ -204,9 +312,16 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "E.P. Thompson"
+    "E.P. Thompson",
+    "Dan Smith",
+    "Norman Solomon"
    ],
-   "summary": "Historian E.P. Thompson discusses European disarmament, Soviet SS-20s, deterrence and ending the division of Europe."
+   "summary": "Historian E.P. Thompson discusses European disarmament, Soviet SS-20s, deterrence and ending the division of Europe.",
+   "mentions": [
+    "William Blake",
+    "Caspar Weinberger",
+    "Charles Osgood"
+   ]
   },
   {
    "title": "Pentagon Policy: Out to Launch?",
@@ -221,7 +336,13 @@
     "Nuclear War & Its Effects"
    ],
    "people": [
-    "John Politi"
+    "John Politi",
+    "Caspar Weinberger",
+    "John Vessey Jr.",
+    "Sam Nunn",
+    "Richard DeLauer",
+    "James Schlesinger",
+    "Harold Brown"
    ],
    "summary": "Kaplan warns that launch-on-warning talk and new command systems could make catastrophic accidents more likely."
   },
@@ -239,9 +360,22 @@
    ],
    "people": [
     "Jonathan Fine",
-    "Michael Janeway"
+    "Michael Janeway",
+    "Fred Kaplan",
+    "Helen Caldicott",
+    "Richard Knox",
+    "Randolph Ryan",
+    "Thomas Winship",
+    "William O. Taylor",
+    "John Powers",
+    "William Beecher",
+    "Christina Robb"
    ],
-   "summary": "Friedman shows how concerned citizens helped spur The Boston Globe's prizewinning nuclear weapons coverage."
+   "summary": "Friedman shows how concerned citizens helped spur The Boston Globe's prizewinning nuclear weapons coverage.",
+   "mentions": [
+    "Caspar Weinberger",
+    "Cyrus Vance"
+   ]
   },
   {
    "title": "Verisimilar Views",
@@ -257,9 +391,18 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Robert Ludlum"
+    "Robert Ludlum",
+    "Larry Collins",
+    "Dominique LaPierre",
+    "Robert Moss",
+    "Peter Niesewand",
+    "Douglas Terman"
    ],
-   "summary": "Kellam examines how popular thrillers and a television movie portray nuclear terrorism and war."
+   "summary": "Kellam examines how popular thrillers and a television movie portray nuclear terrorism and war.",
+   "mentions": [
+    "Muammar Qaddafi",
+    "Yuri Andropov"
+   ]
   },
   {
    "title": "Calendar",
@@ -274,7 +417,42 @@
     "Nuclear War & Its Effects"
    ],
    "people": [],
-   "summary": "June and July events, including medical clinics for American atomic bomb survivors."
+   "summary": "June and July events, including medical clinics for American atomic bomb survivors.",
+   "mentions": [
+    "Gene Carroll",
+    "Arthur Kortheuer",
+    "Nobuaki Hanaoka",
+    "Dean Toji",
+    "Izumi Hirano",
+    "Madeleine Glynn Barnes",
+    "Martin Luther King",
+    "Thomas Gumbleton",
+    "Julie Loesch",
+    "Carolyn Osborrie",
+    "Paul Loeb",
+    "Kathleen Smith",
+    "Dan Feldman",
+    "Richard Garrison",
+    "Kent Zook",
+    "Ethel Taylor",
+    "Pat Gross",
+    "Gordon Halstead",
+    "Randall Forsberg",
+    "Tom Cross",
+    "Daniel Berrigan",
+    "C.T. Vivian",
+    "Steve Schroeder",
+    "Ruth Adams",
+    "Leonard Woodcock",
+    "Herbert Scoville Jr.",
+    "Michael Berger",
+    "Mary Boyette",
+    "Dorothy Grenada",
+    "Natalie Shiras",
+    "Donna Cooper",
+    "E. Bentfeld",
+    "Libby Frank"
+   ]
   },
   {
    "title": "Resources",
@@ -289,7 +467,21 @@
     "Science, Medicine & Environment"
    ],
    "people": [],
-   "summary": "Notes on new books and materials about nuclear weapons and peace."
+   "summary": "Notes on new books and materials about nuclear weapons and peace.",
+   "mentions": [
+    "Dorothy Thompson",
+    "W.W. Rostow",
+    "Theodore Draper",
+    "Robert F. Drinan",
+    "Deborah Pick",
+    "Daniel Nordquist",
+    "Thijs de la Court",
+    "Michael Kidron",
+    "Dan Smith",
+    "Bernard J. O'Keefe",
+    "Thomas Karas",
+    "E.P. Thompson"
+   ]
   }
  ],
  "masthead": [

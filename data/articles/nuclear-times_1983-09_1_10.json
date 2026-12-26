@@ -14,9 +14,22 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "George Kistiakowsky"
+    "George Kistiakowsky",
+    "Nancy Myers",
+    "Diane Aronson",
+    "Bruce Allen",
+    "Edward M. Gogol"
    ],
-   "summary": "Readers respond on freeze strategy, celebrity announcements, the tie between nuclear power and weapons, and independent Soviet peace activists."
+   "summary": "Readers respond on freeze strategy, celebrity announcements, the tie between nuclear power and weapons, and independent Soviet peace activists.",
+   "mentions": [
+    "Norman Solomon",
+    "Ada Sanchez",
+    "Cathy Cevoli",
+    "Meryl Streep",
+    "Goldie Hawn",
+    "Sally Field",
+    "Lily Tomlin"
+   ]
   },
   {
    "title": "Risks For Peace",
@@ -29,7 +42,8 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Jane Jackson"
+    "Jane Jackson",
+    "Hazel Long"
    ],
    "summary": "A South Dakota physics professor who backed the freeze in print has faced repeated vandalism at her home."
   },
@@ -44,9 +58,22 @@
     "Film, Music, Art & Literature"
    ],
    "people": [
-    "Leonard Bernstein"
+    "Leonard Bernstein",
+    "Larry Frizzell",
+    "Colleen Dewhurst",
+    "Darren McGavin",
+    "Geoffrey Holder",
+    "John Houseman",
+    "Susan Sarandon",
+    "Jason Robards"
    ],
-   "summary": "Leonard Bernstein's 65th birthday celebration in Massachusetts becomes a show of support for a nuclear freeze, marked by blue armbands."
+   "summary": "Leonard Bernstein's 65th birthday celebration in Massachusetts becomes a show of support for a nuclear freeze, marked by blue armbands.",
+   "mentions": [
+    "Beverly Sills",
+    "Mia Farrow",
+    "Michael Tilson Thomas",
+    "Edward Kennedy"
+   ]
   },
   {
    "title": "Pershing Accident",
@@ -59,7 +86,9 @@
     "Missile Deployment in Europe",
     "Europe"
    ],
-   "people": [],
+   "people": [
+    "Lamonte Johnson"
+   ],
    "summary": "Army records obtained by the magazine detail a fatal West German crash involving a truck towing a Pershing missile launcher."
   },
   {
@@ -88,7 +117,10 @@
     "Protest & Civil Disobedience",
     "Missile Deployment in Europe"
    ],
-   "people": [],
+   "people": [
+    "Isabel Hogan",
+    "Nancy Alach"
+   ],
    "summary": "Women's peace camps in Washington State and near New York's Seneca Army Depot protest cruise and Pershing 2 missiles."
   },
   {
@@ -134,7 +166,14 @@
    "people": [
     "Lyndon LaRouche"
    ],
-   "summary": "Lyndon LaRouche's organization attacks the antinuclear movement with far-fetched conspiracy theories."
+   "summary": "Lyndon LaRouche's organization attacks the antinuclear movement with far-fetched conspiracy theories.",
+   "mentions": [
+    "Robert S. McNamara",
+    "William Colby",
+    "McGeorge Bundy",
+    "Qaddafi",
+    "Billy Carter"
+   ]
   },
   {
    "title": "No Nukes In The North",
@@ -162,7 +201,11 @@
     "Nuclear Weapons & Delivery Systems"
    ],
    "people": [],
-   "summary": "A research report by National Defense University students advises the government on countering antinuclear dissent."
+   "summary": "A research report by National Defense University students advises the government on countering antinuclear dissent.",
+   "mentions": [
+    "Ronald Reagan",
+    "Caspar Weinberger"
+   ]
   },
   {
    "title": "Groups Rally Around TV Movie",
@@ -179,9 +222,17 @@
    ],
    "people": [
     "Josh Baran",
-    "Nicholas Meyer"
+    "Nicholas Meyer",
+    "Brandon Stoddard",
+    "Dan Doran",
+    "Diane Eagle",
+    "Steve McKinney"
    ],
-   "summary": "Peace groups plan to turn ABC's nuclear war film The Day After into a nationwide organizing opportunity."
+   "summary": "Peace groups plan to turn ABC's nuclear war film The Day After into a nationwide organizing opportunity.",
+   "mentions": [
+    "Jason Robards",
+    "Helen Caldicott"
+   ]
   },
   {
    "title": "Iowans Debate \"Bombs Plant\": Weapons On The Edge Of Town",
@@ -198,9 +249,17 @@
    ],
    "people": [
     "Jerry Rigdon",
-    "Sally McMillan"
+    "Sally McMillan",
+    "Charles Fichtenkort",
+    "David Jackson",
+    "Lowell Bauer",
+    "Wayne Coin"
    ],
-   "summary": "Burlington, Iowa, splits over a possible return of nuclear weapons assembly, with its mayor opposing the promised jobs."
+   "summary": "Burlington, Iowa, splits over a possible return of nuclear weapons assembly, with its mayor opposing the promised jobs.",
+   "mentions": [
+    "Terry Branstad",
+    "William Winpisinger"
+   ]
   },
   {
    "title": "Congress Approves MX But Support Is Slipping",
@@ -216,9 +275,15 @@
    ],
    "people": [
     "Les Aspin",
-    "Gary Hart"
+    "Gary Hart",
+    "Doug Waller",
+    "April Moore"
    ],
-   "summary": "The House narrowly backs MX missile production, and opponents see an opening in the coming appropriations fight."
+   "summary": "The House narrowly backs MX missile production, and opponents see an opening in the coming appropriations fight.",
+   "mentions": [
+    "Edward Markey",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "LAG Protesters Win Showdown With Judge",
@@ -231,7 +296,10 @@
    "topics": [
     "Protest & Civil Disobedience"
    ],
-   "people": [],
+   "people": [
+    "Anthony Lewis",
+    "Ken Nightingale"
+   ],
    "summary": "Arrested Livermore Action Group demonstrators hold together and win concessions from a judge."
   },
   {
@@ -246,7 +314,9 @@
     "Labor & Business",
     "Nuclear Freeze"
    ],
-   "people": [],
+   "people": [
+    "Peter Fisher"
+   ],
    "summary": "A freeze activist is dismissed by submarine builder Electric Boat."
   },
   {
@@ -264,9 +334,31 @@
    ],
    "people": [
     "Jane Wales",
-    "Helen Caldicott"
+    "Helen Caldicott",
+    "Tony Wagner",
+    "Alan Sherr",
+    "Stephen Coleman",
+    "Sid Gilbert",
+    "George Keyworth",
+    "Josie Stein",
+    "Eric Van Loon",
+    "John Graham",
+    "Gerald Gargiulo",
+    "Peter Weiss",
+    "Joseph Goodman"
    ],
-   "summary": "Doctors, lawyers, teachers and other professionals form antinuclear groups and move from self-education to outreach and lobbying."
+   "summary": "Doctors, lawyers, teachers and other professionals form antinuclear groups and move from self-education to outreach and lobbying.",
+   "mentions": [
+    "Bernard J. O'Keefe",
+    "Bud Ris",
+    "Ted Seto",
+    "Shultz",
+    "Evgeny Chazov",
+    "Bernard Lown",
+    "Yuri Andropov",
+    "Ronald Reagan",
+    "Pope John Paul II"
+   ]
   },
   {
    "title": "Coalition-Building I: Will King March Bridge Gaps?",
@@ -283,9 +375,20 @@
    ],
    "people": [
     "Coretta Scott King",
-    "Joseph Lowery"
+    "Joseph Lowery",
+    "Simeon White",
+    "Walter Fauntroy",
+    "Richard Deats",
+    "Bob Erlenbusch",
+    "Spike Moss",
+    "Marguerite Morrison",
+    "Mark Harrison",
+    "Nina Streich"
    ],
-   "summary": "The 20th anniversary March on Washington tries to join peace, civil rights and labor demands, amid some friction."
+   "summary": "The 20th anniversary March on Washington tries to join peace, civil rights and labor demands, amid some friction.",
+   "mentions": [
+    "Martin Luther King Jr."
+   ]
   },
   {
    "title": "Coalition-Building II: The Movement In Black & White",
@@ -301,9 +404,39 @@
     "Religion & Faith"
    ],
    "people": [
-    "Ron Dellums"
+    "Ron Dellums",
+    "Patricia Williams",
+    "Ellis Woodward",
+    "Jackie Gelb",
+    "Brenda Johnson",
+    "Gregory Johnson",
+    "David Cortright",
+    "Tony Watkins",
+    "Walter Fauntroy",
+    "Richard Healey",
+    "Sala Abdul Rajeem",
+    "Ronald W. Walters",
+    "Betsy Taylor",
+    "Nkechi Taifa",
+    "Paul Mayer",
+    "Timothy Mitchell",
+    "Lorenda Fambro",
+    "Marianne Josem",
+    "Larry Bailey",
+    "Judy Pennington",
+    "Robert Farrell",
+    "Abram Claude",
+    "Jane Wales",
+    "Manning Marable",
+    "Anna Gyorgy"
    ],
-   "summary": "Activists examine why the antinuclear movement remains largely white and middle class, and what efforts seek to change that."
+   "summary": "Activists examine why the antinuclear movement remains largely white and middle class, and what efforts seek to change that.",
+   "mentions": [
+    "Martin Luther King Jr.",
+    "Carl Lopez",
+    "John Marks",
+    "Harriet Tubman"
+   ]
   },
   {
    "title": "Arms Across The Ocean: The \"Hidden\" Weapons Race",
@@ -318,8 +451,23 @@
     "Asia & Pacific",
     "Soviet Union & East-West Relations"
    ],
-   "people": [],
-   "summary": "The U.S. nuclear network across the Pacific and East Asia draws little attention despite posing serious flashpoints, notably Korea."
+   "people": [
+    "Barbara Glendon",
+    "Walden Bello",
+    "Peter Hayes",
+    "Lyuba Zarsky",
+    "William Arkin",
+    "William Overholt",
+    "Edward Meyer"
+   ],
+   "summary": "The U.S. nuclear network across the Pacific and East Asia draws little attention despite posing serious flashpoints, notably Korea.",
+   "mentions": [
+    "Andrei Gromyko",
+    "Harold Brown",
+    "Nakasone",
+    "Chun Doo Hwan",
+    "John Lehman"
+   ]
   },
   {
    "title": "Islands Find Center Of Resistance",
@@ -335,7 +483,10 @@
     "Nuclear Testing",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
+   "people": [
+    "Giff Johnson",
+    "Bernie Keldermans"
+   ],
    "summary": "Pacific islanders organize against weapons testing and military bases while pressing for independence and a nuclear-free region."
   },
   {
@@ -356,7 +507,11 @@
     "Les Aspin",
     "Ronald Reagan"
    ],
-   "summary": "The compromise trading MX support for a small single-warhead missile looks shaky because nobody has defined Midgetman."
+   "summary": "The compromise trading MX support for a small single-warhead missile looks shaky because nobody has defined Midgetman.",
+   "mentions": [
+    "James Schlesinger",
+    "Caspar Weinberger"
+   ]
   },
   {
    "title": "The Bomb And Jerry Show",
@@ -372,9 +527,16 @@
     "Religion & Faith"
    ],
    "people": [
-    "Jerry Falwell"
+    "Jerry Falwell",
+    "Cal Thomas",
+    "Robert Alley"
    ],
-   "summary": "Televangelist Jerry Falwell uses his broadcasts to portray the freeze movement as serving Soviet interests."
+   "summary": "Televangelist Jerry Falwell uses his broadcasts to portray the freeze movement as serving Soviet interests.",
+   "mentions": [
+    "Norman Lear",
+    "Andropov",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "What About The Soviets?: Trust-Busting American Style",
@@ -389,7 +551,12 @@
     "Peace Movement Strategy"
    ],
    "people": [],
-   "summary": "A response argues that coverage of independent Soviet peace activists omits vital context and the role of official Soviet peace organizations."
+   "summary": "A response argues that coverage of independent Soviet peace activists omits vital context and the role of official Soviet peace organizations.",
+   "mentions": [
+    "Mark Bowers",
+    "Ronald Reagan",
+    "Nixon"
+   ]
   },
   {
    "title": "Calendar",
@@ -402,7 +569,39 @@
     "Protest & Civil Disobedience"
    ],
    "people": [],
-   "summary": "National and state listings of marches, freeze walks, Euromissile demonstrations and other events for late summer and fall."
+   "summary": "National and state listings of marches, freeze walks, Euromissile demonstrations and other events for late summer and fall.",
+   "mentions": [
+    "Coretta Scott King",
+    "Joseph Lowery",
+    "Alice Walker",
+    "Mondale",
+    "Glenn",
+    "Hollings",
+    "Cranston",
+    "Gary Hart",
+    "Roz Spier",
+    "James McNulty",
+    "Tom Hastings",
+    "Dawn Longenecker",
+    "Randy Kehler",
+    "Bob Edgar",
+    "Janet Lobdell",
+    "Petra Kelly",
+    "Jim Wallis",
+    "Helen Caldicott",
+    "Daniel Ellsberg",
+    "Dick Gregory",
+    "Colleen Dewhurst",
+    "Thomas Gumbleton",
+    "James Lawson",
+    "Richard Barnet",
+    "Don Blosser",
+    "Gaddis Smith",
+    "Colin Greer",
+    "Bena Kallick",
+    "Kyle Nagel",
+    "Dave Dellinger"
+   ]
   },
   {
    "title": "Resources",
@@ -416,8 +615,32 @@
     "Peace Movement Strategy",
     "Film, Music, Art & Literature"
    ],
-   "people": [],
-   "summary": "Directories, film lists, reports and other materials for activists, including presidential candidates' arms control records."
+   "people": [
+    "Linus Pauling",
+    "Michael Parfit",
+    "Robert W. DeGrasse Jr.",
+    "Pam McAllister",
+    "John Prados",
+    "Michael Albert",
+    "David Dellinger"
+   ],
+   "summary": "Directories, film lists, reports and other materials for activists, including presidential candidates' arms control records.",
+   "mentions": [
+    "Karen Sayer",
+    "Jim Duff",
+    "Howard Morland",
+    "Eisenhower",
+    "John Foster Dulles",
+    "Leslie Cagan",
+    "Alexander Cockburn",
+    "James Ridgeway",
+    "Noam Chomsky",
+    "Barbara Deming",
+    "Alice Walker",
+    "Holly Near",
+    "Grace Paley",
+    "Joan Baez"
+   ]
   }
  ],
  "masthead": [

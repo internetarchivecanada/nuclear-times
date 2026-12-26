@@ -14,8 +14,18 @@
     "Press & Television",
     "Elections & Politics"
    ],
-   "people": [],
-   "summary": "Readers respond on Democratic weapons policy and the Amerika miniseries, praise the Deadline insert, and the editors add a correction."
+   "people": [
+    "David Keppel",
+    "Marjorie Newell",
+    "Wayne Lottinville"
+   ],
+   "summary": "Readers respond on Democratic weapons policy and the Amerika miniseries, praise the Deadline insert, and the editors add a correction.",
+   "mentions": [
+    "Paul G. Kirk",
+    "Edward R. Murrow",
+    "David Kaplan",
+    "Robert Del Tredici"
+   ]
   },
   {
    "title": "Will 2 Into 1 Go?",
@@ -29,7 +39,8 @@
    ],
    "people": [
     "Nick Carter",
-    "William Reynolds"
+    "William Reynolds",
+    "Chris Brown"
    ],
    "summary": "The Freeze Campaign weighs competing proposals to merge with SANE or with Freeze Voter ahead of its Chicago conference."
   },
@@ -128,7 +139,11 @@
    "people": [
     "Alan Affeldt"
    ],
-   "summary": "As the Great Peace March nears Washington, organizers debate how to turn its arrival into legislative and movement momentum."
+   "summary": "As the Great Peace March nears Washington, organizers debate how to turn its arrival into legislative and movement momentum.",
+   "mentions": [
+    "Pat Schroeder",
+    "Peter Hagelstein"
+   ]
   },
   {
    "title": "Soviet Rock 'n' Roll",
@@ -147,7 +162,10 @@
     "Joanna Stingray",
     "Boris Grebenschikov"
    ],
-   "summary": "A Los Angeles singer brings out an album by unofficial Soviet rock bands to connect American teenagers with Russian youth."
+   "summary": "A Los Angeles singer brings out an album by unofficial Soviet rock bands to connect American teenagers with Russian youth.",
+   "mentions": [
+    "David Bowie"
+   ]
   },
   {
    "title": "Warming Trend or Big Chill?",
@@ -164,7 +182,13 @@
    ],
    "people": [
     "Ronald Reagan",
-    "Mikhail Gorbachev"
+    "Mikhail Gorbachev",
+    "Dottye Burt",
+    "Karen Mulhauser",
+    "Jonathan Halperin",
+    "Nancy Donaldson",
+    "Martha Little",
+    "Richard Pollock"
    ],
    "summary": "Peace and arms control groups struggle to set goals after the Reykjavik summit's sweeping but failed proposals."
   },
@@ -180,9 +204,14 @@
    ],
    "people": [
     "Gerard Smith",
-    "John Rhinelander"
+    "John Rhinelander",
+    "George Rathjens",
+    "Albert Carnesale"
    ],
-   "summary": "Arms control experts assess what Reykjavik's radical proposals may mean, including for the dispute over the ABM Treaty."
+   "summary": "Arms control experts assess what Reykjavik's radical proposals may mean, including for the dispute over the ABM Treaty.",
+   "mentions": [
+    "Jonathan Schell"
+   ]
   },
   {
    "title": "House of Cards Collapses",
@@ -198,9 +227,19 @@
     "Nuclear Testing"
    ],
    "people": [
-    "Edward Markey"
+    "Edward Markey",
+    "Jeff Duncan",
+    "John Isaacs",
+    "David Lewis",
+    "Bobbie McCallum"
    ],
-   "summary": "House negotiators surrender most arms control provisions in the defense bill as the Reykjavik summit is announced."
+   "summary": "House negotiators surrender most arms control provisions in the defense bill as the Reykjavik summit is announced.",
+   "mentions": [
+    "Jim Wright",
+    "Thomas Foley",
+    "John Warner",
+    "Sam Nunn"
+   ]
   },
   {
    "title": "Citizen Diplomacy",
@@ -215,9 +254,18 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Steven Kull"
+    "Steven Kull",
+    "Jonathan Halperin",
+    "Jim Garrison",
+    "Jerry Hough",
+    "Joseph Montville",
+    "Gale Warner"
    ],
-   "summary": "Private exchanges with the Soviet Union are booming, but cultural differences, official limits and unclear goals complicate their promise."
+   "summary": "Private exchanges with the Soviet Union are booming, but cultural differences, official limits and unclear goals complicate their promise.",
+   "mentions": [
+    "Ted Turner",
+    "Gorbachev"
+   ]
   },
   {
    "title": "From Logan to Reagan",
@@ -232,9 +280,16 @@
     "Human Rights"
    ],
    "people": [
-    "George Logan"
+    "George Logan",
+    "Richard Perle",
+    "Evgueni Chazov"
    ],
-   "summary": "The Logan Act and Reagan-era restrictions show the government's mixed feelings about private Americans conducting diplomacy."
+   "summary": "The Logan Act and Reagan-era restrictions show the government's mixed feelings about private Americans conducting diplomacy.",
+   "mentions": [
+    "Gale Warner",
+    "Gorbachev",
+    "Reagan"
+   ]
   },
   {
    "title": "Michael Murphy: New Wave Diplomat",
@@ -250,9 +305,25 @@
     "Film, Music, Art & Literature"
    ],
    "people": [
-    "Michael Murphy"
+    "Michael Murphy",
+    "Georgii Arbotov",
+    "Edward Keenan",
+    "Arthur Hartman",
+    "Steve Rhinesmith",
+    "John Denver",
+    "Ted Turner",
+    "Vladimir Posner",
+    "Lawrence Schiller",
+    "Andre Koncholovsky",
+    "Henry Kissinger"
    ],
-   "summary": "Esalen's founder discusses psychology, popular culture, trade and exchanges as ways to change U.S.-Soviet relations."
+   "summary": "Esalen's founder discusses psychology, popular culture, trade and exchanges as ways to change U.S.-Soviet relations.",
+   "mentions": [
+    "John Hersey",
+    "Gorbachev",
+    "Reagan",
+    "Thomas Carlysle"
+   ]
   },
   {
    "title": "Detente by Satellite",
@@ -268,7 +339,9 @@
     "Press & Television"
    ],
    "people": [
-    "Phil Donahue"
+    "Phil Donahue",
+    "Vladimir Posner",
+    "Pat McMillen"
    ],
    "summary": "A televised space bridge between women in Boston and Leningrad shows both the potential and limits of satellite diplomacy."
   },
@@ -286,7 +359,9 @@
    ],
    "people": [
     "Peter Hagerty",
-    "Marty Tracy Hagerty"
+    "Marty Tracy Hagerty",
+    "Nikolai Emelianov",
+    "Marina Albee"
    ],
    "summary": "A Maine farm couple blends Soviet and American wool into Peace Fleece yarn to build cooperation through business."
   },
@@ -305,7 +380,18 @@
    "people": [
     "Spark Matsunaga",
     "Russell Schweickart",
-    "Louis Friedman"
+    "Louis Friedman",
+    "Carl Sagan",
+    "Paul Simon",
+    "William Proxmire",
+    "Thomas Stafford",
+    "Aleksey Leonov",
+    "Carol Rosin",
+    "Daniel Deudney",
+    "Marcy Darnovsky",
+    "David Landau",
+    "Harvey Meyerson",
+    "John Marks"
    ],
    "summary": "Scientists and lawmakers promote a joint U.S.-Soviet mission to Mars as a way to ease military competition."
   },
@@ -323,9 +409,26 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "Allen Kassof"
+    "Allen Kassof",
+    "Lee Hamilton",
+    "Frank Press",
+    "Nick Robinson",
+    "Frank von Hippel",
+    "Yevgeni Velikhov",
+    "Thomas Cochran"
    ],
-   "summary": "Official and private scientific exchanges yield practical benefits and arms control dialogue despite periodic political interruptions."
+   "summary": "Official and private scientific exchanges yield practical benefits and arms control dialogue despite periodic political interruptions.",
+   "mentions": [
+    "Joseph S. Nye Jr.",
+    "Peter J. Liberman",
+    "Neil R. Thomason",
+    "Sherle R. Schwenninger",
+    "Jerry W. Sanders",
+    "Rosy Nimroody",
+    "Scott London",
+    "William L. Ury",
+    "Andrew Bard Schmookler"
+   ]
   },
   {
    "title": "The Other Side",
@@ -343,7 +446,11 @@
     "Vasily Grossman",
     "Mikhail Suslov"
    ],
-   "summary": "Vasily Grossman's once-suppressed novel Life and Fate is presented as an essential portrait of Soviet experience."
+   "summary": "Vasily Grossman's once-suppressed novel Life and Fate is presented as an essential portrait of Soviet experience.",
+   "mentions": [
+    "Vladimir Voinovich",
+    "Robert Chandler"
+   ]
   },
   {
    "title": "Americans Invade Soviet Union",
@@ -361,9 +468,27 @@
     "Rosanne Royer",
     "Barbara Wiedner",
     "Bob McGlynn",
-    "Steven Kalishman"
+    "Steven Kalishman",
+    "Malvine Cole",
+    "Glenn Allen Scott",
+    "Marjorie Ramp",
+    "Nancy Graham",
+    "Sharon Tennison",
+    "Natasha Andrukowskaya",
+    "Ann-Marie Hendrickson",
+    "Francis Boyle",
+    "Raoul Rosenberg",
+    "Sandy Gottlieb",
+    "Richard Deats",
+    "Susan Alexander"
    ],
-   "summary": "Citizen travelers, sister-city organizers and independent activists pursue unofficial contacts with Soviets, meeting both warmth and official constraints."
+   "summary": "Citizen travelers, sister-city organizers and independent activists pursue unofficial contacts with Soviets, meeting both warmth and official constraints.",
+   "mentions": [
+    "Angela Davis",
+    "Evgueni Chazov",
+    "Andrei Sakharov",
+    "Ed Markey"
+   ]
   },
   {
    "title": "Ideas That Work",
@@ -378,9 +503,13 @@
     "Youth, Students & Schools"
    ],
    "people": [
-    "Paul Van DeCarr"
+    "Paul Van DeCarr",
+    "Bob Stein"
    ],
-   "summary": "A student group's methods for raising money to travel to the Soviet Union offer a model for other activists."
+   "summary": "A student group's methods for raising money to travel to the Soviet Union offer a model for other activists.",
+   "mentions": [
+    "Michael Dukakis"
+   ]
   },
   {
    "title": "Resources",
@@ -394,8 +523,19 @@
     "Press & Television",
     "Peace Movement Strategy"
    ],
-   "people": [],
-   "summary": "A guide to new activist materials, including an Amerika organizing packet, a television newsletter, Star Wars references and a buyers' guide."
+   "people": [
+    "Judith Vigna",
+    "Steven Ladd",
+    "Richard L. Miller",
+    "Toshi Maruki",
+    "Iri Maruki",
+    "John Junkerman",
+    "John Dower"
+   ],
+   "summary": "A guide to new activist materials, including an Amerika organizing packet, a television newsletter, Star Wars references and a buyers' guide.",
+   "mentions": [
+    "Don Pelz"
+   ]
   },
   {
    "title": "Interactions: Reports from NT Organizations",
@@ -408,9 +548,26 @@
     "Nuclear Testing"
    ],
    "people": [
-    "Susan Alexander"
+    "Susan Alexander",
+    "Bob Musil",
+    "Joel Rogers",
+    "Thomas Ferguson",
+    "Jack DeMars",
+    "Terry Herndon",
+    "James Orak",
+    "Yutaka Gibbons",
+    "Michael Ferber",
+    "Ted Weiss",
+    "Jim Moody",
+    "Eugene Carroll"
    ],
-   "summary": "Peace organizations report on student polls, Peace Links materials, the constitutional bicentennial, Belau, anti-submarine warfare and the test ban campaign."
+   "summary": "Peace organizations report on student polls, Peace Links materials, the constitutional bicentennial, Belau, anti-submarine warfare and the test ban campaign.",
+   "mentions": [
+    "Warren Burger",
+    "John F. Lehman",
+    "Benjamin Spock",
+    "Sam Nunn"
+   ]
   },
   {
    "title": "Iceland: An Editorial",
@@ -424,7 +581,18 @@
    ],
    "people": [
     "Ronald Reagan",
-    "Mikhail Gorbachev"
+    "Mikhail Gorbachev",
+    "Sam Nunn",
+    "Peter Jennings",
+    "David Hoffman",
+    "Lou Cannon",
+    "Bernard Gwertzman",
+    "Leslie H. Gelb",
+    "Walter Pincus",
+    "Robert Kaiser",
+    "Norman Kempster",
+    "George C. Wilson",
+    "Bernard E. Trainor"
    ],
    "summary": "An editorial faults press coverage of Reykjavik for assigning blame and quickly treating elimination of missiles as a bad idea."
   },
@@ -442,9 +610,17 @@
     "Europe"
    ],
    "people": [
-    "Donald Wrye"
+    "Donald Wrye",
+    "Lara Boyle",
+    "Robert Urich",
+    "Kris Kristofferson",
+    "Sam Neill",
+    "Ben Stein"
    ],
-   "summary": "A reading of the Amerika script argues it disguises the real Cold War stakes, which concern Europe, not invasion of America."
+   "summary": "A reading of the Amerika script argues it disguises the real Cold War stakes, which concern Europe, not invasion of America.",
+   "mentions": [
+    "George Tomkyns Chesney"
+   ]
   },
   {
    "title": "The Selling of Amerika",
@@ -458,7 +634,10 @@
     "Press & Television",
     "Labor & Business"
    ],
-   "people": [],
+   "people": [
+    "Robert Urich",
+    "Kris Kristofferson"
+   ],
    "summary": "ABC's promotional tape shows the network wooing advertisers to Amerika with patriotism and anti-Soviet imagery."
   },
   {
@@ -475,9 +654,19 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Nicholas Daniloff"
+    "Nicholas Daniloff",
+    "Eugene L. Roberts",
+    "David Gergen",
+    "Ted Koppel"
    ],
-   "summary": "A review of Daniloff's Moscow reporting questions the glowing portrayals of him that followed his Soviet arrest."
+   "summary": "A review of Daniloff's Moscow reporting questions the glowing portrayals of him that followed his Soviet arrest.",
+   "mentions": [
+    "Gorbachev",
+    "Yuri Andropov",
+    "Konstantin Chernenko",
+    "Hedrick Smith",
+    "Caspar Weinberger"
+   ]
   },
   {
    "title": "The Pruning Hooks Go to Prison",
@@ -494,9 +683,25 @@
    "people": [
     "Carl Kabat",
     "Paul Kabat",
-    "Martin Holladay"
+    "Martin Holladay",
+    "Lawrence Cloud-Morgan",
+    "Helen Woodson",
+    "Myron Bright",
+    "Charlie Liteky",
+    "George Mizo",
+    "S. Brian Wilson",
+    "Duncan Murphy"
    ],
-   "summary": "Harsh sabotage sentences for protesters who damaged Missouri missile sites drew strikingly little national news coverage."
+   "summary": "Harsh sabotage sentences for protesters who damaged Missouri missile sites drew strikingly little national news coverage.",
+   "mentions": [
+    "Andrei Sakharov",
+    "Yuri Andropov",
+    "Mary McGrory",
+    "Lawrence Wechsler",
+    "Lloyd Grove",
+    "John Douner",
+    "Peter Schrag"
+   ]
   },
   {
    "title": "\"No Quick Fix\": An Annotated Editorial",
@@ -514,7 +719,10 @@
    "people": [
     "Les Aspin"
    ],
-   "summary": "A physicist rebuts point by point a New York Times editorial opposing a congressional nuclear test ban."
+   "summary": "A physicist rebuts point by point a New York Times editorial opposing a congressional nuclear test ban.",
+   "mentions": [
+    "Gorbachev"
+   ]
   },
   {
    "title": "Media Fallout",
@@ -530,7 +738,8 @@
    ],
    "people": [
     "Stuart Diamond",
-    "Lynn Anspaugh"
+    "Lynn Anspaugh",
+    "R. Jeffrey Smith"
    ],
    "summary": "A New York Times headline comparing Chernobyl fallout with all weapons tests rested on a miscalculation."
   },
@@ -545,9 +754,19 @@
     "Nuclear Power"
    ],
    "people": [
-    "Tom Gervasi"
+    "Tom Gervasi",
+    "Robert Erck"
    ],
-   "summary": "Readers and a contributor debate coverage of U.S. nuclear accidents and Soviet handling of Chernobyl news."
+   "summary": "Readers and a contributor debate coverage of U.S. nuclear accidents and Soviet handling of Chernobyl news.",
+   "mentions": [
+    "Hans Blix",
+    "Robert Gale",
+    "Ted Turner",
+    "Thomas F. Remington",
+    "Jay Rosen",
+    "George Vecsey",
+    "Terry FitzPatrick"
+   ]
   },
   {
    "title": "Calendar",
@@ -560,7 +779,26 @@
     "Peace Movement Strategy"
    ],
    "people": [],
-   "summary": "Upcoming events include a teach-in on the USSR, a Star Wars conference, the peace march's arrival and a nonviolence gathering."
+   "summary": "Upcoming events include a teach-in on the USSR, a Star Wars conference, the peace march's arrival and a nonviolence gathering.",
+   "mentions": [
+    "Jessie Cocks",
+    "Steve Coleman",
+    "John Kenneth Galbraith",
+    "Rosy Nimroody",
+    "Wallace Rowling",
+    "Michael Klare",
+    "Pat Tatum",
+    "Doug Thompson",
+    "Robert Gould",
+    "Elizabeth Crow",
+    "Jinnie Spiegler",
+    "Elizabeth Dickinson",
+    "Emily Will",
+    "Bruce Gagnon",
+    "Matthew Goodman",
+    "Nancy Kulik",
+    "Bob McGlynn"
+   ]
   }
  ],
  "masthead": [

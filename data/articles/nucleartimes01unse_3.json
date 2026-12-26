@@ -15,9 +15,19 @@
    ],
    "people": [
     "Norman Solomon",
-    "Fred Kaplan"
+    "Fred Kaplan",
+    "Howard L. Rosenberg",
+    "L.T. Matthiesen",
+    "Rachael Perkins"
    ],
-   "summary": "Readers respond on atomic bomb footage and freeze strategy, and a columnist corrects editing changes to his previous column."
+   "summary": "Readers respond on atomic bomb footage and freeze strategy, and a columnist corrects editing changes to his previous column.",
+   "mentions": [
+    "Herbert Sussan",
+    "Michael Abeshouse",
+    "Ronald Reagan",
+    "Richard Nixon",
+    "Jonathan Marshall"
+   ]
   },
   {
    "title": "Early Warnings",
@@ -31,9 +41,36 @@
     "Press & Television"
    ],
    "people": [
-    "Dorothy Granada"
+    "Dorothy Granada",
+    "Charles Gray",
+    "Solange Fernex",
+    "Didier Mainguy",
+    "Bruce Cronin",
+    "Verne Paule",
+    "Steve Sutcher",
+    "Kenneth Briggs",
+    "Richard Halloran",
+    "James McElroy",
+    "Caspar Weinberger",
+    "Howard Rubenstein",
+    "John Fisher",
+    "Phil Cox",
+    "Joe Moakley",
+    "Jim McGovern",
+    "Allen Eichhorn",
+    "John Badham"
    ],
-   "summary": "Short items on an open-ended peace fast, coverage of the bishops' letter, a proposed peace burger and the film WarGames."
+   "summary": "Short items on an open-ended peace fast, coverage of the bishops' letter, a proposed peace burger and the film WarGames.",
+   "mentions": [
+    "Helen Caldicott",
+    "Daniel Berrigan",
+    "Thomas Gumbleton",
+    "Robert Aldridge",
+    "Daniel Ellsberg",
+    "Ronald Reagan",
+    "Dabney Coleman",
+    "Matthew Broderick"
+   ]
   },
   {
    "title": "Praise and Allegations",
@@ -49,9 +86,32 @@
    ],
    "people": [
     "Randall Forsberg",
-    "David McReynolds"
+    "David McReynolds",
+    "Betsy Taylor",
+    "Michael Myerson",
+    "Gus Hall",
+    "Milford Sutherland",
+    "Pam Solo",
+    "Donna Cooper",
+    "Cora Weiss",
+    "Sandra Graham",
+    "Tony Watkins",
+    "David Cortright",
+    "Norman Cousins",
+    "Richard Healey",
+    "Edith Villastrigo",
+    "Seymour Melman"
    ],
-   "summary": "Corn examines the U.S. Peace Council, its Communist Party ties and whether the broader movement should work with it."
+   "summary": "Corn examines the U.S. Peace Council, its Communist Party ties and whether the broader movement should work with it.",
+   "mentions": [
+    "Ronald Radosh",
+    "John Conyers",
+    "Julian Bond",
+    "Gus Newport",
+    "Anne Sutherland",
+    "Seth Adler",
+    "Thomas Dodd"
+   ]
   },
   {
    "title": "MX Redux: Opponents Lobby Congress, Plan Protests",
@@ -66,8 +126,15 @@
     "Congress & Lobbying",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
-   "summary": "Anti-MX groups in Wyoming and Nebraska regroup after the Scowcroft commission recommends deploying new missiles."
+   "people": [
+    "April Moore",
+    "Mary Wilham",
+    "Frances Russell"
+   ],
+   "summary": "Anti-MX groups in Wyoming and Nebraska regroup after the Scowcroft commission recommends deploying new missiles.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Nuclear Free Zones",
@@ -81,7 +148,10 @@
     "Grassroots Activism",
     "Nuclear Weapons & Delivery Systems"
    ],
-   "people": [],
+   "people": [
+    "Rich Schreuer",
+    "Matt Halloran"
+   ],
    "summary": "Stetson, Maine, and Cambridge, Massachusetts, join the campaign to ban nuclear weapons production and deployment within their boundaries."
   },
   {
@@ -98,9 +168,17 @@
    ],
    "people": [
     "Steven Moctezuma",
-    "Tricia Critchfield"
+    "Tricia Critchfield",
+    "Tod Ensign",
+    "Martin Nichols"
    ],
-   "summary": "Two Air Force lieutenants who joined a disarmament rally seek discharge as conscientious objectors."
+   "summary": "Two Air Force lieutenants who joined a disarmament rally seek discharge as conscientious objectors.",
+   "mentions": [
+    "Eugene Rostow",
+    "Edward C. Meyer",
+    "Mohandas Gandhi",
+    "Martin Luther King, Jr."
+   ]
   },
   {
    "title": "Texas Bound",
@@ -116,7 +194,10 @@
    "people": [
     "Luke Hill"
    ],
-   "summary": "Pax Christi members set out to walk from the Pentagon to the Pantex weapons plant in Amarillo."
+   "summary": "Pax Christi members set out to walk from the Pentagon to the Pantex weapons plant in Amarillo.",
+   "mentions": [
+    "Mohandas Gandhi"
+   ]
   },
   {
    "title": "Freeze Bill \"Refined\" During House Floor Debate",
@@ -131,7 +212,8 @@
     "Congress & Lobbying"
    ],
    "people": [
-    "Clement Zablocki"
+    "Clement Zablocki",
+    "Reuben McCornack"
    ],
    "summary": "House floor debate clarifies the freeze resolution in ways that would still allow replacement of existing weapons."
   },
@@ -146,7 +228,11 @@
    ],
    "people": [
     "Julian Lapides",
-    "Albert Donnay"
+    "Albert Donnay",
+    "Russell Clanahan",
+    "Jean Bagley",
+    "Joyce Yu",
+    "Donald Jacobs"
    ],
    "summary": "Maryland becomes the first state to turn down federal civil defense money for nuclear war planning."
   },
@@ -164,9 +250,21 @@
    ],
    "people": [
     "Randall Forsberg",
-    "Cora Weiss"
+    "Cora Weiss",
+    "Marjorie Tuite",
+    "Mary Kaldor",
+    "Jane Sharp",
+    "Judith Pratt",
+    "Carolyn Roberts"
    ],
-   "summary": "Gordon traces how women moved from support roles to leadership and expertise in the antinuclear movement, and the barriers remaining."
+   "summary": "Gordon traces how women moved from support roles to leadership and expertise in the antinuclear movement, and the barriers remaining.",
+   "mentions": [
+    "Alva Myrdal",
+    "Petra Kelly",
+    "Luciana Castellina",
+    "Caspar Weinberger",
+    "Jeanne Kirkpatrick"
+   ]
   },
   {
    "title": "The Greenham of America",
@@ -181,9 +279,19 @@
     "Protest & Civil Disobedience"
    ],
    "people": [
-    "Shirley Doherity"
+    "Shirley Doherity",
+    "Donna Cooper",
+    "Betty Schulman",
+    "Michelle Crone",
+    "Marcia Craig",
+    "Kris Eberlein",
+    "Mary Streb"
    ],
-   "summary": "Organizers scout land and neighbors near the Seneca Army Depot as they prepare a women's peace camp."
+   "summary": "Organizers scout land and neighbors near the Seneca Army Depot as they prepare a women's peace camp.",
+   "mentions": [
+    "Elizabeth Cady Stanton",
+    "Harriet Tubman"
+   ]
   },
   {
    "title": "Greenham Women: Why They Will Not Be Moved",
@@ -202,7 +310,10 @@
     "Simone Wilkinson",
     "Susan Lamb"
    ],
-   "summary": "Two Greenham Common campers describe how the camp began, their arrests and their determination to stop cruise missiles."
+   "summary": "Two Greenham Common campers describe how the camp began, their arrests and their determination to stop cruise missiles.",
+   "mentions": [
+    "Michael Heseltine"
+   ]
   },
   {
    "title": "Greenham Common Easter Protest",
@@ -237,7 +348,10 @@
    ],
    "people": [
     "Rudolf Bahro",
-    "Oskar Lafontaine"
+    "Oskar Lafontaine",
+    "Gert Bastian",
+    "Helmut Kohl",
+    "Björn-Uwe Rahlwe"
    ],
    "summary": "West German Easter marches show wide opposition to new missiles despite strains over Communist participation."
   },
@@ -255,9 +369,19 @@
     "Congress & Lobbying"
    ],
    "people": [
-    "Albert Gore"
+    "Albert Gore",
+    "Sam Nunn",
+    "William Cohen",
+    "Elliott Levitas",
+    "Les Aspin"
    ],
-   "summary": "Kaplan warns that establishment figures are co-opting arms control language in ways that stop short of a freeze."
+   "summary": "Kaplan warns that establishment figures are co-opting arms control language in ways that stop short of a freeze.",
+   "mentions": [
+    "Ronald Reagan",
+    "Henry Kissinger",
+    "Ike Skelton",
+    "Newt Gingrich"
+   ]
   },
   {
    "title": "Interview With Seymour Melman",
@@ -272,7 +396,11 @@
    "people": [
     "Seymour Melman"
    ],
-   "summary": "Industrial engineering professor Seymour Melman discusses the military economy and how to plan conversion to civilian production."
+   "summary": "Industrial engineering professor Seymour Melman discusses the military economy and how to plan conversion to civilian production.",
+   "mentions": [
+    "Theodore Weiss",
+    "Jimmy Carter"
+   ]
   },
   {
    "title": "The Gospel of Deterrence",
@@ -288,9 +416,16 @@
     "Nuclear War & Its Effects"
    ],
    "people": [
-    "Robert Manoff"
+    "Robert Manoff",
+    "William Laurence",
+    "Meg Greenfield",
+    "Strobe Talbott",
+    "Emma Rothschild"
    ],
-   "summary": "Friedman argues that American news media have long helped propagate faith in nuclear deterrence."
+   "summary": "Friedman argues that American news media have long helped propagate faith in nuclear deterrence.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Resources",
@@ -304,8 +439,19 @@
     "Film, Music, Art & Literature",
     "Soviet Union & East-West Relations"
    ],
-   "people": [],
-   "summary": "Notes on new books, guides and a speakers bureau."
+   "people": [
+    "Fred Kaplan",
+    "Shai Feldman",
+    "Kenneth P. Norwick",
+    "Richard L. Garwin",
+    "Bob Irwin",
+    "Beverly Woodward",
+    "Paul Warnke"
+   ],
+   "summary": "Notes on new books, guides and a speakers bureau.",
+   "mentions": [
+    "Jo Husbands"
+   ]
   },
   {
    "title": "Calendar",
@@ -321,7 +467,67 @@
     "Religion & Faith"
    ],
    "people": [],
-   "summary": "May and June events, including Peace With Justice Week and an international disarmament day."
+   "summary": "May and June events, including Peace With Justice Week and an international disarmament day.",
+   "mentions": [
+    "Elizabeth Scott",
+    "Sharon McCormack",
+    "John Graham",
+    "John Hewitt",
+    "Thomas Gumbleton",
+    "Homer Jack",
+    "Gary Mummert",
+    "Bob deGraffe",
+    "Pat Hughes",
+    "Howard Morland",
+    "Ed Glennon",
+    "Jean Wood",
+    "Randall Forsberg",
+    "Edward Snyder",
+    "Damu Smith",
+    "Charito Planas",
+    "Emile de Antonio",
+    "Molly Rush",
+    "Benjamin Spock",
+    "Helen Caldicott",
+    "Peter Bergel",
+    "Helena Knapp",
+    "Bruce Kokopeli",
+    "Henry Nicholas",
+    "David Funkhauser",
+    "Robert J. Lifton",
+    "William Beardsley",
+    "Melvin Small",
+    "Phillip Runkle",
+    "Melinda Fine",
+    "Randy Kehler",
+    "David Cortright",
+    "Robert Scheer",
+    "Fran Polk",
+    "Judith Lipton",
+    "John Dunne",
+    "John K. Galbraith",
+    "Marion Anderson",
+    "David Gold",
+    "Julian Bond",
+    "Mike Rench",
+    "Richard Hemann",
+    "Pauline Petruzzella",
+    "Robert Drinan",
+    "James Forbes",
+    "Lloyd Dumas",
+    "Hib Sabin",
+    "Jim Wallis",
+    "Norman Cousins",
+    "John Anderson",
+    "Paul McCloskey, Jr.",
+    "Sarah Kirschenbaum",
+    "Manning Marable",
+    "Julie Loesch",
+    "Carolyn Osborne",
+    "Arthur Kortheuer",
+    "Dan Feldman",
+    "Kent Zook"
+   ]
   }
  ],
  "masthead": [

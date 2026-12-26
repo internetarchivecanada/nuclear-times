@@ -17,7 +17,10 @@
    "people": [
     "Richard Healey"
    ],
-   "summary": "The executive director explains the move to Washington, the redesign, a missed issue and the new departments."
+   "summary": "The executive director explains the move to Washington, the redesign, a missed issue and the new departments.",
+   "mentions": [
+    "Randy Forsberg"
+   ]
   },
   {
    "title": "Letters",
@@ -31,9 +34,16 @@
    ],
    "people": [
     "George Perkovich",
-    "David Cortright"
+    "David Cortright",
+    "Meg Gage",
+    "Van Foreman",
+    "Victor Pasche",
+    "Justin Schwartz"
    ],
-   "summary": "Readers object to the treatment of David Cortright and debate Perkovich's article on anti-Sovietism."
+   "summary": "Readers object to the treatment of David Cortright and debate Perkovich's article on anti-Sovietism.",
+   "mentions": [
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Mass Arrests in Nevada",
@@ -49,7 +59,11 @@
     "Peter Bergel",
     "Carl Sagan",
     "Martin Sheen",
-    "Daniel Ellsberg"
+    "Daniel Ellsberg",
+    "Ann Druyan",
+    "Robert Blake",
+    "Peg Bean",
+    "Philip Dunleavy"
    ],
    "summary": "About 2,000 people protest at the Nevada test site and more than 400 are arrested, including several celebrities."
   },
@@ -66,9 +80,15 @@
     "Nuclear Weapons & Delivery Systems"
    ],
    "people": [
-    "Charles Hyder"
+    "Charles Hyder",
+    "Dick Gregory",
+    "Mikhail Gorbachev"
    ],
-   "summary": "Former astrophysicist Charles Hyder continues a months-long, potentially fatal fast in Lafayette Park to demand nuclear disarmament."
+   "summary": "Former astrophysicist Charles Hyder continues a months-long, potentially fatal fast in Lafayette Park to demand nuclear disarmament.",
+   "mentions": [
+    "Paul Ehrlich",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Amerika Bombs",
@@ -84,7 +104,10 @@
    ],
    "people": [
     "Ted Koppel",
-    "Jonathan Halperin"
+    "Jonathan Halperin",
+    "Eric Parham",
+    "Kris Kristofferson",
+    "Brandon Stoddard"
    ],
    "summary": "ABC's costly Amerika miniseries draws weak ratings and wary advertisers despite months of publicity and protest."
   },
@@ -134,7 +157,9 @@
    ],
    "people": [
     "Peter Stein",
-    "Robert Jastrow"
+    "Robert Jastrow",
+    "John Kwapisc",
+    "Martin Hoffert"
    ],
    "summary": "A survey finds National Academy of Sciences members overwhelmingly doubt Star Wars, drawing challenges from the program's scientific supporters."
   },
@@ -153,7 +178,8 @@
    "people": [
     "David Cortright",
     "Carolyn Cottom",
-    "Monica Green"
+    "Monica Green",
+    "Bob Edgar"
    ],
    "summary": "The transition team agrees on a president and two directors to lead the merged SANE/Freeze organization."
   },
@@ -170,9 +196,21 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "Ed Snyder"
+    "Ed Snyder",
+    "Jim Wetekam",
+    "Sam Nunn",
+    "Dante Fascell",
+    "Mike Mawby",
+    "Dick Mark",
+    "Mary Hansen"
    ],
-   "summary": "Peace and disarmament activists disagree on the importance of Reykjavik and what it means for movement strategy."
+   "summary": "Peace and disarmament activists disagree on the importance of Reykjavik and what it means for movement strategy.",
+   "mentions": [
+    "Caspar Weinberger",
+    "Richard Perle",
+    "Ronald Reagan",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Congress Moves on Arms Control",
@@ -187,9 +225,16 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "Les Aspin"
+    "Les Aspin",
+    "Jim Wright",
+    "Robert Byrd",
+    "Ronald Reagan"
    ],
-   "summary": "An emboldened Congress is increasingly willing to restrain Reagan's nuclear programs amid scandal and budget pressure."
+   "summary": "An emboldened Congress is increasingly willing to restrain Reagan's nuclear programs amid scandal and budget pressure.",
+   "mentions": [
+    "George Shultz",
+    "Caspar Weinberger"
+   ]
   },
   {
    "title": "Brinksmanship in the Pacific",
@@ -206,8 +251,20 @@
     "Nuclear Weapons & Delivery Systems",
     "Soviet Union & East-West Relations"
    ],
-   "people": [],
-   "summary": "The U.S. drive for maritime supremacy fuels a Pacific nuclear buildup that regional movements and states are challenging."
+   "people": [
+    "Ronald Reagan",
+    "James Watkins",
+    "Sylvester Foley",
+    "Mikhail Gorbachev",
+    "Edward Meyer",
+    "Yasuhiro Nakasone",
+    "William Crowe",
+    "Bernard Trainor"
+   ],
+   "summary": "The U.S. drive for maritime supremacy fuels a Pacific nuclear buildup that regional movements and states are challenging.",
+   "mentions": [
+    "Paul Spiegel"
+   ]
   },
   {
    "title": "Aquino, U.S. Bases and Counterinsurgency",
@@ -220,9 +277,14 @@
     "Military Intervention & War"
    ],
    "people": [
-    "Corazon Aquino"
+    "Corazon Aquino",
+    "John Lehman",
+    "Richard Armitage"
    ],
-   "summary": "The new Philippine government keeps the door open to American bases despite popular pressure to remove them."
+   "summary": "The new Philippine government keeps the door open to American bases despite popular pressure to remove them.",
+   "mentions": [
+    "Ferdinand Marcos"
+   ]
   },
   {
    "title": "U.S. Target Practice in the North Pacific",
@@ -249,7 +311,9 @@
     "Nuclear Weapons & Delivery Systems"
    ],
    "people": [
-    "David Lange"
+    "David Lange",
+    "Paul Wolfowitz",
+    "Robert Hawke"
    ],
    "summary": "New Zealand's ban on nuclear warships strains its U.S. alliance and raises American fears of contagion."
   },
@@ -267,8 +331,23 @@
     "Arms Control & Treaties",
     "Labor & Business"
    ],
-   "people": [],
-   "summary": "More than 1,000 local governments now act on foreign policy through peace commissions, sister cities, investment rules and conversion projects."
+   "people": [
+    "Dianne Feinstein",
+    "Andrew Young",
+    "Charles Royer",
+    "Larry Agran",
+    "Kenneth Boulding",
+    "Tom Bradley",
+    "Mark Levine",
+    "Albert Donnay",
+    "Ron Freund"
+   ],
+   "summary": "More than 1,000 local governments now act on foreign policy through peace commissions, sister cities, investment rules and conversion projects.",
+   "mentions": [
+    "Harold Washington",
+    "Ronald Reagan",
+    "James Watt"
+   ]
   },
   {
    "title": "New Soviet Thinking",
@@ -284,9 +363,25 @@
     "Star Wars & Missile Defense"
    ],
    "people": [
-    "Mikhail Gorbachev"
+    "Mikhail Gorbachev",
+    "Ronald Reagan",
+    "Raymond Garthoff",
+    "Michael MccGwire",
+    "John Steinbruner",
+    "Robert Legvold",
+    "Matthew Evangelista",
+    "Michael Krepon",
+    "Eduard Shevardnadze",
+    "George P. Shultz",
+    "Sergei Akhromeev"
    ],
-   "summary": "Prominent American Sovietologists say the Kremlin appears serious about reversing the arms race."
+   "summary": "Prominent American Sovietologists say the Kremlin appears serious about reversing the arms race.",
+   "mentions": [
+    "Alexander Haig",
+    "Henry Kissinger",
+    "Harold Brown",
+    "Cyrus Vance"
+   ]
   },
   {
    "title": "Resources",
@@ -298,7 +393,15 @@
     "Peace Movement Strategy",
     "Soviet Union & East-West Relations"
    ],
-   "people": [],
+   "people": [
+    "Gale Warner",
+    "Michael Shuman",
+    "Robert D. English",
+    "Jonathan J. Halperin",
+    "Ralph K. White",
+    "Bud Margolis",
+    "Ed Asner"
+   ],
    "summary": "Short reviews of booklets and books on movement building, citizen diplomacy, Soviet-American perceptions and local foreign policy."
   },
   {
@@ -312,8 +415,30 @@
     "Youth, Students & Schools",
     "Civil Defense"
    ],
-   "people": [],
-   "summary": "Peace organizations report on war toys, a lantern project, civil defense exercises, lobbying coalitions and other efforts."
+   "people": [
+    "Brian Sutton-Smith",
+    "Robert Gould",
+    "Diane Levin",
+    "Nancy Carlsson-Paige",
+    "Tom Roderick",
+    "Michael Immerso",
+    "Chris Brown",
+    "Kevin O'Connell",
+    "Kim Kratz",
+    "Michael Dukakis",
+    "Booth Gardner",
+    "Brock Adams",
+    "Norm Dicks",
+    "Neil Goldschmidt",
+    "Les AuCoin",
+    "Peter DeFazio"
+   ],
+   "summary": "Peace organizations report on war toys, a lantern project, civil defense exercises, lobbying coalitions and other efforts.",
+   "mentions": [
+    "Helen Caldicott",
+    "Eleanor Milroy",
+    "Tina Clarke"
+   ]
   },
   {
    "title": "Calendar",
@@ -326,7 +451,24 @@
     "Protest & Civil Disobedience"
    ],
    "people": [],
-   "summary": "Listings of spring protests, conferences and other peace events."
+   "summary": "Listings of spring protests, conferences and other peace events.",
+   "mentions": [
+    "Gene Podulka",
+    "Ed Gross",
+    "Chuck Trapkus",
+    "Lillian Pawlik",
+    "Michael Andregg",
+    "Gwyn Kirr",
+    "Trudy Baran",
+    "Jacquie Gist",
+    "Don Gruber",
+    "Connie Curtis",
+    "Bill Davis",
+    "Ellen Blalock",
+    "Matthew Sperling",
+    "Betty Reardon",
+    "Robert Shuford"
+   ]
   },
   {
    "title": "Conventional Balance Coverage: Reporters on the Record",
@@ -340,8 +482,22 @@
     "Press & Television",
     "Europe"
    ],
-   "people": [],
-   "summary": "Reporters concede that coverage portraying Warsaw Pact conventional superiority often rests on superficial numerical comparisons."
+   "people": [
+    "Frederick J. Kroesen",
+    "Paul Davis",
+    "Jonathan Dean",
+    "Joshua Epstein",
+    "William Kaufmann",
+    "Fred Kaplan",
+    "Bernard Trainor",
+    "Tim Carrington",
+    "Bruce van Voorst"
+   ],
+   "summary": "Reporters concede that coverage portraying Warsaw Pact conventional superiority often rests on superficial numerical comparisons.",
+   "mentions": [
+    "Caspar Weinberger",
+    "Bernard Rogers"
+   ]
   },
   {
    "title": "Tracking the Arms Control Story: What's New? What's True?",
@@ -357,9 +513,27 @@
    ],
    "people": [
     "Ronald Reagan",
-    "Mikhail Gorbachev"
+    "Mikhail Gorbachev",
+    "Michael Gordon",
+    "Caspar Weinberger",
+    "Kenneth Adelman",
+    "Richard N. Perle",
+    "Fred Hiatt",
+    "William Broad",
+    "Don Oberdorfer",
+    "Fred Kaplan",
+    "Walter Pincus",
+    "John Fialka",
+    "Robert Toth",
+    "David Martin"
    ],
-   "summary": "A critique of how arms control news relies on leaks, unnamed sources and shifting stories."
+   "summary": "A critique of how arms control news relies on leaks, unnamed sources and shifting stories.",
+   "mentions": [
+    "Nicholas Daniloff",
+    "Strobe Talbott",
+    "Leslie H. Gelb",
+    "Rick Atkinson"
+   ]
   },
   {
    "title": "Some Who Did the Story Well: Winners of the 1987 Olive Branch Awards",
@@ -373,9 +547,33 @@
     "Star Wars & Missile Defense"
    ],
    "people": [
-    "Robert Toth"
+    "Robert Toth",
+    "Fred Hiatt",
+    "Stuart Loory",
+    "Carl Rochelle",
+    "Bernard Goldberg",
+    "Paul Warnke",
+    "Gerard Smith",
+    "Leon Sigal",
+    "Morton Halperin",
+    "David Dickson",
+    "R. Jeffrey Smith",
+    "Jeff Share",
+    "Leon Wieseltier",
+    "Fred Reed",
+    "David C. Morrison",
+    "Herbert L. Abrams",
+    "Peter M. Sandman",
+    "JoAnn M. Valenti",
+    "Ted Glen Carpenter",
+    "Michael Lucas",
+    "Robert S. McNamara"
    ],
-   "summary": "The center honors newspapers, broadcasters and magazines for outstanding 1986 coverage of nuclear and U.S.-Soviet issues."
+   "summary": "The center honors newspapers, broadcasters and magazines for outstanding 1986 coverage of nuclear and U.S.-Soviet issues.",
+   "mentions": [
+    "Harold Robbins",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Wyoming's Press Covers the MX",
@@ -389,7 +587,13 @@
     "Press & Television",
     "Nuclear Weapons & Delivery Systems"
    ],
-   "people": [],
+   "people": [
+    "Thomas J. Knudson",
+    "Bob Wilson",
+    "Richard High",
+    "Don Hurlburt",
+    "Andrew Melnykovych"
+   ],
    "summary": "National outlets depicted Wyoming as resigned to the MX, and this piece examines how local reporting treats it."
   },
   {
@@ -404,7 +608,14 @@
     "Europe",
     "Press & Television"
    ],
-   "people": [],
+   "people": [
+    "James Markham",
+    "John Marsh",
+    "Ellen Jones",
+    "Donald Fredericksen",
+    "Caspar Weinberger",
+    "William Crowe"
+   ],
    "summary": "Annotations show a widely published New York Times table overstated Warsaw Pact conventional strength relative to NATO."
   },
   {
@@ -419,9 +630,25 @@
    ],
    "people": [
     "Nicholas Daniloff",
-    "David Perlman"
+    "David Perlman",
+    "Mortimer B. Zuckerman",
+    "Donald Kimelman",
+    "Robert Karl Manoff",
+    "Tony Kaye",
+    "David M. Rubin",
+    "Elizabeth Drew"
    ],
-   "summary": "Readers defend Daniloff and debate the use of unnamed sources."
+   "summary": "Readers defend Daniloff and debate the use of unnamed sources.",
+   "mentions": [
+    "Dick Cheney",
+    "Caspar Weinberger",
+    "Larry Speakes",
+    "Elliott Abrams",
+    "Oliver North",
+    "Ed Meese",
+    "John Dean",
+    "Richard Perle"
+   ]
   },
   {
    "title": "Public Knowledge Update",
@@ -434,8 +661,14 @@
    "topics": [
     "Press & Television"
    ],
-   "people": [],
-   "summary": "A brief follow-up to the earlier analysis of what polls reveal about public knowledge."
+   "people": [
+    "John M. Goshko",
+    "James Rubin"
+   ],
+   "summary": "A brief follow-up to the earlier analysis of what polls reveal about public knowledge.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   }
  ],
  "masthead": [

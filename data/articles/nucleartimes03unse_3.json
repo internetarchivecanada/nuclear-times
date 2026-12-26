@@ -13,8 +13,21 @@
     "Grassroots Activism",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
-   "summary": "Readers respond on Ted Turner, the Silo Pruning Hooks sentences, academics and activists and other topics."
+   "people": [
+    "Rocky Wade",
+    "Larry Clifford",
+    "D. Brooks Bartlett",
+    "Robert Magee"
+   ],
+   "summary": "Readers respond on Ted Turner, the Silo Pruning Hooks sentences, academics and activists and other topics.",
+   "mentions": [
+    "Ted Turner",
+    "Richard Garwin",
+    "Sidney Drell",
+    "Henry Kendall",
+    "Betty Lall",
+    "Jerome Weisner"
+   ]
   },
   {
    "title": "Radiation Risks for Weapons Workers",
@@ -28,7 +41,12 @@
     "Labor & Business"
    ],
    "people": [
-    "Robert Alvarez"
+    "Robert Alvarez",
+    "Pat Schroeder",
+    "Gene LaRocque",
+    "John Pike",
+    "Hans Bethe",
+    "Eric Fersht"
    ],
    "summary": "Studies show elevated cancer rates among workers at Energy Department nuclear weapons facilities."
   },
@@ -46,7 +64,12 @@
    "people": [
     "John Marttila"
    ],
-   "summary": "WAND researches how news organizations cover nuclear issues to build a national communication strategy."
+   "summary": "WAND researches how news organizations cover nuclear issues to build a national communication strategy.",
+   "mentions": [
+    "Gary Hart",
+    "John Kerry",
+    "Edward Markey"
+   ]
   },
   {
    "title": "Peace-Man",
@@ -59,7 +82,9 @@
     "Film, Music, Art & Literature"
    ],
    "people": [
-    "Tom Snyder"
+    "Tom Snyder",
+    "Tony Wagner",
+    "Charlotte Keys"
    ],
    "summary": "An educational computer game has players resolve a conflict between nations instead of waging war."
   },
@@ -74,9 +99,17 @@
     "Proliferation"
    ],
    "people": [
-    "Claire Greensfelder"
+    "Claire Greensfelder",
+    "Thomas Longstreth",
+    "Eric Fersht",
+    "Lewis Dunn"
    ],
-   "summary": "Antinuclear groups plan to use the Non-Proliferation Treaty review conference to push for a test ban."
+   "summary": "Antinuclear groups plan to use the Non-Proliferation Treaty review conference to push for a test ban.",
+   "mentions": [
+    "John Hersey",
+    "Daniel Ford",
+    "Robert Rauschenberg"
+   ]
   },
   {
    "title": "Prince of Darkness",
@@ -88,7 +121,12 @@
     "Film, Music, Art & Literature",
     "Europe"
    ],
-   "people": [],
+   "people": [
+    "Sylvester Stallone",
+    "John Kordosh",
+    "Chris Salewicz",
+    "John Swenson"
+   ],
    "summary": "A look at the rightward turn in popular culture, from Rambo to comic books."
   },
   {
@@ -104,7 +142,22 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "Jeremy Stone"
+    "Jeremy Stone",
+    "Sidney Drell",
+    "McGeorge Bundy",
+    "George Rathjens",
+    "Seweryn Bialer",
+    "John Steinbruner",
+    "Richard Solomon",
+    "Robert Kingston",
+    "Eugene Rostow",
+    "Walter Slocombe",
+    "James Brasher",
+    "Les Aspin",
+    "Henry Kissinger",
+    "Paul Doty",
+    "Geraldine Ferraro",
+    "Roger Molander"
    ],
    "summary": "A large MacArthur Foundation security grant program nearly doubles money for independent arms research."
   },
@@ -122,7 +175,10 @@
    ],
    "people": [
     "Nicholas Mavroules",
-    "Dave McCurdy"
+    "Dave McCurdy",
+    "Les Aspin",
+    "Sam Nunn",
+    "Jay Hedlund"
    ],
    "summary": "The House votes to cap MX deployment and cut off further missile production funding."
   },
@@ -140,7 +196,11 @@
     "Labor & Business"
    ],
    "people": [
-    "Richard Garwin"
+    "Richard Garwin",
+    "Paul Gray",
+    "Kevin Jones",
+    "William Greiner",
+    "Jim Heaphy"
    ],
    "summary": "A study finds Star Wars research money concentrated among a few contractors and well-placed congressional districts."
   },
@@ -158,9 +218,15 @@
     "Elections & Politics"
    ],
    "people": [
-    "Chip Reynolds"
+    "Chip Reynolds",
+    "Mary McGrory",
+    "Claudine Schneider",
+    "Pat Harman"
    ],
-   "summary": "The Freeze Campaign regroups with a new game plan for Congress and the 1986 elections."
+   "summary": "The Freeze Campaign regroups with a new game plan for Congress and the 1986 elections.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Joan Kroc Prepares Peace Drive",
@@ -175,9 +241,24 @@
     "Religion & Faith"
    ],
    "people": [
-    "Joan Kroc"
+    "Joan Kroc",
+    "Ray Kroc",
+    "Mike Sund",
+    "Helen Caldicott",
+    "Norman Cousins",
+    "Jack Lemmon",
+    "Linda Smith",
+    "Ballard Smith",
+    "Mary Dent Crisp",
+    "Ted Turner",
+    "John Pike",
+    "Daniel Ford",
+    "Gene LaRocque"
    ],
-   "summary": "The McDonald's owner argues that concern is not enough and readies a major peace effort."
+   "summary": "The McDonald's owner argues that concern is not enough and readies a major peace effort.",
+   "mentions": [
+    "Dwight D. Eisenhower"
+   ]
   },
   {
    "title": "Hiroshima-Nagasaki Days",
@@ -195,9 +276,25 @@
    ],
    "people": [
     "Gene LaRocque",
-    "David Schilling"
+    "David Schilling",
+    "Bruce Cronin",
+    "Raoul Rosenberg",
+    "Eugene Carroll",
+    "Pauline Saxon",
+    "Karen Mulhauser",
+    "Tony Wolfe",
+    "Audrey Keller",
+    "Justine Merritt",
+    "Daniel Arbess",
+    "Ben Spock",
+    "Grace Paley",
+    "Jean Ishibashi",
+    "Tokiko Yoshimoto"
    ],
-   "summary": "The fortieth anniversary inspires bigger, more varied actions nationwide, including a push for a test ban."
+   "summary": "The fortieth anniversary inspires bigger, more varied actions nationwide, including a push for a test ban.",
+   "mentions": [
+    "George Shultz"
+   ]
   },
   {
    "title": "August 6 in Hiroshima",
@@ -211,7 +308,9 @@
     "Asia & Pacific",
     "Nuclear War & Its Effects"
    ],
-   "people": [],
+   "people": [
+    "Sadako Sasaki"
+   ],
    "summary": "Greg Mitchell reports from Hiroshima on how the city observes the bombing anniversary."
   },
   {
@@ -242,7 +341,24 @@
     "Protest & Civil Disobedience"
    ],
    "people": [],
-   "summary": "A nationwide sampling of anniversary events, protests and commemorations."
+   "summary": "A nationwide sampling of anniversary events, protests and commemorations.",
+   "mentions": [
+    "Linda Smith",
+    "David Schilling",
+    "Paul Tibbets",
+    "Andrew Phillips",
+    "Leslie Peter",
+    "Charles Helmken",
+    "Anthony Earl",
+    "Cameron Gunderson",
+    "Richard Lamm",
+    "Jim Turley",
+    "Peggy Huppert",
+    "William Smith",
+    "John Steinbach",
+    "Richard Falk",
+    "Kazuaki Kita"
+   ]
   },
   {
    "title": "Labor Intensive Activities",
@@ -258,7 +374,16 @@
     "Protest & Civil Disobedience"
    ],
    "people": [
-    "Bruce Cronin"
+    "Bruce Cronin",
+    "Gene Carroll",
+    "Joanne Sheehan",
+    "Peter Bergel",
+    "Ed Ott",
+    "Brian Donohue-Lynch",
+    "Pam Solo",
+    "Marta Daniels",
+    "William Hartung",
+    "Eric Segal"
    ],
    "summary": "Protesters preparing to demonstrate at weapons plants debate how to talk with the workers there."
   },
@@ -276,9 +401,15 @@
     "Elections & Politics"
    ],
    "people": [
-    "Daniel Ellsberg"
+    "Daniel Ellsberg",
+    "Robert Scheer",
+    "Daniel Yankelovich",
+    "George Kennan"
    ],
-   "summary": "Daniel Ellsberg explains why freeze strategy is not working and proposes what to do about it."
+   "summary": "Daniel Ellsberg explains why freeze strategy is not working and proposes what to do about it.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "International",
@@ -293,8 +424,15 @@
     "Nuclear Testing",
     "Middle East & Africa"
    ],
-   "people": [],
-   "summary": "News from abroad, including worldwide actions protesting the naval nuclear build-up."
+   "people": [
+    "Ulrich Gottstein",
+    "Edward Thompson",
+    "David Lange"
+   ],
+   "summary": "News from abroad, including worldwide actions protesting the naval nuclear build-up.",
+   "mentions": [
+    "George Shultz"
+   ]
   },
   {
    "title": "GWEN: A Network for Protracted Nuclear War",
@@ -309,7 +447,11 @@
     "Grassroots Activism",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
+   "people": [
+    "William Arkin",
+    "Lois Barber",
+    "William Proxmire"
+   ],
    "summary": "Communities resist Pentagon emergency communication towers designed to help fight a prolonged nuclear war."
   },
   {
@@ -325,7 +467,17 @@
     "Nuclear War & Its Effects"
    ],
    "people": [],
-   "summary": "Reviews of books and other materials, including Nuclear Battlefields and Daniel Ford's The Button."
+   "summary": "Reviews of books and other materials, including Nuclear Battlefields and Daniel Ford's The Button.",
+   "mentions": [
+    "William Arkin",
+    "Richard W. Fieldhouse",
+    "Gregg Herken",
+    "Daniel Ford",
+    "Monica M. Eisenbud",
+    "Arthur Kanegis",
+    "Gene R. LaRocque",
+    "Simeon A. Sahaydachny"
+   ]
   },
   {
    "title": "Calendar",
@@ -338,7 +490,17 @@
     "Youth, Students & Schools"
    ],
    "people": [],
-   "summary": "Listing of workshops, peace camps, exhibits and other summer events."
+   "summary": "Listing of workshops, peace camps, exhibits and other summer events.",
+   "mentions": [
+    "Barbara Donachy",
+    "Christy Burns",
+    "Stan Bench",
+    "Shelley Douglass",
+    "Jim Douglass",
+    "Mary Anne Lucey",
+    "Jeannette Raymond",
+    "Bill Stewart"
+   ]
   }
  ],
  "masthead": [

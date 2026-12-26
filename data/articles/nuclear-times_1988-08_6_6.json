@@ -15,9 +15,26 @@
     "Europe"
    ],
    "people": [
-    "George Perkovich"
+    "George Perkovich",
+    "Anne M. Orton",
+    "Richard Blake",
+    "David Adams",
+    "Jeremy Sherman",
+    "Dan Plesch",
+    "Richard Corson"
    ],
-   "summary": "Readers discuss civil disobedience in court, non-offensive defense, the Vanunu case, soviet friendship groups, 20/20 Vision and United Nations reform."
+   "summary": "Readers discuss civil disobedience in court, non-offensive defense, the Vanunu case, soviet friendship groups, 20/20 Vision and United Nations reform.",
+   "mentions": [
+    "Mel Friedman",
+    "Robert Stafford",
+    "Robert Schaeffer",
+    "Henry Kissinger",
+    "David Lange",
+    "Mordechai Vanunu",
+    "Miranda Spencer",
+    "Lois Barber",
+    "Joergen Dragsdahl"
+   ]
   },
   {
    "title": "Denmark: NATO Bullies an Ally",
@@ -34,7 +51,8 @@
    ],
    "people": [
     "Poul Schlüter",
-    "Terence Todman"
+    "Terence Todman",
+    "Svend Auken"
    ],
    "summary": "A Danish parliamentary vote on warships carrying nuclear weapons draws American threats and forces an election with mixed results."
   },
@@ -49,9 +67,15 @@
     "Elections & Politics"
    ],
    "people": [
-    "George Bush"
+    "George Bush",
+    "Howard Metzenbaum",
+    "Peter Spiro",
+    "Michael Shuman"
    ],
-   "summary": "Short items on a voided Palau referendum, a Bush verbal slip, contractor liability, a grassroots award and local diplomacy."
+   "summary": "Short items on a voided Palau referendum, a Bush verbal slip, contractor liability, a grassroots award and local diplomacy.",
+   "mentions": [
+    "Larry Agran"
+   ]
   },
   {
    "title": "Vanunu Stirs U.S. Debate",
@@ -69,7 +93,13 @@
    "people": [
     "Mordechai Vanunu",
     "Meir Vanunu",
-    "Noam Chomsky"
+    "Noam Chomsky",
+    "Avigdor Feldman",
+    "Shimon Peres",
+    "Daniel Ellsberg",
+    "Deena Hurwitz",
+    "Hillel Schenker",
+    "Joel Brooks"
    ],
    "summary": "Vanunu's prison sentence for revealing Israel's nuclear arsenal stirs a debate, with American peace and Jewish groups divided."
   },
@@ -87,9 +117,13 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Ben Cohen"
+    "Ben Cohen",
+    "Philip Snyder"
    ],
-   "summary": "The Ben & Jerry's co-founder launches a campaign to shift one percent of military spending to international understanding."
+   "summary": "The Ben & Jerry's co-founder launches a campaign to shift one percent of military spending to international understanding.",
+   "mentions": [
+    "Jerry Greenfield"
+   ]
   },
   {
    "title": "Passing Up Jesse",
@@ -105,9 +139,35 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "Jesse Jackson"
+    "Jesse Jackson",
+    "Kathy Flewellen",
+    "Jack O'Dell",
+    "Frank Clemente",
+    "John Isaacs",
+    "Chip Reynolds",
+    "Robert Borosage",
+    "Jesse Stratton",
+    "Herb Rothschild",
+    "Paul Slentz",
+    "Andrew Kopkind",
+    "Acie Byrd",
+    "Todd Gitlin",
+    "Michael Simmons"
    ],
-   "summary": "Activists debate why most of the peace movement stayed off Jackson's presidential bandwagon despite his strong positions."
+   "summary": "Activists debate why most of the peace movement stayed off Jackson's presidential bandwagon despite his strong positions.",
+   "mentions": [
+    "Henry Wallace",
+    "Harry Truman",
+    "Eugene McCarthy",
+    "George McGovern",
+    "Alan Cranston",
+    "Gary Hart",
+    "Paul Simon",
+    "George Bush",
+    "Michael Dukakis",
+    "Albert Gore",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Ideas That Worked",
@@ -124,7 +184,13 @@
     "Labor & Business"
    ],
    "people": [],
-   "summary": "British opposition that helped prevent intervention in the American Civil War offers lessons for today's peace movement."
+   "summary": "British opposition that helped prevent intervention in the American Civil War offers lessons for today's peace movement.",
+   "mentions": [
+    "Palmerston",
+    "Abraham Lincoln",
+    "Royden Harrison",
+    "John Donald"
+   ]
   },
   {
    "title": "Peace TV",
@@ -140,9 +206,13 @@
    ],
    "people": [
     "Ian Thiermann",
-    "Vivienne Verdon-Roe"
+    "Vivienne Verdon-Roe",
+    "Steve Ladd"
    ],
-   "summary": "A Berkeley group of film and video producers gets peace programming onto television and videocassette."
+   "summary": "A Berkeley group of film and video producers gets peace programming onto television and videocassette.",
+   "mentions": [
+    "Ed Begley Jr."
+   ]
   },
   {
    "title": "Hot Potato in Idaho",
@@ -158,9 +228,29 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Liz Paul"
+    "Liz Paul",
+    "Ernie France",
+    "John Herrington",
+    "John Evans",
+    "Liz Merrill",
+    "Mariel Hemingway",
+    "Lane Allgood",
+    "Cecil Andrus",
+    "Richard Stallings",
+    "Tom Campbell",
+    "Theodore Taylor",
+    "Mark Hatfield",
+    "Troy Wade",
+    "David Albright",
+    "James McClure",
+    "Steven Symms",
+    "Albert Bustamante"
    ],
-   "summary": "The Snake River Alliance and ranchers fight an Energy Department plan for a new plutonium processing plant."
+   "summary": "The Snake River Alliance and ranchers fight an Energy Department plan for a new plutonium processing plant.",
+   "mentions": [
+    "James Miller",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Bomb Factories Sow Dissent",
@@ -174,7 +264,10 @@
     "Weapons Production & Waste",
     "Science, Medicine & Environment"
    ],
-   "people": [],
+   "people": [
+    "Tim Connor",
+    "Frances Hart"
+   ],
    "summary": "A sidebar surveys safety failures and contamination at Hanford, Savannah River and Rocky Flats."
   },
   {
@@ -204,8 +297,22 @@
     "Press & Television",
     "Arms Control & Treaties"
    ],
-   "people": [],
-   "summary": "Manoff considers how news media can keep nuclear weapons issues on the agenda after the INF Treaty."
+   "people": [
+    "John F. Kennedy",
+    "Stewart Alsop",
+    "Rob Paarlberg",
+    "Lawrence Freedman",
+    "William J. Crowe Jr.",
+    "William H. Kincade",
+    "Shanto Iyengar",
+    "Donald R. Kinder",
+    "Ronald Reagan"
+   ],
+   "summary": "Manoff considers how news media can keep nuclear weapons issues on the agenda after the INF Treaty.",
+   "mentions": [
+    "John H. Cushman Jr.",
+    "Robert McNamara"
+   ]
   },
   {
    "title": "1988-2001: The Treaty Makes the News",
@@ -220,7 +327,20 @@
    "people": [
     "Betty Lall"
    ],
-   "summary": "A timeline of INF Treaty milestones with suggested story ideas for reporters on many beats."
+   "summary": "A timeline of INF Treaty milestones with suggested story ideas for reporters on many beats.",
+   "mentions": [
+    "Robert Karl Manoff",
+    "Eugene Chollick",
+    "David M. Rubin",
+    "Lee Feinstein",
+    "Ronnie Dugger",
+    "Tony Kaye",
+    "Leslie Gottlieb",
+    "Ronald Reagan",
+    "Mikhail Gorbachev",
+    "Caspar Weinberger",
+    "Frank Carlucci"
+   ]
   },
   {
    "title": "The Campaign Press and Nuclear Issues",
@@ -236,9 +356,20 @@
    ],
    "people": [
     "Michael Dukakis",
-    "Albert Gore"
+    "Albert Gore",
+    "Adam Nagourney",
+    "James Harney",
+    "Frank Lombardi",
+    "Kevin Phillips",
+    "Michael R. Gordon",
+    "Susan Page",
+    "Richard Reeves"
    ],
-   "summary": "Rosen examines the flap over Dukakis's answer on first use and how campaign reporting neglects actual nuclear doctrine."
+   "summary": "Rosen examines the flap over Dukakis's answer on first use and how campaign reporting neglects actual nuclear doctrine.",
+   "mentions": [
+    "John Wayne",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "The Armenian Protests: Is It Passion or Politics?",
@@ -253,7 +384,18 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Mikhail Gorbachev"
+    "Mikhail Gorbachev",
+    "Gary Lee",
+    "Philip Taubman",
+    "David Remnick",
+    "Felicity Barringer",
+    "Zori Balayan",
+    "Silva Kaputikyan",
+    "Bernard Guetta",
+    "Michel Tatu",
+    "Charles Urjewicz",
+    "Sylvie Kauffman",
+    "Bill Keller"
    ],
    "summary": "American coverage framed the Nagorno-Karabakh protests as ancient ethnic hatred, missing political grievances that Le Monde explored."
   },
@@ -271,9 +413,18 @@
     "Military Budget & Economy"
    ],
    "people": [
-    "Larry Agran"
+    "Larry Agran",
+    "Ronald Reagan"
    ],
-   "summary": "Irvine's mayor, a liberal in a conservative town, pursues municipal foreign policy and urges other local officials to follow."
+   "summary": "Irvine's mayor, a liberal in a conservative town, pursues municipal foreign policy and urges other local officials to follow.",
+   "mentions": [
+    "Phyllis Agran",
+    "Kenneth Agran",
+    "Edmund G. Brown",
+    "Jerry Brown",
+    "Richard Nixon",
+    "Michael Shuman"
+   ]
   },
   {
    "title": "The Rise and Fall of the Great Powers",
@@ -291,7 +442,19 @@
    "people": [
     "Paul Kennedy"
    ],
-   "summary": "A review of Kennedy's bestseller asks whether the United States risks decline by overextending itself militarily."
+   "summary": "A review of Kennedy's bestseller asks whether the United States risks decline by overextending itself militarily.",
+   "mentions": [
+    "Fernand Braudel",
+    "Frederick Lane",
+    "Charles Wilson",
+    "William McNeill",
+    "Carlo Cipolla",
+    "Andre Gunder Frank",
+    "Immanuel Wallerstein",
+    "V.I. Lenin",
+    "Milton Friedman",
+    "David Moberg"
+   ]
   },
   {
    "title": "An Interview with Ashton Carter",
@@ -307,7 +470,11 @@
    "people": [
     "Ashton Carter"
    ],
-   "summary": "The Harvard physicist and Star Wars critic discusses the missile defense program."
+   "summary": "The Harvard physicist and Star Wars critic discusses the missile defense program.",
+   "mentions": [
+    "George Bush",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Restructuring the U.S.-Soviet Relationship",
@@ -323,9 +490,26 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "Georgi Arbatov"
+    "Georgi Arbatov",
+    "William Colby",
+    "Arthur Macy Cox",
+    "William Miller",
+    "Townsend Hoopes",
+    "Randall Forsberg",
+    "George Ball",
+    "John Culver",
+    "Valentin Falin",
+    "Vitaly Zhurkin",
+    "Andrei Kortunov"
    ],
-   "summary": "A joint American and Soviet policy team proposes ending the Cold War through deep cuts and an end to interventions."
+   "summary": "A joint American and Soviet policy team proposes ending the Cold War through deep cuts and an end to interventions.",
+   "mentions": [
+    "Richard Barnet",
+    "Claiborne Pell",
+    "Joseph Stalin",
+    "Nikita Khrushchev",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Keeping the Peace Through the United Nations",
@@ -340,7 +524,10 @@
     "Peace Movement Strategy"
    ],
    "people": [],
-   "summary": "Johansen argues that a standing U.N. peacekeeping force and global monitoring could reduce reliance on unilateral force."
+   "summary": "Johansen argues that a standing U.N. peacekeeping force and global monitoring could reduce reliance on unilateral force.",
+   "mentions": [
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "The Making of the Atomic Bomb",
@@ -358,7 +545,11 @@
     "Richard Rhodes",
     "Niels Bohr"
    ],
-   "summary": "A review of Rhodes's history, which presents the bomb's war-making and peace-making potential as intertwined."
+   "summary": "A review of Rhodes's history, which presents the bomb's war-making and peace-making potential as intertwined.",
+   "mentions": [
+    "Leo Szilard",
+    "Edward Teller"
+   ]
   },
   {
    "title": "The Russian Challenge and the Year 2000",
@@ -372,7 +563,11 @@
    "people": [
     "Alexander Yanov"
    ],
-   "summary": "A review of Yanov's warning that reactionary Russian nationalists could endanger Gorbachev's reforms."
+   "summary": "A review of Yanov's warning that reactionary Russian nationalists could endanger Gorbachev's reforms.",
+   "mentions": [
+    "Mikhail Gorbachev",
+    "Aleksandr Solzhenitsyn"
+   ]
   },
   {
    "title": "A Military Dollar Really Is Different",
@@ -387,9 +582,14 @@
     "Labor & Business"
    ],
    "people": [
-    "Michael Oden"
+    "Michael Oden",
+    "Gordon Adams",
+    "David Gold"
    ],
-   "summary": "A review praises a report finding that the Reagan military buildup hurt employment, investment and industry."
+   "summary": "A review praises a report finding that the Reagan military buildup hurt employment, investment and industry.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "AFSC for Middle East Peace",
@@ -403,7 +603,10 @@
     "Human Rights"
    ],
    "people": [],
-   "summary": "The American Friends Service Committee describes its work amid the Palestinian uprising and offers principles for a negotiated peace."
+   "summary": "The American Friends Service Committee describes its work amid the Palestinian uprising and offers principles for a negotiated peace.",
+   "mentions": [
+    "Ronald Young"
+   ]
   },
   {
    "title": "PSR Marks Hiroshima and Test Ban Anniversaries",
@@ -418,7 +621,11 @@
    "people": [
     "Marian Wright Edelman"
    ],
-   "summary": "Physicians for Social Responsibility campaigns for a comprehensive test ban and a broader idea of national security."
+   "summary": "Physicians for Social Responsibility campaigns for a comprehensive test ban and a broader idea of national security.",
+   "mentions": [
+    "John F. Kennedy",
+    "Nikita Khrushchev"
+   ]
   },
   {
    "title": "Educators Meet for Boston Conference",
@@ -430,7 +637,9 @@
     "Youth, Students & Schools"
    ],
    "people": [
-    "Sam Keen"
+    "Sam Keen",
+    "Harold Raynolds",
+    "Shelley Berman"
    ],
    "summary": "Teachers and administrators gather to share methods of teaching social responsibility in the nuclear age."
   },
@@ -449,7 +658,10 @@
     "Bert Corona",
     "Elizabeth Campbell Elliott"
    ],
-   "summary": "SANE/FREEZE elects three co-chairs with deep grassroots organizing experience."
+   "summary": "SANE/FREEZE elects three co-chairs with deep grassroots organizing experience.",
+   "mentions": [
+    "Tip O'Neill"
+   ]
   },
   {
    "title": "WAND Hits the Campaign Trail",
@@ -461,8 +673,27 @@
     "Women & Peace",
     "Elections & Politics"
    ],
-   "people": [],
-   "summary": "WAND members register voters, watch congressional races and attend the Democratic convention as delegates."
+   "people": [
+    "Peter DeFazio",
+    "Mike Kopetski",
+    "Carol Schaafsma",
+    "Leo McCarthy",
+    "Roger Kallenberg",
+    "Dean Baker",
+    "L. Pollack",
+    "Tobi Hanna-Davies",
+    "Lucy Smith",
+    "Mary Terell"
+   ],
+   "summary": "WAND members register voters, watch congressional races and attend the Democratic convention as delegates.",
+   "mentions": [
+    "Denny Smith",
+    "Carl Pursell",
+    "Mitch Erwin",
+    "Bob Davis",
+    "Michael Dukakis",
+    "Albert Gore"
+   ]
   },
   {
    "title": "Shelter Show II",
@@ -486,8 +717,18 @@
    "topics": [
     "Grassroots Activism"
    ],
-   "people": [],
-   "summary": "Listings of actions, lectures, conferences and workshops for July and August 1988."
+   "people": [
+    "Buck Jones",
+    "Jim Douglass"
+   ],
+   "summary": "Listings of actions, lectures, conferences and workshops for July and August 1988.",
+   "mentions": [
+    "George Otero",
+    "Frances Hernandez",
+    "Carolyn Cottom",
+    "Gregory Johson",
+    "Jacques Fisher"
+   ]
   }
  ],
  "masthead": [

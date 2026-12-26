@@ -14,8 +14,28 @@
     "Nuclear Freeze",
     "Arms Control & Treaties"
    ],
-   "people": [],
-   "summary": "Readers discuss bomb-factory coalitions, defend a Freeze Voter booklet, clarify opposition to GWEN towers and correct an account of New Jewish Agenda."
+   "people": [
+    "Liz Paul",
+    "Kathleen K. Shortridge",
+    "Mary Cun",
+    "Irving Hollingshead",
+    "Charles Minton",
+    "Nancy Foster",
+    "Deena Hurwitz",
+    "Laurie Udesky",
+    "Mordechai Vanunu"
+   ],
+   "summary": "Readers discuss bomb-factory coalitions, defend a Freeze Voter booklet, clarify opposition to GWEN towers and correct an account of New Jewish Agenda.",
+   "mentions": [
+    "Tom Cochran",
+    "Dan Reicher",
+    "Jason Salzman",
+    "Jacob Scherr",
+    "Jeff Laramore",
+    "Colin Greer",
+    "Ann Bastian",
+    "Robert Schaeffer"
+   ]
   },
   {
    "title": "Bomb Factories",
@@ -33,7 +53,10 @@
    "people": [
     "Thomas Cochran",
     "David Albright",
-    "Tim Connor"
+    "Tim Connor",
+    "Robert Barker",
+    "James McClure",
+    "Slade Gorton"
    ],
    "summary": "Safety failures shut down key nuclear weapons plants as the Energy Department admits lax oversight and huge cleanup costs."
   },
@@ -49,7 +72,10 @@
     "Youth, Students & Schools"
    ],
    "people": [],
-   "summary": "Brief items cover new nuclear-free zones, home port ballot measures, university peace studies pledges and the growth of warhead arsenals."
+   "summary": "Brief items cover new nuclear-free zones, home port ballot measures, university peace studies pledges and the growth of warhead arsenals.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Arms Bizarre",
@@ -66,7 +92,10 @@
    ],
    "people": [
     "Marcia Timmel",
-    "Richard Ochs"
+    "Richard Ochs",
+    "John T. Correll",
+    "Robert T. Marsh",
+    "Paul Magno"
    ],
    "summary": "Catholic Workers and other protesters disrupt the Air Force Association's annual weapons exhibition in Washington."
   },
@@ -85,7 +114,8 @@
    ],
    "people": [
     "David Lange",
-    "Paul Nitze"
+    "Paul Nitze",
+    "George Shultz"
    ],
    "summary": "More U.S. allies are resisting visits by nuclear-armed warships, challenging the Navy's insistence on unrestricted port access."
   },
@@ -104,9 +134,30 @@
    ],
    "people": [
     "George Bush",
-    "Mikhail Gorbachev"
+    "Mikhail Gorbachev",
+    "Claire Greensfelder",
+    "Michael Dukakis",
+    "Jane Wales",
+    "John Isaacs",
+    "Richard Perle",
+    "Stephen Daggett",
+    "Robert Johansen",
+    "Paul Warnke",
+    "James Baker",
+    "Brent Scowcroft"
    ],
-   "summary": "An overview of George Bush's national security positions and the openings the new administration may offer peace advocates."
+   "summary": "An overview of George Bush's national security positions and the openings the new administration may offer peace advocates.",
+   "mentions": [
+    "Jesse Jackson",
+    "Ronald Reagan",
+    "Dan Quayle",
+    "Henry Kissinger",
+    "Jeane Kirkpatrick",
+    "Ferdinand Marcos",
+    "Richard Nixon",
+    "Oscar Arias",
+    "Jimmy Carter"
+   ]
   },
   {
    "title": "Campaigning for CTB",
@@ -125,7 +176,11 @@
     "Carolyn Cottom",
     "Bill Monning"
    ],
-   "summary": "Peace groups launch a campaign for a comprehensive test ban despite the president-elect's stated opposition."
+   "summary": "Peace groups launch a campaign for a comprehensive test ban despite the president-elect's stated opposition.",
+   "mentions": [
+    "George Bush",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "ALPS: Son of Star Wars?",
@@ -142,9 +197,18 @@
    ],
    "people": [
     "Mark Harrison",
-    "Sam Nunn"
+    "Sam Nunn",
+    "Ron Dellums",
+    "Barbara Boxer",
+    "Tom Harkin",
+    "Les AuCoin",
+    "Steven Wolfe",
+    "Ronald Reagan"
    ],
-   "summary": "A proposed limited missile defense against accidental launches could give the Strategic Defense Initiative new life."
+   "summary": "A proposed limited missile defense against accidental launches could give the Strategic Defense Initiative new life.",
+   "mentions": [
+    "George Bush"
+   ]
   },
   {
    "title": "Perestroika, U.S. Style",
@@ -159,7 +223,9 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Randy Kehler"
+    "Randy Kehler",
+    "Marty Jezer",
+    "Ben Senturia"
    ],
    "summary": "Former Freeze coordinator Randy Kehler launches a campaign to reform election financing after a low-turnout 1988 vote."
   },
@@ -179,7 +245,11 @@
    "people": [
     "Martin Luther King Jr."
    ],
-   "summary": "An excerpt from King's 1967 Riverside Church speech linking opposition to the Vietnam War with the struggle for justice at home."
+   "summary": "An excerpt from King's 1967 Riverside Church speech linking opposition to the Vietnam War with the struggle for justice at home.",
+   "mentions": [
+    "John F. Kennedy",
+    "George Bush"
+   ]
   },
   {
    "title": "The Half-Life of the Tritium Story",
@@ -194,9 +264,35 @@
     "Weapons Production & Waste"
    ],
    "people": [
-    "John Herrington"
+    "John Herrington",
+    "Robert Gillette",
+    "Joseph Salgado",
+    "Keith Schneider",
+    "Max Frankel",
+    "Arthur Gelb",
+    "Matthew L. Wald",
+    "Michael R. Gordon",
+    "John Glenn",
+    "Mike Synar",
+    "Cass Peterson",
+    "Paulette Thomas",
+    "Alf Siewers",
+    "Fox Butterfield",
+    "Kenneth B. Noble",
+    "Soma Golden",
+    "Jonathan Landman",
+    "Robert Alvarez",
+    "Arjun Makhijani",
+    "Robert B. Barker",
+    "John M. Broder",
+    "Thomas Cochran"
    ],
-   "summary": "How Energy Department disclosures, a Pentagon statement and New York Times persistence turned the weapons-plant scandal into front-page news."
+   "summary": "How Energy Department disclosures, a Pentagon statement and New York Times persistence turned the weapons-plant scandal into front-page news.",
+   "mentions": [
+    "Ronald Reagan",
+    "Leo Szilard",
+    "Jimmy Carter"
+   ]
   },
   {
    "title": "As History: Direct Hits, Soft Targets",
@@ -211,8 +307,31 @@
     "Nuclear Weapons & Delivery Systems",
     "Soviet Union & East-West Relations"
    ],
-   "people": [],
-   "summary": "A historian finds PBS's thirteen-hour Nuclear Age series comprehensive and packed with fact but adding little to the debate."
+   "people": [
+    "J. Frank Wilson",
+    "Henry Trofimenko",
+    "Nikolai Chervov",
+    "Feodor Burlatsky",
+    "Nikita Khrushchev",
+    "Frank Camm",
+    "Robert McNamara",
+    "John F. Kennedy",
+    "Robert Kennedy",
+    "Gerry Miller",
+    "Philip Morrison",
+    "Hyman Rickover",
+    "Curtis LeMay",
+    "Robert Sprague",
+    "Jerome Weisner",
+    "John Foster Dulles",
+    "Harry Truman",
+    "Dwight D. Eisenhower"
+   ],
+   "summary": "A historian finds PBS's thirteen-hour Nuclear Age series comprehensive and packed with fact but adding little to the debate.",
+   "mentions": [
+    "Lyndon Johnson",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "As Television: Low-Intensity Chronicle",
@@ -226,8 +345,19 @@
     "Press & Television",
     "Film, Music, Art & Literature"
    ],
-   "people": [],
-   "summary": "A review judges the Nuclear Age documentary series detailed but often undramatic and unengaging as television."
+   "people": [
+    "Zvi Dor-Ner",
+    "Elizabeth Deane",
+    "Robert McNamara",
+    "Henry Trofimenko",
+    "Feodor Burlatsky"
+   ],
+   "summary": "A review judges the Nuclear Age documentary series detailed but often undramatic and unengaging as television.",
+   "mentions": [
+    "Hodding Carter",
+    "Ronald Reagan",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Knock Knock",
@@ -240,7 +370,13 @@
    "topics": [
     "Grassroots Activism"
    ],
-   "people": [],
+   "people": [
+    "Bob Barber",
+    "Judith Gere",
+    "Jay Leonhardy",
+    "Alex Forman",
+    "Pete Wilson"
+   ],
    "summary": "Following SANE/FREEZE door-to-door canvassers in Oakland, who raise money and members for disarmament in heavily solicited neighborhoods."
   },
   {
@@ -256,7 +392,13 @@
     "Soviet Union & East-West Relations",
     "Peace Movement Strategy"
    ],
-   "people": [],
+   "people": [
+    "Alan Kay",
+    "Mikhail Gorbachev",
+    "George Bush",
+    "Michael Dukakis",
+    "Ronald Reagan"
+   ],
    "summary": "Polling by Americans Talk Security shows the public rethinking what national security means and doubting high military spending."
   },
   {
@@ -275,7 +417,10 @@
    "people": [
     "Barbara Epstein"
    ],
-   "summary": "A profile of historian Barbara Epstein, who finds community and democratic practice in the legacy of direct action movements."
+   "summary": "A profile of historian Barbara Epstein, who finds community and democratic practice in the legacy of direct action movements.",
+   "mentions": [
+    "Mike Davis"
+   ]
   },
   {
    "title": "China's Bomb",
@@ -290,7 +435,14 @@
     "Asia & Pacific"
    ],
    "people": [
-    "John W. Lewis"
+    "John W. Lewis",
+    "Xue Litai",
+    "Zulfikar Ali Bhutto",
+    "Chen Yi",
+    "Zhou Enlai",
+    "Mao Zedong",
+    "Dwight D. Eisenhower",
+    "Nikita Khrushchev"
    ],
    "summary": "A review of China Builds the Bomb, an account of the determined and costly Chinese atomic weapons program."
   },
@@ -305,8 +457,16 @@
     "Peace Movement Strategy",
     "Elections & Politics"
    ],
-   "people": [],
-   "summary": "SANE/FREEZE joins a coalition planning rallies and grassroots actions as the new administration takes office."
+   "people": [
+    "George Bush",
+    "Dan Quayle"
+   ],
+   "summary": "SANE/FREEZE joins a coalition planning rallies and grassroots actions as the new administration takes office.",
+   "mentions": [
+    "Ronald Reagan",
+    "Mother Jones",
+    "Martin Luther King Jr."
+   ]
   },
   {
    "title": "New Help for Teaching About the Soviet Union",
@@ -320,7 +480,8 @@
    ],
    "people": [
     "George Perkovich",
-    "Roberta Snow"
+    "Roberta Snow",
+    "Alan Shapiro"
    ],
    "summary": "Educators for Social Responsibility releases a Soviet studies curriculum and plans a New York teachers' conference."
   },
@@ -334,7 +495,10 @@
     "Grassroots Activism",
     "Military Budget & Economy"
    ],
-   "people": [],
+   "people": [
+    "Bruce Hossfield",
+    "Jan McHarg"
+   ],
    "summary": "A new Florida chapter of architects and planners describes a slow start and organizing around building homes instead of bombs."
   },
   {
@@ -347,8 +511,18 @@
     "Women & Peace",
     "Grassroots Activism"
    ],
-   "people": [],
-   "summary": "Women's Action for Nuclear Disarmament reports on coalition work, a film festival and Mother's Day peace plans."
+   "people": [
+    "Susan Clark",
+    "Jane Alexander",
+    "Judy Collins",
+    "Helen Caldicott",
+    "Margarita Papandreou"
+   ],
+   "summary": "Women's Action for Nuclear Disarmament reports on coalition work, a film festival and Mother's Day peace plans.",
+   "mentions": [
+    "Julia Ward Howe",
+    "Andrea Downs"
+   ]
   },
   {
    "title": "PSR Focuses on the Social Costs of Militarism",
@@ -363,9 +537,15 @@
    ],
    "people": [
     "H. Jack Geiger",
-    "Victor Sidel"
+    "Victor Sidel",
+    "Christina Walker",
+    "Harris Peck",
+    "Stanley E. Harris"
    ],
-   "summary": "A Physicians for Social Responsibility conference links military spending to poverty, illness and neglected public needs."
+   "summary": "A Physicians for Social Responsibility conference links military spending to poverty, illness and neglected public needs.",
+   "mentions": [
+    "George Bush"
+   ]
   },
   {
    "title": "Calendar",
@@ -379,7 +559,33 @@
     "Grassroots Activism"
    ],
    "people": [],
-   "summary": "Selected actions, lectures and workshops for January and February, with hotlines for activists."
+   "summary": "Selected actions, lectures and workshops for January and February, with hotlines for activists.",
+   "mentions": [
+    "Martin Luther King Jr.",
+    "Coretta Scott King",
+    "Andrew Young",
+    "Elizabeth Lewis",
+    "Cynthia Newcomer",
+    "Edgar Mitchell",
+    "William Colby",
+    "Gordon Patterson",
+    "Betty Travis",
+    "Vladimir Gubaryez",
+    "Dan Bauer",
+    "Georgi Arbatov",
+    "Pat Schroeder",
+    "William Sloane Coffin",
+    "Pamela Bradley",
+    "Norman Cousins",
+    "Evelyn Falkowski",
+    "Benjamin Spock",
+    "Karen Harris",
+    "Mark McGinnis",
+    "LeeAnn Schray",
+    "Sanford Gottleib",
+    "Patrick Esmonde-White",
+    "Christopher Toussaint"
+   ]
   }
  ],
  "masthead": [

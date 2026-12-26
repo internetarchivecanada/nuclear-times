@@ -16,7 +16,9 @@
    ],
    "people": [
     "Gary Houser",
-    "Homer A. Jack"
+    "Homer A. Jack",
+    "David Morrison",
+    "Roberta T. Manning"
    ],
    "summary": "Readers respond on computer error and accidental nuclear war, and on official versus independent Soviet peace groups."
   },
@@ -32,9 +34,18 @@
    ],
    "people": [
     "Randall Forsberg",
-    "Jack Geiger"
+    "Jack Geiger",
+    "Daniel Graham",
+    "John Tower",
+    "Zbigniew Brzezinski",
+    "Caspar Weinberger",
+    "Karen Mulhauser",
+    "Frank Gaffney"
    ],
-   "summary": "Conservatives object to Citizens Against Nuclear War's program for a national security congress in St. Louis."
+   "summary": "Conservatives object to Citizens Against Nuclear War's program for a national security congress in St. Louis.",
+   "mentions": [
+    "Jimmy Carter"
+   ]
   },
   {
    "title": "Washington Slept Here",
@@ -46,7 +57,11 @@
     "Congress & Lobbying",
     "Missile Deployment in Europe"
    ],
-   "people": [],
+   "people": [
+    "Edward Markey",
+    "Douglas Waller",
+    "Martin Sabo"
+   ],
    "summary": "Congress shows little sign of stopping Euromissile deployment, though a few members still seek a delay."
   },
   {
@@ -60,7 +75,11 @@
     "Grassroots Activism"
    ],
    "people": [],
-   "summary": "More than a hundred peace and environmental groups plan to greet the 1984 Democratic convention in San Francisco."
+   "summary": "More than a hundred peace and environmental groups plan to greet the 1984 Democratic convention in San Francisco.",
+   "mentions": [
+    "Dianne Feinstein",
+    "Robert Del Tredici"
+   ]
   },
   {
    "title": "Less Is More",
@@ -72,7 +91,8 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "Ronald Reagan"
+    "Ronald Reagan",
+    "Chaplain Morrison"
    ],
    "summary": "Arms control activists raise verification concerns about Reagan's proposed nuclear build-down."
   },
@@ -89,7 +109,12 @@
    "people": [
     "Marian Wood"
    ],
-   "summary": "The publisher Holt stakes heavily on Warday, a new novel about nuclear war."
+   "summary": "The publisher Holt stakes heavily on Warday, a new novel about nuclear war.",
+   "mentions": [
+    "James Kunetka Jr.",
+    "J. Robert Oppenheimer",
+    "Whitley Strieber"
+   ]
   },
   {
    "title": "Clay Feat",
@@ -102,9 +127,13 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Barbara Donachy"
+    "Barbara Donachy",
+    "Andy Bardwell"
    ],
-   "summary": "A Denver artist turns her worry about limited nuclear war talk into an art project."
+   "summary": "A Denver artist turns her worry about limited nuclear war talk into an art project.",
+   "mentions": [
+    "Patricia Schroeder"
+   ]
   },
   {
    "title": "Disarmament Doctrine",
@@ -129,8 +158,14 @@
     "Nuclear Weapons & Delivery Systems",
     "Military Budget & Economy"
    ],
-   "people": [],
-   "summary": "A Center for Defense Information study projects far more new nuclear weapons than retirements in the coming decade."
+   "people": [
+    "Robert Norris"
+   ],
+   "summary": "A Center for Defense Information study projects far more new nuclear weapons than retirements in the coming decade.",
+   "mentions": [
+    "Ronald Reagan",
+    "Jimmy Carter"
+   ]
   },
   {
    "title": "The Days And Years After",
@@ -142,8 +177,14 @@
     "Nuclear War & Its Effects",
     "Science, Medicine & Environment"
    ],
-   "people": [],
-   "summary": "Two new reports suggest the long-term ecological effects of nuclear war may be worse than previously thought."
+   "people": [
+    "Jeannie Peterson",
+    "Jan Shireman"
+   ],
+   "summary": "Two new reports suggest the long-term ecological effects of nuclear war may be worse than previously thought.",
+   "mentions": [
+    "Governor Blanchard"
+   ]
   },
   {
    "title": "The Air Force Story",
@@ -155,7 +196,9 @@
     "Press & Television",
     "Nuclear Weapons & Delivery Systems"
    ],
-   "people": [],
+   "people": [
+    "David Corn"
+   ],
    "summary": "The magazine describes being denied access to Griffiss Air Force Base while reporting on cruise missile deployment."
   },
   {
@@ -173,7 +216,21 @@
    ],
    "people": [
     "Josh Baran",
-    "Nicholas Meyer"
+    "Nicholas Meyer",
+    "Theo Brown",
+    "Wendy Roberts",
+    "Jason Robards",
+    "Georgann Johnson",
+    "Abram Claude",
+    "Susan Alexander",
+    "Randy Kehler",
+    "Edward Markey",
+    "Thomas Downey",
+    "Allen Hanson",
+    "Janet Michaud",
+    "Jenny Russell",
+    "Gail Gallessich",
+    "Leslie Cagan"
    ],
    "summary": "Peace groups organize nationwide to turn the audience for The Day After into new activists."
   },
@@ -189,7 +246,11 @@
     "Military Intervention & War"
    ],
    "people": [
-    "Nicholas Meyer"
+    "Nicholas Meyer",
+    "Robert Papazian",
+    "Conrad Gonzales",
+    "Jim Holton",
+    "Edward Hume"
    ],
    "summary": "The Day After's makers gave up Pentagon help rather than accept changes to their script."
   },
@@ -207,9 +268,13 @@
     "Press & Television"
    ],
    "people": [
-    "Edward Zuckerman"
+    "Edward Zuckerman",
+    "Nicholas Meyer"
    ],
-   "summary": "The film's grim picture clashes with official government plans that assume orderly recovery after a nuclear attack."
+   "summary": "The film's grim picture clashes with official government plans that assume orderly recovery after a nuclear attack.",
+   "mentions": [
+    "Jason Robards"
+   ]
   },
   {
    "title": "A Movie Without Sequel",
@@ -224,9 +289,21 @@
     "Weapons Production & Waste"
    ],
    "people": [
-    "Robert Friedman"
+    "Robert Friedman",
+    "Alfred Schneider"
    ],
-   "summary": "Friedman argues that television drama cannot by itself convey or follow through on the realities of nuclear weapons."
+   "summary": "Friedman argues that television drama cannot by itself convey or follow through on the realities of nuclear weapons.",
+   "mentions": [
+    "Jason Robards",
+    "John Cullum",
+    "Amy Madigan",
+    "Steven Guttenberg",
+    "Edward Hume",
+    "Ted Koppel",
+    "Henry Kissinger",
+    "Edward Teller",
+    "Herman Kahn"
+   ]
   },
   {
    "title": "Reagan's \"Star Wars\": The Movement Strikes Back",
@@ -243,9 +320,17 @@
    ],
    "people": [
     "Larry Pressler",
-    "Paul Tsongas"
+    "Paul Tsongas",
+    "John Pike",
+    "Jim McGovern",
+    "Joe Moakley",
+    "Jim Heaphy"
    ],
-   "summary": "Activists and members of Congress mobilize against anti-satellite weapons and Reagan's space defense plans."
+   "summary": "Activists and members of Congress mobilize against anti-satellite weapons and Reagan's space defense plans.",
+   "mentions": [
+    "Yuri Andropov",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Nuclear Free Zone Vote: Cambridge Strikes Up The Ban",
@@ -261,9 +346,18 @@
     "Youth, Students & Schools"
    ],
    "people": [
-    "Eric Segal"
+    "Eric Segal",
+    "Albert Donnay",
+    "Abram Claude",
+    "Edward Sullivan",
+    "Laura Carroll",
+    "Joseph O'Connor"
    ],
-   "summary": "Cambridge voters face a referendum banning nuclear weapons work, fiercely opposed by Draper Laboratory and others."
+   "summary": "Cambridge voters face a referendum banning nuclear weapons work, fiercely opposed by Draper Laboratory and others.",
+   "mentions": [
+    "Randall Forsberg",
+    "Jerome Wiesner"
+   ]
   },
   {
    "title": "Heading For Europe: Cruise Crews Train In Desert",
@@ -278,8 +372,16 @@
     "Missile Deployment in Europe",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
-   "summary": "At an Arizona base, Air Force crews train to operate ground-launched cruise missiles while protesters gather outside."
+   "people": [
+    "Alan Blackburn",
+    "Rhea Miller",
+    "John Schutt"
+   ],
+   "summary": "At an Arizona base, Air Force crews train to operate ground-launched cruise missiles while protesters gather outside.",
+   "mentions": [
+    "Morris Udall",
+    "James McNulty"
+   ]
   },
   {
    "title": "Peace Academy Vote Due",
@@ -293,8 +395,19 @@
     "Congress & Lobbying",
     "Peace Movement Strategy"
    ],
-   "people": [],
-   "summary": "Congress nears a vote on creating a Washington-based national Peace Academy."
+   "people": [
+    "Rip Sullivan",
+    "Pat Washburn",
+    "Rich Zeichik"
+   ],
+   "summary": "Congress nears a vote on creating a Washington-based national Peace Academy.",
+   "mentions": [
+    "Jeremiah Denton",
+    "Mark Hatfield",
+    "Coretta Scott King",
+    "Helen Caldicott",
+    "Jennings Randolph"
+   ]
   },
   {
    "title": "Michigan Court Tries To Halt Civil Disobedience",
@@ -309,7 +422,10 @@
     "Religion & Faith"
    ],
    "people": [
-    "Peter Dougherty"
+    "Peter Dougherty",
+    "James Thorburn",
+    "Ken Tilson",
+    "Elizabeth Walters"
    ],
    "summary": "A judge bans protests at a Michigan cruise missile engine plant, but organizers intend to proceed."
   },
@@ -327,7 +443,12 @@
    ],
    "people": [
     "George Bush",
-    "Karl Carstens"
+    "Karl Carstens",
+    "Kay Camp",
+    "Petra Kelly",
+    "Gert Bastian",
+    "Ronald Dellums",
+    "Simone Wilkinson"
    ],
    "summary": "Philadelphia demonstrators turn out when the Vice President meets West Germany's president."
   },
@@ -345,9 +466,19 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "Ronald Reagan"
+    "Ronald Reagan",
+    "Leonard Weiss",
+    "Charles Percy",
+    "George Schultz",
+    "Paul Leventhal",
+    "Howard Morland"
    ],
-   "summary": "The Non-Proliferation Treaty regime faces new strains as the Reagan administration loosens nuclear export policy and critics push back."
+   "summary": "The Non-Proliferation Treaty regime faces new strains as the Reagan administration loosens nuclear export policy and critics push back.",
+   "mentions": [
+    "John Glenn",
+    "Jimmy Carter",
+    "Indira Gandhi"
+   ]
   },
   {
    "title": "The Man Who Fell From Space",
@@ -364,7 +495,11 @@
    "people": [
     "Robert Bowman"
    ],
-   "summary": "A former Air Force space program director now warns that Reagan's space weapons agenda is dangerous."
+   "summary": "A former Air Force space program director now warns that Reagan's space weapons agenda is dangerous.",
+   "mentions": [
+    "Yuri Andropov",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "The Best Offense: Civil Defense?",
@@ -379,7 +514,9 @@
     "Grassroots Activism",
     "Peace Movement Strategy"
    ],
-   "people": [],
+   "people": [
+    "Van Zwisohn"
+   ],
    "summary": "Local crisis relocation plans give organizers an effective but underused way to challenge preparations for nuclear war."
   },
   {
@@ -395,7 +532,13 @@
     "Protest & Civil Disobedience",
     "Peace Movement Strategy"
    ],
-   "people": [],
+   "people": [
+    "Tom Cleere",
+    "Gail Vanderlinde",
+    "Jana Brownlee",
+    "Jim Delia",
+    "Emerson Moran"
+   ],
    "summary": "A participant weighs how the Seneca women's peace encampment's radical style affected relations with the surrounding community."
   },
   {
@@ -410,8 +553,29 @@
     "Nuclear War & Its Effects",
     "Film, Music, Art & Literature"
    ],
-   "people": [],
-   "summary": "A survey of the fall season's books on nuclear weapons and war, without a runaway best seller."
+   "people": [
+    "Larry Bogard",
+    "David Irving",
+    "Leslie M. Groves",
+    "Jerry W. Sanders",
+    "Sidney D. Drell",
+    "Leon Wieseltier"
+   ],
+   "summary": "A survey of the fall season's books on nuclear weapons and war, without a runaway best seller.",
+   "mentions": [
+    "Jonathan Schell",
+    "J. Robert Oppenheimer",
+    "Edward Teller",
+    "Klaus Fuchs",
+    "Jimmy Carter",
+    "Ronald Reagan",
+    "Paul Nitze",
+    "Eugene Rostow",
+    "Jeane Kirkpatrick",
+    "William Casey",
+    "Andrei Sakharov",
+    "E. P. Thompson"
+   ]
   },
   {
    "title": "Calendar",
@@ -425,7 +589,75 @@
     "Nuclear Freeze"
    ],
    "people": [],
-   "summary": "Listings of freeze events, The Day After activities, education week and other actions for November and beyond."
+   "summary": "Listings of freeze events, The Day After activities, education week and other actions for November and beyond.",
+   "mentions": [
+    "Jasper Johns",
+    "Louise Nevelson",
+    "Claes Oldenburg",
+    "Marguerite Beck-Rex",
+    "Barbara George",
+    "Kathleen Gilroy",
+    "Earl Molander",
+    "Crystal Van Horn",
+    "Michael Charney",
+    "Helen Caldicott",
+    "Richard Barnet",
+    "Claire Nagle",
+    "Albert Einstein",
+    "Lillian Kallir",
+    "George Kennan",
+    "Thomas Downey",
+    "Robert Marazek",
+    "Lance Shreffler",
+    "Antal Dorati",
+    "Wendy Watson",
+    "Jeff Patterson",
+    "James Bush",
+    "Timothy Healy",
+    "Jan Fritz",
+    "Alan Sherr",
+    "Hannah Rabin",
+    "Ken Reed-Brown",
+    "Philip Fey",
+    "Gene Sharp",
+    "Robert Drinan",
+    "Eugene LaRocque",
+    "Elaine Silver",
+    "Rona Holub",
+    "Susan Blake",
+    "Peter Pringle",
+    "Thomas Keilinger",
+    "Todd Stern",
+    "Charles Lidz",
+    "Richard Frank",
+    "Ellen Doyle",
+    "Edward Markey",
+    "Edward Teller",
+    "Eugene Carroll",
+    "Diane Hotaling",
+    "Judy Brierley",
+    "Gwen Hennessy",
+    "Dale Bumpers",
+    "William Colby",
+    "Randall Forsberg",
+    "Grace Paley",
+    "Joe O'Maly",
+    "Margaret Roach",
+    "Betty Bumpers",
+    "Sue Sowers",
+    "Sanford Gottleib",
+    "Beatrice Reinfeld",
+    "JeNell Jacobson",
+    "Cyrus Vance",
+    "Michael Harbottle",
+    "Bill McBride",
+    "Joseph Bernardin",
+    "Michael Carver",
+    "John Marshall Lee",
+    "Gerard Smith",
+    "Marianne Barbera",
+    "Kim Davis"
+   ]
   },
   {
    "title": "Resources",
@@ -439,8 +671,29 @@
     "Peace Movement Strategy",
     "Military Budget & Economy"
    ],
-   "people": [],
-   "summary": "Reports, handbooks, kits, calendars, films and books useful to peace activists."
+   "people": [
+    "Mercedes Gregory",
+    "Peter Pringle",
+    "William Arkin",
+    "John Minnion",
+    "Philip Bolsover"
+   ],
+   "summary": "Reports, handbooks, kits, calendars, films and books useful to peace activists.",
+   "mentions": [
+    "Howard Levine",
+    "Tim Keefe",
+    "Nat Hentoff",
+    "Dwight Eisenhower",
+    "Ronald Reagan",
+    "Bertrand Russell",
+    "J.B. Priestly",
+    "E.P. Thompson",
+    "Henry Steele Commager",
+    "Bernard Feld",
+    "Philip Morrison",
+    "Paul Warnke",
+    "Kosta Tsipis"
+   ]
   }
  ],
  "masthead": [

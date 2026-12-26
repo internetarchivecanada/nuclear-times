@@ -14,8 +14,18 @@
     "Science, Medicine & Environment",
     "Military Intervention & War"
    ],
-   "people": [],
-   "summary": "The editors weigh the Gulf confrontation and environmental damage as tests of the post-Cold War world."
+   "people": [
+    "Sam Nunn"
+   ],
+   "summary": "The editors weigh the Gulf confrontation and environmental damage as tests of the post-Cold War world.",
+   "mentions": [
+    "Saddam Hussein",
+    "Albert Gore",
+    "Tim Wirth",
+    "Jeff Bingaman",
+    "James Exon",
+    "Seth Shulman"
+   ]
   },
   {
    "title": "The Guns of August",
@@ -32,9 +42,13 @@
    ],
    "people": [
     "Saddam Hussein",
-    "Michael Klare"
+    "Michael Klare",
+    "Patricia Schroeder"
    ],
-   "summary": "The Gulf deployment raises troubling questions about US intervention and possible nuclear use, which peace activists must be ready to address."
+   "summary": "The Gulf deployment raises troubling questions about US intervention and possible nuclear use, which peace activists must be ready to address.",
+   "mentions": [
+    "Khomeini"
+   ]
   },
   {
    "title": "Nuclear Navy Challenged",
@@ -51,9 +65,23 @@
    ],
    "people": [
     "Brian Hinman",
-    "David Dinkins"
+    "David Dinkins",
+    "Charles R. Larson",
+    "Gennady Khvatov",
+    "Carol Jahnkow",
+    "Jonas Savimbi",
+    "Christopher Dodd",
+    "Patrick Leahy",
+    "Bernard Lown",
+    "Bill Keepin",
+    "Clifford Johnson",
+    "Spencer Williams"
    ],
-   "summary": "Activists and officials target nuclear-armed ships and home ports as budget pressure mounts on the Navy."
+   "summary": "Activists and officials target nuclear-armed ships and home ports as budget pressure mounts on the Navy.",
+   "mentions": [
+    "Bush",
+    "Gorbachev"
+   ]
   },
   {
    "title": "Downsizing SANE/FREEZE",
@@ -70,7 +98,10 @@
     "Nick Carter",
     "Monica Green"
    ],
-   "summary": "SANE/FREEZE cuts its national staff and loses its executive director as interest in peace work declines."
+   "summary": "SANE/FREEZE cuts its national staff and loses its executive director as interest in peace work declines.",
+   "mentions": [
+    "William Sloane Coffin"
+   ]
   },
   {
    "title": "NFZs Lose Ground",
@@ -86,7 +117,9 @@
     "Labor & Business"
    ],
    "people": [
-    "Robert Hager"
+    "Robert Hager",
+    "Chuck Johnson",
+    "John Vukasin"
    ],
    "summary": "Nuclear-free zone laws face federal preemption arguments, court challenges and heavy industry campaign spending."
   },
@@ -101,7 +134,12 @@
     "Military Budget & Economy"
    ],
    "people": [],
-   "summary": "Short items on aid to Angola and El Salvador, test ban talks, divestment, court cases and new activist resources."
+   "summary": "Short items on aid to Angola and El Salvador, test ban talks, divestment, court cases and new activist resources.",
+   "mentions": [
+    "Mary Beth Braun",
+    "David L. Brown",
+    "James Heddle"
+   ]
   },
   {
    "title": "Victims of National Security",
@@ -119,7 +157,10 @@
    "people": [
     "James Watkins",
     "Thomas Cochran",
-    "Tim Connor"
+    "Tim Connor",
+    "Ron Dellums",
+    "Donald Atwood",
+    "Janet Miller"
    ],
    "summary": "A study confirms Hanford neighbors received dangerous radiation doses from secret releases, raising questions about other weapons plants."
   },
@@ -137,7 +178,16 @@
     "Protest & Civil Disobedience"
    ],
    "people": [
-    "Olzhas Suleimenov"
+    "Olzhas Suleimenov",
+    "Bernard Lown",
+    "Ulugbek Bairekov",
+    "Andrei Sakharov",
+    "Maira Zhangelova",
+    "Valintine Shelikhov",
+    "Madina Zhakupova",
+    "Artikbaiv Asylkhan",
+    "Nurzada Kupenshev",
+    "Konis Kupenshev"
    ],
    "summary": "The Nevada-Semipalatinsk movement halted tests in Kazakhstan and now speaks for nuclear victims worldwide."
   },
@@ -156,7 +206,12 @@
    ],
    "people": [
     "Sidney Drell",
-    "Michele Flournoy"
+    "Michele Flournoy",
+    "Stephen Van Evera",
+    "Lawrence Korb",
+    "William Kaufmann",
+    "Raymond Garthoff",
+    "William G. Hyland"
    ],
    "summary": "With the US-Soviet confrontation fading, strategists are starting to reconsider how many nuclear weapons deterrence requires."
   },
@@ -174,7 +229,11 @@
     "Military Budget & Economy"
    ],
    "people": [
-    "John Glenn"
+    "John Glenn",
+    "Dennis O'Brien",
+    "Mike Synar",
+    "David Strang",
+    "Beth Gallegos"
    ],
    "summary": "Military toxic contamination at thousands of US sites, from Indiana's Jefferson Proving Ground outward, has seen little real cleanup."
   },
@@ -207,7 +266,9 @@
     "Science, Medicine & Environment",
     "Race & Social Justice"
    ],
-   "people": [],
+   "people": [
+    "Lorraine Hufstutler"
+   ],
    "summary": "Three local campaigns, including one near Kirtland Air Force Base, show residents organizing against military pollution."
   },
   {
@@ -226,9 +287,28 @@
    "people": [
     "Daniel Berrigan",
     "Philip Berrigan",
-    "Molly Rush"
+    "Molly Rush",
+    "Anne Montgomery",
+    "Dean Hammer",
+    "Carl Kabat",
+    "Elmer Maas",
+    "John Schuchardt",
+    "Judi Bari",
+    "Darryl Cherney",
+    "Mike Roselle",
+    "Lois Gibbs",
+    "Pat Bryant",
+    "Lauri Maddy",
+    "Herb Chao Gunther",
+    "David Philips",
+    "Richard Ayres",
+    "Andrew Lawrence"
    ],
-   "summary": "From Plowshares to Earth First!, direct action shows how moral imperatives can join with effective organizing strategy."
+   "summary": "From Plowshares to Earth First!, direct action shows how moral imperatives can join with effective organizing strategy.",
+   "mentions": [
+    "Edward Abbey",
+    "Saul Alinsky"
+   ]
   },
   {
    "title": "Linda Stout: Bringing Peace to the Piedmont",
@@ -244,9 +324,22 @@
     "Military Budget & Economy"
    ],
    "people": [
-    "Linda Stout"
+    "Linda Stout",
+    "Lynn Holbein",
+    "Meg Gage",
+    "Bill Hefner",
+    "Jerome Grossman",
+    "Joseph Lowery",
+    "Don Baker",
+    "Harvey Gantt",
+    "Jesse Helms",
+    "Maya Angelou",
+    "Ron Dellums"
    ],
-   "summary": "Stout's multiracial Piedmont Peace Project organizes rural North Carolinians to change national budget priorities despite Klan hostility."
+   "summary": "Stout's multiracial Piedmont Peace Project organizes rural North Carolinians to change national budget priorities despite Klan hostility.",
+   "mentions": [
+    "Martin Luther King"
+   ]
   },
   {
    "title": "European Activists Face New Challenges",
@@ -261,7 +354,17 @@
     "Soviet Union & East-West Relations",
     "Peace Movement Strategy"
    ],
-   "people": [],
+   "people": [
+    "Ludmilla Saraskina",
+    "Marju Lauristin",
+    "Sylvie Mantrant",
+    "Sonja Licht",
+    "A.M. Babu",
+    "Rhadar Kumar",
+    "Mary Kaldor",
+    "John Lambert",
+    "Wim Bartels"
+   ],
    "summary": "The ninth European Nuclear Disarmament convention, held in Finland and Estonia, confronts nationalism and new tasks."
   },
   {
@@ -280,7 +383,12 @@
    "people": [
     "Tair Tairov"
    ],
-   "summary": "The head of Civic Peace discusses Soviet nationalities, their independence movements and his break with the Soviet Peace Committee."
+   "summary": "The head of Civic Peace discusses Soviet nationalities, their independence movements and his break with the Soviet Peace Committee.",
+   "mentions": [
+    "Evgeni Primakov",
+    "Boris Yeltsin",
+    "Gorbachev"
+   ]
   },
   {
    "title": "Crusading Against Nuclear Proliferation",
@@ -295,9 +403,15 @@
     "Nuclear Weapons & Delivery Systems"
    ],
    "people": [
-    "Gary Milhollin"
+    "Gary Milhollin",
+    "Michael Gordon",
+    "Scott Armstrong",
+    "Alfred Hempel"
    ],
-   "summary": "Gary Milhollin tracks exports that help developing nations build bombs and urges Congress to open sales records."
+   "summary": "Gary Milhollin tracks exports that help developing nations build bombs and urges Congress to open sales records.",
+   "mentions": [
+    "Saddam Hussein"
+   ]
   },
   {
    "title": "Creative Conflict Resolution",
@@ -310,7 +424,11 @@
    "topics": [
     "Youth, Students & Schools"
    ],
-   "people": [],
+   "people": [
+    "Tom Roderick",
+    "Linda Lantieri",
+    "Joel Brooks"
+   ],
    "summary": "New York City's Resolving Conflict Creatively Program trains students as mediators despite conservative attacks on peace education."
   },
   {
@@ -326,7 +444,19 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Chris Atwood"
+    "Chris Atwood",
+    "William Sloane Coffin",
+    "Ira Shorr",
+    "Greg Speeter",
+    "Paul Slentz",
+    "James Sasser",
+    "Patti George",
+    "Albert Gore, Jr.",
+    "Robert Clement",
+    "Gordon Brehm",
+    "Bill Akin",
+    "Marcia McDonato",
+    "Louise Morris"
    ],
    "summary": "The Tennessee Alliance for Strong Communities shows residents what military spending costs their state."
   },
@@ -342,7 +472,19 @@
     "Press & Television",
     "Military Budget & Economy"
    ],
-   "people": [],
+   "people": [
+    "William Kaufmann",
+    "Michael Gordon",
+    "Richard Cheney",
+    "Robert McNamara",
+    "Harold Brown",
+    "Molly Moore",
+    "George C. Wilson",
+    "Richard Darman",
+    "Helen Dewar",
+    "William Cohen",
+    "John McCain"
+   ],
    "summary": "News coverage has missed how painful defense cuts will be and how drastically the Pentagon may shrink."
   },
   {

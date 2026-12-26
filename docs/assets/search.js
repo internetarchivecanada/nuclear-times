@@ -36,7 +36,7 @@
     return a;
   }
   function articleLi(a) {
-    const [n, leaf, title, authors, category, topics, summary] = a;
+    const [n, leaf, title, authors, category, topics, summary, people, , mentions] = a;
     const issue = data.issues[n];
     const li = el("li", { className: "art" }, el("h3", {}, reader(issue, leaf, title + ", " + issue[1], [marked(title)])));
     if (authors.length) {
@@ -45,6 +45,14 @@
       li.append(by);
     }
     li.append(el("p", { className: "sum" }, marked(summary)));
+    // say which names matched, since they may not appear anywhere else in the entry
+    const words = terms.map(fold);
+    const named = [...new Set([...people, ...mentions])].filter((p) => words.some((w) => fold(p).includes(w)));
+    if (named.length) {
+      const line = el("p", { className: "by" }, "Names: ");
+      named.forEach((p, i) => line.append(i ? ", " : "", marked(p)));
+      li.append(line);
+    }
     const meta = el("p", { className: "meta" },
       el("span", {}, el("a", { href: "issues/" + issue[2] + ".html" }, issue[1])),
       el("a", { className: "cat", href: "categories/" + slug(category) + ".html" }, category));
@@ -94,10 +102,10 @@
 
     const scored = [];
     for (const a of data.articles) {
-      const [n, , title, authors, cat, topics, summary, people, department] = a;
+      const [n, , title, authors, cat, topics, summary, people, department, mentions] = a;
       if ((topic && !topics.includes(topic)) || (category && cat !== category) || (year && String(data.issues[n][3]) !== year)) continue;
       const head = fold(title + " " + authors.join(" ") + " " + people.join(" "));
-      const all = head + " " + fold(summary + " " + topics.join(" ") + " " + cat + " " + department);
+      const all = head + " " + fold(summary + " " + topics.join(" ") + " " + cat + " " + department + " " + mentions.join(" "));
       if (!need.every((w) => all.includes(w))) continue;
       scored.push([need.filter((w) => head.includes(w)).length, a]);
     }

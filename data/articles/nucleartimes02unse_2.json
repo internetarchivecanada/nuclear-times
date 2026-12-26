@@ -16,9 +16,19 @@
    ],
    "people": [
     "Jesse Jackson",
-    "Gary Hart"
+    "Gary Hart",
+    "Richard M. Bowen",
+    "Michael Myerson",
+    "Eugene Narrett",
+    "Chester A. Graham",
+    "Dean Babst"
    ],
-   "summary": "Readers criticize coverage of Jackson and Hart, discuss the white train and poll questions on accidental nuclear war."
+   "summary": "Readers criticize coverage of Jackson and Hart, discuss the white train and poll questions on accidental nuclear war.",
+   "mentions": [
+    "Walter Mondale",
+    "Dwight Eisenhower",
+    "David Corn"
+   ]
   },
   {
    "title": "Alarming Statistics",
@@ -30,7 +40,9 @@
     "Nuclear War & Its Effects",
     "Nuclear Weapons & Delivery Systems"
    ],
-   "people": [],
+   "people": [
+    "Gary Houser"
+   ],
    "summary": "Rising numbers of false attack alerts and missile display conferences at NORAD raise concern."
   },
   {
@@ -45,9 +57,18 @@
    ],
    "people": [
     "Tony Mullaney",
-    "Nicholas Mavroules"
+    "Nicholas Mavroules",
+    "Gene Carroll",
+    "Martin Sheen"
    ],
-   "summary": "Economic conversion from military to civilian production gains attention ahead of an international conference."
+   "summary": "Economic conversion from military to civilian production gains attention ahead of an international conference.",
+   "mentions": [
+    "Ted Weiss",
+    "Daniel Berrigan",
+    "Philip Berrigan",
+    "Bob Dylan",
+    "Mohandas Gandhi"
+   ]
   },
   {
    "title": "Book 'Em Danno",
@@ -74,7 +95,9 @@
     "Nuclear Weapons & Delivery Systems",
     "Grassroots Activism"
    ],
-   "people": [],
+   "people": [
+    "James Ridge"
+   ],
    "summary": "Seattle activists win a mixed victory when the Navy chooses nearby Everett for a new carrier battle group."
   },
   {
@@ -87,7 +110,10 @@
     "Proliferation",
     "Youth, Students & Schools"
    ],
-   "people": [],
+   "people": [
+    "Theodore Taylor",
+    "Charles Kelber"
+   ],
    "summary": "Regulators move to get weapons-grade uranium out of university research reactors over theft and bomb concerns."
   },
   {
@@ -100,8 +126,22 @@
     "Women & Peace",
     "Congress & Lobbying"
    ],
-   "people": [],
-   "summary": "Organizers plan the first National Women's Conference on Preventing Nuclear War in Washington this September."
+   "people": [
+    "Joanne Woodward",
+    "Charolett Goodwin",
+    "Gene LaRocque"
+   ],
+   "summary": "Organizers plan the first National Women's Conference on Preventing Nuclear War in Washington this September.",
+   "mentions": [
+    "Eleanor Roosevelt",
+    "Paul Newman",
+    "Bella Abzug",
+    "Jane Alexander",
+    "Helen Caldicott",
+    "Barbara Jordan",
+    "Billie Jean King",
+    "Gloria Steinem"
+   ]
   },
   {
    "title": "Plant Suits",
@@ -115,7 +155,8 @@
     "Science, Medicine & Environment"
    ],
    "people": [
-    "LeRoy Krumback"
+    "LeRoy Krumback",
+    "Barbara Finamore"
    ],
    "summary": "Court and commission rulings on nuclear weapons plants include a finding that permitted radiation levels killed a worker."
   },
@@ -131,8 +172,25 @@
     "Star Wars & Missile Defense",
     "Peace Movement Strategy"
    ],
-   "people": [],
-   "summary": "A column on research groups' alternatives and critiques, including analysis of Reagan's ballistic missile defense plans."
+   "people": [
+    "R. Jeffrey Smith",
+    "Richard DeLauer",
+    "Caspar Weinberger",
+    "Ronald Reagan",
+    "Jack Manno",
+    "Leon Sloss"
+   ],
+   "summary": "A column on research groups' alternatives and critiques, including analysis of Reagan's ballistic missile defense plans.",
+   "mentions": [
+    "Hans Bethe",
+    "Richard Garwin",
+    "Henry Kendall",
+    "Carl Sagan",
+    "Noel Gaylor",
+    "James Abrahamson",
+    "Ashton Carter",
+    "David Schwartz"
+   ]
   },
   {
    "title": "\"Quick\" End To The Arms Race?",
@@ -149,9 +207,23 @@
    ],
    "people": [
     "Paul Warnke",
-    "Thomas Downey"
+    "Thomas Downey",
+    "Alan Cranston",
+    "John Isaacs",
+    "Jerome Wiesner",
+    "William Kincade",
+    "Christopher Paine",
+    "Jeremy Stone",
+    "Chaplain Morrison"
    ],
-   "summary": "Congressional moratorium proposals gain support while some allies question their wisdom and constitutional fit."
+   "summary": "Congressional moratorium proposals gain support while some allies question their wisdom and constitutional fit.",
+   "mentions": [
+    "Walter Mondale",
+    "Gary Hart",
+    "Jesse Jackson",
+    "Ronald Reagan",
+    "John Kennedy"
+   ]
   },
   {
    "title": "The Nuclear North",
@@ -166,7 +238,10 @@
     "Nuclear Weapons & Delivery Systems",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
+   "people": [
+    "Olga Medvedkova",
+    "Caspar Weinberger"
+   ],
    "summary": "A new U.S. naval strategy militarizes North Atlantic nations, prompting activists to build a regional network."
   },
   {
@@ -185,7 +260,11 @@
    "people": [
     "Randy Kehler"
    ],
-   "summary": "The freeze campaign's coordinator argues that separate disarmament organizations must collaborate far more closely to succeed."
+   "summary": "The freeze campaign's coordinator argues that separate disarmament organizations must collaborate far more closely to succeed.",
+   "mentions": [
+    "Edward Kennedy",
+    "Mark Hatfield"
+   ]
   },
   {
    "title": "Citizens Back Detente From Below",
@@ -200,9 +279,23 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Alexander Sakharov"
+    "Alexander Sakharov",
+    "Richard Deats",
+    "Earl Molander",
+    "Nancy Graham",
+    "Dan James",
+    "Michael Brainerd",
+    "Benina Berger",
+    "Clinton Gardner",
+    "Theo Brown",
+    "Grant Pendill"
    ],
-   "summary": "Exchanges, simulcasts and other citizen diplomacy bring Americans and Soviets together despite chilly official relations."
+   "summary": "Exchanges, simulcasts and other citizen diplomacy bring Americans and Soviets together despite chilly official relations.",
+   "mentions": [
+    "E.P. Thompson",
+    "Daniel Berrigan",
+    "John Vasconcellos"
+   ]
   },
   {
    "title": "Human Chains",
@@ -218,7 +311,10 @@
     "Nuclear Freeze"
    ],
    "people": [
-    "Carolyn Bninski"
+    "Carolyn Bninski",
+    "Diane Mancino",
+    "Bill Fleming",
+    "Marcy Fleming"
    ],
    "summary": "Activists increasingly link hands in human chains as a visible, easy-to-join protest and outreach tool."
   },
@@ -235,9 +331,22 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Paul Zimmerman"
+    "Paul Zimmerman",
+    "Jayne Hart",
+    "Tim Button",
+    "Brad Abelow",
+    "Jessie Stratton",
+    "Judith Scheckel",
+    "Suellen Lowry"
    ],
-   "summary": "Freeze activists in both parties compete for delegate seats to carry arms control to the conventions."
+   "summary": "Freeze activists in both parties compete for delegate seats to carry arms control to the conventions.",
+   "mentions": [
+    "Martin Scorcese",
+    "Gary Hart",
+    "Walter Mondale",
+    "Martin Sabo",
+    "Alan Cranston"
+   ]
   },
   {
    "title": "Jackson Draws Peace Support",
@@ -255,9 +364,23 @@
    "people": [
     "Jesse Jackson",
     "Howard Morland",
-    "Paul Mayer"
+    "Paul Mayer",
+    "Jon Saxton",
+    "David McReynolds",
+    "Seth Adler",
+    "John Collins",
+    "Leslie Cagan",
+    "Michael Parenti",
+    "Tom DeLuca"
    ],
-   "summary": "Jesse Jackson offers strong peace positions, yet many activists back others for practical reasons."
+   "summary": "Jesse Jackson offers strong peace positions, yet many activists back others for practical reasons.",
+   "mentions": [
+    "Louis Farrakhan",
+    "Alan Cranston",
+    "Walter Mondale",
+    "Gary Hart",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "PACs Hit The Oregon Trail",
@@ -275,9 +398,20 @@
    "people": [
     "Les AuCoin",
     "Denny Smith",
-    "Robert Smith"
+    "Robert Smith",
+    "Bill Moshofsky",
+    "Kevin Smith",
+    "John Isaacs",
+    "Jim Buchanan",
+    "Chip Reynolds",
+    "Charlotte Coffey",
+    "Norman Soloman"
    ],
-   "summary": "Arms control PACs target three Oregon House races, including defense of freeze advocate Les AuCoin."
+   "summary": "Arms control PACs target three Oregon House races, including defense of freeze advocate Les AuCoin.",
+   "mentions": [
+    "Helen Caldicott",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Minnesota Canvass Pays Off",
@@ -293,9 +427,18 @@
     "Elections & Politics"
    ],
    "people": [
-    "Brad Abelow"
+    "Brad Abelow",
+    "Lisa Fendrich",
+    "Holly Dalman",
+    "Mike Casper"
    ],
-   "summary": "In one year the Minnesota Freeze Campaign built a large budget and supporter base through door-to-door canvassing."
+   "summary": "In one year the Minnesota Freeze Campaign built a large budget and supporter base through door-to-door canvassing.",
+   "mentions": [
+    "Rudy Boschwitz",
+    "Arlan Strangeland",
+    "Tim Penny",
+    "Gerry Sikorski"
+   ]
   },
   {
    "title": "Corps Kick Off",
@@ -327,7 +470,43 @@
     "Religion & Faith"
    ],
    "people": [],
-   "summary": "Listings of the atomic veterans tour, Peace Pentecost, white train actions and other late spring events."
+   "summary": "Listings of the atomic veterans tour, Peace Pentecost, white train actions and other late spring events.",
+   "mentions": [
+    "Eric Fersht",
+    "Catherine Lasocki",
+    "Haney Armstrong",
+    "Molly Rush",
+    "Helen Caldicott",
+    "Mary Benjamin",
+    "Carole King",
+    "Rosalie Sorrels",
+    "Deborah Haynes",
+    "Randall Forsberg",
+    "Ted Weiss",
+    "Sam Weintraub",
+    "Roberta Snow",
+    "Sam Brian",
+    "Herbert Mack",
+    "Ann Cook",
+    "Henry Kissinger",
+    "Ginger Ehrman-Dahlin",
+    "Bob Teague",
+    "Andy Mager",
+    "Gene Sharp",
+    "Karen Litfin",
+    "Michael Klare",
+    "Diana Johnstone",
+    "Marianne Hamilton",
+    "Bruce Birchard",
+    "Sharon Sidorick",
+    "Alice Tepper-Marlin",
+    "Dale Bumpers",
+    "Neil Tift",
+    "Dave McFadden",
+    "Gordon Adams",
+    "Joseph O'Malley",
+    "Howard Laibson"
+   ]
   },
   {
    "title": "Resources",
@@ -342,8 +521,35 @@
     "Youth, Students & Schools",
     "Military Budget & Economy"
    ],
-   "people": [],
-   "summary": "New books, parenting materials, directories and films for activists."
+   "people": [
+    "William Hartung",
+    "William Langer Ury",
+    "Richard Smoke",
+    "Hila Colman",
+    "William Van Ornum",
+    "Mary Wicker Van Ornum",
+    "Kate Cloud",
+    "Bill Plympton",
+    "Len Munnik",
+    "Sandra Sedacca",
+    "Melinda Fine",
+    "Peter Steven",
+    "Victor Weisskopf",
+    "Brian Kaufman",
+    "Bill Jersey",
+    "Harrison Salisbury"
+   ],
+   "summary": "New books, parenting materials, directories and films for activists.",
+   "mentions": [
+    "Helen Caldicott",
+    "Archibald Cox",
+    "Randall Forsberg",
+    "Niels Bohr",
+    "J. Robert Oppenheimer",
+    "Richard Nixon",
+    "Leonid Brezhnev",
+    "George Kennan"
+   ]
   }
  ],
  "masthead": []

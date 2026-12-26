@@ -14,7 +14,14 @@
     "Nuclear Testing",
     "Peace Movement Strategy"
    ],
-   "people": [],
+   "people": [
+    "Sandy Gottlieb",
+    "John G. Dow",
+    "Simon Olshawsky",
+    "Jean E. Krasno",
+    "Irving Katz",
+    "Jonathan Magid"
+   ],
    "summary": "Readers debate confronting Soviet realities, the peaceful nuclear explosions treaty and other earlier articles."
   },
   {
@@ -32,7 +39,10 @@
     "David Morrison",
     "Patricia Schroeder"
    ],
-   "summary": "The Soviet ambassador's reply to a test ban appeal draws a lukewarm response from the Center for Defense Information."
+   "summary": "The Soviet ambassador's reply to a test ban appeal draws a lukewarm response from the Center for Defense Information.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "March First",
@@ -47,7 +57,14 @@
    "people": [
     "David Mixner"
    ],
-   "summary": "Veteran activist David Mixner's Pro Peace plans a cross-country Great March for disarmament in 1986."
+   "summary": "Veteran activist David Mixner's Pro Peace plans a cross-country Great March for disarmament in 1986.",
+   "mentions": [
+    "Leo McCarthy",
+    "Paul Newman",
+    "Eugene McCarthy",
+    "Tom Bradley",
+    "Gary Hart"
+   ]
   },
   {
    "title": "Cranes Set to Fly",
@@ -76,9 +93,13 @@
     "Star Wars & Missile Defense"
    ],
    "people": [
-    "Edward Teller"
+    "Edward Teller",
+    "Robert Richardson"
    ],
-   "summary": "A note on Edward Teller conceding that space-based defenses cannot be perfect."
+   "summary": "A note on Edward Teller conceding that space-based defenses cannot be perfect.",
+   "mentions": [
+    "McGeorge Bundy"
+   ]
   },
   {
    "title": "Learning by ABC",
@@ -126,7 +147,10 @@
     "J. Robert Oppenheimer",
     "Barton Bernstein"
    ],
-   "summary": "A rediscovered 1943 Oppenheimer letter discusses a wartime plan to poison enemy food with radioactive material."
+   "summary": "A rediscovered 1943 Oppenheimer letter discusses a wartime plan to poison enemy food with radioactive material.",
+   "mentions": [
+    "Enrico Fermi"
+   ]
   },
   {
    "title": "Hall of Shame",
@@ -139,7 +163,9 @@
     "Nuclear Weapons & Delivery Systems",
     "Grassroots Activism"
    ],
-   "people": [],
+   "people": [
+    "Nancy Cole"
+   ],
    "summary": "INFACT opens a campaign against American corporations that produce nuclear weapons."
   },
   {
@@ -151,8 +177,13 @@
    "topics": [
     "Civil Defense"
    ],
-   "people": [],
-   "summary": "Reports that federal crisis relocation planning is dead prove greatly exaggerated."
+   "people": [
+    "Russell Clanahan"
+   ],
+   "summary": "Reports that federal crisis relocation planning is dead prove greatly exaggerated.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Blueprints",
@@ -169,9 +200,16 @@
    "people": [
     "Thomas Longstreth",
     "John Pike",
-    "Alan Sherr"
+    "Alan Sherr",
+    "Gerard Smith",
+    "John Rhinelander",
+    "Thomas Powers"
    ],
-   "summary": "New reports on the ABM Treaty and Star Wars, plus a call for congressional oversight of war plans."
+   "summary": "New reports on the ABM Treaty and Star Wars, plus a call for congressional oversight of war plans.",
+   "mentions": [
+    "Jimmy Carter",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "The Showdown Must Go On",
@@ -185,8 +223,28 @@
     "Nuclear War & Its Effects",
     "Congress & Lobbying"
    ],
-   "people": [],
-   "summary": "After the House releases money for more MX missiles, opponents look ahead to the next round."
+   "people": [
+    "David Cohen",
+    "Les AuCoin",
+    "Robert Byrd",
+    "David Boren",
+    "Albert Gore, Jr.",
+    "Sam Nunn",
+    "Dennis Thomas",
+    "Les Aspin",
+    "John Warner",
+    "John Isaacs",
+    "Nicholas Mavroules",
+    "Richard Gephardt",
+    "Thomas Foley",
+    "Max Kampelman",
+    "Jay Hedlund"
+   ],
+   "summary": "After the House releases money for more MX missiles, opponents look ahead to the next round.",
+   "mentions": [
+    "Ronald Reagan",
+    "John Tower"
+   ]
   },
   {
    "title": "The Selling of Star Wars",
@@ -201,9 +259,27 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "Randall Kehler"
+    "Randall Kehler",
+    "Zbigniew Brzezinski",
+    "Jonathan Schell",
+    "R. Emmett Tyrrell, Jr.",
+    "Gregory Fossedal",
+    "Raoul Rosenberg",
+    "Wendy Silverman",
+    "Gerard Smith",
+    "Paul Nitze",
+    "Richard Healey",
+    "William Kincade"
    ],
-   "summary": "Peace activists struggle to respond as the administration recasts Star Wars in moral and antinuclear language."
+   "summary": "Peace activists struggle to respond as the administration recasts Star Wars in moral and antinuclear language.",
+   "mentions": [
+    "Ronald Reagan",
+    "Robert Jastrow",
+    "Max Kampelman",
+    "Leon Wieseltier",
+    "Caspar Weinberger",
+    "George Keyworth"
+   ]
   },
   {
    "title": "The High Frontier Wants You",
@@ -220,7 +296,11 @@
     "Daniel Graham",
     "Richard Garwin"
    ],
-   "summary": "A leaked strategy memo urges Star Wars backers to disarm opponents by borrowing arms control language."
+   "summary": "A leaked strategy memo urges Star Wars backers to disarm opponents by borrowing arms control language.",
+   "mentions": [
+    "Robert Richardson",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Low Pruner: A New Encirclement Policy?",
@@ -253,9 +333,15 @@
     "Helen Woodson",
     "Carl Kabat",
     "Paul Kabat",
-    "Larry Cloud-Morgan"
+    "Larry Cloud-Morgan",
+    "D. Brook Bartlett",
+    "Robert Ulrich",
+    "Henry Stoever"
    ],
-   "summary": "Activists who damaged a Missouri missile silo receive unusually severe prison sentences."
+   "summary": "Activists who damaged a Missouri missile silo receive unusually severe prison sentences.",
+   "mentions": [
+    "Miles Lord"
+   ]
   },
   {
    "title": "April Actions Draw 100,000",
@@ -272,7 +358,10 @@
    "people": [
     "Howard Wallace"
    ],
-   "summary": "Spring protests in four cities draw large crowds but blur the nuclear message."
+   "summary": "Spring protests in four cities draw large crowds but blur the nuclear message.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "PSR vs. FBI",
@@ -286,8 +375,15 @@
     "Human Rights",
     "Science, Medicine & Environment"
    ],
-   "people": [],
-   "summary": "Physicians for Social Responsibility obtains part of the FBI's files on the organization."
+   "people": [
+    "Jane Wales",
+    "H. Jack Geiger",
+    "James Hall"
+   ],
+   "summary": "Physicians for Social Responsibility obtains part of the FBI's files on the organization.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Money Changes Everything",
@@ -301,9 +397,13 @@
     "Elections & Politics"
    ],
    "people": [
-    "John Warner"
+    "John Warner",
+    "J. Bennett Johnston"
    ],
-   "summary": "Top military contractors have sharply increased political donations while their contracts soared."
+   "summary": "Top military contractors have sharply increased political donations while their contracts soared.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "40 Days in the Desert",
@@ -320,7 +420,8 @@
    ],
    "people": [
     "Jim Rice",
-    "John Stockwell"
+    "John Stockwell",
+    "Michael Affleck"
    ],
    "summary": "Religious and secular groups prepare civil disobedience at the Nevada Test Site in August."
   },
@@ -336,8 +437,14 @@
     "Protest & Civil Disobedience",
     "Nuclear Weapons & Delivery Systems"
    ],
-   "people": [],
-   "summary": "Activists plan to travel to a peace encampment outside the Pantex weapons plant."
+   "people": [
+    "Leroy Matthiesen"
+   ],
+   "summary": "Activists plan to travel to a peace encampment outside the Pantex weapons plant.",
+   "mentions": [
+    "Arlen Spector",
+    "Bob Kerrey"
+   ]
   },
   {
    "title": "Arms Control: It's Academic?",
@@ -353,7 +460,18 @@
    ],
    "people": [
     "Gordon Adams",
-    "Carla Johnston"
+    "Carla Johnston",
+    "David Riley",
+    "Steve Flanagan",
+    "Albert Carnesale",
+    "Joseph Nye, Jr.",
+    "Jane Wales",
+    "Paul Doty",
+    "Ashton Carter",
+    "Richard Healey",
+    "Karen Mulhauser",
+    "John Isaacs",
+    "Jerome Grossman"
    ],
    "summary": "Activists and Harvard scholars meet and reveal sharp differences over how to influence arms policy."
   },
@@ -371,7 +489,15 @@
     "Peace Movement Strategy"
    ],
    "people": [],
-   "summary": "Raoul Rosenberg argues that a comprehensive test ban is achievable and could rebuild movement momentum."
+   "summary": "Raoul Rosenberg argues that a comprehensive test ban is achievable and could rebuild movement momentum.",
+   "mentions": [
+    "Helen Caldicott",
+    "Jonathan Schell",
+    "Randall Forsberg",
+    "Berkley Bedell",
+    "Jim Leach",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Notes From Abroad",
@@ -386,8 +512,13 @@
     "Human Rights",
     "Middle East & Africa"
    ],
-   "people": [],
-   "summary": "Charter 77's Prague Appeal, British surveillance of disarmament activists and other news from Europe."
+   "people": [
+    "Cathy Massiter"
+   ],
+   "summary": "Charter 77's Prague Appeal, British surveillance of disarmament activists and other news from Europe.",
+   "mentions": [
+    "Michael Heseltine"
+   ]
   },
   {
    "title": "The International Shadow Project",
@@ -418,7 +549,45 @@
     "Grassroots Activism"
    ],
    "people": [],
-   "summary": "Nationwide listing of actions and events for the spring."
+   "summary": "Nationwide listing of actions and events for the spring.",
+   "mentions": [
+    "Justine Merritt",
+    "John Miller",
+    "Andrea Doremus",
+    "Jared Pratt",
+    "Ruth Barrett",
+    "Helen Caldicott",
+    "Sally Field",
+    "Lily Tomlin",
+    "Terry Schraeder",
+    "Richard Seymour",
+    "Stephen Kelly",
+    "Tonia Shimin",
+    "David Krieger",
+    "John McNamee",
+    "Peter Wingert",
+    "Bob Smith",
+    "Monte Bright",
+    "George Zabelka",
+    "Scott Rains",
+    "Joanne Sheehan",
+    "Polly Duncan",
+    "Paul Warnke",
+    "Richard Garwin",
+    "John Toomay",
+    "Richard Scribner",
+    "Penny Blum",
+    "George Cullinen",
+    "Melinda Macey",
+    "Liz Ettinger",
+    "David Shorr",
+    "John F. Kennedy",
+    "John Schuchardt",
+    "Robert Oppenheimer",
+    "Karl Zanzig",
+    "Joan Baez",
+    "Brenda Smith"
+   ]
   },
   {
    "title": "Resources",
@@ -434,7 +603,29 @@
     "Nuclear War & Its Effects"
    ],
    "people": [],
-   "summary": "Reviews of films, slide shows, books and other materials on nuclear issues."
+   "summary": "Reviews of films, slide shows, books and other materials on nuclear issues.",
+   "mentions": [
+    "Colleen Dewhurst",
+    "Arlen J. Slobodow",
+    "Deanna Kamiel",
+    "Peter Brownscombe",
+    "Gerald Richman",
+    "Julie Hartley",
+    "Beeban Kidron",
+    "Amanda Richardson",
+    "Keith Haring",
+    "Red Grooms",
+    "Laurie Anderson",
+    "Robert Rauschenberg",
+    "Mary Frank",
+    "Claes Oldenburg",
+    "Michael Klare",
+    "Barry M. Casper",
+    "Robert K. Goldman",
+    "Hans Bethe",
+    "Edward Teller",
+    "Ruth V. Lampi"
+   ]
   },
   {
    "title": "August 6/August 9",
@@ -449,7 +640,8 @@
     "Film, Music, Art & Literature"
    ],
    "people": [
-    "Tsutomu Iwakura"
+    "Tsutomu Iwakura",
+    "Kazuaki Kita"
    ],
    "summary": "Greg Mitchell writes about Japanese efforts to preserve the memory of Hiroshima and Nagasaki."
   }

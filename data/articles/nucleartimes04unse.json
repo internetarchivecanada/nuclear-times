@@ -13,7 +13,11 @@
     "Peace Movement Strategy",
     "Nuclear Freeze"
    ],
-   "people": [],
+   "people": [
+    "Charles Haynes",
+    "Anne H. Cahn",
+    "Betsy Taylor"
+   ],
    "summary": "Readers respond on the GWEN communications network, coverage of Beyond War, and how Freeze Voter's 1984 electoral spending was reported."
   },
   {
@@ -58,7 +62,9 @@
     "Grassroots Activism",
     "Science, Medicine & Environment"
    ],
-   "people": [],
+   "people": [
+    "Michele Perrault"
+   ],
    "summary": "Sierra Club members petition to make preventing nuclear war an official club priority, bringing its lobbying and activist network into the arms race debate."
   },
   {
@@ -71,8 +77,14 @@
     "Film, Music, Art & Literature",
     "Peace Movement Strategy"
    ],
-   "people": [],
-   "summary": "A new Cincinnati group frames disarmament around saving a single pop star, carrying out what its director calls her brother's last request."
+   "people": [
+    "Terrence Ross"
+   ],
+   "summary": "A new Cincinnati group frames disarmament around saving a single pop star, carrying out what its director calls her brother's last request.",
+   "mentions": [
+    "Carl Sagan",
+    "Howard K. Smith"
+   ]
   },
   {
    "title": "It's A Wrap",
@@ -85,7 +97,9 @@
     "Women & Peace"
    ],
    "people": [
-    "Nigel Noble"
+    "Nigel Noble",
+    "Tom DeLuca",
+    "Ed Koch"
    ],
    "summary": "Documentary director Nigel Noble is assembling an hour-long film about the Peace Ribbon that encircled the Pentagon in August."
   },
@@ -117,9 +131,16 @@
    "people": [
     "William Gibson",
     "Margaret Brenman-Gibson",
-    "Daniel Ellsberg"
+    "Daniel Ellsberg",
+    "James Whitmore",
+    "Audra Linley",
+    "Caspar Weinberger",
+    "William Sullivan"
    ],
-   "summary": "William Gibson's play about a civilly disobedient nun reaches Washington as his wife stands trial for trespassing at the Nevada Test Site."
+   "summary": "William Gibson's play about a civilly disobedient nun reaches Washington as his wife stands trial for trespassing at the Nevada Test Site.",
+   "mentions": [
+    "Pat Schroeder"
+   ]
   },
   {
    "title": "Thought Police?",
@@ -132,7 +153,9 @@
    ],
    "people": [
     "Reed Irvine",
-    "Howard Zinn"
+    "Howard Zinn",
+    "Malcolm Lawrence",
+    "Iris Molotsky"
    ],
    "summary": "Accuracy in Academia recruits student monitors to report perceived liberal bias, raising academic freedom concerns for peace studies and nuclear policy courses."
   },
@@ -149,7 +172,10 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "William Estes"
+    "William Estes",
+    "Richard Ned Lebow",
+    "Robert Jervis",
+    "Irving Janis"
    ],
    "summary": "A National Academy of Sciences committee asks what behavioral and social science can contribute to preventing nuclear war."
   },
@@ -166,8 +192,27 @@
     "Soviet Union & East-West Relations",
     "Grassroots Activism"
    ],
-   "people": [],
-   "summary": "Peace, religious and women's groups plan vigils, petitions and joint statements to raise public expectations for the Geneva summit."
+   "people": [
+    "George Shultz",
+    "Jim Driscoll",
+    "Howard Ris",
+    "Alan Gregory",
+    "Christie Brinkley",
+    "Beth Leopold",
+    "David Cortright",
+    "Sue Herschkowitz",
+    "Justine Merritt",
+    "Paul Warnke",
+    "Gerard Smith",
+    "Cyrus Vance",
+    "William Colby",
+    "Karen Mulhauser",
+    "Richard Healey"
+   ],
+   "summary": "Peace, religious and women's groups plan vigils, petitions and joint statements to raise public expectations for the Geneva summit.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Two To Tangle?",
@@ -184,7 +229,12 @@
    "people": [
     "Ronald Reagan"
    ],
-   "summary": "Argues Reagan is unusually well placed to strike a strategic arms deal by trading Star Wars for cuts in Soviet heavy missiles."
+   "summary": "Argues Reagan is unusually well placed to strike a strategic arms deal by trading Star Wars for cuts in Soviet heavy missiles.",
+   "mentions": [
+    "Jimmy Carter",
+    "McGeorge Bundy",
+    "George Kennan"
+   ]
   },
   {
    "title": "Congress Thwarts Test Ban",
@@ -200,7 +250,14 @@
    ],
    "people": [
     "George Shultz",
-    "Berkley Bedell"
+    "Berkley Bedell",
+    "Mike Poloyac",
+    "Edward Kennedy",
+    "Charles Mathias",
+    "Henry Hyde",
+    "Raoul Rosenberg",
+    "Tip O'Neill",
+    "Pat Schroeder"
    ],
    "summary": "Heavy Administration lobbying before the summit kept a resolution calling for test ban negotiations from reaching the House floor."
   },
@@ -217,7 +274,10 @@
     "Protest & Civil Disobedience",
     "Nuclear Freeze"
    ],
-   "people": [],
+   "people": [
+    "Ted Coran",
+    "Nancy Hale"
+   ],
    "summary": "The American Peace Test sends state Freeze delegations to the Nevada Test Site in a combined direct action and local organizing campaign."
   },
   {
@@ -235,7 +295,12 @@
    ],
    "people": [
     "David Wright",
-    "Lisbeth Gronlund"
+    "Lisbeth Gronlund",
+    "Vera Kistiakowsky",
+    "Kosta Tsipis",
+    "James Melcher",
+    "Sara Tasker",
+    "John Isaacs"
    ],
    "summary": "Scientists and engineers circulate pledges refusing Star Wars research money, testing how campus and laboratory resistance might influence Congress."
   },
@@ -254,9 +319,21 @@
    ],
    "people": [
     "Gordon Adams",
-    "Frank Clemente"
+    "Frank Clemente",
+    "Suzanne Gordon",
+    "Mark Isaac",
+    "Ted Weiss",
+    "Lawrence Korb",
+    "John Lynch"
    ],
-   "summary": "Budget analyst Gordon Adams's critique of economic conversion organizing sparks debate among advocates and draws interest from the Pentagon."
+   "summary": "Budget analyst Gordon Adams's critique of economic conversion organizing sparks debate among advocates and draws interest from the Pentagon.",
+   "mentions": [
+    "Seymour Melman",
+    "David S. Greer",
+    "Samantha Smith",
+    "Richard Perle",
+    "Ed Markey"
+   ]
   },
   {
    "title": "Database Net Works For Activists",
@@ -344,9 +421,29 @@
    ],
    "people": [
     "John Marttila",
-    "Richard Pollock"
+    "Richard Pollock",
+    "Edward Kennedy",
+    "William Colby",
+    "Raoul Rosenberg",
+    "Tom Kiley",
+    "Diane Aronson",
+    "David Cortright",
+    "Gil Friend",
+    "Ted Turner",
+    "Thomas Belford",
+    "Norman Fleishman",
+    "Ann Cahn",
+    "Richard Healey"
    ],
-   "summary": "Surveys new polling, advertising and television projects meant to overcome the peace movement's long neglect of media strategy."
+   "summary": "Surveys new polling, advertising and television projects meant to overcome the peace movement's long neglect of media strategy.",
+   "mentions": [
+    "Joan Kroc",
+    "Ed Markey",
+    "John Kerry",
+    "Madeleine Kunin",
+    "Paul Warnke",
+    "Robert McNamara"
+   ]
   },
   {
    "title": "Toward A New Patriotism",
@@ -361,9 +458,15 @@
     "Protest & Civil Disobedience"
    ],
    "people": [
-    "Randy Kehler"
+    "Randy Kehler",
+    "Rosanne Cash",
+    "David Keppel"
    ],
-   "summary": "The former Freeze Campaign head urges activists to claim patriotism sincerely, treating dissent and democratic participation as love of country."
+   "summary": "The former Freeze Campaign head urges activists to claim patriotism sincerely, treating dissent and democratic participation as love of country.",
+   "mentions": [
+    "William Shawcross",
+    "Lawrence Goodwyn"
+   ]
   },
   {
    "title": "The Citizens Network",
@@ -378,7 +481,10 @@
     "Nuclear War & Its Effects"
    ],
    "people": [
-    "Joan Bokaer"
+    "Joan Bokaer",
+    "Judy Wagner",
+    "Helen Caldicott",
+    "William Caldicott"
    ],
    "summary": "An Ithaca teacher's talk on nuclear war-fighting doctrine grows into a grassroots network training speakers to counter Administration policy."
   },
@@ -394,8 +500,39 @@
     "Grassroots Activism",
     "Film, Music, Art & Literature"
    ],
-   "people": [],
-   "summary": "Listings of new books, handbooks, films and other materials, including a nuclear waste primer and essays on movement strategy."
+   "people": [
+    "Ellen Goodman",
+    "Joanne Woodward",
+    "Geraldine Ferraro",
+    "Starley Thompson",
+    "Jan Hogan",
+    "Jeanine Wine",
+    "Gladdys Muir",
+    "Vivienne Verdon-Roe",
+    "Joan Harvey",
+    "Richie Havens",
+    "Kim Klein",
+    "Todd Gitlin",
+    "Alexander Cockburn",
+    "Pam McAllister",
+    "Anne Braden",
+    "Carl Oglesby",
+    "Marty Jezer",
+    "Joseph Gerson",
+    "Daniel Ellsberg",
+    "Noam Chomsky",
+    "Michael Klare",
+    "Christopher Paine",
+    "Paul Walker",
+    "James Thompson",
+    "E.P. Thompson",
+    "Brian Easlea",
+    "Phyllis K. Fisher"
+   ],
+   "summary": "Listings of new books, handbooks, films and other materials, including a nuclear waste primer and essays on movement strategy.",
+   "mentions": [
+    "Caspar Weinberger"
+   ]
   },
   {
    "title": "Calendar",
@@ -407,7 +544,41 @@
     "Grassroots Activism"
    ],
    "people": [],
-   "summary": "Dates for national and state peace conferences, actions and events from November through early winter."
+   "summary": "Dates for national and state peace conferences, actions and events from November through early winter.",
+   "mentions": [
+    "Dan Pallotta",
+    "Nancy Hale",
+    "Bruce Cronin",
+    "Ruth Barrett",
+    "Sam Abbott",
+    "Marilyn Moors",
+    "Robert Kurtz",
+    "Michael Barnes",
+    "Bertha Bosik",
+    "Samantha Smith",
+    "Ed Markey",
+    "Judy Scheckel",
+    "Kathy Carlson",
+    "Carole Schmidt",
+    "Polly Mann",
+    "Roy Pell",
+    "Jay Robinson",
+    "Brian Taylor",
+    "Sandy Gottlieb",
+    "Tina Clark",
+    "Betty Ellis",
+    "Larry Agran",
+    "Monica Green",
+    "Kerry Zurier",
+    "Victor Sidel",
+    "Robert McNamara",
+    "Karen Sherman",
+    "John Kenneth Galbraith",
+    "Eugene Carroll",
+    "LeRoy Matthieson",
+    "Nina Butts",
+    "A.B. Short"
+   ]
   }
  ],
  "masthead": [

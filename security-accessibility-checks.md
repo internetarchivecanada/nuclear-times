@@ -1,15 +1,15 @@
 # Security and accessibility checks
 
-**Status: passing.** All three checks passed on 2026-12-25 at commit `69887d1a45`. Nothing is open. Advisory items below are optional.
+**Status: passing.** All three checks passed on 2026-12-25 at commit `4a6e3346d4`. Nothing is open. Advisory items below are optional.
 
 > The checkout had uncommitted changes when this ran, so it describes a working tree, not a commit.
 
 | | |
 |---|---|
 | Explorer | https://github.com/internetarchivecanada/nuclear-times |
-| Commit | `69887d1a45` on `main` |
+| Commit | `4a6e3346d4` on `main` |
 | Date | 2026-12-25 |
-| Pages checked | `docs/index.html`, `docs/issues.html`, `docs/issues/1982-10-v1n1.html`, `docs/issues/1988-10-v7n1.html`, `docs/topics.html`, `docs/topics/nuclear-freeze.html`, `docs/categories.html`, `docs/categories/features.html`, `docs/writers.html`, `docs/writers/david-corn.html`, `docs/people.html`, `docs/about.html`, `docs/missing.html`, `docs/search.html?q=freeze` |
+| Pages checked | `docs/index.html`, `docs/issues.html`, `docs/issues/1982-10-v1n1.html`, `docs/issues/1988-10-v7n1.html`, `docs/topics.html`, `docs/topics/nuclear-freeze.html`, `docs/categories.html`, `docs/categories/features.html`, `docs/writers.html`, `docs/writers/david-corn.html`, `docs/people.html`, `docs/about.html`, `docs/missing.html`, `docs/search.html?q=graham` |
 | Served from | repository root, served locally |
 | Standard | WCAG 2.2 Level AA |
 | Security references | OWASP Top 10:2025 and ASVS 5.0.0 |
@@ -27,7 +27,7 @@
 
 ## Standards met
 
-Checked December 25, 2026 at commit `69887d1a45`, on the pages listed above:
+Checked December 25, 2026 at commit `4a6e3346d4`, on the pages listed above:
 
 - **WCAG 2.2 Level AA**: every Level A and AA success criterion, by automated tests and a manual review of each criterion (checklists under each check below).
 - **WCAG 2.1 Level AA** and **WCAG 2.0 Level AA**, which WCAG 2.2 includes. 4.1.1 Parsing, dropped from 2.2 but still in 2.0 and 2.1, is covered by the code validity check (no HTML parse errors, no duplicate ids).
@@ -134,4 +134,4 @@ Optional. These items never block a pass.
 | `S-84226f` | security | Third-party link without integrity hash: internetarchivecanada.github.io/nuclear-times/assets/style.css | `docs/404.html:11` | A08:2025 · ASVS V3 | Pin an exact version and add integrity="sha384-..." crossorigin="anonymous", or vendor the file into the repository. |
 | `S-41a6d3` | security | Third-party script without integrity hash: internetarchivecanada.github.io/nuclear-times/assets/app.js | `docs/404.html:12` | A08:2025 · ASVS V3 | Pin an exact version and add integrity="sha384-..." crossorigin="anonymous", or vendor the file into the repository. |
 
-<!-- explorer-checks:state {"passing": true, "date": "2026-12-25", "commit": "69887d1a45ec826548c1b66ca2d604b7fc21d1f1", "open": [], "titles": {}} -->
+<!-- explorer-checks:state {"passing": true, "date": "2026-12-25", "commit": "4a6e3346d4f9d2a7bf80bbfad61a074264129a53", "open": [], "titles": {}} -->

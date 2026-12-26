@@ -16,9 +16,15 @@
    ],
    "people": [
     "David McReynolds",
-    "George Derringer"
+    "George Derringer",
+    "Janet N. Neuman",
+    "Kay Treakle",
+    "Peter Staugaard"
    ],
-   "summary": "Readers debate Communists in the movement, Soviet test counts and whether to cover the anti-nuclear power movement."
+   "summary": "Readers debate Communists in the movement, Soviet test counts and whether to cover the anti-nuclear power movement.",
+   "mentions": [
+    "Howard Rosenberg"
+   ]
   },
   {
    "title": "Early Warnings",
@@ -33,9 +39,45 @@
    ],
    "people": [
     "Yuri Andropov",
-    "Joe Moakley"
+    "Joe Moakley",
+    "Evan Eisenberg",
+    "Oleg Radzinsky",
+    "Sergei Batovrin",
+    "Jeremiah Denton",
+    "Dean Smith",
+    "Norris Frederick",
+    "Ed Asner",
+    "Mary Thomas Burke",
+    "Jim McGovern",
+    "Raymond Hunthausen",
+    "Maury Sheridan",
+    "Michael Lebron",
+    "Steven Shapiro",
+    "Richard Bernard",
+    "Nicholas Brady",
+    "John East",
+    "John Tower",
+    "Jake Garn",
+    "Dale Bumpers",
+    "David Pryor",
+    "Alan Cranston",
+    "Gary Hart",
+    "Christopher Dodd",
+    "Alan Dixon",
+    "Nancy Kassebaum",
+    "Donald Riegle",
+    "Rudy Boschwitz",
+    "Harrison Williams",
+    "Howard Metzenbaum",
+    "John Chafee",
+    "Patrick Leahy",
+    "Harry Byrd",
+    "William Proxmire"
    ],
-   "summary": "Short items include a peace groups' appeal to Andropov, freeze promotion in North Carolina and a bill in Congress."
+   "summary": "Short items include a peace groups' appeal to Andropov, freeze promotion in North Carolina and a bill in Congress.",
+   "mentions": [
+    "Leonid Brezhnev"
+   ]
   },
   {
    "title": "Freeze Sets Daring Strategy",
@@ -52,9 +94,25 @@
    ],
    "people": [
     "Randy Kehler",
-    "Gene LaRocque"
+    "Gene LaRocque",
+    "Pam Solo",
+    "Randall Forsberg",
+    "Helen Caldicott",
+    "Christopher Paine",
+    "Jan Kalicki",
+    "Betsy Taylor",
+    "Helena Knapp",
+    "Mike Jendrzejczyk",
+    "Richard Perle",
+    "Jeremy Stone",
+    "Dorothy Cotton"
    ],
-   "summary": "The third national freeze convention in St. Louis debates and adopts a legislative strategy, including delaying European missile deployment."
+   "summary": "The third national freeze convention in St. Louis debates and adopts a legislative strategy, including delaying European missile deployment.",
+   "mentions": [
+    "Edward Kennedy",
+    "Martin Luther King Jr.",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Atomic Film Cover-Up",
@@ -72,9 +130,32 @@
    "people": [
     "Herbert Sussan",
     "Daniel McGovern",
-    "Harry S. Truman"
+    "Harry S. Truman",
+    "Edward R. Murrow",
+    "Robert F. Kennedy",
+    "Tsutomu Iwakura",
+    "Chris Beaver",
+    "Judy Irving",
+    "Ruth Landy",
+    "Ronald Reagan",
+    "John Hersey",
+    "Orvil A. Anderson",
+    "Tom Greenburg",
+    "Jean Benoit-Levy",
+    "Francis Matthews",
+    "Dallas Halverstadt",
+    "Dave Garroway",
+    "Chet Huntley",
+    "David Brinkley",
+    "Neil McElroy",
+    "Bob Finley",
+    "Edwin Thompson",
+    "Francis E. Rundell"
    ],
-   "summary": "Color footage of Hiroshima and Nagasaki stayed classified for decades while cameraman Herbert Sussan campaigned to get it shown."
+   "summary": "Color footage of Hiroshima and Nagasaki stayed classified for decades while cameraman Herbert Sussan campaigned to get it shown.",
+   "mentions": [
+    "David Lilienthal"
+   ]
   },
   {
    "title": "Japanese Film Suppressed",
@@ -90,9 +171,14 @@
     "Press & Television"
    ],
    "people": [
-    "Akira Iwasaki"
+    "Akira Iwasaki",
+    "Erik Barnouw",
+    "R. A. Winnacker"
    ],
-   "summary": "American occupation authorities halted and confiscated a Japanese documentary record of the atomic bombings."
+   "summary": "American occupation authorities halted and confiscated a Japanese documentary record of the atomic bombings.",
+   "mentions": [
+    "Herbert Sussan"
+   ]
   },
   {
    "title": "Survivalism in the Schools",
@@ -107,7 +193,13 @@
     "Youth, Students & Schools",
     "Nuclear War & Its Effects"
    ],
-   "people": [],
+   "people": [
+    "Jim Bunton",
+    "Natalie Goldring",
+    "John Thomas",
+    "Betsy Schultz",
+    "Rick Collett"
+   ],
    "summary": "A federal curriculum teaches schoolchildren that nuclear war is survivable while omitting key evidence about weapons' effects."
   },
   {
@@ -122,7 +214,9 @@
     "Protest & Civil Disobedience",
     "Military Budget & Economy"
    ],
-   "people": [],
+   "people": [
+    "Ellie Cohen"
+   ],
    "summary": "Demonstrators blockade a California Marine base to disrupt a defense electronics conference."
   },
   {
@@ -138,7 +232,10 @@
     "Civil Defense",
     "Nuclear War & Its Effects"
    ],
-   "people": [],
+   "people": [
+    "Jonathan Lorch",
+    "Ephraim Friedman"
+   ],
    "summary": "Physicians organize New York hospitals to refuse a military contingency plan for treating casualties of a European nuclear war."
   },
   {
@@ -153,7 +250,10 @@
     "Soviet Union & East-West Relations",
     "Grassroots Activism"
    ],
-   "people": [],
+   "people": [
+    "Jarlath Hume",
+    "Charles Royer"
+   ],
    "summary": "A Seattle coalition sends a delegation to Tashkent as a citizen diplomacy exchange."
   },
   {
@@ -168,7 +268,10 @@
     "Protest & Civil Disobedience",
     "Nuclear Weapons & Delivery Systems"
    ],
-   "people": [],
+   "people": [
+    "Jack Watkins",
+    "Ronald Reagan"
+   ],
    "summary": "Scores are arrested blockading Vandenberg Air Force Base, the MX test site."
   },
   {
@@ -183,8 +286,16 @@
     "Press & Television",
     "Labor & Business"
    ],
-   "people": [],
-   "summary": "Friedman looks at weapons makers' advocacy advertising about freedom and the news media."
+   "people": [
+    "Thomas Jones",
+    "John Bickers",
+    "Steve Barber"
+   ],
+   "summary": "Friedman looks at weapons makers' advocacy advertising about freedom and the news media.",
+   "mentions": [
+    "George Bernard Shaw",
+    "Richard Nixon"
+   ]
   },
   {
    "title": "Converting Plants to Peace",
@@ -199,8 +310,16 @@
     "Europe",
     "Military Budget & Economy"
    ],
-   "people": [],
-   "summary": "West German trade unionists explore converting arms production to civilian work amid elections and the missile debate."
+   "people": [
+    "Gerry Gillman",
+    "Helmut Schmidt",
+    "Ron Todd",
+    "Ulrich Briefs"
+   ],
+   "summary": "West German trade unionists explore converting arms production to civilian work amid elections and the missile debate.",
+   "mentions": [
+    "Adolf Hitler"
+   ]
   },
   {
    "title": "East Germany: Bishops Condemn Rising Militarism",
@@ -230,7 +349,13 @@
     "Protest & Civil Disobedience",
     "Human Rights"
    ],
-   "people": [],
+   "people": [
+    "Norman Matusiak",
+    "Ivan LeCouvie",
+    "Dan Leckie",
+    "Dan Heep",
+    "Dave Luke"
+   ],
    "summary": "Police searching for a bombing group raid Canadian peace activists' homes and offices."
   },
   {
@@ -244,7 +369,13 @@
     "Proliferation",
     "Elections & Politics"
    ],
-   "people": [],
+   "people": [
+    "Robert Aldridge",
+    "Frances Farenthold",
+    "Bella Abzug",
+    "Elizabeth Scott",
+    "Anne Kahn"
+   ],
    "summary": "Palauans vote again to keep nuclear, chemical and biological weapons off their islands."
   },
   {
@@ -262,9 +393,16 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "Anna Gyorgy"
+    "Anna Gyorgy",
+    "David Lilienthal",
+    "Amory Lovins",
+    "Hunter Lovins",
+    "Ronald Reagan"
    ],
-   "summary": "The authors argue that nuclear power and weapons are linked through fuel, technology and politics, so the movements should join."
+   "summary": "The authors argue that nuclear power and weapons are linked through fuel, technology and politics, so the movements should join.",
+   "mentions": [
+    "Dwight D. Eisenhower"
+   ]
   },
   {
    "title": "Weinberger's Budget Deceit",
@@ -279,7 +417,9 @@
     "Congress & Lobbying"
    ],
    "people": [
-    "Caspar Weinberger"
+    "Caspar Weinberger",
+    "Ronald Reagan",
+    "Edward Kennedy"
    ],
    "summary": "Kaplan argues the new Reagan defense budget misleads on conventional shortfalls and real costs."
   },
@@ -297,7 +437,14 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "Betsy Taylor"
+    "Betsy Taylor",
+    "Mike Mawby",
+    "Wendell Belew",
+    "Roger Molander",
+    "John Isaacs",
+    "Michael Klare",
+    "Steve Daggett",
+    "Ronald Reagan"
    ],
    "summary": "Taylor urges peace activists to unite on politically workable positions for cutting the military budget."
   },
@@ -315,7 +462,23 @@
    ],
    "people": [
     "Robert Jay Lifton",
-    "David Lilienthal"
+    "David Lilienthal",
+    "Daniel Berrigan",
+    "Gary Dobson",
+    "Steve Talbot",
+    "Paula Hoffman",
+    "Robert Oppenheimer",
+    "Ernest Lawrence",
+    "Harry S. Truman",
+    "Dean Acheson",
+    "Louis Johnson",
+    "George Kennan",
+    "Jimmy Carter",
+    "Jim Fallows",
+    "Ronald Reagan",
+    "Leone Libby",
+    "Edward Teller",
+    "Allen Ginsberg"
    ],
    "summary": "Musil examines how secrecy and sanitized language about nuclear weapons sustain the arms race."
   },
@@ -333,9 +496,30 @@
    ],
    "people": [
     "Harold Brown",
-    "Joan Harvey"
+    "Joan Harvey",
+    "Jimmy Carter",
+    "Robert Jay Lifton",
+    "John Mack",
+    "Richard Barnet",
+    "Studs Terkel",
+    "Jerome D. Frank",
+    "Patricia R. Sax",
+    "Michael Clarke",
+    "Marjorie Mowlam",
+    "Ernest W. Lefever",
+    "E. Stephen Hunt",
+    "Herman Kahn",
+    "Irving Kristol",
+    "Jennifer Warburg",
+    "Doug Lowe",
+    "Pamela Jones",
+    "Susanna Styron",
+    "Dennis Lanson"
    ],
-   "summary": "Notes on new books and a film on national security and nuclear dangers."
+   "summary": "Notes on new books and a film on national security and nuclear dangers.",
+   "mentions": [
+    "Adolf Hitler"
+   ]
   },
   {
    "title": "Calendar",
@@ -351,7 +535,84 @@
     "Grassroots Activism"
    ],
    "people": [],
-   "summary": "March events and continuing programs, listed by state."
+   "summary": "March events and continuing programs, listed by state.",
+   "mentions": [
+    "Harvey Kaplan",
+    "Leslie Hudak",
+    "Judy Schnidman",
+    "Arthur C. Upton",
+    "Herbert L. Abrams",
+    "Noel Gayler",
+    "Kosta Tsipis",
+    "Deborah Lubar",
+    "Michael Klare",
+    "Richard Falk",
+    "William Gass",
+    "Gary Stahl",
+    "Larry Smarr",
+    "Helen Caldicott",
+    "Helen Hollingsworth",
+    "Walter Sullivan",
+    "Fred Thelan",
+    "Diane Finn",
+    "Lorraine Cleveland",
+    "Linde Kirkbridge",
+    "Doris Williams",
+    "Adrienne Harber",
+    "Tom Clements",
+    "Eugene Carroll",
+    "Michael Heats",
+    "Beth Seberger",
+    "Peter Watkins",
+    "Betty Bumpers",
+    "Paul Warnke",
+    "Janice Berndt",
+    "Kathy Peckjam",
+    "Jean Wood",
+    "Robert Bly",
+    "Horst Janus",
+    "Jim Keyser",
+    "Hodding Carter",
+    "Robert MacNeil",
+    "Judith Miller",
+    "Drew Middleton",
+    "Tom Powers",
+    "Pamela Abrams",
+    "Herbert Scoville Jr.",
+    "Betty Goetz-Lall",
+    "Paula Gutlove",
+    "Bill Vincent",
+    "Molly Rush",
+    "Anna Gyorgy",
+    "Mindy Domb",
+    "Ted Weiss",
+    "Pete Seeger",
+    "Charlie King",
+    "Noam Chomsky",
+    "Russell Johnson",
+    "Marianne Anderson",
+    "Kermit Johnson",
+    "Phil Bauman",
+    "Joanna Rogers Macy",
+    "Mikel Johnson",
+    "William Winpisinger",
+    "Nan McMurry-Hanowell",
+    "Gene Sharp",
+    "Judy Irving",
+    "Utah Phillips",
+    "Beth Centz",
+    "William Sloane Coffin Jr.",
+    "Ann Fagen Ginger",
+    "Audra Gier",
+    "Delta Gier",
+    "Betty Lall",
+    "Irving Stoldberg",
+    "Jack Geiger",
+    "Howard Hiatt",
+    "Warren Goldstein",
+    "Robert Jay Lifton",
+    "Jerome Frank"
+   ]
   }
  ],
  "masthead": [

@@ -32,9 +32,28 @@
    "people": [
     "Paul Newman",
     "Arlo Guthrie",
-    "Henry Heimlich"
+    "Henry Heimlich",
+    "Gary Robbins",
+    "Donald Spector",
+    "Josh Baran",
+    "Donald Baruch",
+    "Gregory Fossedal",
+    "John Marks",
+    "Edward Rowny",
+    "W.H. Ferry",
+    "John Collins",
+    "James Lawson"
    ],
-   "summary": "Short items on tax planning for nuclear war, freeze benefit concerts, Pentagon film aid, space weapons and other movement gossip."
+   "summary": "Short items on tax planning for nuclear war, freeze benefit concerts, Pentagon film aid, space weapons and other movement gossip.",
+   "mentions": [
+    "John Lennon",
+    "Stanley Kubrick",
+    "Liv Ullmann",
+    "David Gordon",
+    "Amy Carter",
+    "E.P. Thompson",
+    "Herbert Armstrong"
+   ]
   },
   {
    "title": "Should the Freeze Be a Single-Issue Campaign?",
@@ -50,7 +69,11 @@
     "Randy Kehler",
     "Edward Kennedy",
     "Cora Weiss",
-    "Randall Forsberg"
+    "Randall Forsberg",
+    "David Cortright",
+    "Jeremy Stone",
+    "Patricia Schroeder",
+    "Betsy Taylor"
    ],
    "summary": "Activists, lawmakers and analysts answer whether the freeze campaign should stay narrowly focused or link to economic and foreign policy issues."
   },
@@ -68,9 +91,38 @@
    "people": [
     "Randall Forsberg",
     "Randy Kehler",
-    "Helen Caldicott"
+    "Helen Caldicott",
+    "Christopher Lehman",
+    "Alan Cranston",
+    "Eugene Carroll, Jr.",
+    "Ben Senturia",
+    "Edward Kennedy",
+    "Mark Hatfield",
+    "Jim Weaver",
+    "Manuel Moreno",
+    "Les AuCoin",
+    "Thomas Clifford",
+    "Mervin Field",
+    "Thomas Kean",
+    "Thomas W. McGee",
+    "Nancy Carroll",
+    "Gail Britanick",
+    "Thomas O'Brien",
+    "Michael Betzold",
+    "Marv Mutzenberger",
+    "Sam McQuade",
+    "Gerridee Wheeler",
+    "Julie Williamson",
+    "John McNamer",
+    "Deb Thomas",
+    "Mike Kadas",
+    "J. Joseph Garrahy",
+    "Jim Moran"
    ],
-   "summary": "With Congress stalled, freeze backers turn to referendums in ten states, the District of Columbia and dozens of localities."
+   "summary": "With Congress stalled, freeze backers turn to referendums in ten states, the District of Columbia and dozens of localities.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "This Is a Grandparent Movement",
@@ -85,7 +137,10 @@
    ],
    "people": [
     "Otto Benson",
-    "Bradley Usher"
+    "Bradley Usher",
+    "Alan MacEwan",
+    "Mary MacEwan",
+    "Carol Anderson"
    ],
    "summary": "Elderly volunteers, including an 81-year-old retired contractor, helped Arizona's freeze petition drive far exceed its signature requirement."
   },
@@ -105,9 +160,16 @@
    "people": [
     "Harold Willens",
     "Jo Seidita",
-    "Nick Seidita"
+    "Nick Seidita",
+    "Porter Briggs",
+    "William Campbell",
+    "Mervin Field"
    ],
-   "summary": "California's freeze initiative campaign grows from a local effort into a well-funded drive, with friction between its chairman and grassroots organizers."
+   "summary": "California's freeze initiative campaign grows from a local effort into a well-funded drive, with friction between its chairman and grassroots organizers.",
+   "mentions": [
+    "Paul Newman",
+    "Ed Asner"
+   ]
   },
   {
    "title": "Targeting Congressional Races",
@@ -122,9 +184,40 @@
    ],
    "people": [
     "Donald Spector",
-    "Philip Stern"
+    "Philip Stern",
+    "John Isaacs",
+    "Chad Dobson",
+    "Bob Chlopak",
+    "Rosemary Cribben",
+    "Harrison Schmitt",
+    "Orrin Hatch",
+    "Malcolm Wallop",
+    "David Emery",
+    "Louis Harris"
    ],
-   "summary": "New political action committees and peace groups identify vulnerable freeze opponents and support candidates in the 1982 congressional elections."
+   "summary": "New political action committees and peace groups identify vulnerable freeze opponents and support candidates in the 1982 congressional elections.",
+   "mentions": [
+    "Patrick Moynihan",
+    "Edward Kennedy",
+    "Bill Chapell",
+    "Samuel Stratton",
+    "Robert Michel",
+    "William Carney",
+    "John LeBoutillier",
+    "Don Clausen",
+    "John Rousselot",
+    "James Coyne",
+    "Larry Craig",
+    "Dan Marriott",
+    "Denny Smith",
+    "Frank Wolf",
+    "Eugene Atkinson",
+    "Jim Dunn",
+    "Harold Sawyer",
+    "Benjamin Gilman",
+    "Stanford Parris",
+    "Arlan Stangeland"
+   ]
   },
   {
    "title": "To Silence One Silo",
@@ -141,7 +234,8 @@
    "people": [
     "David Hastings",
     "Mark Anderlik",
-    "Karl Zanzig"
+    "Karl Zanzig",
+    "Bryan Black"
    ],
    "summary": "A Montana grain farmer joins activists seeking to shut down the Minuteman missile silo on his land."
   },
@@ -158,9 +252,13 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Betty Bumpers"
+    "Betty Bumpers",
+    "Dale Bumpers"
    ],
-   "summary": "Betty Bumpers founds Peace Links to bring nuclear disarmament onto the agendas of mainstream women's groups in middle America."
+   "summary": "Betty Bumpers founds Peace Links to bring nuclear disarmament onto the agendas of mainstream women's groups in middle America.",
+   "mentions": [
+    "Brooke Bumpers"
+   ]
   },
   {
    "title": "Round-Up: Grassroots Notes",
@@ -173,8 +271,35 @@
     "Protest & Civil Disobedience",
     "Nuclear Freeze"
    ],
-   "people": [],
-   "summary": "Brief reports from Los Alamos, Northfield, Newton, Albany and elsewhere on local referendums, vigils, conscience decisions and new organizing efforts."
+   "people": [
+    "Neil Seeley",
+    "Molly Brown",
+    "Donald Riehl",
+    "Robert Smith",
+    "Janice Hall",
+    "Madeline McMahon",
+    "Raymond Torres",
+    "Dean Snyder",
+    "Beth Centz",
+    "William Millor",
+    "Ann Raisch",
+    "Marianne Philbin",
+    "Warren Goldstein",
+    "Gordon Houser",
+    "Karen Rembert",
+    "Louise McNeilly",
+    "George Forbes",
+    "Polly Duncan",
+    "Steve Summerford",
+    "Don Laws",
+    "Jay Hedlund",
+    "Karen Mulhauser"
+   ],
+   "summary": "Brief reports from Los Alamos, Northfield, Newton, Albany and elsewhere on local referendums, vigils, conscience decisions and new organizing efforts.",
+   "mentions": [
+    "James Watt",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Farewell to Arms Control",
@@ -190,9 +315,17 @@
    ],
    "people": [
     "Edward Rowny",
-    "Paul Nitze"
+    "Paul Nitze",
+    "Robert Scheer",
+    "Richard Perle",
+    "Eugene Rostow",
+    "Ronald Reagan"
    ],
-   "summary": "Kaplan argues that officials running Reagan's arms control effort are longtime skeptics, casting doubt on the administration's commitment to agreements."
+   "summary": "Kaplan argues that officials running Reagan's arms control effort are longtime skeptics, casting doubt on the administration's commitment to agreements.",
+   "mentions": [
+    "Henry Jackson",
+    "Neville Chamberlain"
+   ]
   },
   {
    "title": "Comiso at the Crossroads",
@@ -206,7 +339,9 @@
     "Europe"
    ],
    "people": [
-    "Giovanni Spadolini"
+    "Giovanni Spadolini",
+    "Pio La Torre",
+    "Luigi Betazzi"
    ],
    "summary": "Italy's plan to base 112 cruise missiles in Sicily sets up a confrontation with a growing peace movement."
   },
@@ -224,9 +359,22 @@
     "Protest & Civil Disobedience"
    ],
    "people": [
-    "Sergei Batovrin"
+    "Sergei Batovrin",
+    "Mike Jendrzejezyk",
+    "Donna Ainsworth",
+    "David McReynolds",
+    "Joanne Landy",
+    "Mikhail Ostrovsky",
+    "Yury Medvedkov",
+    "Natasha Batovrin",
+    "Richard Deats",
+    "Carole Kraemer",
+    "Leonid Bidni"
    ],
-   "summary": "American peace groups demonstrate at the Soviet Mission to demand the release of an independent Soviet peace activist."
+   "summary": "American peace groups demonstrate at the Soviet Mission to demand the release of an independent Soviet peace activist.",
+   "mentions": [
+    "Leonid Brezhnev"
+   ]
   },
   {
    "title": "Round-Up: International Notes",
@@ -241,9 +389,18 @@
    ],
    "people": [
     "Bertrand Russell",
-    "Albert Einstein"
+    "Albert Einstein",
+    "William Whitelaw",
+    "Steve Walker",
+    "Rudolf Bahro",
+    "Mike Lovey",
+    "Mary Kaldor",
+    "Sato Gyotsu"
    ],
-   "summary": "Brief items include Canadian municipal disarmament referendums and a freeze declaration signed by Nobel Prize winners."
+   "summary": "Brief items include Canadian municipal disarmament referendums and a freeze declaration signed by Nobel Prize winners.",
+   "mentions": [
+    "James Edwards"
+   ]
   },
   {
    "title": "The Last Newspaper Column",
@@ -259,7 +416,10 @@
     "Nuclear War & Its Effects"
    ],
    "people": [],
-   "summary": "Friedman examines a federal civil defense agency's prewritten newspaper columns meant for publication during a nuclear war."
+   "summary": "Friedman examines a federal civil defense agency's prewritten newspaper columns meant for publication during a nuclear war.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Bringing the Bomb Home",
@@ -276,7 +436,10 @@
    "people": [
     "Robert Jay Lifton"
    ],
-   "summary": "Lifton reflects on how the threat of nuclear weapons erodes family bonds, marriage, work and a sense of the future."
+   "summary": "Lifton reflects on how the threat of nuclear weapons erodes family bonds, marriage, work and a sense of the future.",
+   "mentions": [
+    "Richard Falk"
+   ]
   },
   {
    "title": "Lunar Cities in the Desert",
@@ -311,7 +474,11 @@
     "Elections & Politics"
    ],
    "people": [],
-   "summary": "A listing of groups, hotlines and reports useful for the fall congressional and initiative campaigns."
+   "summary": "A listing of groups, hotlines and reports useful for the fall congressional and initiative campaigns.",
+   "mentions": [
+    "Randall Forsberg",
+    "Janet Michaud"
+   ]
   },
   {
    "title": "Calendar",
@@ -326,7 +493,120 @@
     "Protest & Civil Disobedience"
    ],
    "people": [],
-   "summary": "October events around the country, compiled state by state."
+   "summary": "October events around the country, compiled state by state.",
+   "mentions": [
+    "J. Thomas",
+    "Joan Rosenfels",
+    "Charlie King",
+    "Judy Schnidman",
+    "Dan Moore",
+    "Steve Pointer",
+    "Eugene Carroll",
+    "Walter Huddleston",
+    "Richard H. Bell",
+    "Lou Harris",
+    "Casper Weinberger",
+    "Helen Caldicott",
+    "Archibald Cox",
+    "Maggie Bierwith",
+    "Monica Kirk",
+    "Rosalie Anders",
+    "Randy Kehler",
+    "Thomas Gumbleton",
+    "Mark Hatfield",
+    "Timothy Button",
+    "Lillian Genser",
+    "Bruce Berlin",
+    "Ann Kirschner",
+    "Duane Beachey",
+    "David McCauley",
+    "Vincent Burns",
+    "Robert Pois",
+    "Tom Mayer",
+    "Ed Rozek",
+    "Doris Havice",
+    "Bonnie Raitt",
+    "Hank Williams, Jr.",
+    "Edwina Vogan",
+    "Mike Clark",
+    "Marta Daniels",
+    "Arthur Macy Cox",
+    "Cora Weiss",
+    "Ron Coleman",
+    "Jonathan King",
+    "Edward Markey",
+    "Miriam Velnick",
+    "Arlo Guthrie",
+    "John Coster",
+    "Don Gardner",
+    "Steve Hodges",
+    "Butch Turk",
+    "Ansel Adams",
+    "Robert Rauschenberg",
+    "Imogen Cunningham",
+    "Andy Warhol",
+    "Lorel Cornman",
+    "Carla Johnston",
+    "Anne Welsh",
+    "Mark Hurst",
+    "Marguerite Lovett",
+    "Matthew Goodheart",
+    "Joseph Lowery",
+    "William Winpisinger",
+    "Gary Hart",
+    "Inga Thorsson",
+    "Herbert Scoville",
+    "John Case",
+    "Jaci Davis",
+    "Leslie Hudak",
+    "Tom Lynch",
+    "Martin Sheehan",
+    "Margot Kidder",
+    "Judy Wilhelm",
+    "Yvonne Hunter",
+    "Susan Sowards",
+    "Tom Hooyman",
+    "Jack Paradise",
+    "Mary Drees",
+    "Ann Collins",
+    "Jay Hamilton",
+    "Janet Cromwell",
+    "Barb Jansen",
+    "Nancy Graham",
+    "Todd Born",
+    "Jitsuo Murakawa",
+    "Paul Bryor",
+    "Richard Barnet",
+    "Helen Daley",
+    "Joe O'Malley",
+    "Ann Shaw",
+    "Robert Lifton",
+    "Gene Sharp",
+    "Robert Englund",
+    "David Leiter",
+    "Dan Clark",
+    "Scott Myers",
+    "Blossom Backal",
+    "Scott Burguin",
+    "Roberta Brayman",
+    "David Lumian",
+    "Adrian Fisher",
+    "Mary Inger",
+    "Tony Palomba",
+    "Joyce Glenn",
+    "Herb Johnson",
+    "Langdon Bristol",
+    "Barbara Elfbrandt",
+    "Barbara Stanford",
+    "Bill Ramsey",
+    "Neil Brutman",
+    "Clay Colt",
+    "Kate Donnelly",
+    "Mike Howard",
+    "Terra Antar",
+    "David Stuart",
+    "Phil Shinnick"
+   ]
   }
  ],
  "masthead": [

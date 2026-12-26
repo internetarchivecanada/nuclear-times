@@ -14,8 +14,18 @@
     "Peace Movement Strategy",
     "Nuclear Power"
    ],
-   "people": [],
-   "summary": "Readers argue over direct action, abolition, movement centralization and electromagnetic pollution."
+   "people": [
+    "Harold Waterhouse",
+    "Max Obuszewski",
+    "John Atlee",
+    "Paul Schaefer"
+   ],
+   "summary": "Readers argue over direct action, abolition, movement centralization and electromagnetic pollution.",
+   "mentions": [
+    "Martin Luther King",
+    "Randy Kehler",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Red Alert",
@@ -30,7 +40,11 @@
    "people": [
     "Michael Barnes"
    ],
-   "summary": "Japanese reports reveal a brief unauthorized Soviet war alert after Reagan's joke about bombing Russia."
+   "summary": "Japanese reports reveal a brief unauthorized Soviet war alert after Reagan's joke about bombing Russia.",
+   "mentions": [
+    "Paul Bracken",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Lord Has Mercy",
@@ -60,7 +74,12 @@
     "Film, Music, Art & Literature"
    ],
    "people": [
-    "Jim Terr"
+    "Jim Terr",
+    "Helen Caldicott",
+    "Michael Deaver",
+    "William Colby",
+    "Norman Mailer",
+    "Studs Terkel"
    ],
    "summary": "Photographer Jim Terr's calendar of ordinary Soviet and American people wins admirers across the political spectrum."
   },
@@ -107,9 +126,26 @@
    ],
    "people": [
     "Harry Belafonte",
-    "Thomas Powers"
+    "Thomas Powers",
+    "Hoyt Spellman",
+    "Ann Pleshette Murphy",
+    "Bob Bender",
+    "Jane Alexander",
+    "Arthur Miller",
+    "Judith Rossner",
+    "Lee Grant",
+    "Ron Silver",
+    "Jules Feiffer",
+    "Edward Herrmann"
    ],
-   "summary": "The second Olive Branch Awards honor magazine coverage of the nuclear arms issue."
+   "summary": "The second Olive Branch Awards honor magazine coverage of the nuclear arms issue.",
+   "mentions": [
+    "Jonathan Schell",
+    "Freeman Dyson",
+    "Grace Paley",
+    "Carl Sagan",
+    "R. Jeffrey Smith"
+   ]
   },
   {
    "title": "Rainbow Not Over",
@@ -124,7 +160,9 @@
    ],
    "people": [
     "Jack O'Dell",
-    "Jesse Jackson"
+    "Jesse Jackson",
+    "Tony Watkins",
+    "Major Owens"
    ],
    "summary": "Jesse Jackson's Rainbow Coalition incorporates and forms a peace caucus."
   },
@@ -142,7 +180,8 @@
    "people": [
     "Carl Kabat",
     "Paul Kabat",
-    "Helen Woodson"
+    "Helen Woodson",
+    "Larry Cloud Morgan"
    ],
    "summary": "Four Catholic activists take a jackhammer to a Minuteman missile silo in Missouri."
   },
@@ -166,7 +205,10 @@
     "Gordon Erspamer",
     "Dorothy Legarreta"
    ],
-   "summary": "A provision in the defense bill blocks radiation suits against private contractors over atomic tests."
+   "summary": "A provision in the defense bill blocks radiation suits against private contractors over atomic tests.",
+   "mentions": [
+    "Ronald Dellums"
+   ]
   },
   {
    "title": "The Cost of Star Wars",
@@ -183,9 +225,15 @@
    ],
    "people": [
     "Robert DeGrasse",
-    "Jeremy Stone"
+    "Jeremy Stone",
+    "Stephen Daggett",
+    "James Abrahamson"
    ],
-   "summary": "Robert DeGrasse estimates the huge cost of missile defense; Jeremy Stone proposes congressional control over nuclear first use."
+   "summary": "Robert DeGrasse estimates the huge cost of missile defense; Jeremy Stone proposes congressional control over nuclear first use.",
+   "mentions": [
+    "James Schlesinger",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "A March and Ban",
@@ -205,7 +253,10 @@
     "Susan Pines",
     "Raoul Rosenberg"
    ],
-   "summary": "Coalitions plan a test ban campaign and an April mass march on Washington for 1985."
+   "summary": "Coalitions plan a test ban campaign and an April mass march on Washington for 1985.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "New Congress May Axe MX",
@@ -222,9 +273,28 @@
    ],
    "people": [
     "Jay Rockefeller",
-    "Albert Gore"
+    "Albert Gore",
+    "Tom Harkin",
+    "Paul Simon",
+    "Sharon Rockefeller",
+    "Norm Dicks",
+    "Les Aspin",
+    "Kathleen Sheekey"
    ],
-   "summary": "Counting likely votes on the MX missile in the newly elected House and Senate."
+   "summary": "Counting likely votes on the MX missile in the newly elected House and Senate.",
+   "mentions": [
+    "Roger Jepsen",
+    "Charles Percy",
+    "Mitch McConnell",
+    "Walter Huddleston",
+    "Jennings Randolph",
+    "Betty Bumpers",
+    "Howard Baker",
+    "Tommy Robinson",
+    "Richard Stallings",
+    "Terry Bruce",
+    "James Traficant"
+   ]
   },
   {
    "title": "Sticky Subject: Should Lobbyists Tackle Trident II?",
@@ -241,7 +311,9 @@
    ],
    "people": [
     "Howard Morland",
-    "Christopher Paine"
+    "Christopher Paine",
+    "Martin Stone",
+    "Pat Schroeder"
    ],
    "summary": "The movement debates whether to mount a serious campaign against the Trident II missile."
   },
@@ -307,7 +379,12 @@
     "Arms Control & Treaties",
     "Labor & Business"
    ],
-   "people": [],
+   "people": [
+    "Bernard Lown",
+    "Evgueni Chazov",
+    "Pierre Trudeau",
+    "William Durch"
+   ],
    "summary": "Brief news items on arms control, labor endorsements, awards, radiation standards and Plowshares actions."
   },
   {
@@ -324,9 +401,14 @@
     "Human Rights"
    ],
    "people": [
-    "Mahmut Dikerdem"
+    "Mahmut Dikerdem",
+    "Ferdinand Marcos",
+    "Turgut Ozal"
    ],
-   "summary": "Palau keeps its nuclear-free constitution, plus news of a Pacific nuclear-free zone, Turkish peace prisoners and British Labor policy."
+   "summary": "Palau keeps its nuclear-free constitution, plus news of a Pacific nuclear-free zone, Turkish peace prisoners and British Labor policy.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Election Lessons to Build On",
@@ -344,7 +426,47 @@
    "people": [
     "Paul Simon",
     "Tom Harkin",
-    "Randy Kehler"
+    "Randy Kehler",
+    "Ronald Reagan",
+    "Walter Mondale",
+    "Mike Mawby",
+    "David Riley",
+    "Bill Curry",
+    "Helen Caldicott",
+    "Randall Forsberg",
+    "Norman Solomon",
+    "Bob Stein",
+    "Kim Tilley",
+    "Kevin Smith",
+    "Les AuCoin",
+    "George Brown",
+    "John Paul Stark",
+    "Joan Growe",
+    "Nancy Dick",
+    "Judith Pratt",
+    "Pete Domenici",
+    "Dede Feldman",
+    "Libby Mitchell",
+    "William Cohen",
+    "Joseph Hoeffel",
+    "Lawrence Coughlin",
+    "Charlie Kraybill",
+    "Karen Mulhauser",
+    "Lane Evans",
+    "Bruce Morrison",
+    "Bob Mrazek",
+    "Rick Boucher",
+    "Bob Edgar",
+    "Bill Green",
+    "Jim McNulty",
+    "Frank McCloskey",
+    "James Clarke",
+    "William Ratchford",
+    "Dudley Dudley",
+    "Frances Farley",
+    "Terry Bruce",
+    "Dan Crane",
+    "Ronald Dellums"
    ],
    "summary": "What Reagan's landslide and several arms control victories teach the movement."
   },
@@ -363,9 +485,17 @@
    ],
    "people": [
     "Kelly Hayes-Raitt",
-    "Albert Donnay"
+    "Albert Donnay",
+    "Joel Gayman",
+    "Tom Bradley",
+    "Henry Waxman",
+    "Edward Roybal",
+    "Suzy Ruder"
    ],
-   "summary": "Results of Jobs with Peace, nuclear free zone and freeze ballot measures."
+   "summary": "Results of Jobs with Peace, nuclear free zone and freeze ballot measures.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "More for Les",
@@ -395,9 +525,14 @@
     "Nuclear War & Its Effects"
    ],
    "people": [
-    "Jason Salzman"
+    "Jason Salzman",
+    "Howard Swearer",
+    "Alex Sichel"
    ],
-   "summary": "Brown University students' vote to stockpile cyanide pills for nuclear war draws worldwide media attention."
+   "summary": "Brown University students' vote to stockpile cyanide pills for nuclear war draws worldwide media attention.",
+   "mentions": [
+    "Phil Donahue"
+   ]
   },
   {
    "title": "Handy Dandy Across the Country",
@@ -414,7 +549,18 @@
    ],
    "people": [
     "William Gibson",
-    "Robert Teague"
+    "Robert Teague",
+    "Ben Vereen",
+    "Richard Dreyfus",
+    "Jean Stapleton",
+    "Burt Lancaster",
+    "Julie Harris",
+    "E.G. Marshall",
+    "Patty Duke Astin",
+    "Gena Rowlands",
+    "Dorothy Johnson",
+    "John Hunt",
+    "Steve Wong"
    ],
    "summary": "Community readings of William Gibson's antinuclear play drew large audiences over Freeze Weekend."
   },
@@ -449,7 +595,10 @@
    "people": [
     "Howard Ehrlich"
    ],
-   "summary": "Gordon Clark argues that the paradox of unifying a decentralized movement must be solved."
+   "summary": "Gordon Clark argues that the paradox of unifying a decentralized movement must be solved.",
+   "mentions": [
+    "Randy Kehler"
+   ]
   },
   {
    "title": "Local Resistance",
@@ -467,7 +616,11 @@
    "people": [
     "Albert Donnay"
    ],
-   "summary": "Albert Donnay urges civil disobedience and local resistance instead of a top-down national peace organization."
+   "summary": "Albert Donnay urges civil disobedience and local resistance instead of a top-down national peace organization.",
+   "mentions": [
+    "Sid Lens",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Build the Grassroots",
@@ -485,7 +638,10 @@
    "people": [
     "John Rosen"
    ],
-   "summary": "A Virginia organizer calls for moving national Freeze resources into local grassroots organizing."
+   "summary": "A Virginia organizer calls for moving national Freeze resources into local grassroots organizing.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Resources",
@@ -503,7 +659,33 @@
    "people": [
     "Strobe Talbott"
    ],
-   "summary": "Reviews of books, calendars, posters, software and other materials on arms control and peace."
+   "summary": "Reviews of books, calendars, posters, software and other materials on arms control and peace.",
+   "mentions": [
+    "Walter Mondale",
+    "John LeCarré",
+    "Grace Paley",
+    "Heidi Brandt",
+    "John Tirman",
+    "Richard Garwin",
+    "Victor Weisskopf",
+    "Hans Bethe",
+    "Wendell Berry",
+    "Roberta Snow",
+    "David Chandler",
+    "Pat Farren",
+    "Holly Near",
+    "Malcolm Boyd",
+    "Paul Tsongas",
+    "Howard Fast",
+    "Bill Lee",
+    "Marty Asher",
+    "Lonni Sue Johnson",
+    "Lena Horne",
+    "Marc Kaminsky",
+    "Suzanne Gordon",
+    "Dave McFadden",
+    "Paul Murphy"
+   ]
   },
   {
    "title": "Calendar",
@@ -515,7 +697,25 @@
     "Grassroots Activism"
    ],
    "people": [],
-   "summary": "Listing of peace events for December 1984 and early January 1985."
+   "summary": "Listing of peace events for December 1984 and early January 1985.",
+   "mentions": [
+    "Greg Mitchell",
+    "Cesar Chavez",
+    "Randall Forsberg",
+    "Randy Kehler",
+    "Moe Foner",
+    "Colleen Dewhurst",
+    "Seymour Melman",
+    "Miriam Friedlander",
+    "Richard Elias",
+    "Dorothy McElhiney",
+    "Barbara Kahn",
+    "Tom Atchison",
+    "Frances Herring",
+    "Victor Sidel",
+    "Carl Sagan",
+    "Phyllis Goodnow"
+   ]
   }
  ],
  "masthead": [

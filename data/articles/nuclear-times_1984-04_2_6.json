@@ -15,7 +15,11 @@
     "Film, Music, Art & Literature"
    ],
    "people": [
-    "Albert Donnay"
+    "Albert Donnay",
+    "Mae Gautier",
+    "Justin Schwartz",
+    "Owen Williamson",
+    "Whitley Strieber"
    ],
    "summary": "Readers correct a nuclear free zone error, fault the novel Warday and argue for linking disarmament to anti-intervention work."
   },
@@ -32,7 +36,10 @@
    "people": [
     "Randy Kehler"
    ],
-   "summary": "The freeze campaign's coordinator urges early planning for a very large antinuclear action in spring 1985."
+   "summary": "The freeze campaign's coordinator urges early planning for a very large antinuclear action in spring 1985.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Horton Hatches A Bomb",
@@ -46,7 +53,9 @@
     "Nuclear War & Its Effects"
    ],
    "people": [
-    "Theodore Geisel"
+    "Theodore Geisel",
+    "Gilda Kaplan",
+    "Tom Roderick"
    ],
    "summary": "Dr. Seuss's The Butter Battle Book turns a quarrel over buttering bread into a parable of the arms race."
   },
@@ -60,8 +69,18 @@
     "Star Wars & Missile Defense",
     "Congress & Lobbying"
    ],
-   "people": [],
-   "summary": "Several bills against space weapons set up a possible May fight over Star Wars in the Pentagon authorization."
+   "people": [
+    "Norman Dicks",
+    "Joe Moakley",
+    "George Brown",
+    "David Cortright"
+   ],
+   "summary": "Several bills against space weapons set up a possible May fight over Star Wars in the Pentagon authorization.",
+   "mentions": [
+    "Ronald Reagan",
+    "Carl Sagan",
+    "Hans Bethe"
+   ]
   },
   {
    "title": "Bad Marks For Test Site",
@@ -74,7 +93,9 @@
     "Science, Medicine & Environment",
     "Protest & Civil Disobedience"
    ],
-   "people": [],
+   "people": [
+    "Benjamin Levy"
+   ],
    "summary": "Accidents and unannounced blasts harden citizen opposition around the Nevada Test Site."
   },
   {
@@ -88,9 +109,17 @@
     "Arms Control & Treaties"
    ],
    "people": [
-    "Gene La Rocque"
+    "Gene La Rocque",
+    "Edward Zuckerman"
    ],
-   "summary": "Retired admiral Gene La Rocque proposes a symbolic worldwide celebration marking an end to nuclear testing."
+   "summary": "Retired admiral Gene La Rocque proposes a symbolic worldwide celebration marking an end to nuclear testing.",
+   "mentions": [
+    "Carl Sagan",
+    "Erik Erikson",
+    "Robert Jay Lifton",
+    "Henry Steele Commager",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Taking The Initiative",
@@ -102,7 +131,10 @@
     "Military Budget & Economy",
     "Grassroots Activism"
    ],
-   "people": [],
+   "people": [
+    "Anthony Thigpenn",
+    "Ethel Long"
+   ],
    "summary": "A Los Angeles initiative to shift military spending to social programs is set back when thousands of signatures are stolen."
   },
   {
@@ -120,9 +152,13 @@
     "Helen Caldicott",
     "Randall Forsberg",
     "Patricia Schroeder",
-    "Ariela Gross"
+    "Ariela Gross",
+    "Margaret Brenman-Gibson"
    ],
-   "summary": "Women's Initiatives for Peace grows from a meeting at Caldicott's home into a decentralized multistate effort."
+   "summary": "Women's Initiatives for Peace grows from a meeting at Caldicott's home into a decentralized multistate effort.",
+   "mentions": [
+    "William Gibson"
+   ]
   },
   {
    "title": "School's In",
@@ -154,9 +190,18 @@
    "people": [
     "Leon Wieseltier",
     "Richard Barnet",
-    "Richard Garwin"
+    "Richard Garwin",
+    "Randall Forsberg",
+    "Tom Stefanick",
+    "Louis Goldman"
    ],
-   "summary": "A column on debates over alternatives to deterrence, including a Wieseltier-Barnet exchange on whether it can be transcended."
+   "summary": "A column on debates over alternatives to deterrence, including a Wieseltier-Barnet exchange on whether it can be transcended.",
+   "mentions": [
+    "Louis Ridenour",
+    "Leo Szilard",
+    "John Kennedy",
+    "Nikita Khruschev"
+   ]
   },
   {
    "title": "Crucial Vote Due: Showdown On MX",
@@ -171,9 +216,32 @@
     "Congress & Lobbying"
    ],
    "people": [
-    "Thomas O'Neill"
+    "Thomas O'Neill",
+    "Les Aspin",
+    "Les AuCoin",
+    "Nicholas Mavroules",
+    "Charles Bennett",
+    "Albert Gore Jr.",
+    "Jay Hedlund",
+    "Laurie Duker",
+    "Ed Zschau",
+    "Jim Wright",
+    "Susana Cepeda",
+    "Arnoldo Torres",
+    "Martin Frost",
+    "Lindy Boggs",
+    "Darryl Wiley",
+    "April Moore"
    ],
-   "summary": "MX opponents court the House Speaker and organize widely ahead of a close vote on missile funding."
+   "summary": "MX opponents court the House Speaker and organize widely ahead of a close vote on missile funding.",
+   "mentions": [
+    "Thomas Foley",
+    "Bill Alexander",
+    "Norman Dicks",
+    "Steny Hoyer",
+    "Carl Pursell",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Tracks Campaign Widens: Who'll Stop The Train?",
@@ -189,9 +257,20 @@
     "Religion & Faith"
    ],
    "people": [
-    "Don Mosley"
+    "Don Mosley",
+    "Jim Douglass",
+    "Shelley Douglass",
+    "Nat Pierce",
+    "Kate Boyers",
+    "Larry Lopez-Alexander",
+    "Bill Sulzman",
+    "T.C. Whitacre"
    ],
-   "summary": "A spreading network tracks and holds vigils along the route of the white train carrying nuclear warheads."
+   "summary": "A spreading network tracks and holds vigils along the route of the white train carrying nuclear warheads.",
+   "mentions": [
+    "Ed Herschler",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Cruise To Japan",
@@ -206,7 +285,10 @@
     "Asia & Pacific",
     "Arms Control & Treaties"
    ],
-   "people": [],
+   "people": [
+    "Ulrike Poppe",
+    "Barbel Bohley"
+   ],
    "summary": "Plans for sea-launched Tomahawk cruise missiles draw concern in Japan and pose serious arms control verification problems."
   },
   {
@@ -223,9 +305,20 @@
    ],
    "people": [
     "Helen Caldicott",
-    "Jan Meriwether"
+    "Jan Meriwether",
+    "Eleanor Smeal",
+    "Mary Zepernick",
+    "Molly Yard",
+    "Frances Fox Piven",
+    "Johanna Mendelson",
+    "Lawrence Kaagan",
+    "Amy Woodhouse"
    ],
-   "summary": "Peace and women's groups form coalitions to turn women's concern about nuclear war into votes."
+   "summary": "Peace and women's groups form coalitions to turn women's concern about nuclear war into votes.",
+   "mentions": [
+    "Bella Abzug",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Cranston Presses \"Peace Plank\"",
@@ -242,9 +335,16 @@
    ],
    "people": [
     "Alan Cranston",
-    "Harris Wofford"
+    "Harris Wofford",
+    "Jerome Wiesner",
+    "Randall Forsberg",
+    "Ruth Adams",
+    "Jerome Grossman"
    ],
-   "summary": "Senator Alan Cranston circulates a proposed Democratic platform plank built around halting testing and deployment."
+   "summary": "Senator Alan Cranston circulates a proposed Democratic platform plank built around halting testing and deployment.",
+   "mentions": [
+    "John F. Kennedy"
+   ]
   },
   {
    "title": "Freeze Voter '84: Growing Pains?",
@@ -277,9 +377,15 @@
    ],
    "people": [
     "Janet Kelsey",
-    "Wendy Georges"
+    "Wendy Georges",
+    "Murray Fishel"
    ],
-   "summary": "A Chicago institute trains peace groups in electoral organizing skills."
+   "summary": "A Chicago institute trains peace groups in electoral organizing skills.",
+   "mentions": [
+    "Paul Simon",
+    "Heather Booth",
+    "Jill Craig"
+   ]
   },
   {
    "title": "Local Races Spur Grass Roots",
@@ -293,9 +399,15 @@
    ],
    "people": [
     "Jim Baker",
-    "Linda Stout"
+    "Linda Stout",
+    "William Chappell Jr.",
+    "William Hefner",
+    "Butch Turk"
    ],
-   "summary": "Local coalitions, some newly formed, set out to unseat hawkish members of Congress."
+   "summary": "Local coalitions, some newly formed, set out to unseat hawkish members of Congress.",
+   "mentions": [
+    "Ron Marlenee"
+   ]
   },
   {
    "title": "Conducting A Hart Exam",
@@ -313,9 +425,29 @@
    "people": [
     "Gary Hart",
     "Walter Mondale",
-    "Jesse Jackson"
+    "Jesse Jackson",
+    "James Muller",
+    "Carl Sagan",
+    "George Rathjens",
+    "Alan Cranston",
+    "Paul Warnke",
+    "Janne Nolan",
+    "Larry Smith",
+    "Mike Mawby",
+    "Randy Kehler",
+    "Richard Healey",
+    "John Collins",
+    "Paul Mayer",
+    "Jonathan King",
+    "Karen Mulhauser",
+    "Wendy Georges"
    ],
-   "summary": "Activists scrutinize Gary Hart's arms control record and weigh him against Mondale and Jackson."
+   "summary": "Activists scrutinize Gary Hart's arms control record and weigh him against Mondale and Jackson.",
+   "mentions": [
+    "Charles Percy",
+    "Ronald Reagan",
+    "Bella Abzug"
+   ]
   },
   {
    "title": "The Picks Of The PACs",
@@ -330,7 +462,60 @@
     "Congress & Lobbying",
     "Grassroots Activism"
    ],
-   "people": [],
+   "people": [
+    "Carl Levin",
+    "Mark Hatfield",
+    "David Pryor",
+    "Jim Dunn",
+    "Jack Lousma",
+    "Ed Bethune",
+    "Tom Harkin",
+    "Roger Jepsen",
+    "Norman D'Amours",
+    "Gordon Humphrey",
+    "Elizabeth Mitchell",
+    "William Cohen",
+    "Paul Simon",
+    "Charles Percy",
+    "Lloyd Doggett",
+    "John Tower",
+    "Phil Gramm",
+    "Les AuCoin",
+    "Bruce Morrison",
+    "Frank McCloskey",
+    "Julian Barber",
+    "Ronald Dellums",
+    "Bob Carr",
+    "George Brown Jr.",
+    "Jerry Patterson",
+    "James Clark",
+    "Lane Evans",
+    "Bob Edgar",
+    "James McNulty",
+    "Timothy Penny",
+    "Robin Tallon Jr.",
+    "Frederick Boucher",
+    "Peter Kostmayer",
+    "Bill Chappell Jr.",
+    "Bob Chlopak",
+    "Jane Wells-Schooley",
+    "Donald Ritter",
+    "Joe Hoeffel",
+    "Lawrence Coughlin",
+    "Skip Schwerdtfeger",
+    "Lynn Martin",
+    "Denny Smith",
+    "Ruth McFarland",
+    "Robert Smith",
+    "Larryann Willis",
+    "Ken Spaulding",
+    "Tim Valentine Jr.",
+    "Robert Clark",
+    "Webb Franklin",
+    "Dudley Dudley",
+    "Frances Farley",
+    "Susan Green"
+   ],
    "summary": "Arms control PACs choose Senate and House races where they will back or oppose incumbents."
   },
   {
@@ -362,9 +547,16 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Anne Bernays"
+    "Anne Bernays",
+    "Claudia Yukman",
+    "B.F. Skinner",
+    "Beatrice Hawley"
    ],
-   "summary": "Writers in Cambridge hold a marathon public reading about war and peace that draws wide attention."
+   "summary": "Writers in Cambridge hold a marathon public reading about war and peace that draws wide attention.",
+   "mentions": [
+    "Woody Allen",
+    "Doris Lessing"
+   ]
   },
   {
    "title": "A Conference Canceled",
@@ -378,8 +570,13 @@
     "Protest & Civil Disobedience",
     "Labor & Business"
    ],
-   "people": [],
-   "summary": "Boston euromissile opponents persuade a hotel to cancel a missile marketing conference."
+   "people": [
+    "Judy Freiwirth"
+   ],
+   "summary": "Boston euromissile opponents persuade a hotel to cancel a missile marketing conference.",
+   "mentions": [
+    "Mel King"
+   ]
   },
   {
    "title": "Calendar",
@@ -395,7 +592,43 @@
     "Elections & Politics"
    ],
    "people": [],
-   "summary": "Listings of Peace with Justice Week, pilgrimages, voter registration drives and other April events."
+   "summary": "Listings of Peace with Justice Week, pilgrimages, voter registration drives and other April events.",
+   "mentions": [
+    "Simeon White",
+    "Henry Shue",
+    "Robin Sheets",
+    "Barbara Boxer",
+    "Mel Levine",
+    "Ed Zschau",
+    "Seiji Ozawa",
+    "Daniel Berrigan",
+    "Linus Pauling",
+    "Eugene Carroll",
+    "Joseph Lowery",
+    "Jo Swanson",
+    "Tod Born",
+    "Petra Kelly",
+    "Martin Sheen",
+    "Ramsey Clark",
+    "Liz McAlister",
+    "Tom Downey",
+    "Barry Commoner",
+    "Robert McAfee Brown",
+    "Ken Brown",
+    "Mark Pickett",
+    "Evan Freirich",
+    "Jennifer Reynolds",
+    "Jim Wallis",
+    "Timothy Hayes",
+    "Jeanne Segal",
+    "Karen Litfin",
+    "Pete Seeger",
+    "Ronnie Gilbert",
+    "Holly Near",
+    "Jim Dietz-Kilen",
+    "Richard F. Celeste",
+    "Dagmar Celeste"
+   ]
   },
   {
    "title": "Resources",
@@ -411,7 +644,25 @@
     "Nuclear Testing"
    ],
    "people": [],
-   "summary": "Radio programs, books, videos, workcamps and study guides for activists."
+   "summary": "Radio programs, books, videos, workcamps and study guides for activists.",
+   "mentions": [
+    "Julian Siminski",
+    "Steve Shick",
+    "Bob Musil",
+    "Alice Cook",
+    "Gwyn Kirk",
+    "Coit D. Blacker",
+    "Gloria Duffy",
+    "Carole Giangrande",
+    "John G. Fuller",
+    "William Colby",
+    "Robert McNamara",
+    "George Kennan",
+    "Randall Forsberg",
+    "Karen Sayer",
+    "John Dowling",
+    "Alfred Jodl"
+   ]
   }
  ],
  "masthead": [

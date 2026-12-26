@@ -14,7 +14,11 @@
     "Military Budget & Economy"
    ],
    "people": [],
-   "summary": "The editors caution that the Cold War is not securely over and urge activists to plan for conversion and neglected issues."
+   "summary": "The editors caution that the Cold War is not securely over and urge activists to plan for conversion and neglected issues.",
+   "mentions": [
+    "Michael Bedford",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Physicians Act Globally for Test Ban",
@@ -30,7 +34,11 @@
    "people": [
     "Norman Stein"
    ],
-   "summary": "International physicians launch worldwide meetings and actions, starting in Kazakhstan, to press for a comprehensive nuclear test ban."
+   "summary": "International physicians launch worldwide meetings and actions, starting in Kazakhstan, to press for a comprehensive nuclear test ban.",
+   "mentions": [
+    "Mikhail Gorbachev",
+    "George Bush"
+   ]
   },
   {
    "title": "Capturing the Peace Dividend",
@@ -46,9 +54,16 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Ruth Flower"
+    "Ruth Flower",
+    "James Sasser",
+    "Leon Panetta",
+    "Barney Frank"
    ],
-   "summary": "A coalition of forty organizations lobbies Congress to move military savings into domestic programs."
+   "summary": "A coalition of forty organizations lobbies Congress to move military savings into domestic programs.",
+   "mentions": [
+    "George Bush",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Ain't Gonna Study War",
@@ -61,7 +76,10 @@
     "Military Budget & Economy",
     "Science, Medicine & Environment"
    ],
-   "people": [],
+   "people": [
+    "David Barrington",
+    "Lisa Greber"
+   ],
    "summary": "Students and faculty campaign to convert military research funding, especially at the Universities of Massachusetts and California."
   },
   {
@@ -76,9 +94,16 @@
    ],
    "people": [
     "Dan Hirsch",
-    "George Bunn"
+    "George Bunn",
+    "R. Jeffrey Smith",
+    "James Baker",
+    "William Arkin"
    ],
-   "summary": "Reports suggest the nearly complete START agreement may not reduce American nuclear warheads at all."
+   "summary": "Reports suggest the nearly complete START agreement may not reduce American nuclear warheads at all.",
+   "mentions": [
+    "Ronald Reagan",
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "B-2 Doomed?",
@@ -93,9 +118,20 @@
    ],
    "people": [
     "Michael Brower",
-    "Michelle Robinson"
+    "Michelle Robinson",
+    "William Cohen",
+    "John McCain",
+    "John Kasich",
+    "Ron Dellums",
+    "John Roland",
+    "Alan Cranston",
+    "Patrick Leahy",
+    "Sam Nunn"
    ],
-   "summary": "Opposition to the costly B-2 bomber grows in Congress and among arms control groups."
+   "summary": "Opposition to the costly B-2 bomber grows in Congress and among arms control groups.",
+   "mentions": [
+    "George Bush"
+   ]
   },
   {
    "title": "Seabrook Setbacks",
@@ -112,9 +148,16 @@
    ],
    "people": [
     "Peter Kostmayer",
-    "Scott Schum"
+    "Scott Schum",
+    "Kenneth Carr",
+    "Edward Markey",
+    "Sharon Tracy",
+    "Gordon Humphrey"
    ],
-   "summary": "The Seabrook nuclear plant wins a license, but opponents point to congressional scrutiny and a study of safety flaws."
+   "summary": "The Seabrook nuclear plant wins a license, but opponents point to congressional scrutiny and a study of safety flaws.",
+   "mentions": [
+    "Benito Mussolini"
+   ]
   },
   {
    "title": "Keeping Up the Pressure Against El Salvador",
@@ -128,9 +171,18 @@
     "Congress & Lobbying"
    ],
    "people": [
-    "Bill Spencer"
+    "Bill Spencer",
+    "Richard Cheney",
+    "John Kerry",
+    "Carol Budi Smith",
+    "Thomas Foley",
+    "James Baker",
+    "George Bush"
    ],
-   "summary": "Activists keep pushing Congress to cut Salvadoran military aid as questions grow about US links to the Jesuit killings."
+   "summary": "Activists keep pushing Congress to cut Salvadoran military aid as questions grow about US links to the Jesuit killings.",
+   "mentions": [
+    "Benavides"
+   ]
   },
   {
    "title": "Another Panama Victim: Environment",
@@ -162,9 +214,18 @@
     "Grassroots Activism"
    ],
    "people": [
-    "James D. Watkins"
+    "James D. Watkins",
+    "Liz Paul",
+    "Tim Connor",
+    "Bonnie Kendrick",
+    "Kathy Brown"
    ],
-   "summary": "An update on activism and scandals at nuclear weapons facilities, from Idaho and Oak Ridge to Rocky Flats and Hanford."
+   "summary": "An update on activism and scandals at nuclear weapons facilities, from Idaho and Oak Ridge to Rocky Flats and Hanford.",
+   "mentions": [
+    "Tim Wirth",
+    "Gene La Rocque",
+    "George Bush"
+   ]
   },
   {
    "title": "Building National Consensus",
@@ -180,8 +241,20 @@
     "Labor & Business",
     "Congress & Lobbying"
    ],
-   "people": [],
-   "summary": "Turning the peace dividend into conversion requires public pressure, local initiatives, coalitions and national legislation."
+   "people": [
+    "Richard Cheney",
+    "Richard Gephardt",
+    "Ted Weiss",
+    "Sam Gejdenson",
+    "Nicholas Mavroules",
+    "Claiborne Pell",
+    "George Bush"
+   ],
+   "summary": "Turning the peace dividend into conversion requires public pressure, local initiatives, coalitions and national legislation.",
+   "mentions": [
+    "George McGovern",
+    "Jesse Jackson"
+   ]
   },
   {
    "title": "Reversing the Impact of Pentagon Cuts",
@@ -195,8 +268,14 @@
     "Military Budget & Economy",
     "Labor & Business"
    ],
-   "people": [],
-   "summary": "An analysis of which contractors and states depend most on defense and how to help them adjust to cuts."
+   "people": [
+    "William Kaufmann",
+    "Richard Cheney"
+   ],
+   "summary": "An analysis of which contractors and states depend most on defense and how to help them adjust to cuts.",
+   "mentions": [
+    "George Bush"
+   ]
   },
   {
    "title": "Local Planning in Minnesota",
@@ -211,7 +290,15 @@
     "Labor & Business",
     "Grassroots Activism"
    ],
-   "people": [],
+   "people": [
+    "Karen Clark",
+    "Rudy Perpich",
+    "Jim Scheibel",
+    "Claudette Munson",
+    "Andy Dawkins",
+    "Mona Ott",
+    "Amory Lovins"
+   ],
    "summary": "Minnesota activists and workers plan for civilian production so the public has a say in conversion decisions."
   },
   {
@@ -227,8 +314,22 @@
     "Nuclear Testing",
     "Human Rights"
    ],
-   "people": [],
-   "summary": "Pacific islanders and Rim activists pursue a difficult joint struggle for independence and a nuclear-free region."
+   "people": [
+    "Huntington Hardisty",
+    "Richard Cheney",
+    "Ratu Mara",
+    "Phil Esmonde",
+    "Caspar Weinberger",
+    "Bernie Keldermans",
+    "Ngiratkel Etpison",
+    "Ched Meyers",
+    "Paul Walker"
+   ],
+   "summary": "Pacific islanders and Rim activists pursue a difficult joint struggle for independence and a nuclear-free region.",
+   "mentions": [
+    "Mikhail Gorbachev",
+    "Douglas Faulkner"
+   ]
   },
   {
    "title": "U.S. Out of the Philippines!",
@@ -243,7 +344,9 @@
     "Military Intervention & War",
     "Grassroots Activism"
    ],
-   "people": [],
+   "people": [
+    "Corazon Aquino"
+   ],
    "summary": "With the bases agreement expiring in 1991, activists argue for removing US forces from Subic Bay and Clark."
   },
   {
@@ -264,9 +367,20 @@
     "Nick Carter",
     "Bruce Birchard",
     "Virginia Baron",
-    "Mary Butters"
+    "Mary Butters",
+    "Damon Moglen",
+    "Jeffrey Richardson",
+    "Roz Spier"
    ],
-   "summary": "Nine activists discuss concrete steps for peace and justice over the next few years."
+   "summary": "Nine activists discuss concrete steps for peace and justice over the next few years.",
+   "mentions": [
+    "Helen Caldicott",
+    "Robert McNamara",
+    "Goodpastor",
+    "Mel Blount",
+    "Christopher Titmuss",
+    "George Bush"
+   ]
   },
   {
    "title": "Militarizing the Third World",
@@ -300,9 +414,20 @@
     "Protest & Civil Disobedience"
    ],
    "people": [
-    "Nelson Mandela"
+    "Nelson Mandela",
+    "Imani Countess",
+    "Jim Cason",
+    "Nesbitt Crutchfield",
+    "Mackie McLeod",
+    "David Reed",
+    "Gatsha Buthelezi",
+    "F.W. de Klerk"
    ],
-   "summary": "Mandela's release energizes American anti-apartheid activists, who prepare for a final round of struggle and sanctions fights."
+   "summary": "Mandela's release energizes American anti-apartheid activists, who prepare for a final round of struggle and sanctions fights.",
+   "mentions": [
+    "Ron Dellums",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Lessons from Nicaragua's Election",
@@ -317,9 +442,14 @@
     "Elections & Politics"
    ],
    "people": [
-    "Daniel Ortega"
+    "Daniel Ortega",
+    "Violeta Chamorro"
    ],
-   "summary": "The author argues that US pressure and war shaped the Sandinistas' electoral defeat and warns of dangers ahead."
+   "summary": "The author argues that US pressure and war shaped the Sandinistas' electoral defeat and warns of dangers ahead.",
+   "mentions": [
+    "Michael Manley",
+    "George Bush"
+   ]
   },
   {
    "title": "Dessima Williams: Redefining Self-Determination and Common Security",
@@ -335,7 +465,10 @@
     "Human Rights"
    ],
    "people": [
-    "Dessima Williams"
+    "Dessima Williams",
+    "Maurice Bishop",
+    "Ronald Reagan",
+    "Nicholas Braithwaite"
    ],
    "summary": "Grenada's former ambassador calls for a broader peace movement and a new idea of security for the United States and Caribbean."
   },
@@ -353,7 +486,24 @@
     "Grassroots Activism"
    ],
    "people": [
-    "Randy Kritkausky"
+    "Randy Kritkausky",
+    "Eric Green",
+    "Grant Pendill",
+    "Eliza Klose",
+    "David Brower",
+    "John Knox",
+    "Tom Huntington",
+    "John Farnham",
+    "Brinsley Forde",
+    "Chrissie Hynde",
+    "The Edge",
+    "Alannah Currie",
+    "Tom Bailey",
+    "Peter Gabriel",
+    "Annie Lennox",
+    "Karl Wallinger",
+    "Gary Chambers",
+    "Jerry Harrison"
    ],
    "summary": "American and Soviet environmentalists build ties as ecological activism draws many Soviet citizens into politics."
   },
@@ -372,9 +522,33 @@
    "people": [
     "Pam Solo",
     "John Pike",
-    "Randall Forsberg"
+    "Randall Forsberg",
+    "Gene La Rocque",
+    "Alice Tepper Marlin",
+    "Gloria Duffy",
+    "Spurgeon Keeny",
+    "Robert Bowman",
+    "Arch Gillies",
+    "David Albright",
+    "Gary Chapman",
+    "Marcus Raskin",
+    "Lindsay Mattison"
    ],
-   "summary": "Advocacy think tanks work to reshape how Americans and policymakers think about security."
+   "summary": "Advocacy think tanks work to reshape how Americans and policymakers think about security.",
+   "mentions": [
+    "Bob Alvarez",
+    "Robert McNamara",
+    "Gerard Smith",
+    "Paul Warnke",
+    "James MacGregor Burns",
+    "John Kenneth Galbraith",
+    "Domingo Laino",
+    "Raul Manglapus",
+    "Kim Dae Jung",
+    "Alan Kay",
+    "Marshall Shulman",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Senate Races Where Activists Make a Difference",
@@ -392,9 +566,49 @@
    "people": [
     "Claudine Schneider",
     "Tom Harkin",
-    "Jesse Helms"
+    "Jesse Helms",
+    "Paul Simon",
+    "Carl Levin",
+    "John Kerry",
+    "Max Baucus",
+    "Claiborne Pell",
+    "James Exon",
+    "Hal Daub",
+    "John Murphy",
+    "Sandy Thomas",
+    "Francine Banworth",
+    "Jim Driscoll",
+    "Ann Edgerton",
+    "Tom Tauke",
+    "John Isaacs",
+    "Bill Schuette",
+    "Lynn Martin",
+    "Suzie Kerr",
+    "Jolene Unsoeld",
+    "Nita Lowey",
+    "Joan Kelly Horn",
+    "Jeanne Givens",
+    "Josie Heath",
+    "Harvey Gantt",
+    "Mike Easley",
+    "Linda Stout",
+    "Harvey Sloan",
+    "Mitch McConnell",
+    "Ted Muenster",
+    "Larry Pressler",
+    "Baron Hill",
+    "Dan Coats"
    ],
-   "summary": "Several 1990 Senate contests could shift the chamber on arms control, and peace political action committees are engaged."
+   "summary": "Several 1990 Senate contests could shift the chamber on arms control, and peace political action committees are engaged.",
+   "mentions": [
+    "Tom Daschle",
+    "Kent Conrad",
+    "Tim Wirth",
+    "Strom Thurmond",
+    "Bob Kerrey",
+    "Dan Quayle",
+    "George Bush"
+   ]
   },
   {
    "title": "Competing Worldviews: New Challenges for Journalism",
@@ -408,8 +622,27 @@
     "Press & Television",
     "Soviet Union & East-West Relations"
    ],
-   "people": [],
-   "summary": "Journalists have grown skeptical of Washington's Cold War framing and need new paradigms for a changing world."
+   "people": [
+    "George Bush",
+    "R.W. Apple Jr.",
+    "David Broder",
+    "Timothy J. McNulty",
+    "Thomas Friedman",
+    "Robert McNamara",
+    "George Kennan",
+    "Don Oberdorfer",
+    "Paul Kennedy",
+    "Paul Lewis"
+   ],
+   "summary": "Journalists have grown skeptical of Washington's Cold War framing and need new paradigms for a changing world.",
+   "mentions": [
+    "Lech Walesa",
+    "Vaclav Havel",
+    "Mikhail Gorbachev",
+    "James Baker",
+    "Joseph Stalin",
+    "Nikita Khrushchev"
+   ]
   },
   {
    "title": "Resources",

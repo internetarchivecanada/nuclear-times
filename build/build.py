@@ -103,8 +103,11 @@ def load():
                    "department": a.get("department", "").strip(), "category": a["category"],
                    "leaf": int(a["leaf"]), "topics": a.get("topics", []), "summary": a.get("summary", ""),
                    "people": [name(x) for x in a.get("people", []) if x.strip()], "issue": issue,
+                   "mentions": [name(x) for x in a.get("mentions", []) if x.strip()],
                    "n": len(articles)}
             art["authors"] = list(dict.fromkeys(art["authors"]))
+            art["people"] = list(dict.fromkeys(art["people"]))
+            art["mentions"] = [x for x in dict.fromkeys(art["mentions"]) if x not in art["people"] + art["authors"]]
             issue["articles"].append(art)
             articles.append(art)
         issue["articles"].sort(key=lambda a: a["leaf"])
@@ -532,7 +535,7 @@ def build_data(items, issues, articles):
     listed = [[i["id"], i["label"], i["slug"], i["year"]] for i in issues]
     listed.append([BOOK, items[BOOK]["title"], "", 1992])
     rows = [[listed_n, a["leaf"], a["title"], a["authors"], a["category"], a["topics"], a["summary"], a["people"],
-             a["department"]]
+             a["department"], a["mentions"]]
             for listed_n, i in enumerate(issues) for a in i["articles"]]
     (data / "articles.json").write_text(json.dumps({"issues": listed, "articles": rows}, ensure_ascii=False,
                                                    separators=(",", ":")))

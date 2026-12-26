@@ -15,9 +15,24 @@
     "Peace Movement Strategy"
    ],
    "people": [
-    "Jesse Jackson"
+    "Jesse Jackson",
+    "Mark Green",
+    "Roger S. Powers",
+    "Susan C. Strong",
+    "Robert Krinsky",
+    "Ron Maggiano",
+    "Dorothy Mock",
+    "Andy J. Perrin",
+    "John S. Atlee"
    ],
-   "summary": "Readers discuss transition projects, deterrence, peace in space, the Jackson campaign and strengthening the United Nations."
+   "summary": "Readers discuss transition projects, deterrence, peace in space, the Jackson campaign and strengthening the United Nations.",
+   "mentions": [
+    "Stephen J. Simurda",
+    "Robert Mrazek",
+    "Robert Johansen",
+    "Arthur Macy Cox",
+    "Georgi Arbatov"
+   ]
   },
   {
    "title": "New York Rally: 60,000 for Zero",
@@ -31,7 +46,13 @@
     "Protest & Civil Disobedience",
     "Arms Control & Treaties"
    ],
-   "people": [],
+   "people": [
+    "Peter Yarrow",
+    "Coretta Scott King",
+    "Thomas Gumbleton",
+    "Pete Seeger",
+    "Paul Winter"
+   ],
    "summary": "More than 60,000 march in New York during the UN's third special session on disarmament, which ends without consensus."
   },
   {
@@ -50,7 +71,10 @@
     "Mary Kaldor",
     "Mike Gapes"
    ],
-   "summary": "The European Nuclear Disarmament convention in Sweden searches for purpose after the Euromissiles, as allies head different ways."
+   "summary": "The European Nuclear Disarmament convention in Sweden searches for purpose after the Euromissiles, as allies head different ways.",
+   "mentions": [
+    "Lord Carrington"
+   ]
   },
   {
    "title": "Blips",
@@ -66,9 +90,15 @@
     "Labor & Business"
    ],
    "people": [
-    "Philip Berrigan"
+    "Philip Berrigan",
+    "Margaret McKenna",
+    "Gregory Boertje",
+    "Andrew Lawrence"
    ],
-   "summary": "Short items on General Electric, weapons plant cleanup costs, a Philippine nuclear-free bill, Plowshares sentences and atomic veterans' benefits."
+   "summary": "Short items on General Electric, weapons plant cleanup costs, a Philippine nuclear-free bill, Plowshares sentences and atomic veterans' benefits.",
+   "mentions": [
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Sub-Zero Canadian Election?",
@@ -85,7 +115,8 @@
    ],
    "people": [
     "Brian Mulroney",
-    "Bob Penner"
+    "Bob Penner",
+    "Patric Willis"
    ],
    "summary": "Canada's plan to buy expensive nuclear submarines becomes a liability for the government ahead of a fall election."
   },
@@ -101,8 +132,14 @@
     "Protest & Civil Disobedience",
     "Nuclear Weapons & Delivery Systems"
    ],
-   "people": [],
-   "summary": "The International Campaign to Disarm the Seas holds marches and guerrilla theater against naval nuclear weapons."
+   "people": [
+    "Nelson Foster",
+    "Hannibal Tavares"
+   ],
+   "summary": "The International Campaign to Disarm the Seas holds marches and guerrilla theater against naval nuclear weapons.",
+   "mentions": [
+    "Mikhail Gorbachev"
+   ]
   },
   {
    "title": "Out of the Academy",
@@ -116,7 +153,10 @@
     "Youth, Students & Schools",
     "Grassroots Activism"
    ],
-   "people": [],
+   "people": [
+    "Paul Aicher",
+    "Marta Daniels Troy"
+   ],
    "summary": "The Options program moves professors out of the classroom to speak with community groups about international security."
   },
   {
@@ -132,8 +172,36 @@
     "Peace Movement Strategy",
     "Congress & Lobbying"
    ],
-   "people": [],
-   "summary": "A new coalition seeks a comprehensive test ban while purists and pragmatists argue over step-by-step approaches."
+   "people": [
+    "Yevgeny P. Velikhov",
+    "Adrian De Wind",
+    "Mikhail Gokhberg",
+    "Nikolai Yukhnin",
+    "Charles B. Archambeau",
+    "William Epstein",
+    "Damon Moglen",
+    "John Isaacs",
+    "David Lewis",
+    "Jessie Cocks",
+    "Christopher E. Paine",
+    "Christine K. Cassel",
+    "Carolyn Cottom",
+    "Aaron Tovish",
+    "Paul Warnke",
+    "Ray Kidder",
+    "Jeffrey Duncan"
+   ],
+   "summary": "A new coalition seeks a comprehensive test ban while purists and pragmatists argue over step-by-step approaches.",
+   "mentions": [
+    "Mikhail Gorbachev",
+    "George P. Shultz",
+    "Eduard Shevardnadze",
+    "Ronald Reagan",
+    "Edward Kennedy",
+    "Michael Dukakis",
+    "George Bush",
+    "Edward Markey"
+   ]
   },
   {
    "title": "What Are We Teaching Our Kids?",
@@ -150,9 +218,22 @@
    "people": [
     "Susan Alexander",
     "Phyllis La Farge",
-    "Betty Reardon"
+    "Betty Reardon",
+    "Stanlee Brimberg",
+    "Herbert London",
+    "Keith B. Payne",
+    "Robin Riddle",
+    "Steve Clark",
+    "Alan Scholl",
+    "Arthur Rumpf",
+    "Ellen Yung",
+    "Tom Roderick"
    ],
-   "summary": "Nuclear-age educators say they teach children to think, while conservative critics charge bias; the article examines both claims."
+   "summary": "Nuclear-age educators say they teach children to think, while conservative critics charge bias; the article examines both claims.",
+   "mentions": [
+    "Martin Luther King",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Nukes in the Classroom",
@@ -182,9 +263,32 @@
     "Soviet Union & East-West Relations"
    ],
    "people": [
-    "Mikhail Gorbachev"
+    "Mikhail Gorbachev",
+    "Paul Quinn-Judge",
+    "Martin Sieff",
+    "Bill Keller",
+    "Philip Taubman",
+    "Michael Parks",
+    "Gary Lee",
+    "David Remnick",
+    "Tyler Marshall",
+    "Esther Fein",
+    "Andrew Katell",
+    "Vasily Selyunin",
+    "Boris Yeltsin"
    ],
-   "summary": "Reddaway grades newspaper coverage of the Soviet Communist Party's reform conference in Moscow."
+   "summary": "Reddaway grades newspaper coverage of the Soviet Communist Party's reform conference in Moscow.",
+   "mentions": [
+    "Andrei Sakharov",
+    "Tatiana Zaslavskaya",
+    "Yuri Sklyarov",
+    "Marlin Fitzwater",
+    "Alexander Yakovlev",
+    "Yegor Ligachev",
+    "Gromyko",
+    "Mikhail Solomentsev",
+    "Eduard Shevardnadze"
+   ]
   },
   {
    "title": "INF Inspections: U.S. and U.S.S.R. Quietly Limit Press Access",
@@ -198,7 +302,21 @@
     "Press & Television",
     "Arms Control & Treaties"
    ],
-   "people": [],
+   "people": [
+    "Kendall Pease",
+    "Mary Wilson",
+    "Kathy Whitaker",
+    "Roland Lajoie",
+    "Vyacheslav Lebedev",
+    "Richard Halloran",
+    "Fred Francis",
+    "David Martin",
+    "Melissa Healy",
+    "Chris Adams",
+    "Warren Strobel",
+    "Susan Kelleher",
+    "Bob Schieffer"
+   ],
    "summary": "Early verification coverage is positive but thin, because both governments restrict what journalists can see."
   },
   {
@@ -214,9 +332,27 @@
     "Military Budget & Economy"
    ],
    "people": [
-    "Tim Weiner"
+    "Tim Weiner",
+    "George C. Wilson",
+    "John Fox Sullivan",
+    "David C. Morrison",
+    "John Barry",
+    "Richard C. Barnard",
+    "Steven Eisenstadt",
+    "David J. Lynch",
+    "Benjamin F. Schemmer",
+    "Richard Halloran",
+    "David Martin",
+    "Steven Luxenberg"
    ],
-   "summary": "A prize for reporting on the Pentagon's black budget revives complaints that big newspapers rarely credit specialist publications."
+   "summary": "A prize for reporting on the Pentagon's black budget revives complaints that big newspapers rarely credit specialist publications.",
+   "mentions": [
+    "John Broder",
+    "Ralph Vartabedian",
+    "Don A. Starry",
+    "Robert C. Byrd",
+    "Helen Dewar"
+   ]
   },
   {
    "title": "The Television Talk Shows and the Procurement Scandal",
@@ -230,7 +366,18 @@
    ],
    "people": [
     "Caspar Weinberger",
-    "Lawrence Korb"
+    "Lawrence Korb",
+    "David Pryor",
+    "Charles Grassley",
+    "John Dingell",
+    "Gordon Adams",
+    "Les Aspin",
+    "Sam Nunn",
+    "James Falk",
+    "Don Fuqua",
+    "Nick Kotz",
+    "David Martin",
+    "John Warner"
    ],
    "summary": "Talk show guests blamed individuals, management or the system for Pentagon fraud but rarely proposed concrete reforms."
   },
@@ -247,9 +394,28 @@
    ],
    "people": [
     "Barbara Wien",
-    "Michael Klare"
+    "Michael Klare",
+    "Richard Perle",
+    "Gary Weaver",
+    "Ken Brown",
+    "Colman McCarthy",
+    "Betty Reardon",
+    "Robert Johansen",
+    "Dale Largent",
+    "Deborah St. Claire",
+    "Joel Federman",
+    "Robert Elias"
    ],
-   "summary": "With hundreds of colleges offering courses, peace studies wins respectability and faces questions about becoming just another discipline."
+   "summary": "With hundreds of colleges offering courses, peace studies wins respectability and faces questions about becoming just another discipline.",
+   "mentions": [
+    "Ronald Reagan",
+    "William Bennett",
+    "Martin Luther King",
+    "Barbra Streisand",
+    "Joan Kroc",
+    "Bradley Hosmer",
+    "Frank Carlucci"
+   ]
   },
   {
    "title": "Beast of Burden",
@@ -264,9 +430,27 @@
     "Military Budget & Economy"
    ],
    "people": [
-    "Jesse Jackson"
+    "Jesse Jackson",
+    "Eugene Carroll",
+    "Pam Solo",
+    "Jonathan Dean",
+    "Randall Forsberg",
+    "Dan Plesch"
    ],
-   "summary": "Moberg asks whether Europe should pay more of NATO's costs or whether the overall defense load can be reduced."
+   "summary": "Moberg asks whether Europe should pay more of NATO's costs or whether the overall defense load can be reduced.",
+   "mentions": [
+    "Michael Dukakis",
+    "George Bush",
+    "Gordon Adams",
+    "Eric Munz",
+    "Henry Kissinger",
+    "Mikhail Gorbachev",
+    "Patricia Schroeder",
+    "Irving Kristol",
+    "Ronald Reagan",
+    "Lutz Unterseher",
+    "Malcolm Chalmers"
+   ]
   },
   {
    "title": "NATO Dirge",
@@ -284,9 +468,25 @@
     "David Calleo",
     "Mary Kaldor",
     "Richard Falk",
-    "Melvyn Krauss"
+    "Melvyn Krauss",
+    "Irving Kristol",
+    "Gore Vidal",
+    "William Safire",
+    "Gene La Rocque",
+    "George Kennan",
+    "Dean Acheson"
    ],
-   "summary": "Writers across the political spectrum argue for dismantling or loosening NATO, and Schaeffer traces why it has outlived its purpose."
+   "summary": "Writers across the political spectrum argue for dismantling or loosening NATO, and Schaeffer traces why it has outlived its purpose.",
+   "mentions": [
+    "Richard Nixon",
+    "David Moberg",
+    "Franklin Roosevelt",
+    "Joseph Stalin",
+    "Nelson Rockefeller",
+    "Tom Connolly",
+    "Mikhail Gorbachev",
+    "Robert McNamara"
+   ]
   },
   {
    "title": "Peace Education Resources",
@@ -300,9 +500,20 @@
    ],
    "people": [
     "Betty Reardon",
-    "Barbara Wien"
+    "Barbara Wien",
+    "Charles DeBenedetti",
+    "Sarah Pirtle",
+    "Dan C. Thomas"
    ],
-   "summary": "Short reviews of peace education bibliographies, curricula, a Vietnam War textbook and biographies of American peace advocates."
+   "summary": "Short reviews of peace education bibliographies, curricula, a Vietnam War textbook and biographies of American peace advocates.",
+   "mentions": [
+    "Michael T. Klare",
+    "Jane Addams",
+    "Eugene Debs",
+    "A.J. Muste",
+    "Ho Chi Minh",
+    "Lyndon Johnson"
+   ]
   },
   {
    "title": "SANE/FREEZE: Bushwhacking",
@@ -316,7 +527,13 @@
    "people": [
     "George Bush"
    ],
-   "summary": "SANE/FREEZE launches a voter education campaign challenging the public account of George Bush's national security record."
+   "summary": "SANE/FREEZE launches a voter education campaign challenging the public account of George Bush's national security record.",
+   "mentions": [
+    "Eugene Hasenfus",
+    "Oliver North",
+    "Donald Gregg",
+    "Robert Scheer"
+   ]
   },
   {
    "title": "PSR: Taking Democracy to Heart",
@@ -330,7 +547,10 @@
     "Science, Medicine & Environment"
    ],
    "people": [],
-   "summary": "Physicians for Social Responsibility chapters bring a test ban and budget priorities into state and local election campaigns."
+   "summary": "Physicians for Social Responsibility chapters bring a test ban and budget priorities into state and local election campaigns.",
+   "mentions": [
+    "Lucy Miller"
+   ]
   },
   {
    "title": "WAND Builds Ties with Soviet Citizens",
@@ -342,8 +562,17 @@
     "Women & Peace",
     "Soviet Union & East-West Relations"
    ],
-   "people": [],
-   "summary": "WAND members join a women's peace journey to the Soviet Union and sponsor a youth soccer exchange."
+   "people": [
+    "Sayre Sheldon",
+    "Janet Anderson",
+    "Carol Schaafsma",
+    "Jeanette Norton"
+   ],
+   "summary": "WAND members join a women's peace journey to the Soviet Union and sponsor a youth soccer exchange.",
+   "mentions": [
+    "Mikhail Gorbachev",
+    "Ronald Reagan"
+   ]
   },
   {
    "title": "Ethical Economics",
@@ -355,7 +584,11 @@
     "Youth, Students & Schools",
     "Labor & Business"
    ],
-   "people": [],
+   "people": [
+    "Bill Shepard",
+    "Robert Harris",
+    "Herbert Kohl"
+   ],
    "summary": "Educators for Social Responsibility's California branch develops units linking a required economics course with social responsibility."
   },
   {
@@ -371,7 +604,12 @@
    "people": [
     "Mitch Witkowski"
    ],
-   "summary": "A new ADPSR chapter describes its design work on a daycare study and neighborhood revitalization in Grand Rapids."
+   "summary": "A new ADPSR chapter describes its design work on a daycare study and neighborhood revitalization in Grand Rapids.",
+   "mentions": [
+    "Alexander Calder",
+    "Anatoli Rahaev",
+    "Yuri Alexandrin"
+   ]
   },
   {
    "title": "AFSC Atlanta Against Apartheid",
@@ -387,7 +625,12 @@
    "people": [
     "Sam Nunn"
    ],
-   "summary": "The American Friends Service Committee in Atlanta campaigns for stronger sanctions against South Africa and lobbies Senator Nunn."
+   "summary": "The American Friends Service Committee in Atlanta campaigns for stronger sanctions against South Africa and lobbies Senator Nunn.",
+   "mentions": [
+    "Gcabashe",
+    "Ronald Reagan",
+    "Botha"
+   ]
   },
   {
    "title": "Calendar",
@@ -398,8 +641,32 @@
    "topics": [
     "Grassroots Activism"
    ],
-   "people": [],
-   "summary": "Listings of conferences, tours, gatherings and actions for September and October 1988."
+   "people": [
+    "Randall Forsberg",
+    "Grace Paley",
+    "Bruce Pratt",
+    "Randy Kehler"
+   ],
+   "summary": "Listings of conferences, tours, gatherings and actions for September and October 1988.",
+   "mentions": [
+    "Buck Jones",
+    "Jim Douglass",
+    "Elise Boulding",
+    "Robert Bly",
+    "Emile Antonio",
+    "Mark McGinnis",
+    "Ross William",
+    "Tom Jones",
+    "Paul Magno",
+    "Barbara Braunstein",
+    "Joanne Hohmeister",
+    "Denise Stephenson",
+    "Peter Ediger",
+    "Helen Hollingsworth",
+    "Jim Muldoon",
+    "John Demeter",
+    "Christopher Toussaint"
+   ]
   }
  ],
  "masthead": [
