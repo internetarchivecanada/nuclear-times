@@ -420,25 +420,7 @@
     "Tom Blessinger",
     "Daniel Deudney"
    ],
-   "summary": "The growing alliance between peace and environmental activists may be more ideal than real, as Western land fights illustrate."
-  },
-  {
-   "title": "The Perpetual Toll",
-   "authors": [
-    "Lenny Siegel"
-   ],
-   "department": "",
-   "category": "Features",
-   "leaf": 45,
-   "topics": [
-    "Science, Medicine & Environment",
-    "Weapons Production & Waste",
-    "Military Budget & Economy"
-   ],
-   "people": [
-    "Tom Blessinger"
-   ],
-   "summary": "The Pentagon is the largest source of hazardous waste, and communities and officials are pushing it to clean up.",
+   "summary": "Links between national security and environmental destruction are widely recognized, but turning them into a shared strategy will challenge activists, as an Idaho bombing-range fight shows.",
    "mentions": [
     "Kenneth Boulding",
     "Wendell Berry",
@@ -451,6 +433,23 @@
     "Pat Ford",
     "Jyl Hoyt"
    ]
+  },
+  {
+   "title": "The Growing Nightmare of Military Toxics",
+   "authors": [
+    "Lenny Siegel"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 45,
+   "topics": [
+    "Science, Medicine & Environment",
+    "Weapons Production & Waste",
+    "Military Budget & Economy"
+   ],
+   "people": [],
+   "summary": "The Pentagon is the largest source of hazardous waste, and communities and officials are pushing it to clean up.",
+   "mentions": []
   },
   {
    "title": "International Group Forges a Strategy for Survival",
