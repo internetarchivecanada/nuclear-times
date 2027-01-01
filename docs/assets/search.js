@@ -35,6 +35,8 @@
     if (terms.length) a.dataset.query = terms.join(" ");
     return a;
   }
+  // an entry with no issue page is the 1992 anthology, or an issue that survives only in it
+  const home = (issue) => (issue[2] ? "issues/" + issue[2] + ".html" : "book.html");
   function articleLi(a) {
     const [n, leaf, title, authors, category, topics, summary, people, , mentions] = a;
     const issue = data.issues[n];
@@ -54,7 +56,7 @@
       li.append(line);
     }
     const meta = el("p", { className: "meta" },
-      el("span", {}, el("a", { href: "issues/" + issue[2] + ".html" }, issue[1])),
+      el("span", {}, el("a", { href: home(issue) }, issue[1])),
       el("a", { className: "cat", href: "categories/" + slug(category) + ".html" }, category));
     topics.forEach((t) => meta.append(el("a", { className: "tag", href: "topics/" + slug(t) + ".html" }, t)));
     li.append(meta);
@@ -138,7 +140,7 @@
       }
       for (const [n, leaves] of byIssue) {
         const issue = data.issues[n];
-        const li = el("li", {}, el("strong", {}, issue[2] ? el("a", { href: "issues/" + issue[2] + ".html" }, issue[1]) : issue[1]), " ");
+        const li = el("li", {}, el("strong", {}, el("a", { href: home(issue) }, issue[1])), " ");
         leaves.forEach((leaf) => {
           const a = reader(issue, leaf, issue[1] + ", page view " + (leaf + 1), [String(leaf + 1)], "pg");
           a.setAttribute("aria-label", issue[1] + ", page view " + (leaf + 1));

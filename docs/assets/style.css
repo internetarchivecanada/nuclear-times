@@ -158,6 +158,13 @@ h1.plate .ex::before,h1.plate .ex::after{content:"";flex:1;border-top:1px solid 
 .meta a.cat,.meta a.tag{border:1px solid var(--soft);padding:.1rem .5rem;text-decoration:none;color:var(--ink)}
 .meta a.cat{background:var(--ink);border-color:var(--ink);color:var(--paper);font-weight:700;text-transform:uppercase;letter-spacing:.07em;font-size:.72rem}
 .meta a.tag:hover{border-color:var(--ink);background:var(--butter)}
+.meta a.also{font-style:italic;font-family:var(--serif);font-size:.86rem}
+.crumb+.issuehead{margin-top:1.6rem}
+.credit{font-style:italic;font-size:1.08rem;margin:.6rem 0}
+.bookends{padding-left:1.2rem;max-width:52rem}
+.bookends li{margin:.35rem 0}
+.bookends a{display:inline-block;min-height:24px;font-weight:700}
+.bookends span{color:var(--mute)}
 .art h2 a,.art h3 a,.by a,.meta a{display:inline-block;min-height:24px}
 .filter{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center;margin:1rem 0;font:.92rem var(--sans)}
 .filter[hidden]{display:none}
@@ -183,7 +190,7 @@ h1.plate .ex::before,h1.plate .ex::after{content:"";flex:1;border-top:1px solid 
 .people li{padding:.15rem 0}
 .people summary,.masthead summary{cursor:pointer;padding:.2rem 0}
 .pagehits li{padding:.45rem 0;border-bottom:1px solid var(--soft)}
-.pagehits a.pg{display:inline-block;min-width:2.4rem;text-align:center;border:1px solid var(--soft);background:var(--card);margin:.15rem;padding:.15rem .35rem;text-decoration:none;font:.9rem var(--sans)}
+.pagehits a.pg{display:inline-block;min-width:2.4rem;min-height:1.6rem;box-sizing:border-box;text-align:center;border:1px solid var(--soft);background:var(--card);margin:.15rem;padding:.15rem .35rem;text-decoration:none;font:.9rem var(--sans)}
 mark{background:#ffe58a;color:#000}
 kbd{border:1px solid var(--ink);padding:0 .4rem;font:.9rem var(--sans)}
 

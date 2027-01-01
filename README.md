@@ -4,6 +4,9 @@ Read and search *Nuclear Times*, the magazine of the movement to stop the nuclea
 from the scans in the [Nuclear Times collection](https://archive.org/details/nuclear-times) at the Internet
 Archive. Browse by issue, topic, category, writer and person covered.
 
+The collection holds 54 items: 50 issues, second scans of three of them (linked from their issue pages and
+from the Issues page), and the 1992 anthology, which has its own page (`book.html`).
+
 Live: <https://internetarchivecanada.github.io/nuclear-times/> (GitHub Pages; "serverless").
 Tile: Wayback Machine Labs, <https://wayback-labs.sf.archive.org/>.
 
@@ -20,6 +23,10 @@ python3 build/build.py     # data/ + raw/ -> docs/ (the published site)
   reading the OCR text in December 2026.** They can contain mistakes; correct them here and rebuild.
 - `data/aliases.tsv`: variant spelling of a name, tab, the name to use.
 - `data/inventory.json`: issues not in the collection, the evidence for each. It drives the Missing issues page.
+- `data/book.json`: the one book in the collection, *Between Fear & Hope* (1992), an anthology of the magazine.
+  Each of its 52 pieces is tied to the article it reprints (item, page, title), so it is not indexed twice.
+  Nine pieces come from issues that are not in the collection; those carry full article records here and are
+  in the article index, opening in the book's scan.
 - `docs/data/words/`: which words appear on which page, for the page search. The magazine's text is not
   copied into this repository (`raw/` is ignored).
 
