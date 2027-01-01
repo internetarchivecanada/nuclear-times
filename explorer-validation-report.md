@@ -28,3 +28,15 @@ keyboard pass through the new issue index. Found and fixed on the way: the thick
 background gradients, which stopped axe measuring text contrast on 16 headings (now borders); three links were under
 24 px tall. The accessibility statement on the site was re-dated to December 26, 2026. Still not done: testing with
 people who use assistive technology; the controls inside archive.org's page viewer.
+
+**Collection check and the anthology's page, 2027-01-01.** The archive.org collection was listed again and compared
+with the site: 54 items, all already present (50 issues, second scans of three of them, and the 1992 anthology
+*Between Fear & Hope*). What was thin was the anthology: it was in the page search and linked from two pages, with
+no page of its own and none of its contents indexed. It now has `book.html`; its 52 pieces are each tied to the
+article they reprint, and the 9 that come from issues not in the collection are article records. Re-run at commit
+`daabad2`: all three checks pass on 16 pages (the 14 checked before, the book page and a topic page that lists
+pieces from the book), with axe in light and dark mode, plus a phone-width pass in both modes on 8 pages (0
+findings). Found and fixed on the way: bandit read a helper named `extra` as a database call (renamed); page-number
+links in search results were a fraction under 24 px tall (minimum height set). The accessibility statement on the
+site was re-dated to January 1, 2027. Still not done: testing with people who use assistive technology; the
+controls inside archive.org's page viewer; Safari and Firefox.
